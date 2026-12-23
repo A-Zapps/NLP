@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (17) Charter of Svāmidāsa, Year 65</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00517</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhā<supplied reason="omitted">ḥ</supplied> paramabhaṭṭāraka-pādānuddhyāto mahārāja-svāmidāsas samājñā
+						<lb break="no" n="2"/>
+payati sarvvān evāsmat-santakān āyuktakā<supplied reason="undefined">n</supplied>
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo
+						<lb n="3"/>
+						<supplied reason="omitted">'</supplied>sya kāśyapa-sagotra-mātujjasya yajñ<choice><sic>a</sic><corr>ā</corr></choice>grāhārake bhujyamānaka-kṣetrapada<surplus>ṃ</surplus>m a
+						<lb break="no" n="4"/>
+nyac ca lohakārapallikāyā<supplied reason="omitted">ṃ</supplied> pūrvva-bhujyamānakam eva kṣetraṃ brahmadeya-krameṇa<surplus>ṃ</surplus>
+						<lb n="5"/> <choice><sic>s</sic><corr>ś</corr></choice>āśvat<choice><sic>ā</sic><corr>a</corr></choice>m <choice><sic>a</sic><corr>ā</corr></choice>candrārkka-tārakā-kālīyāni putra-pautrānvaya-bhojyāni bhogāya
+						<lb n="6"/>
+evam idānīm asyāsmābhiḥ kṛtānujñasyaitāni kṣetrāṇy ucitayā brahmade
+						<!-- L6 RT reads kṛtānujñasyetāni. -->
+						<lb break="no" n="7"/>
+ya-bhuktyā bhuñjataḥ kṛṣataḥ kṛṣāpayataś ca sarvvair evāsmat-santaka-
+						<lb n="8"/>
+preṣaṇika-bhaṭa-cchatrādibhiḥ samanumantavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+samukhaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="65">60 5</num>
+						<lb n="9"/>
+bhādrapada ba <num value="2">2</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-svāmidāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Bhansa Hiti Kathmandu Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02048</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti kailāsa-kūṭa-bhavanād ananya-nara-pati-sukarānati<supplied reason="undefined">sa</supplied>
+<lb n="2" break="no"/>ra-puṇyādhikāra-sthiti-nibandhanonnīyamāna-manas-samādhāno <supplied reason="undefined">bha</supplied>
+<lb n="3" break="no"/>gavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyātaḥ
+<lb n="4"/>śrī-mahāsāmantāṃśuvarmā kuśalī joñjondiṅ-grāma-nivāsinaḥ pradhā
+<lb n="5" break="no"/>na-purassarān kuṭumbinaḥ kuśalam ābhāṣya samājñāpayati vidi
+<lb n="6" break="no"/>tam bhavatu bhavatān nīlīśālā-praṇālī-karma-paritoṣitair asmābhiḥ
+<lb n="7"/>liṅgval-ṣaṇḍhāśvika-vāhikāgantrī-balīvardānām apraveśena vaḥ pra<supplied reason="undefined">sā</supplied>
+<lb n="8" break="no"/>daḥ kṛtas tad evam adhigatārthair na kaiścid eṣa prasādo <supplied reason="omitted">'</supplied>nyathā kara
+<lb n="9" break="no"/>ṇīyo yas tv etām ājñāṃ vilaṅghyānyathā kuryāt kārayed vā taṃ vayan na
+<lb n="10"/>marṣayiṣyāmo bhaviṣyadbhir api <supplied reason="undefined">bhūpatibhiḥ pū</supplied>rva-rāja-kṛta-pra
+<lb n="11" break="no"/>sādānuvartibhir <supplied reason="undefined">eva bhavitavyaṃ cira-sthitaye cāsya pra</supplied>sādasya
+<lb n="12"/>śilā-paṭṭaka-śāsane<supplied reason="undefined">na prasādaḥ kṛta iti svayam ājñā dū</supplied>takaś cātra
+<lb n="13"/>yuvarājodayadevaḥ <supplied reason="undefined">saṃvaT</supplied> <gap reason="illegible" precision="low" quantity="7" unit="character"/> āṣṭamyāM<supplied reason="omitted">||</supplied>
+</p>
+</div>
+</body>
+</text>
+</TEI>

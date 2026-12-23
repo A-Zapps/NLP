@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sirpur Charter of Rudradāsa (II), Year 117</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00533</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by by Dániel Balogh, following Mirashi's edition unless otherwise noted in comments. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- M for Mirashi in CII4, BLI for Bhagvanlal Indraji 1887. -->
+					<lb n="1"/><supplied reason="lost" cert="low">svasti</supplied> <supplied reason="lost">valkh</supplied><unclear>ā</unclear>ḥ parama-bhaṭṭ<choice><sic>a</sic><corr>ā</corr></choice>raka-p<choice><sic>a</sic><corr>ā</corr></choice>d<unclear>ā</unclear>nuddhyāto mah<choice><sic>a</sic><corr>ā</corr></choice>r<choice><sic>a</sic><corr>ā</corr></choice>ja-rudrad<choice><sic>a</sic><corr>ā</corr></choice>saḥ samā
+					<!-- L1. M only restores valkhāḥ at the beginning, but there may have been space for svasti too. -->
+					<lb n="2"/><supplied reason="lost">jñāpaya</supplied>ti sarvvā<choice><sic>ṇ</sic><corr>n</corr></choice> evāsmadīyān <choice><sic>a</sic><corr>ā</corr></choice>yu<supplied reason="omitted">k</supplied>tak<choice><sic>a</sic><corr>ā</corr></choice><unclear>n vi</unclear>jñātam astu vaḥ samanu
+					<lb n="3"/><supplied reason="lost">jānī</supplied>mo <supplied reason="omitted">'</supplied>sya bharadv<unclear>ā</unclear>ja-sagotra-droṇilaka-brāhmaṇasya kaśapurā
+					<lb n="4"/><supplied reason="lost" cert="low">ntargata-</supplied>vikaṭṭāṇaka-grāmasyāpara-sīmāyā<surplus>yā</surplus><supplied reason="omitted">ṃ</supplied> bhaṭṭi-vaidya-pra
+					<lb n="5"/><supplied reason="lost">tyaya-</supplied>kṣetraṃ ghoṭakatala<unclear>n n</unclear>āma yāvat kohalaṭṭaka-sī
+					<!-- L5. M: ghoṭakatalattāma em. ghoṭakatalaṃ nāma. BLI: ghoṭakatalattāma, noting that it's probably a mistake for °nnā°. I think it's actually nnā. -->
+					<lb n="6"/><gap reason="lost" precision="low" quantity="2" unit="character"/><gap reason="illegible" quantity="1" unit="character"/>ṃ brahmadeyaṃ śāśvatam <choice><sic>a</sic><corr>ā</corr></choice>candrārka-tārakā-kālīna<supplied reason="omitted">ṃ</supplied> putr<choice><sic>ā</sic><corr>a</corr></choice>
+					<!-- L6. M: restores māsandhiṃ, BLI māsandhyaṃ. The partially extant character at the edge of the plate seems to have neither an i mātrā nor a subscript y. It might be ś or śr, but a lot of other things too. Semantically, sīmāsandhi (delete the anusvāra) seems most plausible. -->
+					<lb n="7"/><supplied reason="lost">pautrānva</supplied>ya-bhojyaṃ bhogāyaivam idānīm asyāsmābhi<supplied reason="omitted">ḥ</supplied> kṛt<choice><sic>a</sic><corr>ā</corr></choice>nu
+					<!-- L7. The restoration pautrānva is warranted even though it requires emending trā to tra at the end of l6. The lacuna at the beginning must be bigger than 1 character. -->
+					<lb n="8"/><supplied reason="lost">jñasyai</supplied>tat kṣetraṃ bhuñjata<supplied reason="omitted">ḥ</supplied> kṛṣata<surplus>ḥ</surplus>ś cāsmat-pakṣīyai<supplied reason="omitted">ḥ</supplied> samanuma
+					<lb n="9"/><supplied reason="lost">ntavyam i</supplied>ti<supplied reason="omitted">|</supplied> prat<choice><sic>i</sic><corr>ī</corr></choice>h<choice><sic>a</sic><corr>ā</corr></choice>ra-doddhira-d<choice><sic>u</sic><corr>ū</corr></choice>taka<unclear>ṃ||</unclear> va<unclear>r</unclear>ṣ<unclear cert="low">e</unclear> | <num value="117">100 10 7</num> vai tṛ<supplied reason="omitted">tī</supplied>y<unclear>ā</unclear>y<unclear>ā</unclear><supplied reason="omitted">ṃ</supplied>||
+					<!-- L9. The punctuation mark, if that's what it is, after varṣa is a single vertical. -->
+					<!-- L9. BLI: dūtakaḥ. M reads dutakaṃ and takes the following double short horizontal as a punctuation mark. I adopt this, but the anusvāra is not clear, and the double short horizontal may be a visarga. It does, however, look identical to the double horizontal at the end of the plate. -->
+					<!-- L9. BLI reads the last numeral as 8. M says it's 7 and exactly like the 7 in the Abhona plates of Sankaragana. -->
+					<!-- L9. BLI reads the end as vaitrayayā 2 and tentatively emends to caitra-dvitīyāyāṃ. M's reading and emendation, which I adopt here, are more plausible, but still problematic. The punctuation sign at the end may instead be a numeral 2, and all other Valkha records state the pakṣa and record the tithi in numerals, not words. To complicate the matter, the first yā is damaged, and the second looks like yo. I wonder if the date could have been vaiśā śu 10. śā may have been changed (deliberately or by damage) to tṛ, and "yāyā" may have been changed from śu 10, but the y-s are definitely deliberate. Another possibility is that trayo was intended, for trayodaśī. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Balambu Stone Inscription 2</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02082</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">oṃ svasti</supplied> kailāsa<supplied reason="undefined">kūṭa-bhavanā</supplied> <gap reason="illegible" precision="low" quantity="22" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> caraṇa <gap reason="illegible" precision="low" quantity="7" unit="character"/> bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-
+<lb n="3"/>pādānudhyāto licchavi-kula <gap reason="illegible" precision="low" quantity="4" unit="character"/> parama-bhaṭṭāraka-mahārājādhirāja-śrī-śivadevaḥ ku
+<lb n="4" break="no"/>śalī nepāla-bhū <gap reason="illegible" precision="low" quantity="7" unit="character"/> <unclear cert="low">va</unclear>dhi <gap reason="illegible" precision="low" quantity="4" unit="character"/> sarāja <gap reason="illegible" precision="low" quantity="1" unit="character"/> ra <gap reason="illegible" precision="low" quantity="4" unit="character"/> inu <gap reason="illegible" precision="low" quantity="2" unit="character"/> yathārhaṅ ku
+<lb n="5" break="no"/>śalam abhidhāya samājñāpayati viditam astu bhavatāṃ <gap reason="illegible" precision="low" quantity="7" unit="character"/> deva-kula-pratibaddha <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="6"/>nojñābhidhāno grāmaḥ <gap reason="illegible" precision="low" quantity="16" unit="character"/> bhujyamāna ity avagamyā
+<lb n="7"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> dānīm ayaṅ grāmaḥ koṭṭa-maryādopapannaś cāṭa-bhaṭānām aprāveśyena <unclear cert="low">jha</unclear>la<unclear cert="low">ndu</unclear>-viṣṭyā ca vinirmuktaḥ
+<lb n="8"/>satala śītāṭī-draṅga-nivāsināṃ <unclear cert="low">pālanopabhogā</unclear>rthaṃ prasādīkṛto <supplied reason="omitted">'</supplied>sya ca deva-kulasya khaṇḍa-sphuṭita-saṃ
+<lb n="9" break="no"/>skāra-kāraṇa-pūjādikam ebhi <gap reason="illegible" precision="low" quantity="5" unit="character"/> kāraṇa-pūjā <gap reason="illegible" precision="low" quantity="1" unit="character"/> vaśiṣṭ<unclear cert="low">ena dabhu</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṇa bhagavataḥ śrī-paśupati-bhaṭṭāra
+<lb n="10" break="no"/>kasya prativarṣam asmat-puṇyādhigama-nimittaṃ śobhana-cchattrāropaṇā karaṇīyā tam uddiśya śobhanāyāttrāpi ka
+<lb n="11" break="no"/><supplied reason="undefined">raṇ</supplied>īyā tad-upayukta #eṣṭam api pratyāya-jātam etair vibhajya svayam upabhoktavyaṃ eṣa ca grāmaḥ <gap reason="illegible" precision="low" quantity="1" unit="character"/> vad-raṅgam*
+<lb n="12" break="no"/>sya dakṣiṇa-paścime <gap reason="illegible" precision="low" quantity="1" unit="character"/> gaṃ prodbhiṅ-grāmasyāpi paścimottareṇa gaṇiduṅ-grāmasya cottara-pūrvato nupuna-grā
+<lb n="13" break="no"/>masyāpi dakṣiṇa-pūrveṇāmīṣāñ caturṇāṅ grāmāṇām sīmā satvaumālamba-saṃjñake pradeśe samāvāsa
+<lb n="14" break="no"/>yitavyaḥ sīmā cāsya prāktanī ārāmakhara-pradeśe śobhanāmlāmra-vṛkṣād dakṣiṇa-paścimataḥ pāṇḍara
+<lb n="15" break="no"/>mṛttikā-srotasaś ca dakṣiṇa-paścimena yāvad dhimanadī-srota uttīrya kiñcid āruhya svakīyāṃ eva sīmā
+<lb n="16" break="no"/>nam veṣṭayitvā gavāṃ lavaṇa-dāna-sva #ī dakṣiṇāli<unclear cert="low">kā</unclear>sam<unclear cert="low">ī</unclear>pe āmra-vṛkṣas tat-paścimato luljū-srotasa
+<lb n="17" break="no"/>m uttīrya dāṃyambīgam prodbhi #dā #ākohasī <gap reason="illegible" precision="low" quantity="3" unit="character"/> t-tri-sandhi-saṃjñakaḥ pradeśas tasyottarataḥ
+<lb n="18"/>tasyā evopariṣṭād yāvat prattīyavadu-nadī-saṅgamas tam uttīrya kiñcid āruhya ca prācyā kiśi <gap reason="illegible" precision="low" quantity="3" unit="character"/> na <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="19"/>kṣettrasyottarataḥ sīmno yāvat salambū-rāja-vāsakasyottareṇa <unclear cert="low">ha</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">sro</unclear>to bṛhat-sālavṛkṣas tat-pūrva-dakṣiṇa
+<lb n="20" break="no"/>taḥ pāśa-vṛkṣas tat-pūrvato <supplied reason="omitted">'</supplied>pi rāja-vāsake pānīyāropita evo<unclear cert="low">pavidhisi</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> khoṭa-kṣettrottareṇāmra-pādapa
+<lb n="21" break="no"/>s tat-pūrvato <supplied reason="omitted">'</supplied>pi golṇaṃ-srotaso <supplied reason="omitted">'</supplied>dhastād yāvad gautamāśrama-sarit-saṅgamas tasya cādhastād utthima-nadī-sambaidyas tam a
+<lb n="22" break="no"/>vatīryāruhya vadjaṇḍaṅguṃ <gap reason="illegible" precision="low" quantity="1" unit="character"/> ha-pathasya stri-sandhi-saṃjñakāt paścimenāruhya kiñcit pālaṇasya ca dakṣiṇato
+<lb n="23"/>vṛhad vanaṃ tad-dakṣiṇato <supplied reason="omitted">'</supplied>pi vastuṃ-kṣettraṃ tasyaiva dakṣiṇena campaka-vṛkṣas tad-dakṣiṇa-paścimataś ca sa
+<lb n="24"/>eṣa śobhanāmlāmra-vṛkṣa ity etat-sīmāntaḥ sā #i <gap reason="illegible" precision="low" quantity="1" unit="character"/> smin grāme <supplied reason="omitted">'</supplied>smat-pratibaddha-jīvanopabhogibhir anyai
+<lb n="25" break="no"/>r vā na kaiścid alpāpi pīḍā kartavyā kārayitavyā vā ye tv etām āsmākīm ājñām avajñāyānyathā kuryuḥ kāra
+<lb n="26" break="no"/>yeyur vā te <supplied reason="omitted">'</supplied>smābhir avaśyan na kṣamyante ye vāsmad-ūrdhvam bhavitāro medinī-nāthās tair api pūrva-pārthiva-
+<lb n="27"/>kṛto <supplied reason="omitted">'</supplied>yam viśiṣṭaḥ prasāda iti sva-hitodayāpekṣibhis tad-gaurava<add place="below">va</add>dbhir <gap reason="illegible" precision="low" quantity="1" unit="character"/> saṃrakṣaṇīyo yatho
+<lb n="28" break="no"/>ktaṃ
+</p>
+<lg n="1" met="upajāti">
+<lg type="halfverse" n="ab">
+<l>purātanānām pṛthivīśvarāṇāñ</l>
+<l>jagad-dhitāyāviratodyamānāṃ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>ye sarva-dājñām anupālayeyus</l>
+<l>te <lb n="29" break="no"/>ṣāṃ nṛpa-śrīr niyatā #i <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg> #i||</l>
+</lg>
+</lg>
+<p>
+iti svayam ājñā dūtakaś cāttra śrī-jayadevo bhaṭṭārakaḥ saṃvaT
+<lb n="30"/><num value="109">100 9</num> <gap reason="illegible" precision="low" quantity="7" unit="character"/> pañcamyāM|
+</p>
+</div>
+</body>
+</text>
+</TEI>

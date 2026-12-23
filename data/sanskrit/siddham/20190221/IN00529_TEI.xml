@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Indore Charter (2) of Bhuluṇḍa (II), Year 109 (59?)</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00529</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpayati
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakā<choice><sic>d</sic><corr>n</corr></choice>
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya
+						<lb n="3"/>
+bhāradvāja-sagotra-kusāraka-brāhmaṇasya <unclear>āṣ</unclear>āḍhaṇandi-vijñāpyā ulla
+						<!-- L3 RT prints aṃṣāḍhaṇandi and in a note (by their editor?) says, "better read āṣāḍhaṇandi". I think the suggestion is for an improved reading, not for an emendation; it seems possible from the rubbing and makes better sense. Also, I (DB) think kusāraka should probably be emended to kumāraka. -->
+						<lb break="no" n="4"/>
+dana-sīmāyāṃ khuddataka-pratyaya-kṣetra-paṭṭī saha-maṇḍala-kacchena brahmadeya
+						<lb break="no" n="5"/>
+m a-bhāgam ācandrā<sic>rk</sic>a-tārakā-kālīna<surplus>ṃ</surplus>m anvaya-bhojyam bhogāyaivam idānī
+						<lb break="no" n="6"/>
+m asyāsmābhiḥ kṛtānujñasyocitayā brahmadeya-bhuktyā bhuñjata<supplied reason="omitted">ḥ</supplied> kṛṣa
+						<lb break="no" n="7"/>
+taś ca sarvvair evāsmat-pakṣīyai<supplied reason="omitted">ḥ</supplied> samanumantavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="8"/>
+pratihāra-skando dūtakaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="109"><unclear>100 9</unclear></num> phalgu ba <num value="12">10 2</num><supplied reason="omitted">|</supplied>
+						<!-- L8 RT read the date as 57, but it is very probably 109; 59 is still a more likely alternative than 57. See Balogh_Kiss_2019 -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+m<choice><sic>ā</sic><corr>a</corr></choice>hārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

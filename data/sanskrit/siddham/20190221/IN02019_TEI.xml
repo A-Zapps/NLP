@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Pasupati Base of Liṅga of Ābhīrī</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02019</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<ab>
+<lb n="1"/>oṃ
+</ab>
+<lg n="1" met="āryā">
+<lg type="halfverse" n="ab">
+<l>ā<add place="below">bhī</add>rī khyāta-guṇā bhāryyā paramābhimāninaḥ sūnoḥ|</l>
+<!--v1a. ābhīrī from Corrigenda. -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>puṇya-vivṛddhyai bhartur devatām itaḥ prayātasya||</l>
+</lg>
+</lg>
+<lg n="2" met="āryā">
+<lg type="halfverse" n="ab">
+<l>puṇye <supplied reason="omitted">'</supplied>hani dhana-nicayair dvija-janam abhipūjya dānamānābhyāM|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="2"/>putreṇānujñātā cakāra saṃsthāpanam śambhoḥ||</l>
+</lg>
+</lg>
+<lg n="3" met="upagīti">
+<lg type="halfverse" n="ab">
+<l>datvā cākṣaya-nīviṃ vapra-paricchada-vibhūṣādīn|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>anuparameśvara-saṃjñāñ ca śambhor bhuvana-mahitasyāsya||</l>
+</lg>
+</lg>
+<p>
+<lb n="3"/>bhagavate deva-devāyāsmai svayam pratiṣṭhāpitāyānuparameśvara-saṃjñitāyābhyaṅga-snapanārccana-gandha-dhūpa-bali-nivedanādi-pravarttanārtthaṃ khaṇḍa-phuṭṭa-pratisaṃ
+<lb n="4" break="no"/>skārārtthañ ca pati-deva-puṇyābhīri-<unclear cert="low">bhagi</unclear>nyāpattaye tri-diva-sthāya puṇyāpyāyanārttham āyuṣmatāñ cāpatyānām bhaumaguptādīnām bhogārogyāyur-ānantyāvāptaye|
+<lb n="5"/>ṭimpā-grāme <gap reason="illegible" precision="low" quantity="3" unit="character"/> puṣkaropeta-nadī-kṣettra-khaṇḍa-dvayaṃ dattam iti| saṃvaT <num value="462">400 60 2</num> jyeṣṭha-māse tithau dvitīyāyām<supplied reason="omitted">||</supplied>
+</p>
+</div>
+</body>
+</text>
+</TEI>

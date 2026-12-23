@@ -1,0 +1,2 @@
+I1222 10:55:12.399612  3604 xla_bridge.py:861] Unable to initialize backend 'tpu': UNIMPLEMENTED: LoadPjrtPlugin is not implemented on windows yet.
+I1222 10:55:12.404130  3604 xla_bridge.py:861] Unable to initialize backend 'proxy': The 'proxy' backend requires the address of an IFRT Proxy server. Set it via the JAX_BACKEND_TARGET environment variable or the jax_backend_target config option, e.g. JAX_BACKEND_TARGET=grpc://localhost:29000.

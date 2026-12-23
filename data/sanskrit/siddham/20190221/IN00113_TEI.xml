@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Tusam Graffiti 2 on Larger Rock</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00113</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab>
+					<lb n="1"/><unclear>ā</unclear>cārya
+					<lb n="2"/><unclear>ā</unclear>cārya
+					<!-- The eye copy actually has acārya both times. -->
+					<!-- The rya ligature is a full r with subscript ya, unlike %IN00111 where ryya is consistently used, with superscript r, tripartite main y and subscript ya. -->
+				</ab>
+			</div>
+		</body>
+	</text>
+</TEI>

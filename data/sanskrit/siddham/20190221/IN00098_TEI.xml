@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Risthal Inscription of Prakāśadharman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00098</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- This inscription is digitally edited by Dániel Balogh from photographs of the original stone (taken at the Natnagar Shodh Sansthan in January 2017). Alternative opinions are cited from Salomon_1989 (S), Ramesh&Tewari_1983 (RT), Mirashi_1984b (M) and Sircar_1984c (Sir) when I consider them both plausible and significant. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- The punctuation system appears to be identical to that of IN00097: double vertical at verse ends and short horizontal at half-verses; if the half-verse ends with a halanta consonant, then the stroke above the character doubles as a dash. A visarga also seems to double as a half-verse punctuation symbol (but e.g. in l8 after rohibhiḥ, there is clearly both a visarga and a dash). The double vertical is always plain (no hook etc), though in the rubbing this is not clear. -->
+				<lg n="1" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="1"/>
+							<!-- The first character of the text is indented from the margin by about one character width. The surface of the stone is smooth here, there is definitely no mangala symbol, but one may have been intended to be carved here subsequently. -->
+vāmena sandhyā-praṇipāta-kopa-</l>
+						<l>prasaṅginārddhena vighaṭṭyamānaM</l>
+					</lg><lg type="halfverse" n="cd"><l>pinākinaś śānt<unclear cert="low">i</unclear>-v<supplied reason="lost">i</supplied><unclear>dh</unclear><supplied reason="lost">e</supplied><unclear>yam a</unclear><supplied reason="lost">r</supplied><unclear>d</unclear>dha<supplied reason="lost">ṃ</supplied></l>
+						<!-- L1. śānti, M: śānta. The end of the tail of i is visible in the stone in front of nt. -->
+						<l>v<supplied reason="lost">ā</supplied>m<supplied reason="lost">e</supplied>tara<supplied reason="lost">ṃ</supplied> vaś śivam ādadhātu||</l>
+					</lg></lg>
+				<lg n="2" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<!-- V2. The metre is in fact pure upendravajrā, but since it is preceded by a mixed upajāti, I'm classifying this as upajāti too. -->
+						<l>raṇeṣu bhūyassu bhu<unclear>vo</unclear> mahimne</l>
+						<!-- L1. bhūyassu, RT and M: bhūyas sa. The bottom of the lower s is extended and hooked so it must be su. Compare ssu in l6, °varddhanas sutaḥ. -->
+						<l>bibhartti ya<unclear>ḥ</unclear> <lb n="2"/>kārmukam ātata-jyaM</l>
+					</lg><lg type="halfverse" n="cd"><l>jayaty asau svasya kulasya ketur</l>
+						<l>lla<unclear>lā</unclear>ma rājñāṃ bhagavat-prakāśaḥ||</l>
+					</lg></lg>
+				<lg n="3" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<!-- V3. RT identify the metre as aupacchandasika; in my understanding that is a loose category of which mālabhāriṇī is a more specific instantiation. -->
+						<l>bhuvana-sthiti-dhāma-dhar<unclear>mm</unclear>a-setus</l>
+						<l>sakalasyaulikarānvayasya lakṣma|</l>
+					</lg><lg type="halfverse" n="cd"><l>drapavarddhana Ity abhūt pra<lb break="no" n="3"/>bhāva-</l>
+						<!-- L2. drapavarddhana, M: drumavarddhana; Sir: dramavarddhana. Salomon says the reading drapa is quite certain. I concur: the stone is wholly intact here. There is no trace of u for dru, and ma would have a more slanting left limb and a definite tail (compare jagāma right below this point). The only problem left is that drapa is so unlikely. Could it be a metri causa alteration of darpa? Could it be Upa, with a pre-drawn U misinterpreted by the artisan? (Compare Udapādi in l4, the character definitely looks different, so it needs a scribal error to work.) śrama? Would need two scribal errors. -->
+						<l>kṣapitārāti-balonnatir nnarendraḥ||</l>
+					</lg></lg>
+				<lg n="4" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<l>śirasīva pinākinas tuṣāra-</l>
+						<l>sruti-śītāmala-dīdhitiś śasāṅkaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>nija-va<sic>ṅ</sic>śa-lalāmni yattra senā-</l>
+						<l>pati-śabdaḥ spṛhaṇīyatāṃ jagāma||</l>
+					</lg></lg>
+				<lg n="5" met="pramitākṣarā">
+					<lg type="halfverse" n="ab">
+						<!-- V5. RT call this stanza and the next āryāgīti. Mora counts match but foot specifications and caesurae do not; it is, however, a perfect pramitākṣarā. -->
+						<l>sunayā<unclear>va</unclear>lambana-<lb n="4"/>dṛḍhīkṛtayā</l>
+						<l>bala-sampadā prathitayā bhujayoḥ|</l>
+						<!-- L3. sunayā° RT: anayā°. Salomon is definitely correct in reading sunayā°, compare Amalina in l10. -->
+					</lg><lg type="halfverse" n="cd"><l>Udapādi tena hṛta-śattru-jayo</l>
+						<!-- L4. hṛta, M: hata. The ṛ is clear in the stone. -->
+						<l>jayavarddhana-kṣitipatis tanayaḥ</l>
+					</lg></lg>
+				<lg n="6" met="pramitākṣarā">
+					<lg type="halfverse" n="ab">
+						<l>bahalena yasya sakalaṃ paritaḥ</l>
+						<l>parivṛṇvatā jalamuceva viyaT</l>
+						<!-- L4. Sir: parivṛṇhatā em. parivṛṃḥatā. ṇv is clear in the stone. -->
+						<!-- L4. The halanta T, in addition to a simplified subscript ta and a line above, includes a curl at the bottom that looks like an u mātrā: is this a virāma symbol? The halanta T in l12 (pīṭhāT) has some damage but does not have this curly stroke. -->
+					</lg><lg type="halfverse" n="cd"><l><lb n="5"/>bala-reṇunā karabha-kaṇṭha-rucā</l>
+						<l>sthagitā babhur nna kiraṇās savituḥ||</l>
+						<!-- L5. In kiraṇā, ā is attached to ṇ at the bottom right endpoint, going straight up to well above headline, then curling right. (so too in l9) -->
+					</lg></lg>
+				<lg n="7" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>kirīṭa-ratna-skhalitārkka-dīptiṣu</l>
+						<l>pratiṣṭhitājñaḥ pratirāja-mūrddha<unclear>s</unclear>u|</l>
+					</lg><lg type="halfverse" n="cd"><l>balena tasyājita-pauruṣaḥ parair</l>
+						<l>bbabhūva <lb n="6"/>rājājitavarddhanas sutaḥ||</l>
+					</lg></lg>
+				<lg n="8" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>makheṣu somāsava-pāna-lālase</l>
+						<l>samāgate yasya muhur ddivas-patau|</l>
+					</lg><lg type="halfverse" n="cd"><l>tatāma hastāgra-niveśitānanā</l>
+						<l>viyoga-cintākula-mānasā śacī||</l>
+						<!-- L6. viyoga, Sir: viyogra em. viyoga. There must have been a fault in his rubbing, there's nothing resembing a subscript r. -->
+					</lg></lg>
+				<lg n="9" met="drutavilambita">
+					<lg type="halfverse" n="ab">
+						<l>śruta-vivikta-manāḥ <lb n="7"/>sthitimān balī</l>
+						<l>sphuṭa-yaśaḥ-kusumodgama-pādapaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>jagati tasya sutaḥ prathito guṇaiḥ</l>
+						<l>kula-lalāma vibhīṣaṇavarddhaṇaḥ||</l>
+					</lg></lg>
+				<lg n="10" met="drutavilambita">
+					<lg type="halfverse" n="ab">
+						<l>sad-udayaiḥ pravikāsibhir uj<supplied reason="omitted">j</supplied>valair</l>
+						<!-- L7. yai is a cursive form. Regular y is looped tripartite, while this one is looped bipartite, with the loop lying horizontally to leave room above it for the pṛṣṭhamātrā part of ai. -->
+						<l>avihata-prasaraiḥ <lb n="8"/>śubha-rohibhiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>su-caritaiḥ kiraṇair iva bhānumān</l>
+						<l>kṣata-tamā<sic>ṅ</sic>si jaganti cakāra yaḥ||</l>
+					</lg></lg>
+				<lg n="11" met="viyoginī">
+					<lg type="halfverse" n="ab">
+						<!-- V11. RT classify this verse as a gīti, which is wrong. The mora count matches, but foot specifications and caesurae do not. -->
+						<l>bhuvana-sthiti-goptṛbhir nnṛpair</l>
+						<l>dhuram ādyair vvidhṛtāṃ babhāra yaḥ|</l>
+						<!-- L8. °dhṛtāṃ. RT, S: °dhṛtaṃ. M and Sir correctly read tāṃ, clear in the stone. -->
+					</lg><lg type="halfverse" n="cd"><l>sva-kulocita-rājya-varddhanas</l>
+						<l>tanayas tasya <lb n="9"/>sa rājyavarddhanaḥ||</l>
+						<!-- L8. sta in tanayas tasya seems to be in a shallow pit on the otherwise level surface. The character may be a correction made after rubbing out an earlier character, perhaps sya (eyeskip). -->
+					</lg></lg>
+				<lg n="12" met="viyoginī">
+					<lg type="halfverse" n="ab">
+						<l>vilalāpa mumoha vivyathe</l>
+						<l>viniśaśvāsa visaṃjñatāṃ yayau|</l>
+					</lg><lg type="halfverse" n="cd"><l>Upatapta-manā baloṣmaṇā</l>
+						<l>dviṣatāṃ yasya vilāsinī-janaḥ||</l>
+					</lg></lg>
+				<lg n="13" met="puṣpitāgrā">
+					<lg type="halfverse" n="ab">
+						<!-- V13 and V14 called aupacchandasika by RT. -->
+						<l>kṣitipati-tilakasya tasya b<unclear>ā</unclear>hu-</l>
+						<!-- L9. tilakasya tasya, M: tilaka-sthitasya. tilakasya clear in stone. -->
+						<l>draviṇa-<lb n="10"/>nipīta-samagra-śatru-dīptiḥ|</l>
+						<!-- L10. dīptiḥ, M: dīpteḥ. i is clear. -->
+					</lg><lg type="halfverse" n="cd"><l>sucarita-ghaṭita-prakāśa-dharmmā</l>
+						<l>nṛpati-lalāma sutaḥ prakāśadharmmā||</l>
+						<!-- L10. RT and M take sutaḥ in compound with the preceding. Salomon prints lālama, which is unmetrical and must be a typo. He takes lalāma separate from sutaḥ, which sounds like a good idea; the word was also lalāman, neuter, in l2 and 3 above. -->
+					</lg></lg>
+				<lg n="14" met="puṣpitāgrā">
+					<lg type="halfverse" n="ab">
+						<l>Amalina-yaśasāṃ prabhāva-dhāmnāṃ</l>
+						<l>sakala-jagan-mahanīya-pauruṣāṇāM</l>
+					</lg><lg type="halfverse" n="cd"><l>Avitatha-janatānurāga-<lb n="11"/>bhā<unclear>j</unclear>āṃ</l>
+						<!-- L10. M: jana-cāru-rāga. janatānurāga is clear. -->
+						<l>sthiti-padavīm anuyāti yo gurūṇāM||</l>
+					</lg></lg>
+				<lg n="15" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>yaḥ svānvaya-krama-paramparayopayātām</l>
+						<l>āropitāṃ guṇa-rasāpahṛtena pittrā</l>
+						<!-- L11. RT: guṇa-rasām ahṛtena; Sir: guṇa-rasām abṛtena (sic, typo for ahṛtena?). Agrawal 1986:91, 1990:129 reads ahṛtena but wants to translate "by the father who had not been captivated" i.e. that his father was not merely carried away by paternal affection. The reading pa is clear. -->
+					</lg><lg type="halfverse" n="cd"><l>lokopakāra-vidhaye na sukhodayāya</l>
+						<l>rāja-śriyaṃ <lb n="12"/>śu<unclear>bha-pha</unclear>lodayinīṃ bibhartti||</l>
+					</lg></lg>
+				<lg n="16" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>Ā toramāṇa-nṛpater nṛpa-mauli-ratna-</l>
+						<l>jyotsnā-pratāna-śabalīkṛta-pāda-pīṭhā<subst><del rend="corrected"><unclear>M</unclear></del><add place="overstrike"><unclear>T</unclear></add></subst></l>
+						<!-- L12. RT, M: pīṭhāM. Agrawal 1986:93, 1990:130 was first to correct to pīṭhāT. After careful scrutiny I believe both are correct in a way: the character has been corrected in the stone from a halanta M to T. The body of the former M may have been chipped off. The body of the T is now the opening curve of the former M, and a stem seems to have been added to this, but the u-like stroke/virāma is missing below the t. Also, the resulting T is too close to the previous character, and the horizontal line above it is to the right of it, above the original M. -->
+					</lg><lg type="halfverse" n="cd"><l>hūṇādhipasya bhuvi yena gataḥ pratiṣṭhāṃ</l>
+						<l>nīto yudhā vitathatām adhirāja-śabdaḥ||</l>
+						<!-- L12. RT apparently construed yudhā+avitathatām. The correct parsing was first suggested by Agrawal. -->
+					</lg></lg>
+				<lg n="17" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l><lb n="13"/>saṃgrāma-mūrddhani vipāṭha-nipātitānāṃ</l>
+						<l>tasyaiva yena mada-vāri-mucāṃ gajānāM</l>
+						<!-- L13. ye is the cursive bipartite y like yai in l7 above. However, most instances of ye are the regular tripartite form, e.g. yena in l12, yenā in l14. -->
+					</lg><lg type="halfverse" n="cd"><l>Āy<supplied reason="undefined">ā</supplied><unclear>m</unclear>i-danta-ghaṭitāni taponidhi<unclear>bh</unclear>y<unclear>o</unclear></l>
+						<!-- L13. āyāmi, M: ā(bhānti) danta; Sir ā = . danta. The left side and part of the central stem of y are clear, the rest of that character is obliterated by flaking. Part if m is clear and much of the rest is faintly visible in the chipped-off part. -->
+						<l>bhadrāsanāni rucimanti niveditāni||</l>
+					</lg></lg>
+				<lg n="18" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>tasyaiva cāhava-mukhe tarasā <lb n="14"/>jitasya</l>
+						<l>yenāvarodhana-vara-pramadāḥ pramathya|</l>
+					</lg><lg type="halfverse" n="cd"><l>loka-prakāśa-bhuja-vikrama-cihna-hetor</l>
+						<l>vviśrāṇitā bhagavate vṛṣabhadhvajāya||</l>
+					</lg></lg>
+				<lg n="19" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>rājñe pitāmaha-vibhīṣaṇavarddhanāya</l>
+						<l>ślāghyānubhāva-guru-<lb n="15"/>puṇya-phalaṃ nivedya<unclear>|</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>vistāri bindu-sarasaḥ pratibimba-bhūtam</l>
+						<l>etad vibhīṣaṇa-saras samakhāni tena||</l>
+					</lg></lg>
+				<lg n="20" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>Etac ca nṛtta-rabhasa-skhalitendu-lekhā-</l>
+						<l>vāntā<sic>ṅ</sic>śu-vicchurita-mecaka-kaṇṭha-bhāsaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="16"/>sthāṇos samagra-bhuvana-ttraya-sṛṣṭi-hetoḥ</l>
+						<l>prāleya-śaila-taṭa-<unclear>ka</unclear>lpam akāri sadma||</l>
+					</lg></lg>
+				<lg n="21" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>sa-dvy-abda-saptati-samā-samudāyavatsu</l>
+						<l>pūrṇṇeṣu pañcasu śateṣu vivatsarāṇāM</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="17"/>grīṣme <supplied reason="omitted">'</supplied>rkka-tāpa-mṛdita-pramadā-sanātha-</l>
+						<l>dhārā-gṛhodara-vijṛmbhita-puṣpaketau||</l>
+					</lg></lg>
+				<lg n="22" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>lakṣma bhārata-varṣasya</l><l>nideśāt tasya bhū-kṣitaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>Akārayad daśapure</l><l>prakāśeśvara-sadma yaḥ||</l>
+					</lg></lg>
+				<lg n="23" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="18"/>tasyaiva ca purasyā<unclear>n</unclear>tar</l><l>brahmaṇaś cāru mandiraM</l>
+					</lg><lg type="halfverse" n="cd"><l>Unmāpayad iva vyoma</l><l>śikharair gghana-rodhibhiḥ||</l>
+						<!-- L18. Sir: purasyante (sic) and yena rodhibhiḥ. purasyāntar and ghana-rodhibhiḥ are beyond doubt. However, rggha is formed in a very strange way: the g part and the gh part are completely on the same level, and the right-hand leg of g is the same stroke as the left-hand limb of gh; moreover, the repha is attached to the central limb of gh, not to the top of g. The character thus does, superficially, look like rye, but that reading would only be possible if 1. y was not looped, 2. e was a full-height pṛṣṭhamātrā with a footmark, and 3. e was attached to the left limb, not to the centre of y - but none of these are the case elsewhere in this inscription. -->
+					</lg></lg>
+				<lg n="24" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>Āśrayāya yatīnāñ ca</l><l>sāṅkhya-yogābhiyog<unclear>in</unclear>āM</l>
+						<!-- L18. S: yatīnāṃ, probably a typo. -->
+					</lg><lg type="halfverse" n="cd"><l>vyadhatta kṛṣṇāvasathaṃ</l><l>bujjukāvasathañ ca yaḥ||</l>
+					</lg></lg>
+				<lg n="25" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="19"/>sabhā-kūpa-maṭhārāmān</l><l>sadmāni ca divaukasāM</l>
+					</lg><lg type="halfverse" n="cd"><l>yo <supplied reason="omitted">'</supplied>nyāṃś cānyāya-vimukho</l><l>deya-dharmmān acīkaraT||</l>
+						<!-- L19. The halanta T again has an u-like curl (virāma sign?) attached to the bottom, like the one in l4 and unlike the one in l12. -->
+					</lg></lg>
+				<lg n="26" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>tenaiva nṛpates tasya</l><l>pūrvvajāmātya-sūnunā|</l>
+					</lg><lg type="halfverse" n="cd"><l>rājasthānīya-bhagavad-</l><l>doṣeṇādoṣa-saṅginā||</l>
+					</lg></lg>
+				<lg n="27" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="20"/>Etaj jala-nidhi-hrepi</l><l>viśālaṃ khānitaṃ saraḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>Idañ ca jaladollekhi</l><l>śūlinas sadma kāritaM||</l>
+					</lg></lg>
+				<lg n="28" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>kisalaya-parivarttī vīrudhāṃ vāti yāvat</l>
+						<l>surabhi-kusuma-gandhāmoda-vāhī nabhasvāN</l>
+						<!-- L20. The halanta N is a slightly subscript and slightly simplified form with a line above. The line is level with the headline of the regular characters. There is almost certainly no punctuation mark after it. -->
+					</lg><lg type="halfverse" n="cd"><l><lb n="21"/>sara I<unclear>dam a</unclear>bhirāmaṃ sadma śambhoś ca tāvad</l>
+						<l>vihata-durita-mārgge kīrtti-vistāriṇī stāM||</l>
+						<!-- L21. RT: vihita; vistāriṇis tāM. -->
+					</lg></lg>
+				<lg n="29" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>Iti tuṣṭūṣayā tasya nṛpateḥ</l><l>puṇya-karmmaṇaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>vāsulenoparacitā</l><l>pūrvveyaṃ kakka-sūnunā||</l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

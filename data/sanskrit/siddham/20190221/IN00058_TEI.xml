@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Gadhwa Donation 5 Possibly of the Time of Kumāragupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00058</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><gap reason="lost" extent="unknown"/> śr<supplied reason="lost" cert="low">ī</supplied>-ku
+					<lb break="no" n="2"/><supplied reason="lost" cert="low">māragupta</supplied> <gap reason="lost" extent="unknown"/> r* <gap reason="illegible" quantity="2" unit="character"/> sattra <unclear cert="low">yū</unclear> <num value="9"><unclear cert="low">9</unclear></num>
+					<lb n="3"/> <gap reason="lost" extent="unknown"/> <supplied reason="lost">asyāṃ di</supplied>vasa-pūrvvāyāṃ ma
+					<lb break="no" n="4"/> <gap reason="lost" extent="unknown"/> guptasyaiva <unclear>da</unclear> <gap reason="illegible" quantity="1" unit="character"/>
+					<lb n="5"/> <gap reason="lost" extent="unknown"/> <supplied reason="lost" cert="low">a</supplied>nantagupt<unclear>ā</unclear><unclear cert="low">ya</unclear>
+					<lb n="6"/> <gap reason="lost" extent="unknown"/> puṇyāpyāyanā
+					<lb break="no" n="7"/> <supplied reason="lost">rtthaṃ</supplied> <gap reason="lost" extent="unknown"/> <supplied reason="lost" cert="low">sadā</supplied>-sattra-sā<supplied reason="omitted">mā</supplied>nya-bhoja
+					<lb break="no" n="8"/> <supplied reason="lost">na</supplied> <gap reason="lost" extent="unknown"/> <supplied reason="undefined">dī</supplied><unclear>nārai</unclear><supplied reason="undefined">ḥ</supplied> <gap reason="illegible" quantity="4" unit="character"/>
+					<lb n="9"/> <gap reason="lost" extent="unknown"/> vāso-yugā
+					<lb break="no" n="10"/> <gap reason="lost" extent="unknown"/> paro dī
+					<lb break="no" n="11"/> <supplied reason="lost" cert="low">nāra</supplied> <gap reason="lost" extent="unknown"/> <unclear>dī</unclear>nāraiḥ pa<unclear>ṃca</unclear>
+					<!-- For my pa(ṃca), Fleet reads (?de)va. I'd expect a number after the currency and pañca seems at least as plausible as deva. -->
+					<lb break="no" n="12"/> <gap reason="lost" extent="unknown"/> <supplied reason="lost">yaś cainaṃ dha</supplied>rmma-skandha<unclear>ṃ</unclear> vyu
+					<lb break="no" n="13"/> <supplied reason="lost">cchindyāt sa pañcabhir mmahā-pāta</supplied>kaiḥ sa<unclear>ṃ</unclear>yu
+					<lb break="no" n="14"/> <supplied reason="lost">ktaḥ syād iti||</supplied>
+					<!-- Fleet 1888 prints ktaḥ syād iti as original, with only the daṇḍas as supplied. I see nothing whatsoever in line 14, and I'd expect the end of the formula at the (lost) beginning of line 14, not at its end. Agrawala prints it, correctly, as supplied. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

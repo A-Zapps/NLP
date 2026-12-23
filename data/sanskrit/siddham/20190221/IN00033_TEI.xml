@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Junagadh Rock Inscription 2 of the Time of Skandagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00033</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="vaṃśamālā">
+					<lg type="halfverse" n="ab">
+						<!-- Bhandarkar notes that the metre is faulty in the first and third pādas, where the first syllable should be short. I disagree and see the stanza as a 12-syllable (jagatī-type) upajāti (for which I use the name vaṃśamālā) rather than a vaṃśastha. (Agrawala simply lists it as an upajāti, which is a bit misleading since one would think of triṣṭubh upajāti, but his consideration is probably the same as mine.) -->
+						<l>
+							<lb n="1"/>dṛpt-āri-darpa-praṇudaḥ pṛthu-śriyaḥ</l>
+						<l>
+sva-va<sic>ṅ</sic>śa-ketoḥ sakal-āvanī-pateḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+rājādhirājy-ādbhuta-puṇya-<unclear>karmaṇaḥ</unclear></l>
+						<l>
+							<seg met="*=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg> <supplied reason="undefined">||</supplied></l>
+					</lg></lg>
+				<lg n="2" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+dvīpasya goptā mahatāṃ ca netā</l>
+						<l>
+daṇḍa-<unclear cert="low">dvi</unclear> <seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> nāṃ <lb n="2"/>dviṣatāṃ damāya|</l>
+					</lg></lg>
+				<lg n="3" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+tasyātmajenātma-guṇānvitena</l>
+						<l>
+govinda-pādārpita-jīvitena|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="4" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+							<seg met="==.=...=..=.="><gap reason="illegible" quantity="13" unit="character"/></seg> gdhaṃ</l>
+						<l>
+viṣṇoś ca pāda-kamale samavāpya tatra|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+artha-vyayena <lb n="3"/>mahatā mahatā ca kālen</l>
+						<!-- Note the vowel saṃdhi between pādas c and d - not quite sure if and how this should be marked up. -->
+						<l>
+ātma-prabhāva-nata-paura-janena tena|
+							<!-- Note alternative segmentation as ātma-prabhā*avanata --></l>
+					</lg></lg>
+				<lg n="5" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+cakraṃ bibharti ripu <seg met="=..=.=*"><gap reason="illegible" quantity="7" unit="character"/></seg></l>
+						<l>
+							<seg met="==.=...=..=.=*"><gap reason="illegible" quantity="14" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<seg met="==.=...=..=.=*"><gap reason="illegible" quantity="14" unit="character"/></seg></l>
+						<l>
+tasya sva-taṃtra-vidhi-kāraṇa-mānuṣaṣya|</l>
+					</lg></lg>
+				<lg n="6" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="4"/>kāritam avakra-matinā cakrabhṛtaḥ cakrapālitena gṛhaṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+varṣa-śate ṣṭātriṃśe guptānāṃ kāla <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+							<!-- The stanza may in fact be a gīti rather than āryā, which is probably why Agrawala puts a query next to the metre name. Bhandarkar just marks it up as āryā. The length of the lacuna is my estimate based on the assumption that it's āryā (and on the fact that Bhandarkar prints 8 dots for it). The actual physical extent of the damage may be a clue to whether we have an āryā or a gīti here. Sircar conjectures krama-gaṇite for the lacuna, which seems unmetrical to me unless we go by the assumption that kr does not count as a double consonant. Bühler 1891:222 suggests restoring vigaṇanayā. --></l>
+					</lg></lg>
+				<lg n="7" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+							<seg met="==.=...=..=.=*"><gap reason="illegible" quantity="14" unit="character"/></seg></l>
+						<l>
+							<seg met="==.=...=..=.=*"><gap reason="illegible" quantity="14" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> <unclear>ā</unclear>rtham utthitam ivorjayato calasya
+							<!-- Bhandarkar offers no conjecture for the beginning of this pāda and reads (a) as the first vowel. Agrawala proposes spardhārtham and cites Sircar as proposing sārthartham, which seems unlikely. --></l>
+						<l>
+							<lb n="5"/>kurvat prabhutvam iva bhāti purasya mūrdhni||</l>
+					</lg></lg>
+				<lg n="8" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+anyac ca mūrddhani su <seg met="=..=.=*"><gap reason="illegible" quantity="7" unit="character"/></seg></l>
+						<l>
+							<seg met="==.=...=..=.=*"><gap reason="illegible" quantity="14" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<seg met="==.=..."><gap reason="illegible" quantity="7" unit="character"/></seg> <lb n="6"/> ruddha-vihaṃga-mārgaṃ</l>
+						<l>
+vibhrājate <seg met="...=..=.=*"><gap reason="illegible" quantity="10" unit="character"/></seg> </l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

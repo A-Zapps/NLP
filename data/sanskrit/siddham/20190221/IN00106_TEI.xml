@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Gardez Inscription of Khiṅgāla</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00106</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally re-edited by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><g type="mangala"/> saṃvatsare <choice><sic>aṣṭatame</sic><corr>aṣṭame</corr></choice> saṃ <num value="8">8</num> jyeṣṭha-māsa-śukla-pakṣa-ti<choice><sic>l</sic><corr>th</corr></choice>au ttrayodaśyāṃ śu di <num value="13">10 3</num> <choice><sic><unclear>r</unclear>i</sic><corr>ṛ</corr></choice>kṣe viśākhe śubhe siṃhe <choice><unclear>c</unclear><unclear>v</unclear></choice> i<gap reason="illegible" precision="low" quantity="1" unit="character"/><lb break="no" n="2"/><unclear cert="low">k</unclear><unclear>e</unclear> <unclear>ma</unclear>haT pratiṣṭhāpitam idaṃ mahā-vināyaka parama-bhaṭṭāraka-mahārājādhirāja-śrī-ṣāhi-khiṃg<unclear>ā</unclear>l<unclear cert="low">au</unclear><unclear cert="low">ḍ</unclear>yā<unclear cert="low">n</unclear>a-ṣāhi-pādai<unclear>ḥ</unclear> <g type="closer"/>
+					<!-- The mangala symbol looks like a ? (without the dot) rotated 90° clockwise. It is clear in Kuwayama's rubbing. Tucci transcribes it as oṃ without noting that it's a symbol. -->
+					<!-- Tucci reads (j)ikṣe. Nakatani in Kuwayama reads rikṣe, which is indeed more probable. The consonant is definitely not j, though it is also not a proper r. But see bhaṭṭāraka in l2 for a comparably shaped r. -->
+					<!-- Tucci reads/restores citrakarmma at the l1/l2 boundary. This is very unlikely in view of Kuwayama's rubbing. Nakatani reads (citrak)e, which he probably translates as "zodiacal sign" (his translation is very verbose). But the traces at the end of l1 don't look like tra at all (and even less like ttra, which we'd expect). I think nha (for cinhake = cihnake; cihna is attested for zodiacal sign in Bṛhatsaṃhitā) is possible, but prefer to leave the character as illegible. Note in addition that the preceding character may be vi as well as ci, and the first character in line 2 could be just about anything, though Nakatani is probably correct in seeing an e mātrā, and k is plausible. -->
+					<!-- Sircar suggets emending mahā-vināyaka to mahā-vināyaka-bimbaṃ. This is only to provide a subject in the neuter. -->
+					<!-- Nakatani reads bhaṭṭeraka and Kuwayama notes this as one of the mistakes of the engraver. This is incorrect; the character is definitely ṭṭā in the rubbing, but ā is attached to ṭ in this form. -->
+					<!-- Tucci reads khiṃgala, Sircar and Nakatani prefer khiṃgāla. The latter seems more likely from the photo and rubbing, though the apparent ā mātrā is a bit atrophied. -->
+					<!-- Tucci reads otyāna, remarking that it could also be odyāna or oḍyāna, trying to link it to the name Uḍḍiyāna for the Swat valley. Sircar and Nakatani deem au certain (probably correct; it is not impossible that the left stroke is part of the consonant l, but the subscript l of śukla does not have it). Sircar accepts tyā and believes ta more likely than na at the end, but he notes that the readings aunyāna, aunyāta and autyāna "cannot be regarded as altogether impossible". Nakatani reads auḍyāna, which I accept; ḍ with a spike on the left, instead of a curve, is not unheard of. -->
+					<!-- Sircar describes the closing symbol as a floral design; all I see in the photo is a number of curving lines. I cannot make out a visarga before it either. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

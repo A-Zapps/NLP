@@ -1,0 +1,23 @@
+[sanskrit_char_ngram (own model, NOT Aeneas)]
+[split] texts train=416 valid=50 groups; groups train=403 valid=50 test=50; leakage=0
+[train] 405 usable train inscriptions (645,766 chars); test ids excluded
+[cache] loaded n-gram counts from C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\cache\sanskrit_char_ngram.pkl
+[perplexity] orders=[3, 4, 5, 6] in 3.0s
+  valid: order 3=8.498 | order 4=5.729 | order 5=4.563 | order 6=4.541
+   test: order 3=8.901 | order 4=6.298 | order 5=5.290 | order 6=5.518
+[order] selected by validation perplexity: 6
+[benchmark] 25 eligible held-out test texts (usable, no existing #/_/?, all 10 gap cells)
+[restore] 250 instances -> C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit_restoration.csv
+
+=== Mean CER (whole text): Sanskrit char n-gram (OWN MODEL, NOT Aeneas) ===
+gap_size |                 known CER [95% CI] |               unknown CER [95% CI]
+       1 |      0.0006 [0.0001,0.0014] (n=25) |      0.0006 [0.0001,0.0014] (n=25)
+       3 |      0.0034 [0.0010,0.0065] (n=25) |      0.0036 [0.0013,0.0067] (n=25)
+       5 |      0.0065 [0.0024,0.0119] (n=25) |      0.0074 [0.0031,0.0130] (n=25)
+      10 |      0.0152 [0.0065,0.0265] (n=25) |      0.0152 [0.0070,0.0257] (n=25)
+      20 |      0.0290 [0.0133,0.0493] (n=25) |      0.0304 [0.0150,0.0501] (n=25)
+
+=== Mean gap-span CER (edit distance on restored span / true gap length) ===
+    known: N=1 0.240 [0.080,0.400] | N=3 0.547 [0.387,0.707] | N=5 0.584 [0.440,0.720] | N=10 0.708 [0.608,0.796] | N=20 0.752 [0.680,0.816]
+  unknown: N=1 0.240 [0.080,0.400] | N=3 0.693 [0.480,0.933] | N=5 0.728 [0.544,0.912] | N=10 0.772 [0.672,0.856] | N=20 0.858 [0.812,0.894]
+[saved] sanskrit_perplexity.csv, sanskrit_perplexity_summary.csv, sanskrit_restoration.csv, sanskrit_restoration_summary.csv, sanskrit_restoration_config.json

@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Stone Inscription 4</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02072</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti kailāsa-kūṭa-bhavanāc charad-āpyāna-śaśāṅkāmala-mayūkha-nikarāvabhāṣyamāna-himava
+<!--L1. bhāṣya for bhāsya? CHECK -->
+<lb n="2" break="no"/>d-uttuṅga-śikharāvadāta-yaśo-mālāvataṃsitāśeṣa-diṅ-maṇḍalo ya eṣa
+</p>
+<lg n="1" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>śauryyan nīti-guṇair guṇai <lb n="3" break="no"/>r akalitair ātmānam udbhāsibhiḥ</l>
+<l>śaktyā bāhu-balaṃ matiṃ smṛti-matīṃ śāstrāgamair bhūribhiḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>maryyādāḥ sthi <lb n="4" break="no"/>tibhir diśo <supplied reason="omitted">'</supplied>pi yaśasā rājya-śriyā medinīr</l>
+<l>jātyā licchavi-rāja-vaṃśam anaghaṃ yo <supplied reason="omitted">'</supplied>laṅ-karoty uccakaiḥ||</l>
+</lg>
+</lg>
+<p>
+<lb n="5"/>bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyāto bhaṭṭāraka-mahārājādhirā
+<lb n="6" break="no"/>ja-śrī-narenra-devaḥ kuśalī bhaviṣyato nepāla-rājñas samyak pratimānyānudarśayati viditam
+<lb n="7"/>astu bhavatāṃ yathā dakṣiṇakolī-grāma-draṅgasya sarva-tala-grāmaiḥ sahitasya pūrva-rājabhir māneśva
+<lb n="8" break="no"/>r<unclear cert="low">e</unclear> <supplied reason="undefined">bhu</supplied>vaneśvara-deva-kulaṃ yathākalpitāgrahārādi-pratyāyam pālanopabhogāya prati<supplied reason="undefined">pā</supplied>ditaṃ
+<lb n="9"/>kenāpi ca hetunā śrī-bhūmaguptenākṣiptaṃ rāja-tala-bhogyam abhūt tad idam adhunā pūrva-maryyādā-
+<lb n="10"/>sthiti-pravartanādṛta-manobhir asmābhi <gap reason="illegible" precision="low" quantity="1" unit="character"/> #i <gap reason="illegible" precision="low" quantity="1" unit="character"/> prajānāṃ śeyase <supplied reason="omitted">'</supplied>syaiva sarva-tala-grāma-sahi
+<lb n="11" break="no"/>tasya dakṣiṇakolī-grāma-draṅgasya tad eva bhuvaneśvara-devakulaṃ yatra tatrāvasthita-kṣetra-vā
+<lb n="12" break="no"/>ṭikā-gṛha-dhaṇyākārair yyathā-pūrva-bhujyamāna-sīmabhis tribhiḥ koṅko-bilvamārga-husprinduṅ-grāmair ebhi
+<lb n="13" break="no"/>r agrahāratvenotsṛṣṭaiś cāṭa-bhaṭāpraveśyaiḥ sarva-koṭṭa-maryyādā-sthitimadbhiś ca sahitam pratimukta
+<lb n="14" break="no"/>m ity evañ ca viditārthair apy etad-agrahāra-traya-nivāsibhir yathā-kalpitam piṇḍakādipratyāyam a
+<lb n="15" break="no"/>syopanayadbhir akuto-bhayair ājñā-śravaṇa-vidheyair bhavitavyam bhūyo <supplied reason="omitted">'</supplied>py anenaiva nyāyena <unclear cert="low">śītāṭyā</unclear>ṃ
+<lb n="16"/><unclear cert="low">śivagal</unclear>-deva-<supplied reason="undefined">kule</supplied> yathā-pūrva-kalpita-kṣetra-piṇḍakādi-pratyāyam pālanopabhogāyaiva sarva-ta
+<lb n="17" break="no"/>la-<supplied reason="undefined">grā</supplied>ma-sahitasyaivāsya draṅgasya <supplied reason="undefined">pra</supplied>ti<supplied reason="undefined">mu</supplied>ktam evaṃ viditārthair na hīnān avamanyamānair anyonya-
+<lb n="18"/>prīti-dṛḍhī-kṛta-snehānugrahair <gap reason="illegible" precision="low" quantity="1" unit="character"/> nu <gap reason="illegible" precision="low" quantity="6" unit="character"/> puruṣais ta <gap reason="illegible" precision="low" quantity="6" unit="character"/> trayam eva pratipā
+<lb n="19" break="no"/><surplus>pā</surplus>layadbhiḥ satatam asma <gap reason="illegible" precision="low" quantity="3" unit="character"/> vartitavyan na kaiścid asmat-pādopajīvibhir anyair vā svalpā
+<lb n="20" break="no"/>pi pīḍā kāryyā yas tv etām ājñām ullaṅghyānyathā kuryyāt kārayed vā tasya vayaṃ rāja-śāsana-vyatikrama-
+<lb n="21"/>kāriṇas tī<sic>b</sic>raṃ daṇḍam pātayiṣyāmo bhāvibhir api bhūpatibhir iha yāśaḥ-kalyāṇāyur-ārogya-rājya-
+<!--L21. yāśaḥ sic!, corr. to yaśaḥ? -->
+<lb n="22"/>śrīyāṃ vṛ<choice><sic>pn</sic><corr>ddh</corr></choice>im īhamānair amutra ca svarge śāśvatīṃ sthitim icchadbhiḥ pūrva-rāja-kṛteṣu prasādeṣu pā
+<lb n="23" break="no"/>lanādṛtair bhāvyañ cira-sthitaye cāsya prasādasya śilā-paṭṭaka-<supplied reason="undefined">śāsanena prasādaḥ</supplied> kṛta iti
+<lb n="24"/>samājñāpanā dūtakaś cātra kumārāmātya priyajīvaḥ saṃvaT <num value="69">60 9</num> bhādra-pada-śukla-dvitīyāyāM
+</p>
+</div>
+</body>
+</text>
+</TEI>

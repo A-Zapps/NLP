@@ -1,0 +1,16 @@
+beam= 1 N=1 known   times=[6.07, 0.09] n_preds=1
+beam= 1 N=1 unknown times=[0.15, 0.15] n_preds=1
+beam= 1 N=3 known   times=[0.24, 0.2] n_preds=1
+beam= 1 N=3 unknown times=[0.74, 0.6] n_preds=1
+beam= 3 N=1 known   times=[2.43, 0.19] n_preds=3
+beam= 3 N=1 unknown times=[4.48, 4.25] n_preds=3
+beam= 3 N=3 known   times=[0.75, 0.7] n_preds=3
+beam= 3 N=3 unknown times=[1.86, 1.6] n_preds=3
+beam= 5 N=1 known   times=[1.97, 0.27] n_preds=5
+beam= 5 N=1 unknown times=[6.29, 5.96] n_preds=5
+beam= 5 N=3 known   times=[1.02, 0.93] n_preds=5
+beam= 5 N=3 unknown times=[13.54, 12.68] n_preds=5
+beam=10 N=1 known   times=[2.98, 0.48] n_preds=10
+beam=10 N=1 unknown times=[11.51, 11.11] n_preds=10
+beam=10 N=3 known   times=[1.89, 1.91] n_preds=10
+beam=10 N=3 unknown times=[25.35, 26.21] n_preds=10

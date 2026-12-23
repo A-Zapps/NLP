@@ -1,0 +1,5 @@
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\religion_validation_50.csv (50 hand-labeled inscriptions)
+{'label': 'overall', 'n_hand': 50, 'n_predicted': 0, 'correct': 49, 'accuracy_or_recall': 0.98, 'precision': ''}
+{'label': 'Christian', 'n_hand': 6, 'n_predicted': 5, 'correct': 5, 'accuracy_or_recall': 0.8333, 'precision': 1.0}
+{'label': 'Traditional Roman', 'n_hand': 18, 'n_predicted': 18, 'correct': 18, 'accuracy_or_recall': 1.0, 'precision': 1.0}
+{'label': 'Unclear / not identifiable', 'n_hand': 26, 'n_predicted': 27, 'correct': 26, 'accuracy_or_recall': 1.0, 'precision': 0.963}

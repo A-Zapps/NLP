@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Arang Grant of Sudevarāja, Year 7</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01020</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>prasa<unclear>nnārṇṇa</unclear>va-sambhū<unclear>ta</unclear>-</l>
+							<l>mā<unclear>na</unclear>-mātrendu-janmana<supplied reason="omitted">ḥ
+								</supplied></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l>śrīmat <supplied reason="lost" evidence="paralleltexts">sudevarājasya</supplied></l>
+							<l><supplied reason="lost" evidence="paralleltexts">sthiraṃ jagati</supplied><unclear>śā</unclear>sana<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<g type="mangala"/> svasti<supplied reason="omitted">|</supplied>
+						<lb n="1"/>śarabhapurād vikkramopanata-sāmanta-makuṭa-cūḍā-maṇi-prabhā-pra
+						<lb n="2" break="no"/>sekāmbu-dhauta-pāda-yugalo ripu-vilāsinī-sīmantoddharaṇa-hetu
+						<lb n="3" break="no"/>r vvasu-vasudhā-go-pradaf pa<subst><del rend="corrected"><unclear>ma</unclear></del><add place="overstrike">ra</add></subst>ma-bhāgavato mātā-pitṛ-pādānudhyāta
+						<lb n="4" break="no"/>ś śrī-mahā-sudevarājaḥ tosa<unclear>ḍḍ</unclear>ḍa-bhuktīya-śiviliṅgake prativāsi-
+						<!-- L4."The subscript r appears like the sign of medial ṛ" in śrī -->
+						<!-- L4. Pandeya reads tosadḍa, emending to tosadda. I (D. Balogh) think it is unlikely anyone would have engraved a dḍ ligature, so this must have been intended for ḍḍ even if the upper component looks more like d. -->
+						<lb n="5"/>kuṭumbinas samājñāpayati| viditam astu vo yathāyaṃ grāma
+						<!-- L5. daṇḍa after samājñāpayati is two dots. -->
+						<pb n="2recto" break="no"/><lb n="6" break="no"/>s t<choice><sic>ṛ</sic><corr>ri</corr></choice>daśapati-sadana-sukha-pratiṣṭhā<supplied reason="omitted">ka</supplied>ro yāvad
+ravi-śaśi-tārā-kiraṇa-prati
+						<lb n="7" break="no"/>hata-ghorāndha-kā<add place="below" rend="kakapada">ra</add>ṃ jagad avatiṣṭhate tāvad upabhogyas sa-nidhis sopanidhi
+						<!--L7. The ra of ghorāndhakāraṃ is added below the ja of jagad. There is a kākapada mark next to this ra. Pandeya says there is another kākapada over ja to show the locus of insertion. In the rubbing the thing over ja looks like the anusvāra meant to go with raṃ; Pandeya says this anusvāra is over kā, where it is not discernible in the facsimile. In any case, the intended correction is unequivocal. -->
+						<lb n="8" break="no"/>r acāṭa-bha<add place="below">ṭa</add>-prāveśyas sarvva-kara-visarjjita<surplus><unclear>ḥ</unclear></surplus>f pratihāra-bhogillena mātā-
+						<!--D. Balogh: The ṭa of bhaṭa is inserted below the line, but also below the hole. The hole also obliterates a little bit of bha. Is it possible that the hole was made after engraving the text, obliterating an inline ṭa, which was then re-engraved below the hole? This seems unlikely. The other possibility I can think of is that bhaṭa had been omitted entirely at first (eyeskip), and was added later, squeezing bha in before the hole and ṭa underneath it. -->
+						<lb n="9"/>pitror ātmanaś ca puṇyābhivṛddhaye kātyāyana-sagotra-mādhyandina-vāja
+						<lb n="10" break="no"/>saneya-yajña-svāmin<choice><sic>aḥ</sic><corr>e</corr></choice> adhyarddhā<choice><sic>ṅ</sic><corr>ṃ</corr></choice>śena bhāradvāja-kumāravatsa-ātre
+						<!--D. Balogh: Pandeya reads °āṅśana, emending to °āṃśena. The plate clearly has ṅśe.-->
+						<pb n="2verso" break="no"/><lb n="11" break="no"/>ya-kāṇva-vājasaneya-yajñasvāmin<choice><sic>a</sic><corr>au</corr></choice> pratya<choice><sic>ṅ</sic><corr>ṃ</corr></choice>śena kātyāyana-viśā<unclear>kha</unclear>
+						<!--D. Balogh: retaining Pandeya's emendations here. But if he emends to svāmine in l10, I think he should emend to svāmibhyām, not svāminau in l11, and to °āyanikebhyaḥ in l13 (or to °āyanikābhyāṃ, if he takes just the two Bhāradvājas as a compound). My preference would be to retain the inscription's own reading without emendations, and not to try to see the list as a complex compound but accept that it's a list in substandard grammar, where some items have a case ending and others do not. -->
+						<lb n="12" break="no"/>svāmi-kauśika-m<choice><sic>a</sic><corr>ā</corr></choice>dhyandina-golasvāmi evaṃ dāmodarasvāmi dāmasvāmi
+						<lb n="13"/>bhāradvāja-pañcālisvāmi-dīkṣitāyanīkā<supplied reason="omitted">n</supplied> pratyarddhā<choice><sic>ṅ</sic><corr>ṃ</corr></choice>śena tām<surplus>b</surplus>ra-sāśa
+						<lb n="14" break="no"/>nenātisṛṣṭo bhūtvāsmābhir anumodit<choice><sic>i</sic><corr>a</corr></choice>ḥ<supplied reason="omitted">|</supplied> te yūyam evam upalabhyaiṣā
+						<lb n="15" break="no"/>m ājñā-śravaṇa-vidheyā bhūtvā yathocitaṃ bhoga-bhāgam upanayantas sukhaṃ
+						<lb n="16"/>prativatsyatha<supplied reason="omitted">|</supplied> bhaviśyataś ca bhūmipān anudarśayati<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l>dānād viśiṣṭa<pb n="3recto" break="no"/><lb n="17" break="no"/>m anupālanaja<supplied reason="omitted">ṃ</supplied> purāṇā|</l>
+							<!-- v1a there are two small horizontal strokes after viśiṣṭa. -->
+							<l>dharmmeṣu niścita-dhiyaf pravadanti dharmma<choice><sic>ṃ</sic><corr>M</corr></choice>||</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tasmā<supplied reason="omitted">d</supplied> dvi<lb n="18" break="no"/>jāya suviśuddha-kula-śrutāya|</l>
+							<l>dattāṃ bhuvaṃ bhavatu vo matir eva gopt<unclear>u</unclear><supplied reason="omitted">M</supplied>||</l>
+							<!-- D. Balogh: Pandeya prints goptam (with a clear gopta and an unclear m) but offers no emendation so pta must be a typo. The u, if it is there, is unclear. I see no trace of a halanta M in the rubbing, nor think one is likely in the orthographic style of the inscription, so I assume Pandeya had meant to print a supplied, rather than unclear, final m. (There may, however, be an original anusvāra in the noise above the character.) -->
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy eṣā dat<supplied reason="omitted">t</supplied>ir anupālayitavyā<supplied reason="omitted">|</supplied> vyāsa-gītā<supplied reason="omitted">ṃ</supplied>ś cātra ślokān u<lb n="20" break="no"/>dāharanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<l>agner apatya<supplied reason="omitted">ṃ</supplied> prathamaṃ suvarṇṇaṃ||</l>
+							<l>bhūr vvaiṣṇavī sūryya-su<lb n="21" break="no"/>tāś ca gāva<supplied reason="omitted">ḥ</supplied></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattās trayas tena bhava<surplus>ṃ</surplus>nti lokā</l>
+							<l>yax kāñcanaṃ gāṃ ca mahī<supplied reason="omitted">ṃ</supplied> ca dadyāt||</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l><l>svargge modati bhūmida<supplied reason="omitted">ḥ</supplied></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācchettā cānuma<surplus>ṃ</surplus>ntā ca</l>
+							<l>tā<pb n="3recto" break="no"/><lb n="23" break="no"/>ny eva narake vase<supplied reason="omitted">T</supplied></l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā dat<supplied reason="omitted">t</supplied>ā</l>
+							<l>rājabhis sagarādibhi<supplied reason="omitted">ḥ</supplied></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="24"/>yasya yasya yadā bhūmi<supplied reason="omitted">s</supplied></l>
+							<l>tasya tasya tadā phala<choice><sic>ṃ</sic><corr>M</corr></choice>||</l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-da<choice><sic>n</sic><corr>t</corr></choice>tāṃ para-da<choice><sic>n</sic><corr>t</corr></choice>tāṃ vā</l>
+							<l>yatnā<lb n="25" break="no"/>d rakṣa yudhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahīm mahimatāñ chreṣṭha</l>
+							<l><add place="below" rend="kakapada">dānā</add>c chreyo <supplied reason="omitted">'</supplied>nupālanam iti</l>
+						</lg>
+					</lg>
+					<p>
+sva-mu<pb n="3verso"/><lb n="26" break="no"/><unclear>khā</unclear><choice><sic><unclear>gn</unclear></sic><corr>jñ</corr></choice><unclear>ayā</unclear> saṃ<surplus>v</surplus>va<supplied reason="omitted">T</supplied> <num value="7">7</num> vaiśākha di <num value="29">20 9</num> u<choice><sic>kt</sic><corr>tk</corr></choice>īrṇṇaṃ droṇa<unclear>siṅghe</unclear>na||
+						<!--D. Balogh: Pandeya prints khāgnayā as clear. Nothing of khāgna, and only traces of yā, are visible in the rubbing. I've added unclear markup and I don't believe gna is likely. -->
+						<!--L26. For the year, Pandeya reads 8, but his editor N. P. Chakravarti suggests 7 instead, and Shastri concurs with the latter. The numeral is definitely ambiguous; in reference tables I (DB) have access to, it resembles a 7 more than an 8 of this period. However, it resembles an earlier (Kuṣāṇa and Āndhra) 8 even more closely. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

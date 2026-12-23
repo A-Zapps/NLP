@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (21) Charter of Rudradāsa, Year 69</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00521</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja rudradāsa<supplied reason="omitted">ḥ</supplied>
+						<lb n="2"/>
+s<choice><sic>ā</sic><corr>a</corr></choice>mājñāpayati sarvvān evāsmat-sa<supplied reason="omitted">nta</supplied>kān <supplied reason="undefined">ā</supplied>yuktakān
+					</p>
+					<p>
+vijñā
+						<lb break="no" n="3"/>
+tam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya aupa<choice><sic>v</sic><corr>m</corr></choice>anyava-sagotra-
+						<lb n="4"/>
+dantika-brāhmaṇ<choice><sic>a</sic><corr>ā</corr></choice>ya narmma<supplied reason="omitted">dā</supplied>-dakṣiṇa-taṭe navarāṣṭraka-patha
+						<!-- L4 RT: Narmm[dā]. -->
+						<lb break="no" n="5"/>
+ke kokilavāsaka-grāmaṃ brahmadeyam ā<add place="inline">ca</add>ndrā<sic>rk</sic>a-graha-n<surplus>n</surplus>akṣatra-
+						<lb n="6"/>
+t<choice><sic>a</sic><corr>ā</corr></choice>rakā-kālīnam anvaya-bhogyaṃ bhogāyaiv<surplus>v</surplus>am idānī
+						<lb break="no" n="7"/>
+m asmābhi<supplied reason="omitted">ḥ</supplied> k<choice><sic>ri</sic><corr>ṛ</corr></choice>tānujñaḥ ucit<choice><sic>ā</sic><corr>a</corr></choice>yā br<choice><sic>ā</sic><corr>a</corr></choice>hm<choice><sic>ā</sic><corr>a</corr></choice>deya-bhuktyā bhuñjataḥ
+						<lb n="8"/>
+k<choice><sic>ri</sic><corr>ṛ</corr></choice>ṣataḥ vapataḥ sam<choice><sic>a</sic><corr>ā</corr></choice>vāsayataś cedan na vyā<add place="inline">se</add>ddhyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="9"/>
+samukhaṃ<surplus>ḥ</surplus><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="69">60 9</num> caitra śu <num value="13">10 3</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-rudradāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

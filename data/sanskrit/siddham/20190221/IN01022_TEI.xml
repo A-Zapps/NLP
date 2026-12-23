@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Halsi Grant of Harivarman , Year 5</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01022</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab>
+						<g type="mangala"/>
+śrī-harivarmmaṇā
+						<g type="mangala"/>
+						<!-- SEAL text enclosed by two Svastikas, acc. to intro. That's what I mean by <g etc. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab>
+siddhaM||
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/>svasti|| svāmi-mahāsena-mātṛ-gaṇānudhyānābhiṣiktānām mānavya-sagotrāṇā<unclear>M</unclear>
+						<lb n="2"/>hāritī-putrāṇāM pratikṛta-svādhyāya-carccā-pārāṇāM kadambānāM
+						<lb n="3"/>mahārāja-śrī-ravivarmmaṇaḥ sva-bhuja-bala-parākramāvāptā niravadya-vipula-
+						<lb n="4"/>rājya-śriyaḥ vidvan-mati-suvarṇṇa-nikaṣa-bhūtasya kāmādy-ari-gaṇa-
+						<pb n="2recto"/>
+						<lb n="5"/>tyāgābhivyañjitendriya-jayasya nyāyopārjjitārttha<unclear>saṃ</unclear>hita-sādhu-ja<unclear>na</unclear>sya
+						<lb n="6"/>kṣiti-tala-pratata-vimala-yaśasaḥ priya-tanayaḥ pūrvva-sucaritopacita-vipula-
+						<lb n="7"/>puṇya-sampādita-śarīra-buddhi-sa<sic>tv</sic>aḥ sarvva-prajā-hṛdaya-kumuda-candramāḥ mahārāja-
+						<lb n="8"/>śrī-harivarmmā sva-rājya-saṃvatsare pañcame palāśikādhiṣṭhāne ahar-iṣṭi-samāhva<add place="below">ya</add>-
+						<pb n="2verso"/>
+						<lb n="9"/>śramaṇa-saṅghānvaya-vastunaḥ dharmma-nandyācāryyādhiṣṭhita-prāmāṇyasya caityālayasya
+						<lb n="10"/>pūjā-saṃskāra-nimittaM sādhu-janopayogārtthañ ca sendrakānāṃ kula-lalāma-pūtasya
+						<lb n="11"/>bhānu-śakti-rājasya vijñāpanayā marade-grāma<sic>n</sic> dattavān<supplied reason="omitted">||</supplied> ya etal lobhād yaix kadācid apa
+						<!-- L11. In this article daṇḍas enclosed in []s seem to be mean "supplied", so I marked them as supplied. -->
+						<lb n="12" break="no"/>haret sa pañca-mahāpātaka-saṃyukto bhavati<supplied reason="omitted">|</supplied> yaś cābhirakṣati sa tat-puṇya-phalaM
+						<pb n="3recto"/>
+						<lb n="13"/>avāpnoti<supplied reason="omitted">||</supplied> uktañ ca||
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattāṃ para-dattāṃ vā</l>
+							<l>yo hareta vasundharāM</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ṣaṣṭi-va<unclear>rṣa</unclear>-<lb n="14"/>sahasrāṇi</l>
+							<l>narake pacyate tu saḥ||</l>
+						</lg>
+					</lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā bhuktā</l>
+							<l>rājabhis sagarādi<unclear>bhiḥ</unclear></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="15"/>yasya yasya yadā bhūmis</l>
+							<l>tasya <add place="margin">tasya</add> tadā phalaM||</l>
+							<!--v2d. place of word in margin indicated by two svastikas. -->
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ye setūn abhirakṣanti</l>
+							<l><lb n="16"/>bhagnān saṃsthāpayanti ca</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dviguṇaṃ pūrvva-kartṛbhyaḥ</l>
+							<l>tat-phalaṃ samudāhṛtaM</l>
+						</lg>
+					</lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

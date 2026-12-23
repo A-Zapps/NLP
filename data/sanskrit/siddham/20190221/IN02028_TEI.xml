@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription 1</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02028</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<!-- CHECK According to Gnoli, there are 12 or 13 lines, the first
+part of the inscription, which are totally illegible.
+Mark it up? But then line numbering is false. -->
+<p>
+<lb n="1"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> kuryāt kārayed vā <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> dharmma-gurubhi <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<lb n="3"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> ya <gap reason="illegible" precision="low" quantity="1" unit="character"/> hasti<unclear cert="low">na</unclear> <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="4"/><gap reason="illegible" precision="low" quantity="19" unit="character"/> mata <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="5"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> sam <unclear cert="low">prāsāda</unclear>-riṣat tadā tadā <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> svargga-nirāstho ni <gap reason="illegible" precision="low" quantity="1" unit="character"/> san-manasvī <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> tāvac cira-naraka-duḥkha-bhāk <choice><sic>ṣ</sic><corr>s</corr></choice>yāt <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> m mahī-bhujāṃ hy apaharec chala <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<!--L8. apaharec from corrigenda  -->
+<lb n="9"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> paśya so jño| jāyet paścān nirayeṣu <unclear cert="low">sthi</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<!--L9. This is a śloka acc. to Gnoli. CsK thinks that it seems more like sg. with 11
+syllables: ====..==.=* , i.e. vātormī? (Apte) ADD TO metre LIST?
+Should we mark it up at all? Like this?:
+<gap reason="illegible" precision="low" quantity="4" unit="character"/></p>
+<lg n="1" met="vātormī">
+<lg type="halfverse" n="ab">
+<l><lb n="9"/> <seg met="====..="><gap reason="lost" quantity="7" unit="character" /></seg> paśya so jño|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>jāyet paścān nirayeṣu sthi <seg met="=*"><gap reason="lost" quantity="2" unit="character" /></seg> </l>
+</lg>
+</lg>
+<p>
+-->
+<!--L9. paścān from corrigenda  -->
+<lb n="10"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> na gomīti saṃvaT <num value="515">500 10 5</num> phālguna-śukla-diva paṃ<supplied reason="undefined">camyāM</supplied>
+</p>
+</div>
+</body>
+</text>
+</TEI>

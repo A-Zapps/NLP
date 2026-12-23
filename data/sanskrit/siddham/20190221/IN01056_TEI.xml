@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Halsi Grant of Ravivarman to Jinendra (3 plates)</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01056</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- SEAL has only image of dog?-->
+				<p>
+					<!-- I treat the daṇḍas in brackets in the edition as supplied. -->
+					<pb n="1verso"/>
+					<lb n="1"/>jayati bhagavāñ jinendro guṇa-rundraf prathita-parama-kāru
+					<!-- L1. FN:"The word 'svasti' seems to have been engraved before 'jayati,' but to have been cut off in shaping the plate; so that only part of the second syllable can be seen in the margin." -->
+					<lb n="2" break="no"/>ṇikaḥ trailokyāśvāsa-karī dayā-patākocchritā yasya||
+					<lb n="3"/>śrī-viṣṇuvarmma-prabhṛtīn narendrāN nihatya jitvā pṛthivīṃ sama<unclear>stāṃ</unclear>
+					<lb n="4"/>utsādya kāñcīśvara-caṇḍadaṇḍaM palāśikāyāṃ samavasthitas saḥ<supplied reason="omitted">||</supplied>
+					<pb n="2recto"/>
+					<lb n="5"/>ravix kadamboru-kulāmbarasya guṇāṃśubhir vyāpya jagat sama<unclear>staṃ</unclear>
+					<lb n="6"/>mānena catvāri nivarttanāni dadau jinendrāya mahī<supplied reason="omitted">M</supplied> mahendraḥ<supplied reason="omitted">||</supplied>
+					<lb n="7"/>saṃprāpya mātuś caraṇa-prasādaṃ dharmmaika-mūrtter api dāmakīrtteḥ
+					<lb n="8"/>tat-puṇya-vṛddhy-arttham abhūn nimittaM śrī-kīrtti-nāmā tu ca tat-kaniṣṭhaḥ||
+					<pb n="2verso"/>
+					<lb n="9"/>rāgāt pramādād athavāpi lobhāT yas tāni hiṃsyād iha bhūmi-
+					<lb n="10"/>pāla ā-saptamaṃ tasya kulaṃ kadāciT nāpaiti kṛtsnān nirayān nimagnaM<supplied reason="omitted">||</supplied>
+					<!-- L10. Is there a visara after pāla? -->
+					<lb n="11"/>tāny eva yo rakṣati puṇya-kā<surplus>ṃ</surplus>ṅkṣaḥ sva-vaṃśa-jo vā para-vaṃśa-jo vā
+					<lb n="12"/>sa modamānas sura-sundarībhiḥ ciraṃ sadā krīḍati nāka-pṛṣṭhe||
+					<pb n="3recto"/>
+					<lb n="13"/>api coktaṃ manunā<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<!-- v1. See this verse (with slight variation) in the MBh, supplementary passages to Asvamedhikaparvan: 14.004.1125. -->
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā dattā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="14"/>yasya yasya yadā bhūmiḥ</l>
+						<l>tasya tasya tadā phalaM||</l>
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<!-- v2. See this verse (with slight variation) in the MBh, supplementary passages to Asvamedhikaparvan: 14_004_1109 -->
+					<lg type="halfverse" n="ab">
+						<l><lb n="15"/>sva-dattāṃ para-dattāṃ vā</l>
+						<l>yo hareta vasundharāM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="16"/>ṣaṣṭiṃ varṣa-sahasrāṇi</l>
+						<l>niraye sa vipacyate||</l>
+					</lg>
+				</lg>
+			</div>
+		</body>
+	</text>
+</TEI>

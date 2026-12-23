@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Eran Pillar Graffito N5</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00227</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally edited by Dániel Balogh from photos of the original. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab>
+					<lb n="1"/>sāman<unclear>t</unclear>a-raṇe<unclear cert="low">sa</unclear><unclear>r</unclear><supplied reason="undefined">e</supplied>ṇa <supplied reason="undefined" cert="low">se</supplied>n<unclear>ā</unclear><unclear cert="low">ny</unclear>ā likhita<unclear cert="low">ḥ</unclear>
+					<!--L1. Prinsep: hardly legible in the middle but tentatively sāmanta-pautreṇa seṃnānyā likhitaṃ, "Written by Samanta Pautra (the grandson of the general)-the captain." -->
+				</ab>
+			</div>
+		</body>
+	</text>
+</TEI>

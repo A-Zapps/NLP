@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (1) Charter of Bhuluṇḍa, Year 47</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00501</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+svasti<supplied reason="omitted">|</supplied> valkhāḥ paramabhaṭṭāraka pādānuddhyātena sarvva-bhūtānugrahānukampinā mahārāja-bhuluṇḍena bhagavataḥ surāsura-naroraga-guroḥ
+						<lb n="2"/>
+amara-vara-ripu-rudhira-srita-śara-prasarasyaikārṇṇava-vipula-vimala-paryyaṅka-tala-śāyinaḥ nābhi-sambhavāravinda-ṣaṭpadopagīyamāna-nidrasya
+						<lb n="3"/>
+śāṅkha-bāṇa-śakti-cakra-nandaka-jvalāṅgadāgra-śūla-bhāsvarāṣṭa-bāhu-śālinaḥ bali-naraka-namuci-vara-turaga-bhujaga-daśavadana-k<choice><sic>ā</sic><corr>a</corr></choice><choice><sic>ṅ</sic><corr>ṃ</corr></choice>sa- cānūr<choice><sic>a</sic><corr>ā</corr></choice>
+						<lb break="no" n="4"/>
+riṣṭa-śiśupāla-darppa-mathanasya jaga-skannod<unclear>dh</unclear>araṇa-varāhasya <choice><sic>ā</sic><corr>a</corr></choice>nādi-madhya-ni<choice><sic>th</sic><corr>dh</corr></choice>anasya sura-gaṇālaṅkariṣṇos trailokya-prabhaviṣṇor asura-
+						<lb n="5"/>
+gaṇa-jiṣṇo<supplied reason="omitted">r</supplied> vviṣṇoḥ parame<choice><sic>n</sic><corr>ṇ</corr></choice>a bhakti-snehānurāge<choice><sic>n</sic><corr>ṇ</corr></choice>a śirasā praṇipatya bali-caru-satropayojya-grāmāḥ pañca bhogatvenātisṛṣṭās tad-yathātra
+						<lb n="6"/>
+narmmadā-dakṣiṇa-taṭe ukkārīpadrakaṃ dubhodikā-grāmaḥ bheṭuṅkalikā-grāmaḥ sajjarhradaka-grāmaḥ vibhītaka-pānīyakaṃ ca karmmānta-grāmaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+eva
+						<lb break="no" n="7"/>
+m etā<choice><sic>ṃ</sic><corr>n</corr></choice> grāmān vijñāya devopayojyā<choice><sic>ṃ</sic><corr>n</corr></choice> bhujyamānāṃ śāśvatam ācandrārkka-tārakā-kālīnā<choice><sic>ṃ</sic><corr>n</corr></choice> a-bhāgam a-bhaṭa-prāveśyā<choice><sic>ṃ</sic><corr>n</corr></choice> sarvvair evāsmat-pakṣa-tat-kulīna-
+						<lb n="8"/>
+dauvārikārakṣika-preṣaṇika-bhaṭa-cchatrādibhiḥ samanumantavyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+pañca-kārukaṃ ca samukhaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="47">40 7</num> pauṣa ba 8<supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+svāmi-nārāyaṇadāsasya mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

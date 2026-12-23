@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (6) Charter of Bhuluṇḍa, Year 54</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00506</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ parama-bhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpayati sarvvān evāsma
+						<!-- L1 RT: bhuluṇḍah -->
+						<lb break="no" n="2"/>
+t-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya valkhā<supplied reason="omitted">yā</supplied>m eva bhojikā-bhaṭṭa-bandhulā-
+						<!-- L2. Retaining RT's emendation valkhāyām, but once we emend, perhaps sya should also be emended to syāṃ. -->
+						<lb n="3"/>
+pratiṣṭhāpitaka-bappapiśācadevasya ūrikā-rāṣṭre pūrvva-bhujyamānakaṃ bhojikā-bhaṭṭa-bandhu
+						<lb break="no" n="4"/>
+lā-vijñāpyād devāgrāhārakaṃ nāma gavayapānīyakaṃ caivam etad grāma-dvayam api devāgrā
+						<lb break="no" n="5"/>
+hāra-nyāyena devasya bali-caru-satra-dhūpa-gandha-puṣpa-mālyopayojyaṃ a-cāṭa-bhaṭa-prā
+						<!-- L5. RT: hārā-nyāyena. I'd expect hāra, and do not see an ā mātrā in the rubbing. -->
+						<lb break="no" n="6"/>
+veśyam ācandrā<sic>rk</sic>a-tārakā-kālīnam evam idānīm asyāsmābhiḥ kṛtānujñātaṃ pāśupata-deva-
+						<!-- L6 RT: kṛtanujñātaṃ -->
+						<lb n="7"/>
+prasādak<choice><sic>a</sic><corr>ā</corr></choice>dyānām ucitayā devāgrāhāra-bhuktyā bhuñjatāṃ kṛṣatāṃ ca sarvvair evāsmat-pa
+						<lb break="no" n="8"/>
+kṣa tat-kulyādibhis <choice><sic><unclear>satamuvanu</unclear></sic><corr>samanumantavyaṃ</corr></choice><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+gomika dūtaka<supplied reason="omitted">|</supplied>
+						<!-- L8 I keep RT's reading satamuvanu. The rubbing is illegible. RT hypothesise that "The original writing in ink must have contained the usual word samanumantavyam," which would have been rubbed off inadvertently, leaving the engraver at a loss. -->
+					</p>
+					<p>
+varṣe <num value="54">50 4</num><supplied reason="omitted">|</supplied> <choice><sic>bhaṃgavaṣiṣṭe </sic><corr>bhagavac-chiṣṭaiḥ</corr></choice> adhiṣṭhitaṃ<supplied reason="omitted">|</supplied>
+						<!-- L8, RT: bhangavaṣiṣṭe. -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+vaiś<choice><sic>a</sic><corr>ā</corr></choice>kha śu <num value="4">4</num><supplied reason="omitted">|</supplied> mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° couterclockweise.. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

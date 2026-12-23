@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (4) Charter of Bhuluṇḍa, Year 51</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00504</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ parama-bhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpa
+						<lb break="no" n="2"/>
+yati sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo
+						<lb n="3"/>
+bhagavato nārāyaṇāsyāmbilikāpadre maheśvara-nandapāla-nandi-pra
+						<lb break="no" n="4"/>
+tyayaṃ kṣetra-pada-trayam aparasyāṃ diśi ca khilaṃ devāgrāhāra-kkram<choice><sic>a</sic><corr>e</corr></choice>ṇā
+						<lb n="5"/>
+candrārkka-tāra<supplied reason="omitted">kā</supplied>-kālīnaṃ bali-caru-dhūpa-gandha-puṣpa-mālyopayojyaṃ bho
+						<lb break="no" n="6"/>
+gāyaivam idānīm adya-divasam ādāyāsmābhiḥ kṛtānujñasya bhagavato nā
+						<lb break="no" n="7"/>
+rāyaṇasyaitat-kṣetra-pada-trayaṃ khila sahi<choice><sic>y</sic><corr>t</corr></choice>am ucitena devāgrāhāra-kra
+						<lb break="no" n="8"/>
+meṇa deva-paricārakaiḥ kṛṣyamāṇaṃ vapamānaṃ ca sarvvair evāsma
+						<lb break="no" n="9"/>
+t-pakṣīyaiḥ samanumantavya<supplied reason="omitted">M|</supplied>
+					</p>
+					<p>
+ādyakarṇṇa dūtakaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+āṣā ba <num value="2">2</num>
+						<!-- L9. There may actually be a halanta M after samanumantavya; the rubbing is unclear. -->
+						<!-- L9. The apparent anusvāra of dūtakaṃ is to the right of the character, and slightly below the level of the headmark. Since we don't expect an anusvāra here, I'm inclined to see it as an incompletely engraved visarga, but I've retained RT's reading for now. Also, compare "gomika dūtakaṃ" in IN00505:8, where we definitely have an anusvāra. Are we to understand this as a bahuvrīhi compound in the neuter, "having X as the dūtaka"? (That would sort of align with the version "samukham".) -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+varṣe <num value="50">50 1</num> mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° couterclockweise.. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

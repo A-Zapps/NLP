@@ -1,0 +1,3 @@
+[frozen] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\religion_rules_frozen.json sha256=1141d5bd38dd9f714aa47da3d4c11ac7156d37333d4173171798d1fd5824d0c7
+[reported] existing validation: accuracy=49/50, predicted unclear=27/50 (54.0%)
+[fresh] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\religion_validation_fresh_50.csv (50 rows, labels blank)

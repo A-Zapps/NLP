@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Pattan Charter of Pravarasena II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00170</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="seal.1"/>vākāṭaka-l<surplus>l</surplus>al<choice><sic>a</sic><corr>ā</corr></choice>masya</l><l><lb n="seal.2"/>kkrama-prāpta-nṛpa-śriyaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="seal.3"/>rājñaf pravarasenasya</l><l><lb n="seal.4"/>śāsanaṃ ripu-śāsanaṃ</l>
+							<!-- Mirashi in CII5 prints a halanta M at the end of the seal inscription. In EI 23 he correctly prints an anusvāra. -->
+						</lg></lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/><lb n="1"/>dṛṣṭa<unclear>ṃ|</unclear> svasti pravarapurāT<supplied reason="omitted">|</supplied> agniṣṭomāptoryyāmokthya-ṣo
+						<lb break="no" n="2"/>ḍaśy-atirātra-vājapeya-bṛhaspati-sava-sādyaskra-catur-aśva
+						<lb break="no" n="3"/>medha-yājinaḥ <space type="hole" quantity="2" unit="character"/> viṣṇuvṛddha-sagotrasya samrāṬ vākāṭakā
+						<lb break="no" n="4"/>nām mahārāja-śrī-pravarasenasya s<choice><sic>u</sic><corr>ū</corr></choice>noḥ s<choice><sic>u</sic><corr>ū</corr></choice>nor atyant<surplus>y</surplus>a-svāmi-ma
+						<lb break="no" n="5"/>hā-bhairava-bhaktasya a<sic>n</sic>sa-bhāra-sanniveśita-śiva-liṅgodvahana-śi
+						<lb break="no" n="6"/>va-suparituṣṭa-samutpādita-rāja-va<sic>ṅ</sic>śānām parākramādhigata-bhā
+						<pb break="no" n="2recto"/>
+						<lb break="no" n="7"/>gīratthy-<choice><sic>ā</sic><corr>a</corr></choice>mala-jala-mūrddh<surplus>n</surplus>ābhiṣiktānā<sic>n</sic> daśāśvamedhāvabhṛtha-snātā
+						<lb break="no" n="8"/>nām bhāraś<choice><sic>ī</sic><corr>i</corr></choice>vānām mahārāja-śrī-bhavanāga-<unclear>dau</unclear>hitrasya gautamī-pu
+						<lb break="no" n="9"/>tra-putrasya vākāṭakānām mahārāja-śrī-rudrasenasya s<choice><sic>u</sic><corr>ū</corr></choice>nor a
+						<lb break="no" n="10"/>tyant<surplus>y</surplus>a-māheśvara<space type="hole" quantity="1" unit="character"/>sya satyārjjava-kāru<choice><sic>n</sic><corr>ṇ</corr></choice>ya-śauryya-vikkrama-na
+						<lb break="no" n="11"/>ya-vinaya-māhātmya-dhīma<sic>tv</sic>a-<surplus>pātra-gata-bha<unclear>ktitva</unclear>-</surplus>pātra-gata-bha-
+						<lb n="12"/>ktitva-dharmma-vijayitva-mano-nairmmalyādiguṇai<supplied reason="omitted">ḥ</supplied> samupetasya
+						<pb n="2verso"/>
+						<lb n="13"/>varṣa-śatam abhivarddhamāna-kośa-daṇḍa-sādhana-santāna-putra-pau
+						<lb break="no" n="14"/>t<choice><sic>ṛ</sic><corr>ri</corr></choice>ṇaḥ yudhiṣṭhira-vṛtter vvākāṭakānām mahārāja-śrī-pṛthiv<sic>is</sic>e
+						<lb break="no" n="15"/>nasya s<choice><sic>u</sic><corr>ū</corr></choice>nor bhaga<space type="hole" quantity="1" unit="character"/>vataś cakkrapāṇef prasādopārjjita-śrī-samu
+						<lb break="no" n="16"/>dayasya vākāṭa<space type="hole" quantity="1" unit="character"/>kānām mahārāja-śrī-r<unclear>u</unclear>drasenasya s<choice><sic>u</sic><corr>ū</corr></choice>no
+						<lb break="no" n="17"/><supplied reason="omitted">r</supplied> mmahārājādhirāja-śrī-devagupta-sutāyā<choice><sic>ḥ</sic><corr>ṃ</corr></choice> prabhāva<unclear>ti</unclear>guptā
+						<lb break="no" n="18"/>yām utpannasya śambhof prasāda-dhṛt<choice><sic>i</sic><corr>a</corr></choice>-kārtta-yugasya vākāṭakānā
+						<pb break="no" n="3recto"/>
+						<lb break="no" n="19"/>m parama-māheśvara-mahārāja-śrī-pravarasenasya vacanā<supplied reason="omitted">t</supplied>||
+						<!-- At the beginning of l1 Mirashi reads dṛṣṭaḥ. I think this is an unlikely mistake and what he sees as a visarga must be punctuation, apparently consisting of two short horizontals. There may be an anusvāra over ṣṭa; it is also possible that there is a small and deeply subscript halanta m below the punctuation sign, though this may be just a scratch or even part of the character ti in the next line. -->
+						<!-- Mirashi observes that the construction gautamī-putra-putrasya in l8-9 proves that °bhaktasya qualifies Rudrasena, while the phrasing of all other Vākāṭaka plates (gautamī-putrasya putrasya) leaves this ambiguous. He may be right, but then again, the omission of a sya here may be a simple scribal mistake. -->
+						<!-- The punctuation sign at the end of l19 is a double short vertical. -->
+					</p>
+					<p>
+						<lb n="20"/>loha-<choice><sic>ṇ</sic><corr>n</corr></choice>agar<choice><sic>ā</sic><corr>a</corr></choice>-bhāge varadākheṭa-mārgge <space quantity="1" unit="character"/> aśva<sic>stha</sic>-kheṭake
+						<lb n="21"/>sa-brāhmaṇa-pu<space type="hole" quantity="2" unit="character"/>rogo grāmo vaktavyaḥ<supplied reason="omitted">|</supplied><space quantity="1" unit="character"/> atra grāme rā
+						<lb break="no" n="22"/>ja<choice><sic>kya</sic><corr>kīya</corr></choice>-mānena<surplus>ḥ</surplus> bhūmer nnivarttana-śat<subst><del rend="corrected">e</del><add place="overstrike">ā</add></subst>ni catvāri mahā-puruṣa-pā
+						<lb break="no" n="23"/>da-mūla-satropayojyaṃ nārāyaṇa-rāja-vijñāpyena dattaM<supplied reason="omitted">|</supplied>
+						<pb n="3verso"/>
+						<lb n="24"/>yato smat-santakās sarvvāddhyakṣa-niyoga-niyuktāḥ ājñā-sañcā
+						<lb break="no" n="25"/>ri-kulaputrādhikṛtā bhaṭāś <unclear>ch</unclear>ātrāś ca viśruta-pūrvv<choice><sic>ā</sic><corr>a</corr></choice>yājñ<unclear>a</unclear>yā
+						<lb break="no" n="26"/>jñā<unclear>pa</unclear>yitavyāḥ<supplied reason="omitted">|</supplied><space type="hole" quantity="2" unit="character"/>
+						<!-- Mirashi notes that "the engraver has cancelled a redundant stroke on the left of" tā of śatāni in l22. I believe he refers to what seems to be a pṛṣṭhamātrā at the top left; since the right-hand mātrā is very close to ni, I assume that te was engraved first and then corrected to tā. -->
+						<!-- Mirashi interprets vijñāpyena in l23 as vijñaptyā; he also emends °yojyaṃ and dattaM to neuter plurals. -->
+						<!-- The character read as jña in l25 may actually be jñā, with the middle stroke of ja extended and curving up, but not going back over the top of the character because the jñā of ājñā in the previous line is in the way. -->
+					</p>
+					<p>
+viditam astu va<supplied reason="omitted">ḥ</supplied> yathe<choice><sic>ṣ</sic><corr>h</corr></choice>āsmābhir ātma
+						<lb break="no" n="27"/>no dharmmāyur-bbala-vi<space type="hole" quantity="1" unit="character"/>jayaiśvaryya-vivṛddhaye ihāmutra-hitā
+						<lb break="no" n="28"/>rttham ātmānugrahāya vaijayike dharmma-sthāne apūrvva-dat<supplied reason="omitted">t</supplied>yā udaka-
+						<lb n="29"/>pūrvvam <subst><del rend="corrected">ṛ</del><add place="overstrike">a</add></subst>tisṛṣṭaḥ<supplied reason="omitted">|</supplied> athāsyocitām pūrvva-rā<unclear>jā</unclear>nu<unclear>matāṃ</unclear> cātu
+						<pb break="no" n="4recto"/>
+						<lb break="no" n="30"/>rv<choice><sic>y</sic><corr>v</corr></choice>aidyāgr<choice><sic>ā</sic><corr>a</corr></choice>hāra-maryyādā<choice><sic>n</sic><corr>ṃ</corr></choice> vitarāmaḥ<supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> tad yathā a-karadāyī a-bhaṭa-
+						<lb n="31"/>cch<choice><sic>a</sic><corr>ā</corr></choice>tra-prāveśyaḥ a-pāraṃpara-go-balīvarddaḥ a-puṣpa-kṣīra-sandoha<supplied reason="omitted">ḥ</supplied> a-
+						<lb n="32"/><choice><sic>p</sic><corr>c</corr></choice>ārāsana-carmmāṅgā<space type="hole" quantity="2" unit="character"/>raḥ a-lavaṇa-<supplied reason="omitted">klinna-</supplied>kkreṇi-khanakaḥ sarvva-v<choice><sic>e</sic><corr>i</corr></choice>ṣṭi-parīhā
+						<lb break="no" n="33"/>ra-parihṛta<supplied reason="omitted">ḥ</supplied> sa-nidhiḥ sopanidhis sa-k<choice><sic>li</sic><corr>ḷ</corr></choice>ptopak<choice><sic>li</sic><corr>ḷ</corr></choice>ptaḥ ācandrāditya-kā
+						<lb break="no" n="34"/>līyaḥ putra-pautrānugāmī bhujyamān<choice><sic>a</sic><corr>o</corr></choice> na kenacid vyāghātayitavyaḥ
+						<lb n="35"/>sarvva-k<choice><sic>ṛ</sic><corr>ri</corr></choice>yābhis sa<supplied reason="omitted">ṃ</supplied>rakṣitavyaf parivarddhayitavyaś ca<supplied reason="omitted">|</supplied> ya<unclear>ś cā</unclear>smac-chāsanam a-
+						<pb n="4verso"/>
+						<lb n="36"/>gaṇayamāna<supplied reason="omitted">ḥ</supplied> svalpām api paribādhāṃ kuryyāt <choice><sic>kārayīta</sic><corr>kārayeta</corr></choice> vā tasya brāhma
+						<lb break="no" n="37"/>ṇair vv<choice><sic>ai</sic><corr>e</corr></choice>ditasya sa-daṇḍa-nigrahaṃ kuryyāma<surplus>ḥ</surplus><supplied reason="omitted">|</supplied><space quantity="1" unit="character"/>
+						<!-- In l27 Mirashi emends to vo yathaiṣāsmābhir and notes that the latter emendation is grammatically faulty, as one would expect either eṣā [bhūmiḥ] pratisṛṣṭā or eṣo [agrahāraḥ] pratisṛṣṭaḥ. I have no idea why he doesn't emend as I do, in line with other Vākāṭaka plates. (Also see comment on pratisṛṣṭaḥ below.) -->
+						<!-- Mirashi reads pratisṛṣṭaḥ in l29 and finds nothing unusual with this, though all cognate plates as far as I know have atisṛṣṭaḥ here. Of the ligature mpra, m is clear in the facsimile. Nothing of p is visible, just a large white blob below m which may or may not hide a character component; below the blob there is a curve that may be a subscript r or most of a subscript sonant ṛ. I believe that instead of reading pratisṛṣṭaḥ, we should assume that the scribe started to engrave mṛṣṭaḥ as a sort of eyeskip, then realised the mistake and deleted the subscript r and continued with tisṛṣṭaḥ. -->
+						<!-- Mirashi does not note that klinna is missing from l32, yet this is almost certainly an omission and not an actual lack of that particular privilege or whatever. -->
+						<!-- I accept Mirashi's reading of vaiditasya in l37, though in the facsimile I cannot discern an ai mātrā. -->
+					</p>
+					<p>
+asmi<supplied reason="omitted">ṃ</supplied>ś ca dharmmādara-ka<supplied reason="omitted">ra</supplied>
+						<lb n="38"/>ṇe atītāneka-rāja-datt<choice><sic>ā</sic><corr>a</corr></choice>-sañcintana-paripālana<supplied reason="omitted">ṃ</supplied> kṛta-pu<choice><sic>n</sic><corr>ṇ</corr></choice>yā
+						<lb break="no" n="39"/>nukīrttana-parihā<space type="hole" quantity="2" unit="character"/>rārtthaṃ <surplus>n</surplus>na kīrttayāmaḥ<supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> vyāsa-gītau cātra ślokau
+						<lb n="40"/>pramāṇī-karttavyau<supplied reason="omitted">|</supplied><space quantity="1" unit="character"/>
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattām para-dattāṃ v<surplus>v</surplus>ā</l><l>yo hareta vasundharāM</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="41"/>gavāṃ śata-sahasrasya</l><l>hantur harati duṣkṛta<unclear>M|</unclear></l>
+							<!-- There is space of about 6 characters left blank at the end of 4verso, but the scribe apparently preferred to make the page break coincide with the end of the stanza. -->
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="5recto"/><lb n="42"/>ṣaṣṭi-varṣa-sahasrāṇi</l><l>svargge modati bhūmi-da<supplied reason="omitted">ḥ</supplied><unclear>|</unclear></l>
+						</lg><lg type="halfverse" n="cd"><l>ācchettā <lb n="43"/>cānumantā ca</l><l>tāny eva narake vased<supplied reason="omitted">||</supplied> iti ||</l>
+							<!-- The punctuation mark after v2b is unclear and Mirashi prints it as supplied. It seems to be a single short horizontal; instead, it may be part of a visarga. The mark at the end of v2 is a short double vertical, possibly preceded and followed by a dot. -->
+						</lg></lg>
+					<p>
+s<choice><sic>ā</sic><corr>a</corr></choice>ṃv<surplus>v</surplus>atsare sapt<choice><sic>ā</sic><corr>a</corr></choice>vi<sic>ṅ</sic>śe
+						<lb n="44"/>kārttika-bahula-<space type="hole" quantity="1" unit="character"/>pakṣa-saptamyāM<supplied reason="omitted">|</supplied> senāpati-kātyāyana-
+						<lb n="45"/>santakena likhita<supplied reason="omitted">ṃ</supplied> kālidāsena<supplied reason="omitted">|</supplied> <unclear>kauṇḍa-rāja-santakena suva</unclear>rṇṇa-
+						<lb n="46"/>kāra īśvaradattena khātaṃ|| asya śāsanasya kārā
+						<lb break="no" n="47"/>vakau pitāmaha-nandau||
+						<!-- Mirashi in CII5 prints sāṃtvatsare in l43; in EI he correctly prints sāmvvatsare. -->
+						<!-- Most of the text after the middle of line 45 is illegible in my facsimile. I follow Mirashi's edition in all details. Mirashi explicitly notes that the bit shown as unclear in l45 "can be read with certainty on the original plate". -->
+						<!-- Mirashi also specifically notes in his introduction that there is no way in hell this Kālidāsa can be the same as the poet, since the Sanskrit of the plate is so poor. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

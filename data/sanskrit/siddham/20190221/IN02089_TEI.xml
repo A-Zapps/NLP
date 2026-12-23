@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Stone Inscription 5</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02089</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="2"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="3"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="4"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="5"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="6"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="7"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="8"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="9"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="28" unit="character"/> pañca <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="11"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> <unclear cert="low">śravada</unclear> <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="28" unit="character"/> <unclear cert="low">maduve</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="27" unit="character"/> dhikaraṇa #ira <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> dāna <gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">prayaga</unclear> <gap reason="illegible" precision="low" quantity="14" unit="character"/>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> dā <gap reason="illegible" precision="low" quantity="4" unit="character"/> #i <gap reason="illegible" precision="low" quantity="5" unit="character"/> ni <gap reason="illegible" precision="low" quantity="2" unit="character"/> #i <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+<lb n="16"/>kṣa <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">rya</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/> sya <gap reason="illegible" precision="low" quantity="16" unit="character"/> saṃ <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<lb n="17"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">pra</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/> *ḥ pa <gap reason="illegible" precision="low" quantity="1" unit="character"/> ha <gap reason="illegible" precision="low" quantity="9" unit="character"/> śi <gap reason="illegible" precision="low" quantity="9" unit="character"/> te <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="18"/>trayaṃ <unclear cert="low">vā</unclear>yukta-vivāraṇa <gap reason="illegible" precision="low" quantity="13" unit="character"/> di <gap reason="illegible" precision="low" quantity="8" unit="character"/> #i tata <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="19"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> daśa paṇa <gap reason="illegible" precision="low" quantity="4" unit="character"/> e <gap reason="illegible" precision="low" quantity="1" unit="character"/> madhyaka-ha<unclear cert="low">la</unclear>na <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L19. L.: . . . ṇasa - - nadanapaṇapurāṇa-kāmavyaka . . .  -->
+<lb n="20"/>ya <gap reason="illegible" precision="low" quantity="3" unit="character"/> vapa <gap reason="illegible" precision="low" quantity="5" unit="character"/> kāryeṇa śrī <gap reason="illegible" precision="low" quantity="7" unit="character"/> śrī-pūrvvādhikaraṇasya dakṣiṇa <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<!--L20. L.: . . . lakoṇasya śrīpūrvvādhikaraṇa . . . . . .  -->
+<lb n="21"/>karaṇasya <gap reason="illegible" precision="low" quantity="6" unit="character"/> <unclear cert="low">caraṇa</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">su</unclear>rodauvārikeṇāpi yathā-śāstrā<unclear cert="low">nugata</unclear> <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L21. L.: . . . parodauvārikeṇāpiyathāśāstrānugata . . . .   -->
+<lb n="22"/>ka <gap reason="illegible" precision="low" quantity="2" unit="character"/> ṇona <gap reason="illegible" precision="low" quantity="14" unit="character"/> bhaṭṭā <gap reason="illegible" precision="low" quantity="1" unit="character"/> arikāra-prabhṛtīnā <gap reason="illegible" precision="low" quantity="2" unit="character"/> dhikaraṇa <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<!--L22. L.: . . . ṇḍerakasyāti-raṇam kāratpatā kāraprabhṛtīn asiddhādhikaraṇapra . . .   -->
+<lb n="23"/>sī <gap reason="illegible" precision="low" quantity="1" unit="character"/> ri <gap reason="illegible" precision="low" quantity="2" unit="character"/> prajñāna <gap reason="illegible" precision="low" quantity="11" unit="character"/> kāryāṇām <gap reason="illegible" precision="low" quantity="12" unit="character"/> nta <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L23. L.: śiriti sama . . . kāpās . sāre kāre . . . . ṇāṃ - samaṃ . . . kānām eva vyāya . . . .  -->
+<lb n="24"/>na <gap reason="illegible" precision="low" quantity="1" unit="character"/> ryakāt pari <gap reason="illegible" precision="low" quantity="1" unit="character"/> #iryā kusa <gap reason="illegible" precision="low" quantity="9" unit="character"/> ri <gap reason="illegible" precision="low" quantity="6" unit="character"/> hāra <gap reason="illegible" precision="low" quantity="1" unit="character"/> paṇepa <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="25"/>ko dolane paṇa-purāṇāḥ <gap reason="illegible" precision="low" quantity="2" unit="character"/> | ni <gap reason="illegible" precision="low" quantity="1" unit="character"/> kṣale <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṅga <gap reason="illegible" precision="low" quantity="1" unit="character"/> paṇa-purāṇa-catuṣṭayaṃ| so #i #ini <gap reason="illegible" precision="low" quantity="2" unit="character"/>  paṇa-purāṇa<supplied reason="undefined">ṃ</supplied>
+<lb n="26"/>deyaṃ sārddhaṃ| mūṃdrayāṃghadga <gap reason="illegible" precision="low" quantity="1" unit="character"/> viṃśati-paṇā vetropasthita-sākṣiṇāṃ dattāḥ paṇa-śata-catuṣṭayam likhi <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="27"/><unclear cert="low">nā</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">śa</unclear> paṇa-śatam| saṃpratipattau paṇa-purāṇā <gap reason="illegible" precision="low" quantity="2" unit="character"/> di <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṇāḥ| prī <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">kṣi</unclear>vaṇe paṇa-purāṇāḥ pa <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="28"/>śatiḥ| <unclear cert="low">aya</unclear>kṣikāṅkā daśa-paṇa-purāṇāḥ sārddhaṃ <unclear cert="low">ca</unclear> u<unclear cert="low">tt</unclear>ama-kāye| madhyamāvara-kāye <gap reason="illegible" precision="low" quantity="2" unit="character"/> pra #<unclear cert="low">ī</unclear> paṇa-purāṇāḥ
+<lb n="29"/><unclear cert="low">sati</unclear> paṇāḥ sa <gap reason="illegible" precision="low" quantity="2" unit="character"/> paṇa-purāṇa-trayam iti nirṇṇikṣa-vyavahāra-bhāgasya ga <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṇa <gap reason="illegible" precision="low" quantity="2" unit="character"/> ṇa <gap reason="illegible" precision="low" quantity="1" unit="character"/> bhave<unclear cert="low">c ca</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="30"/>ñcaviṃśatiś ca paṇa-purāṇā <gap reason="illegible" precision="low" quantity="1" unit="character"/> #i #ī da #āḥ| vyavahāra-pariniṣṭhitajātaṃ dravyasya ja<unclear cert="low">pagra</unclear> pāñcālikena dātavyaṃ|
+<lb n="31"/>yas tu dravyaṃ na prayacchet sva-sthāna-vāstavyasyānya-sthānīyasya ca dhāraṇakasyāttraiva rodhoparodho bhavet| yas tu ku <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="32"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> m iti kāryam asya <unclear cert="low">tato roga</unclear>mācau dauvārikasyāvedanīyaṃ tenāpi śrīmat-pāddiyākarāsana-karaṇe yathā-
+<lb n="33"/>māsaṃ ropaṇīyaḥ| sagarbha-nārī-maraṇe paṇa-śatam ekaṃ| ātma-ghātakānāṭhacchiṣahuttāṣakaṇa <gap reason="illegible" precision="low" quantity="1" unit="character"/> maraṇe
+<lb n="34"/>dauvārikasyāvedyaṃ mṛta-śodhanaṃ| tad-artham āgatasya tasya tasya sad-vipaṇāḥ ṣaṭ-paṇa-purāṇā deyāḥ| sakṛta-gorūpa-<unclear cert="low">n</unclear>i
+<lb n="35" break="no"/>vāso sa paṇa-purāṇa-trayaṃ yathādhikāriṇāṃ deyaṃ| prāsāda-ratha-cittraṇe sindrira-dauvārikasyāśītiḥ paṇa-
+<lb n="36"/>purāṇā deyāḥ| rathottolane prāsāda-saṃskāre ca sarvva-pari<unclear cert="low">snapa</unclear>ne prativarṣaṃ vetra-dauvārikasyāśītiḥ paṇa-
+<lb n="37"/>purāṇāḥ| evaṃñ cela-karasya ca ṣaṭ paṇa-purāṇāḥ sad-vipaṇāḥ| <num value="22">20 2</num> ghaṭikākraye dauvārikeṇa pañcabhiḥ
+<lb n="38"/>paṇa-purāṇā deyā| maṇḍapā yā vā yāśāñ cela-paṭṭa-yugam uttamañ ca pañcābharaṇakaM| prativarṣaṃ māna-dauvā
+<lb n="39" break="no"/>rikasya paṇa-purāṇa-sahasram ekaṃ pāñcālike deyam| tāmrakuṭṭaśālā| māneśvara| śāmbhapura| hmaspriga|
+<lb n="40"/>puṭhampriṅga| jamaya<unclear cert="low">ptī</unclear>| puṃ<unclear cert="low">da</unclear>ṭṭa-grāmāṇāṃ draṅgatva-mātram eva prasādī-kṛtam atra śilā-paṭṭako <gap reason="illegible" precision="low" quantity="1" unit="character"/> r *śīrsa
+<lb n="41" break="no"/>ṅghādi-prasāda-viśeṣāḥ samādiṣṭā iti| parigatārthair yathoparilikhita-niyogādhikṛtais tad-adhi
+<lb n="42" break="no"/>kāribhiḥ sva-vyāpāra-vyapadeśena manasāpī prasādātikrama-sāhasādhyavasāyo na karttavya ityādijñā
+<lb n="43"/>ye nyathākāriṇas teṣām atidāruṇaṃ daṇḍaṃ pātayiṣyāmo bhāvibhir api narādhināthaiḥ pūrvva-nṛpa-kṛ
+<lb n="44" break="no"/>ta-prasāda-pālana-paraiḥ prajā-pramoda-dāna-jñais sutarāṃ na marṣaṇīyās tathā ca pālanānuśansā śrū
+<lb n="45" break="no"/>yate|
+</p>
+<lg n="1" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>ye śītāṃśukarāvadāta-caritāḥ samyak-prajāpālane</l>
+<l>no jihmāḥ prathamāvanīśvara-kṛtāṃ rakṣanti dharmyāṃ sthitiM|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="46"/>te vajñā-vijitāri-cakra-rucirāṃ sambhujya rājya-śriyaṃ</l>
+<l>nāke śakra-samāna-māna-vibhavās tiṣṭhanti dhānyās sthiraM||</l>
+</lg>
+</lg>
+<p>
+sīmā
+<lb n="47"/>cāsya sthānasyottara-pūrvvasyāṃ diśi ajikā-vihāra-pūrvva-dvārā <gap reason="illegible" precision="low" quantity="2" unit="character"/> ṅ kaṇṭhakā tato dakṣiṇābhimukhena mahāpathānu
+<lb n="48" break="no"/>sṛtya maṇināgāṭṭikasyottarato vṛhad-grāmaṃ yāvat tatottara-paścimābhimukhena valasokṣi-deva-kulasya dakṣi
+<lb n="49" break="no"/>ṇā tiraścī anusṛtya vodda-viṣaya araghaṭṭasyottareṇa mośānusṛtya paścibhimukhena laṃkhūlaṃ uttaṇe tatas tā
+<lb n="50" break="no"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> ṭṭaṇakam anusṛtya naḍapaṭā-vāṭikām anusṛtya paścimābhimukhena mahāpratīhāra <gap reason="illegible" precision="low" quantity="2" unit="character"/> gṛha-maṇḍalasya da
+<lb n="51" break="no"/>kṣiṇasya kaṇṭhānusāreṇa mahā-rathyāyāṃ staṃbhita-śilās tatas tena rathyā-mūlasya yad dur-dvāraṃ praviśya pūrvva-gṛhottarā
+<lb n="52" break="no"/>rdha-bhāgam ākramya dakṣiṇa-gṛhāgrataḥ paścimam anusṛtya dvāra-gṛha-maṇḍalaṃ praviśya dakṣiṇa-gṛham ādāya paścima-ka
+<lb n="53" break="no"/>cchaṃ laṃghayitvā yovī-grāma-madhyena tavecekhānusāreṇa paścimābhimukhena mārgas tatas tan-mārgeṇa uttarāmukhā
+<lb n="54" break="no"/>nusāreṇa kumadvaṭī-mārgas tataḥ paścimābhimukhena parikramyottarāmukham anusṛtya ponti-maṇḍapikā-samī
+<lb n="55" break="no"/>pena uḍaṇe huśastatastane paścimam avatīrya tāmrakuṭṭa-śālāgamana-mārgānusāreṇa japtikhū-saṃkramābhimukhena
+<lb n="56"/>tāmrakuṭṭa-śālālakhamakas tatottarābhimukhena māneśvara-rājāṅgaṇalī-dakṣiṇena prekṣaṇa-maṇḍapī-pṛṣṭhataḥ pūrvvo
+<lb n="57" break="no"/>ttaram gatvā pūrvva-dvāreṇa praviśya rājāṅgaṇa-madhyena paścima-dvāreṇa #i <gap reason="illegible" precision="low" quantity="3" unit="character"/> gatvā pravarddha-māneśvarasyāgrataḥ
+<lb n="58"/>paścima-mārgam anusṛtya yāvat votta<unclear cert="low">riśā</unclear>-kārita-praṇāly-āgrataḥ <gap reason="illegible" precision="low" quantity="1" unit="character"/> ti <gap reason="illegible" precision="low" quantity="1" unit="character"/> *y* <gap reason="illegible" precision="low" quantity="1" unit="character"/> mastā tad-dakṣiṇena <unclear cert="low">sāmba</unclear>-pura-
+<lb n="59"/>vāṭikā <gap reason="illegible" precision="low" quantity="2" unit="character"/> śca<unclear cert="low">rva</unclear> tataḥ <gap reason="illegible" precision="low" quantity="3" unit="character"/> mārgasyo<unclear cert="low">valmāḥ</unclear> paścima <gap reason="illegible" precision="low" quantity="1" unit="character"/> su <gap reason="illegible" precision="low" quantity="6" unit="character"/> <unclear cert="low">nā</unclear> dakṣiṇam anusṛtya dakṣiṇa-
+<lb n="60"/>gāmī paścima-dvāreṇa <gap reason="illegible" precision="low" quantity="3" unit="character"/> <unclear cert="low">jatavavatma</unclear>-vihārasya dakṣiṇ* <gap reason="illegible" precision="low" quantity="1" unit="character"/> had-vāṭikāyā dakṣiṇālī
+<lb n="61"/>paścimā <gap reason="illegible" precision="low" quantity="9" unit="character"/> ād uttara-paścimena <gap reason="illegible" precision="low" quantity="10" unit="character"/> m anusṛtya kaghprāyambhī
+<lb n="62"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ṇa <gap reason="illegible" precision="low" quantity="4" unit="character"/> raka-prativardhas tatra kuñco <gap reason="illegible" precision="low" quantity="13" unit="character"/> vihāra-bhūmeḥ pa
+<lb n="63"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> nadī-madhya <gap reason="illegible" precision="low" quantity="17" unit="character"/> māna <gap reason="illegible" precision="low" quantity="1" unit="character"/> tibhir hma#ibhūmadya
+<lb n="64"/><gap reason="illegible" precision="low" quantity="8" unit="character"/> rīpekā <gap reason="illegible" precision="low" quantity="1" unit="character"/> tato dakṣiṇa-mārgāhma <gap reason="illegible" precision="low" quantity="11" unit="character"/> grāme grāma-mārga
+<lb n="65"/><gap reason="illegible" precision="low" quantity="8" unit="character"/> nusāre <supplied reason="omitted">'</supplied>pi <gap reason="illegible" precision="low" quantity="6" unit="character"/> paścime yakus tato <gap reason="illegible" precision="low" quantity="11" unit="character"/> pika <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="66"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> kara-goṣṭhī-bhūmeḥ pūrvvan  <gap reason="illegible" precision="low" quantity="1" unit="character"/> tatraiva saptamī-goṣṭhī-bhūmeḥ <gap reason="illegible" precision="low" quantity="10" unit="character"/> vihāra-bhūmeḥ
+<lb n="67"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> mālī <gap reason="illegible" precision="low" quantity="3" unit="character"/> ra-pramālī-bhūmeś ca pūrvvalī tato <supplied reason="omitted">'</supplied>nusāreṇa śrītuka <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+<lb n="68"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> eturīsa <gap reason="illegible" precision="low" quantity="2" unit="character"/> goṣṭhī-bhūmer yā #i mālī tad-anusāreṇa <gap reason="illegible" precision="low" quantity="15" unit="character"/> dakṣiṇo
+<lb n="69" break="no"/>ttamā <gap reason="illegible" precision="low" quantity="3" unit="character"/> apra <gap reason="illegible" precision="low" quantity="2" unit="character"/> rtta <gap reason="illegible" precision="low" quantity="1" unit="character"/> ga <gap reason="illegible" precision="low" quantity="2" unit="character"/> pūrvvānusāreṇa ca <gap reason="illegible" precision="low" quantity="1" unit="character"/> āvatī <gap reason="illegible" precision="low" quantity="17" unit="character"/>
+<lb n="70"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> mārgas tato nadī palla <gap reason="illegible" precision="low" quantity="1" unit="character"/> vārta <gap reason="illegible" precision="low" quantity="1" unit="character"/> di-pūrvva-pa #i #ī <gap reason="illegible" precision="low" quantity="19" unit="character"/>
+<lb n="71"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> pti <gap reason="illegible" precision="low" quantity="2" unit="character"/> pūrvva <gap reason="illegible" precision="low" quantity="2" unit="character"/> vila <gap reason="illegible" precision="low" quantity="17" unit="character"/>
+<!--L71. Gnoli:"The following lines-about 9 or 10-are worn away and illegible)." -->
+<!--To avoid making the file totally unreadable, this time see Gnoli's further footnotes in one group below. -->
+<!--L24. L.: na . ryakāt pari . bhiyā ku . pa . . . . to . . . . hāre . au paṇe . . . -->
+<!--L25. L.: kādalane paṇapurāṇāḥ pa . niyakāla . .  paṇapurāṇacatuṣṭayaṃ| ajati - sepā . . -->
+<!--L26. L.: deyaṃ tār - | pradrayāghaṭṭane viṃśati paṇā vetropasthitasākṣiṇām dattāḥ paṇa śatacatuṣṭayam - kāna - -->
+<!--L27. L.: āvane -->
+<!--L27. L.: prī - śrāvaṇe -->
+<!--L27. L.: p . . . -->
+<!--L28. L.: ayattikāṅkā daśa paṇapurāṇā smāryā uttamakāre| . . vyāmavara . ā vya - vama - paṇapurāṇa -->
+<!--L29. L.: sati paṇaḥ sa paṇatrayeṇa purāṇatrayam iti nirṇṇetṛvyavahāratas tasya pa . . . . ṇa su tam aṇḍ. -->
+<!--L30. L.: ra vimśatiś -->
+<!--L30. L.: °purāṇ . - sya tair dattāḥ -->
+<!--L30. L.: dravya sya bahu saṃpādanī(yaṃ) . .  -->
+<!--L31. L.: °kasya tena -->
+<!--L31. L.: °parodho (sa)ṃvat . āyas ta . .  -->
+<!--L32. L.: tam -->
+<!--L32. L.: tatparāmāvau°  -->
+<!--L32. L.: °pādīyottarāsanakaraṇe -->
+<!--L33. L.: °ghātakāsya - visaḥṛttāṣakala - yam . . -->
+<!--L35. L.: sakṛtago - parivārya  -->
+<!--L35. L.: si - para° -->
+<!--L36. L.: pariṣkalane -->
+<!--L37. L.: evaṃ -->
+<!--L37. L.: dauvārikeno -->
+<!--L38. L.: °purāṇāḥ deyāḥ -->
+<!--L38. L.: ārope°  -->
+<!--L38. L.: yāsāṃ -->
+<!--L38. L.: uttama -  -->
+<!--L39. L.: pāśorik . -->
+<!--L39. L.: sāmba  -->
+<!--L39. L.: hdaspriga -->
+<!--L40. L.: yathampriṅgajamaya -  -->
+<!--L40. L.: p . a° -->
+<!--L40. L.: - tuśilāpaṅkakai. e - -->
+<!--L44. L.: °dān.s.ais.tarām -->
+<!--L44. L.: °nuśas.  -->
+<!--L45. Metre: śardūlavikrīḍita  -->
+<!--L45. L.: rāji . āḥ  -->
+<!--L46. L.: . . jñā -->
+<!--L47. L.: °pūrvva .  -->
+<!--L47. L.: °dvārād . . -->
+<!--L48. L.: maṇināgāhikāsyottarato  -->
+<!--L48. L.: °grāma  -->
+<!--L48. L.: yāvat . - to° -->
+<!--L48. L.: valasaikki° -->
+<!--L49. L.: tighri  -->
+<!--L49. L.: aragha - tasyo°  -->
+<!--L49. L.: mārgā°  -->
+<!--L49. Read paścima° -->
+<!--L49. L.: laṃkhulaṃ  -->
+<!--L49. L.: udeṇī  -->
+<!--L49. L.: ta -->
+<!--L50. L.: . . ṇākām  -->
+<!--L50. L.: nai-paṭṭa° -->
+<!--L50. L.: bhas . ā°  -->
+<!--L51. L.: kṣi - sya -->
+<!--L51. L.: sthabita°  -->
+<!--L51. L.: °mūlasyāya - dvāra -->
+<!--L52. L.: dakṣiṇā° -->
+<!--L52. L.: omits dvāra°  -->
+<!--L52. L.: paścimena  -->
+<!--L53. L.: ca -->
+<!--L53. L.: laghayitvā  -->
+<!--L53. L.: yovi°  -->
+<!--L53. L.: ta - cevā°  -->
+<!--L54. L.: kumudvaṭī°  -->
+<!--L54. L.: yo ntima . . . pikā . .  -->
+<!--L55. L.: dhana - ṇe - śa sane -->
+<!--L55. L.: ja . ipūsakam  -->
+<!--L56. L.: °lakhumakas  -->
+<!--L56. Read tata uttarā° -->
+<!--L56. L.: °ṇālī°  -->
+<!--L56. L.: - kṣaṇamṛttami -->
+<!--L57. L.: °ttare -->
+<!--L57. L.: - syā -  -->
+<!--L57. L.: °śvaraś cāgrat . -->
+<!--L58. L.: yāvat . . ābh . - śākāritapr . . . . . dhy . - samasta  -->
+<!--L59. L.: vāṭikā . rdha . . . .  -->
+<!--L59. L.: mārgasya . . .  -->
+<!--L59. L.: paścima . . .  -->
+<!--L60. L.: gāmī pa . i . . . . vihārasya . . . . kad -->
+<!--L61. L.: paścim  -->
+<!--L61. L.: kaṇṭhayampri -->
+<!--L62. L.: omits ṇa  -->
+<!--L62. L.: kharo  -->
+<!--L63. L.: tibhihaṭṭi°  -->
+<!--L64. L.: °mārg . . -->
+<!--L64. L.: grāma°  -->
+<!--L65. L.: ta . -->
+<!--L65. L.: omits pika -->
+<!--L67. L.: pūrvvālī| tanusāreṇa  -->
+<!--L68. L.: omits dakṣiṇo°  -->
+<!--L71. This line is omitted by L. -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

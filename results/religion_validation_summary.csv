@@ -1,0 +1,5 @@
+label,n_hand,n_predicted,correct,accuracy_or_recall,precision
+overall,50,50,49,0.98,
+Christian,6,5,5,0.8333,1.0
+Traditional Roman,18,18,18,1.0,1.0
+Unclear / not identifiable,26,27,26,1.0,0.963

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bijayagadh Inscription of the Yaudheyas</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00107</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally re-edited by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>siddhaM<supplied reason="omitted">|</supplied> yaudh<unclear>e</unclear>ya-gaṇa-puraskṛtasya mahārāja-mahāsenāpateḥ pu <gap reason="lost" extent="unknown"/>
+					<lb n="2"/>brāhmaṇa-purogaṃ cādhiṣṭhānaṃ śarīrādi-kuśalaṃ pṛṣṭvā likhaty<supplied reason="omitted">|</supplied></p>
+				<p>asti rasmā<gap reason="lost" extent="unknown"/>
+					<lb n="3"/>#ā <gap reason="lost" precision="low" quantity="3" unit="character"/> #ā #ī <gap reason="lost" quantity="1" unit="character"/>ṃ <gap reason="lost" precision="low" quantity="1" unit="character"/> #ā #o *<unclear>i</unclear> <gap reason="lost" precision="low" quantity="1" unit="character"/> #ā <gap reason="lost" precision="low" quantity="1" unit="character"/> #ā <gap reason="lost" precision="low" quantity="2" unit="character"/> #ā <gap reason="lost" precision="low" quantity="3" unit="character"/> r#*
+					<!-- Fleet does not edit line 3. I've transcribed what is visible of the vowel mātrās and what seems to be a superscript r at the end. -->
+					<!-- Any number of further lines may have been lost. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription 6</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02085</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> dakṣiṇena <gap reason="illegible" precision="low" quantity="5" unit="character"/> rtavāṭikā pā <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<lb n="2"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="3"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> <supplied reason="undefined">da</supplied>kṣiṇ <gap reason="illegible" precision="low" quantity="8" unit="character"/> <unclear cert="low">sahasra</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> di <gap reason="illegible" precision="low" quantity="4" unit="character"/> na ma
+<!--L3. L. reads sahasra-(vā)ṭik -->
+<lb n="4"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> s tan <gap reason="illegible" precision="low" quantity="5" unit="character"/> na #i <gap reason="illegible" precision="low" quantity="2" unit="character"/> rya yāvac <gap reason="illegible" precision="low" quantity="7" unit="character"/> <unclear cert="low">p</unclear>aścima <gap reason="illegible" precision="low" quantity="1" unit="character"/> pānīya <gap reason="illegible" precision="low" quantity="2" unit="character"/> #i
+<!--L4. L. . . . na . . . rya yāvac chaṅka . śasra . paścima . mānīya mārtaśi -->
+<lb n="5"/>rvam anusṛtya #i <gap reason="illegible" precision="low" quantity="3" unit="character"/> pi<unclear cert="low">r</unclear>ṇa-paścime <gap reason="illegible" precision="low" quantity="2" unit="character"/> ṇṇa <gap reason="illegible" precision="low" quantity="1" unit="character"/> kṣ <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṇa kīñcid dakṣiṇena paścime śaṅkara
+<!--L5. Is kīñcid a typo in Gnolo? CHECK   -->
+<!--L5. L. reads anusṛtyātra  -->
+<!--L5. L. reads pikāpaścime sā . . . mā  -->
+<lb n="6"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ṭavaiśira <gap reason="illegible" precision="low" quantity="1" unit="character"/> paścim *<unclear cert="low">tad</unclear>-uttaraṅ gatvā apau <gap reason="illegible" precision="low" quantity="4" unit="character"/> la <gap reason="illegible" precision="low" quantity="1" unit="character"/> yi <gap reason="illegible" precision="low" quantity="2" unit="character"/> nada-gṛha-maṇḍala-ki <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> cottaraṅ gatvā mahā <gap reason="illegible" precision="low" quantity="3" unit="character"/> paścimaṃ gatvā śilā-saṅkramasya paścimena r<unclear cert="low">eṭā</unclear>-pāñcālī
+<lb n="8"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ca pūrvottaraṃ gatvā lopriṃ-pāñcāli-vāṭikāyā paścimottaraṃ gatvā dolā-śikhara <gap reason="illegible" precision="low" quantity="1" unit="character"/> ai <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> pūrveṇottaraṅ gatvā pu<unclear cert="low">nu</unclear>pāñcālika-kṣetrasya ca paścimottaraṃ gatvā lopriṃ-pāñcālika-kṣetra
+<!--L9. L. reads pūṅka° -->
+<lb n="10" break="no"/>sya paścimottaraṃ gatvā nārāyaṇa-deva-kula-daśamī gauṣṭhika-kṣetrasyāpy uttaraṃ gatvā
+<!--L10. L. reads goṣṭhika -->
+<lb n="11"/>lopriṅ-grāmendra-gauṣṭhika-kṣetrasyottaraṃ gatvā pānīya-kṣetrasya cottaraṃ gatvā <unclear cert="low">tato</unclear> yāvat <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<!--L11. L. reads mānīya -->
+<lb n="12"/>puṣpa-vāṭikā-vihāra-kṣetrasya sīmāvadhir ity etat-samī<supplied reason="undefined">pe</supplied> <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+<!--L12. Again Gnoli is ambiguous: ]s and italics at the same time.  -->
+<!--L12. L. reads ity anar . e paścimenottar . . . ma .  -->
+<lb n="13"/>la-prāsāda-maṇḍalāny <gap reason="illegible" precision="low" quantity="3" unit="character"/> koṭṭa-maryādāsmābhiḥ prasādaka <gap reason="illegible" precision="low" quantity="5" unit="character"/> pajī<supplied reason="undefined">vi</supplied>
+<!--L13. L. omits pajīvi -->
+<lb n="14" break="no"/>dbhir asmat-pāda-prasāda-pratibandha-samarthair anyair vā na kaiścid ayam prasādo vyatikramaṇīyo <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<!--L14. L. reads ce (at the end of the line) -->
+<lb n="15"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> nām asmadīyām ājñām evolla<supplied reason="omitted">ṅ</supplied>ghyānyathā kurvīta <gap reason="illegible" precision="low" quantity="1" unit="character"/> kārayeyur vā te <supplied reason="omitted">'</supplied>smābhir na <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<!--L15. L. reads evollaghya kurvīta, omitting anyathā. The form kurvīta is a mistake for kuryuḥ -->
+<lb n="16"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> narādhipatibhiḥ pūrva-mahī-pāla-kṛta-prasāda-smāribhir <unclear cert="low">loka</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="17"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> titarāṃ na marṣaṇīyāḥ| svayam ājñā dūtako <supplied reason="omitted">'</supplied>py atra bhaṭṭāraka-śrī-vijayadevaḥ saṃ
+<lb n="18" break="no"/>vaT <num value="137">100 30 7</num> jyeṣṭa-śukla-pañcamyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

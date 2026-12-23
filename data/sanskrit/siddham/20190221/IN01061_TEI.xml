@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Tāḷagunda Inscription of Queen Prabhāvatī, Time of Mṛgeśavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01061</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>svasti<unclear>||</unclear> uditоdita-k<choice><sic>ay</sic><corr>ai</corr></choice>kеya-mahā-kula-prasūtā е<choice><sic>s</sic><corr>ṣ</corr></choice>ā prabhāvatī rājñī vikhyāta-kadamba-ku
+					<lb n="2" break="no"/>lоdbhūtasya śrī-mṛgеśavarmma-dharmma-mahā-rāja-priya-bharyyā yā śrī ra<unclear>vi</unclear>varmma-dharmma-mahārā
+					<lb n="3" break="no"/>ja-mātā uditоdita-mahā-kula-prasūtaiḥ vеda-vedāṅgеtihāsa-purāṇānеka-dharmma-śāstra-pāragaiḥ
+					<lb n="4"/>yama-niyama-parāyaṇaiḥ sva-karmma-nirataiḥ sahasra-saṅkhyair ddvijaiḥ nityam saṃstūya-mānā
+				</p>
+				<!-- Inscription said to be unfinished. -->
+			</div>
+		</body>
+	</text>
+</TEI>

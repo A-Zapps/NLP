@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Udayagiri Cave 6 Inscription of the Time of Candragupta II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00009</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally re-edited by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>siddhaM|| saṃvatsare <num value="82">80 2</num> āṣāḍha-māsa-śukl<sic>e</sic>kādaśyāM parama-bhaṭṭāraka-<sic>mahārājādhi</sic>-śrī-candra<unclear>g</unclear>upta-pādānuddhyātasya|
+					<!-- Noting this just to avoid ambiguity: siddham is actually spelled out here. -->
+					<!-- The punctuation character after siddham consists of two vertical bars, connected with a horizontal stroke at the top, the right-hand bar slightly shorter and perhaps curved. Note also that the halanta M is in fact right below the punctuation mark. -->
+					<!-- The punctuation character at the end is a horizontal stroke. Bhandarkar (1981:243n8) notes that, contrary to Fleet's opinion, these characters at the end of the line are not "virāma" marks (by which he evidently means closing punctuation), since "the virāma in this record is represented by a vertical stroke as may be seen from those occurring immediately after siddham. The horizontal stroke may have been inserted here to indicate the ending of a line." Myself, I see no point in indicating the end of the line, which should be obvious to a blind man, unless we assume that these marks were there in a cloth original to tell the stonecutter where to break the lines. There is, however, no other apparent reason for the marks: there is clearly no sentence end here. -->
+					<lb n="2"/>mahārāja-chagalaga-pautrasya mahārāja-viṣṇudāsa-putrasya sanakānikasya mahā<supplied reason="undefined">rāja</supplied>-<gap reason="illegible" precision="low" quantity="1" unit="character"/><unclear cert="low">ḍha</unclear>la<unclear>syāyaṃ de</unclear><unclear cert="low">ya</unclear>-<unclear>dha</unclear><supplied reason="undefined">r</supplied>m<unclear>ma</unclear>ḥ|
+					<!-- ḍha is Fleet's guess for the letter preceding la in the name. Sircar guesses Soḍhala for the full name. Bhandarkar (p244n1) feels that the name is 4 akṣaras in length. Cunningham_1880a: plate xix has an eye copy which may be wrong, but has some details that certainly don't look like soḍha. -->
+					<!-- The reading deyadharmmaḥ is secure according to #Willis_2009:266n120 (autopsy). -->
+					<!-- The closing punctuation mark is between the dots of the visarga; it is similar to that at the end of the first line. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

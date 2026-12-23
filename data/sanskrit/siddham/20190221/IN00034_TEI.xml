@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kahaum Pillar Inscription of the Time of Skandagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00034</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/>siddha<unclear>ṃ</unclear>
+						<!-- Siddham is written vertically (characters one below the other, but in standard orientation) on the left margin. 'si' is before and a hair above the beginning of line 2; 'ddha' is before and slightly above the beginning of line 3. I see no anusvāra in the facsimile. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<lg n="1" met="sragdharā">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="1"/>
+yasyopasthāna-bhūmir nṛpati-śata-śiraḥ-pāta-vāt-āvadhūtā
+								<!-- There is a short, straight horizontal mark after the visarga of śiraḥ. As Bhandarkar (1981:307n3) notes, this is probably a slip of the chisel rather than a punctuation mark. --></l>
+							<l>
+								<lb n="2"/>
+guptānāṃ va<sic>n</sic>śa-jasya pravisṛta-yaśasas tasya sarvvottamarddheḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="3"/>
+rājye śakropamasya kṣitipa-śata-pateḥ skandaguptasya śānte</l>
+							<l>
+								<lb n="4"/>
+varṣe ttri<sic>n</sic>śad-daśaikottaraka-śatatame jyeṣṭha-māsi prapanne|
+								<!-- The daṇḍa is a horizontal dash curving slightly up in the middle. Note the late caesura.--></l>
+						</lg></lg>
+					<lg n="2" met="sragdharā">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="5"/>
+khyāte smin grāma-ratne kakubha iti janais sādhu-saṃsarga-pūte|
+								<!-- The unnecessary daṇḍa may be just a space filler, or may have been engraved in a sort of automatism after a legitimate daṇḍa at the end of the previous line. --></l>
+							<l>
+								<lb n="6"/>
+puttro yas somilasya pracura-guṇa-nidher bhaṭṭisomo mahāt<unclear>m</unclear>ā</l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="7"/>
+tat-sūnū rudrasoma<supplied reason="omitted">ḥ</supplied> pṛthula-mati-yaśā vyāghra ity anya-saṃjño|</l>
+							<l>
+								<lb n="8"/>
+madras tasyātmajo bhūd dvija-guru-yatiṣu prāyaśaḥ prītimān yaḥ|</l>
+						</lg></lg>
+					<lg n="3" met="sragdharā">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="9"/>
+puṇya-skandhaṃ sa cakkre jagad idam akhilaṃ saṃsarad vīkṣya bhīto</l>
+							<l>
+								<lb n="10"/>
+śreyortthaṃ bhūta-bhūtyai pathi niyamavatām arhatām ādi-kartt<choice><sic>ṛ</sic><corr>ṝ</corr></choice>N
+								<!-- Salomon_1998:274 says the reading is actually viyamavatām (emending to ni°). The inked rubbing from CII3rev does look like vi; it is clearly ni on Indraji's impression (which may have been retouched). I have no other image; even on the inked rubbing, the character doesn't look quite like the va of vatām, and there is a slight extension toward the right that may well be the trace of the longer tail visible in Indraji's copy. -->
+								<!-- kartt{{!ṛ!}{=ṝ=}}N[+|] corrected in May 2015, was karttṛīn in first100. -->
+								<!-- The halanta N is a slightly simplified, cursive form; the essence of its difference from na is that this lacks a headmark, beginning instead with a smooth curve from the left. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="11"/>
+pañcendrā<choice><sic>ṃ</sic><corr>n</corr></choice> sthāpayitvā dharaṇidhara-mayān sannikhātas tato yaM
+								<!-- The final m looks like a simplified, cursive, but full-sized ma character. --></l>
+							<l>
+								<lb n="12"/>
+śaila-stambhaḥ sucārur giri-vara-śikharāgropamaḥ kīrtti-karttā
+								<!-- Note the early second caesura. --></l>
+						</lg></lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

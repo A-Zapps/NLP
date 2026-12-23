@@ -1,0 +1,41 @@
+[sample] 100 held-out queries (seed=42)
+[pool] aeneas training retrieval pool: 144196 ids
+[tfidf] matrix (144265, 312106); masking 69 non-pool train docs
+[progress] 10/100 evaluated=10 excluded=0 elapsed=19.4s
+[progress] 20/100 evaluated=20 excluded=0 elapsed=36.4s
+[progress] 30/100 evaluated=30 excluded=0 elapsed=51.2s
+[progress] 40/100 evaluated=40 excluded=0 elapsed=66.5s
+[progress] 50/100 evaluated=50 excluded=0 elapsed=81.8s
+[progress] 60/100 evaluated=60 excluded=0 elapsed=97.0s
+[progress] 70/100 evaluated=70 excluded=0 elapsed=111.8s
+[progress] 80/100 evaluated=80 excluded=0 elapsed=127.5s
+[progress] 90/100 evaluated=90 excluded=0 elapsed=143.9s
+[progress] 100/100 evaluated=100 excluded=0 elapsed=158.6s
+
+[evaluated] 100 queries, excluded (no relevant candidates): 0
+
+=== Overall retrieval (recall@k / hit@k / precision@k) ===
+  k | system           |   recall |    hit | precision |    n |  mean_rel
+  1 | aeneas_embedding |   0.0003 | 0.2400 |    0.2400 |  100 |    3085.5
+  5 | aeneas_embedding |   0.0013 | 0.6000 |    0.2860 |  100 |    3085.5
+ 10 | aeneas_embedding |   0.0023 | 0.6300 |    0.2770 |  100 |    3085.5
+ 20 | aeneas_embedding |   0.0037 | 0.7100 |    0.2630 |  100 |    3085.5
+  1 | tfidf_char35     |   0.0003 | 0.2700 |    0.2700 |  100 |    3085.5
+  5 | tfidf_char35     |   0.0009 | 0.4700 |    0.2160 |  100 |    3085.5
+ 10 | tfidf_char35     |   0.0015 | 0.5400 |    0.2060 |  100 |    3085.5
+ 20 | tfidf_char35     |   0.0031 | 0.6500 |    0.2055 |  100 |    3085.5
+
+=== By period (k=5) ===
+  Crisis & Severan (193-284)             aeneas_embedding n= 15 recall@5=0.0027 hit@5=0.6667
+  Crisis & Severan (193-284)             tfidf_char35     n= 15 recall@5=0.0025 hit@5=0.4667
+  High Empire (97-192)                   aeneas_embedding n= 29 recall@5=0.0015 hit@5=0.6897
+  High Empire (97-192)                   tfidf_char35     n= 29 recall@5=0.0010 hit@5=0.4483
+  Late Antiquity & later (>=285)         aeneas_embedding n= 30 recall@5=0.0002 hit@5=0.6333
+  Late Antiquity & later (>=285)         tfidf_char35     n= 30 recall@5=0.0002 hit@5=0.6667
+  Republican & Early Empire (<=96)       aeneas_embedding n= 26 recall@5=0.0016 hit@5=0.4231
+  Republican & Early Empire (<=96)       tfidf_char35     n= 26 recall@5=0.0007 hit@5=0.2692
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_overall.csv
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_by_period.csv
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_by_region.csv
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_predictions.csv

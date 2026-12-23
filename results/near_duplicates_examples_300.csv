@@ -1,0 +1,5 @@
+query_id,candidate_id,jaccard,exact_normalised_match,query_text,candidate_text
+271083,271067,1.0,1,c sallustius c l thyrsus. in fr p xii in ag p xx.,c sallustius c l thyrsus. in fr p xii in ag p xx.
+417793,500107,1.0,1,priminiae augurinae vive priminius famulus patronus f c,priminiae augurinae vive priminius famulus patronus f c
+245953,245946,0.978261,0,lxxxxiii imp caesar divi nervae f nerva traianus aug germ dacic pont max tr pot xiii imp vi cosul v p p viam a benevento brundisium pecun sua fecit.,lxxxiii imp caesar divi nervae f nerva traianus aug germ dacic pont max tr pot xiii imp vi cosul v p p viam a benevento brundisium pecun sua fecit.
+76000033,53701259,0.965517,0,ii aur heraclae pat et fil f barb,ii aur heraclae pat et fil f bar

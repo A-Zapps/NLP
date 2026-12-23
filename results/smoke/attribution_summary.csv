@@ -1,0 +1,2 @@
+n_queries,province_top1_accuracy,province_top5_accuracy,date_mean_error_years,date_median_error_years,date_in_range_rate,date_mean_error_mode_years,date_median_error_mode_years,seed
+3,0.666667,0.666667,0.0,0.0,1.0,1.667,0.0,42

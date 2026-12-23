@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mūḍigere Grant of Viṣṇuvarman, Year 9</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01043</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>siddhaṃ<supplied reason="omitted">||</supplied> svasti<supplied reason="omitted">||</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>jayaty aviratānanta-</l>
+						<l>yugapa-jñāna-da<unclear>rśa</unclear>naḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>jinеndraḥ paramaiśvaryya-</l>
+						<l>nityāvyābādha-vāk||</l>
+						<!--v1d. is hypometrical. -->
+					</lg>
+				</lg>
+				<p>
+					<lb n="2"/>vijaya-vaijayantyāḥ sāṣṭādaśaka-rājyāyāḥ praśāsituḥ kadambānāṃ śrī-kṛṣṇavarmma-dha<unclear>rma</unclear>-mahārāja-
+					<lb n="3"/>dharmmasya mānavya-sagоtrasya aśvamеdha-yājinaḥ jyеṣṭha-tanayaḥ kaikеya-rāja-bālikā-garbha-saṃbhūtaḥ
+					<pb n="2recto"/>
+					<lb n="4"/>sva-bhujaujоcitanaika-bhоga-bhāgī samara-sāgara-vеg<choice><sic>a</sic><corr>ā</corr></choice>-vāryya-vīryyaḥ vāji-gaja-gandharva-śabda-
+					<!--L4. Is the intended form: -bhujocitāneka-? -->
+					<lb n="5"/>nīti-dharmma-dhanur-vvеdādhyātma-samaya-mīmāṃsayā avidita-dina-kṣapā-kṣaṇaḥ dеva-brāhmaṇa-
+					<lb n="6"/>guru-sādhu-vidvat-pūjā-nirataḥ pallavеndrābhiṣiktaḥ kadambāṇāṃ mahārājaḥ viṣṇu-vikrama-vi
+					<pb n="2verso" break="no"/>
+					<lb n="7" break="no"/>jñāna-sama-guṇaḥ śrī-viṣṇuvarmma-sārvvabhaumaḥ sva-rājya-navamе saṃvatsarе śrāvaṇa-paurṇṇamāsyāṃ tithau
+					<lb n="8"/>sеndraka-viṣayе āsandy-ālūrе dеvātidеva-paramārhatām āyatanasya pūjārtthaṃ sva-puṇya-ku
+					<lb n="9" break="no"/>lābhivṛddhy-artthaṃ āsandī-taṭākāsyоttara-pālyāḥ adhastāT rājamānеna ṣaṇ-ṇivarttana-mātraM
+					<!--L9. Gai prints ṣaṣṇivarttana -->
+					<pb n="3recto"/>
+					<lb n="10"/>kṣеtraṃ dattavān iti<supplied reason="omitted">|</supplied> uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya <lb n="11"/>yadā bhūmiḥ</l>
+						<l>tasya tasya tadā phal<choice><sic>е</sic><corr>aM</corr></choice></l>
+					</lg>
+				</lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattāṃ para-dattāṃ vā</l>
+						<l>yо harеta vasundharā<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="12"/>ṣaṣṭi-varṣa-sahasrāṇi</l>
+						<l>narakе pacyatе tu saḥ iti</l>
+					</lg>
+				</lg>
+				<!-- This last bit was in the ru file, not in Gai: -->
+				<p>
+					<pb n="3verso"/>
+					<lb n="13"/>vaija śrī-paṭṭa vijaya<supplied reason="omitted">|</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Deopatan Pedestal Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02071</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>saṃvaT <num value="69">60 9</num> jyaiṣṭha-krṣṇa-divā saptamyāṃ parama-bhaṭṭāraka-śrī-narenradevasya ssāgraṃ varṣa-śataṃ samājñāpayataḥ cuhuṅ-grāme jyāya <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<!--L1. ssāgraṃ sic! in ed. -->
+<lb n="2"/><unclear cert="low">kutumbi</unclear>grāma-grāmasya dakṣiṇatas tilamakasya ca dakṣiṇa-pūrvataḥ kṣetra <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">śā</unclear>la<unclear cert="low">laṅkās</unclear> tasya prasādādhiśāsanasya <unclear cert="low">patta</unclear>-suvarṇa
+<!--L2. kutumbi & patta sic! in ed. -->
+<lb n="3" break="no"/>gominyāḥ <num value="2"><unclear cert="low">2</unclear></num> pratyayam mahābalāddhyakṣa <gap reason="illegible" precision="low" quantity="1" unit="character"/> rā <gap reason="illegible" precision="low" quantity="2" unit="character"/> lekhya <gap reason="illegible" precision="low" quantity="1" unit="character"/> rāmasvāminā dūtakena dānapāśupatācāryya dakṣiṇa-tilaḍukasya
+<lb n="4"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> midāna-śṛṅkalika-pāśupatānāṃ <unclear cert="low">glānanaiḥ sasyā</unclear>ridatta-varṣakas tatraiva <gap reason="illegible" precision="low" quantity="1" unit="character"/> #i <gap reason="illegible" precision="low" quantity="6" unit="character"/> m pi <gap reason="illegible" precision="low" quantity="3" unit="character"/> viṃśatikayā <unclear cert="low">dha</unclear>nyamā
+<lb n="5" break="no"/>ṇḍā <num value="4">4</num> pratyayasya karaṇīyā <gap reason="illegible" precision="low" quantity="1" unit="character"/> dhānya-kuḍā <num value="1">1</num> śicchijānām <unclear cert="low">il * gati</unclear>-bala <gap reason="illegible" precision="low" quantity="1" unit="character"/> hi <gap reason="illegible" precision="low" quantity="1" unit="character"/> gupta #i<unclear cert="low">śa</unclear>rikā ca stavya-sumātya-bhagavacandra
+<!--L5. *s and #s are mostly guesses, because Gnoli only uses dots for missing parts of syllables. -->
+<!--L5. bhagavacandra sic! in ed.  -->
+<lb n="6"/>#<unclear cert="low">i</unclear>va nivāsina candanasya sarva-sākṣiko jyeyacuhuṃ-grāmeḍa-niyuktasya dhana-vṛddhi-sahitena||
+</p>
+</div>
+</body>
+</text>
+</TEI>

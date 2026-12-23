@@ -1,0 +1,17 @@
+[sample] 1 held-out inscriptions (id % 10 == 3, no existing gaps, 50..750 normalised chars)
+[saved] results\smoke\instances.csv (4 damaged texts)
+[progress] 4/4 (id=255513 N=3 unknown) cer=0.0100 time=6.4s
+
+=== Mean CER (lower is better) ===
+gap_size |      known |    unknown
+----------------------------------
+       1 |     0.0000 |     0.0000
+       3 |     0.0000 |     0.0100
+
+=== Exact match rate (higher is better) ===
+gap_size |      known |    unknown
+----------------------------------
+       1 |     1.0000 |     1.0000
+       3 |     1.0000 |     0.0000
+
+[saved] results\smoke\latin_restoration_summary.csv

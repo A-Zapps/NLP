@@ -1,0 +1,5 @@
+gap_size,gap_type,n,mean_cer,median_cer,exact_match_rate,top1_match_rate,mean_runtime_s
+1,known,1,0.0,0.0,1.0,1.0,9.93
+1,unknown,1,0.0,0.0,1.0,1.0,1.05
+3,known,1,0.0,0.0,1.0,1.0,2.07
+3,unknown,1,0.01,0.01,0.0,0.0,6.41

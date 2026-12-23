@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Hosanagara Grant of Mṛgeśavarman, Year 6</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01030</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+siddhaM
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/>svasti<supplied reason="omitted">|</supplied> vaijayantyāM svāmi-mahāsena-mātṛ-gaṇānudhyātābhiṣiktasya māna
+						<lb n="2" break="no"/>vya-sagotrasya hāritī-putrasya pratikṛta-svādhyāya-carcā-pāra<supplied reason="omitted">ga</supplied>sya
+						<lb n="3"/>ādi-kāla-rāja-rṣi-pratibimbasya āśrita-janāmbānāṃ kadambānāṃ
+						<lb n="4"/>dharmma-mahārājasya śrī-vijaya-mṛgeśavarmmaṇaḥ saṃvatsare ṣaṣṭhe hemantā
+						<pb n="2recto" break="no"/>
+						<lb n="5" break="no"/><unclear>na</unclear>pa<unclear>khe</unclear> caturthe tithau paurṇṇamāsyāṃ anayānupūrvyāneka-janmāntaropārjjita-
+						<lb n="6"/>vipula-viśiṣṭ<choice><sic>ā</sic><corr>a</corr></choice>-puṇya-skandhaḥ naika-samara-vijayī sva-bhuja-bala-parā
+						<lb n="7" break="no"/>kramāvāpta-viśāla-vibhavaiśvaryya<unclear>ḥ</unclear> samyak-prajā-pālana-dakṣa<unclear>ḥ</unclear>
+						<lb n="8"/>sarvva-jīva-bandhuḥ deva-dvija-guru-bhaktaḥ <gap reason="lost" quantity="10" precision="low" unit="character"/>
+						<!-- L8. Gai reconstructs the lost chunk as: dharmmamahārājaḥ kadambānāṃ. -->
+						<pb n="2verso"/>
+						<lb n="9"/>śrī-vijaya-śiva-mṛgeśavarmma-mahārājaḥ mahā-kaytaka-madhye ṣa<unclear>ṇ-ṇi</unclear>varttanaṃ
+						<lb n="10"/>priya-vrata-datta<supplied reason="omitted">ṃ</supplied> kiṟukaytakamatya<unclear>dhye</unclear> māndhātṛ-datta<supplied reason="omitted">ṃ</supplied> brāhmaṇāya bhāradvājā
+						<!-- L10. kiṛukaytaka- "Dravidian ṛu". -->
+						<!-- L10. matya(dhye) : does Gai mean an emendation here (madhye)? -->
+						<lb n="11" break="no"/>ya nāgasvāmine sa-pānīya-pātaṃ sadakṣiṇaṃ parihṛta-sarvva-parihāra<unclear>M</unclear>
+						<lb n="12"/>dattavāN<supplied reason="omitted">|</supplied> yo <supplied reason="omitted">'</supplied>syābhirakṣitā sa tat-puṇya-phala-bhāg bhavati<supplied reason="omitted">|</supplied> uktañ ca<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="3recto"/><lb n="13"/><unclear>bahubhir va</unclear>sudhā bhu<unclear>ktā</unclear></l>
+							<l><unclear>rājabhis sa</unclear>garādi<unclear>bhiḥ</unclear></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya yadā bhū<unclear>mis</unclear></l>
+							<l><unclear>ta</unclear><lb n="14" break="no"/>sya tasya tadā phalam iti</l>
+						</lg>
+					</lg>
+					<p>
+apaharttā sa pañca-mahāpātaka-saṃyukto <unclear>bhava</unclear>
+						<lb n="15" break="no"/>ti<supplied reason="omitted">|</supplied> api ca<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>s<choice><sic>y</sic><corr>v</corr></choice>a-dattām para-dattāṃ <supplied reason="omitted">vā</supplied></l>
+							<l>yo hareta vasundharā<supplied reason="omitted">M</supplied></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ṣaṣṭiṃ varṣa-<lb n="16"/>sahasrāṇi</l>
+							<l>narake pacyate tu sa<supplied reason="omitted">ḥ</supplied></l>
+						</lg>
+					</lg>
+					<p>
+iti śrī-kīrttivareṇa likhiteti<supplied reason="omitted">||</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

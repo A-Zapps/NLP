@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mehrauli Iron Pillar Inscription of Candra</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00015</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="1"/>
+yasyodvarttayataḥ pratīpam urasā śattrūn sametyāgatān</l>
+						<l>
+vaṅgeṣv āhava-varttino bhilikhitā khaḍgena kīrttir bhuje</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="2"/>
+tīrtvā sapta mukhāni yena samare sindhor jjitā vāhlikā
+							<!-- Fleet's comment on vāhlikā (copied from Lielukhine, not verified in Fleet): Prinsep also read vāhlikā; but Bhau Daji, varying in also the first syllable, read bālhikā.- In the first akshara, the v is imperfect on the right side, through the closing up of the metal. In the second akshara, the h is turned in the opposite direction to that in which it is turned in āhava, line 1 and mahāvane and mahān, line 4. But, that the akshara is hli, not lhi, is certain; because l can only be formed to the left; whereas, at this period, h was formed sometimes to the left and sometimes to the right; and, in the present inscription, it is turned to the right, as here, again in hutabhujo, line 4, and āhvena, line 5. --></l>
+						<l>
+yasyādyāpy adhivāsyate jalanidhir vvīryy-ānilair ddakṣiṇaḥ</l>
+					</lg></lg>
+				<lg n="2" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="3"/>
+khinnasyeva visṛjya gāṃ narapater ggām āśritasyetarāṃ</l>
+						<l>
+mūrtyā karmma-jitāvaniṃ gatavataḥ kīrtyā sthitasya kṣitau
+							<!-- mūrtyā and kīrtyā with single t (I guess they decided that punching a triple ligature would be too complicated; compare also viṣṇor dhvajaḥ in l6). Bhandarkar supplies asterisked doubling - but perhaps there's no need to standardise the text to this extent. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="4"/>
+śāntasyeva mahā-vane hutabhujo yasya pratāpo mahān</l>
+						<l>
+nādyāpy utsṛjati praṇāśita-ripor yyatnasya śeṣaḥ kṣiti<unclear>M</unclear></l>
+					</lg></lg>
+				<lg n="3" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="5"/>
+prāptena sva-bhujārjjitañ ca sucirañ caikādhirājyaṃ kṣitau</l>
+						<l>
+candrāhvena samagra-candra-sadṛśīṃ vaktra-śriyaṃ bibhratā</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="6"/>
+tenāyaṃ praṇidhāya bhūmipatinā dhāvena viṣṇ<choice><sic>o</sic><corr>au</corr></choice> matiṃ
+							<!-- Bhandarkar says dhāvena is "obviously" a mistake for bhāvena. Fleet, more carefully, says it's "probably" an engraving mistake for bhāvena, unless dhāva is CGII's familiar name. Another possibility would be to emend to (ā)dhānena: fixing his attention on Viṣṇu by the deposition [of this pillar]? -->
+							<!-- Nobody seems to mention that there is en extra character (or half of one?) after dhā of praṇidhāya. Looks a bit like a malformed rā. Obviously a mistake, but should be mentioned. --></l>
+						<l>
+prā<choice><sic>n</sic><corr>ṃ</corr></choice>śur vviṣṇupade girau bhagavato viṣṇor dhvajaḥ sthāpitaḥ
+							<!-- °r dhvajaḥ, not rddhva (though the character is large and quite damaged, so it could perhaps be ddhva). --></l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

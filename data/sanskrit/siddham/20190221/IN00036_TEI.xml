@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bhitari Pillar Inscription of Skandagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00036</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/> <unclear cert="low">siddham</unclear><supplied reason="omitted">||</supplied>
+						<!-- Siddham is visible as faint traces above the beginning of line 1. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/><unclear>sar</unclear>vva-rāj<unclear>o</unclear>cch<unclear>e</unclear>ttuḥ pṛthivyām apratirathasya catur-udadhi-sa<unclear>l</unclear>i<unclear>lās</unclear>vādita-yaśaso <unclear>dha</unclear>nada-varuṇ-endr-<unclear>ā</unclear>ntaka-sa<unclear>masya</unclear> <lb n="2"/>kṛtānta-paraśoḥ nyāyāgat<unclear>ā</unclear>neka-go-hiraṇya-k<unclear>o</unclear>ṭi-pradasya ciro<unclear>t</unclear>sannāśvamedhāharttur mahārāja-śrī-gu<unclear>p</unclear>ta-prapautra<unclear>sya</unclear> <lb n="3"/>mahārāja-śrī-ghaṭotkaca-pauttrasya mahārājādhirāja-śrī-candragupta-putrasya licchivi-dauhitrasya mahā<unclear>de</unclear>vyāṃ kum<unclear>ā</unclear>radevy<unclear>ā</unclear><lb break="no" n="4"/>m utpannasya mahārājādhirāja-śrī-samudraguptasya putras tat-parigṛhīto mahādevyā<sic>n</sic> dattadevyām utpanna<unclear>ḥ</unclear> svayam apratirathaḥ <lb n="5"/>parama-bhāgavato mahārājādhirāja-śrī-candraguptas <unclear>ta</unclear>sya putra<unclear>s</unclear> ta<unclear>t-p</unclear>ādānuddhyāto mahādevyāṃ dhruva<unclear>de</unclear>vyām ut<unclear>pa</unclear>nnaḥ parama-<lb n="6"/><unclear>bhā</unclear>gavato mahārājādhir<unclear>āja</unclear>-śrī-kumāraguptas<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+tasya
+					</p>
+					<lg n="1" met="puṣpitāgrā">
+						<lg type="halfverse" n="ab">
+							<l>
+prathita-pṛthu-mati-<unclear>sva</unclear>bhāva-śakteḥ</l>
+							<l>pṛthu-yaśasaḥ pṛthivīpateḥ pṛthu-śrīḥ<supplied reason="omitted"/>
+								<!--Agrawal_1986:35 argues for prabhāva instead of svabhāva, noting that mantraśakti, utsāhaśakti and prabhāvaśakti are the three royal prowesses. --></l>
+						</lg><lg type="halfverse" n="cd">
+							<l>
+								<lb n="7"/>
+pi<unclear>tṛ</unclear>-pa<unclear>r</unclear>igata-pāda-padma-varttī</l>
+							<l>prathita-yaśāḥ <unclear>pṛ</unclear>thivīpatiḥ suto ya<supplied reason="undefined">m</supplied>
+								<!-- My theory about pitṛ-parigata-pāda-padma-varttī: one who abides by the (same) lotus feet that had been waited upon by his father - i.e. he is vaiṣṇava like his father; Ghaṭotkacagupta may have inclined toward Jainism. --></l>
+						</lg></lg>
+					<lg n="2" met="mālinī">
+						<lg type="halfverse" n="ab">
+							<l>
+								<unclear>ja</unclear>gati bhu<unclear>ja</unclear>-bal-ā<choice><sic>ḍ</sic><corr>ḍh</corr></choice>yo gupta-va<sic>ṅ</sic>śai<unclear>ka</unclear>-vīraḥ</l>
+							<l>
+prathita-vipula-<lb n="8"/>dhāmā nāmataḥ skandaguptaḥ
+								<!-- Bhandarkar reads nāmā instead of dhāmā. Sircar (followed by Agrawala) has dhāmā without a note. Anyway, it's much more plausible. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+sucarita-caritānāṃ yena vṛttena vṛttaṃ</l>
+							<l>
+na vihatam amalātmā tāna-<unclear cert="low">dhīdā</unclear>-vinītaḥ
+								<!-- For Bhandarkar's atha cātmā, Sircar (followed by Agrawala) reads amalātmā; for tāna-dhīdā, Agrawala (but not Sircar) reads tān adhīto. According to #Bhandarkar_1981:316n6, dhīdā is a technical term in music, along with tāna. Sircar proposes "modest owing to his knowledge of the objects of senses". --></l>
+						</lg></lg>
+					<lg n="3" met="mālinī">
+						<lg type="halfverse" n="ab">
+							<l>
+vinaya-<lb n="9"/>bala-sunītair vvikkrameṇa kkrameṇa</l>
+							<l>
+pratidinam abhiyogād īpsitaṃ ye<unclear>na</unclear> la<unclear>bdh</unclear>vā</l>
+						</lg><lg type="halfverse" n="cd"><l>
+svabhimata-vijigīṣā-prodyatānāṃ pareṣāṃ</l>
+							<l>
+praṇi<lb break="no" n="10"/>hita iva le<unclear>bhe sa</unclear>ṃvidhān-opadeśaḥ</l>
+						</lg></lg>
+					<lg n="4" met="mālinī">
+						<lg type="halfverse" n="ab">
+							<l>
+vicalita-kula-lakṣmī-stambhanāyodyatena</l>
+							<l>
+kṣititala-śayanīye yena nītā triyāmā</l>
+						</lg><lg type="halfverse" n="cd"><l>
+samu<lb break="no" n="11"/>dita-ba<unclear>la</unclear>-kośān yudhy amitrāṃś ca <unclear>j</unclear>itvā
+								<!-- Bhandarkar (1981:314, 315n2 avers that yudhy amitrāṃś is the correct reading, contrary to puṣyamitrāṃś as read by Indraji and Fleet. According to Bhandarkar, "the ink impressions leave not even the shadow of a doubt"). (Sircar also says that the reading is yudhy amitrāṃś "according to some" - but neither Bhandarkar, nor Sircar say who first proposed this.) Agrawala reads kośābhyām amitrāṃś, a conjecture based on his feeling that one should not extol one's enemies in a praśasti - but pointing out the defeated enemy's strength is an old strategy of praising the victor and there is, I think, a specific name for this in Sanskrit. --></l>
+							<l>
+kṣitipa-caraṇa-pīṭhe sthāpito vāma-pādaḥ</l>
+						</lg></lg>
+					<lg n="5" met="mālinī">
+						<lg type="halfverse" n="ab">
+							<l>
+prasabham anupamarddhir dhvasta-śastra-pratāpai<supplied reason="undefined">r</supplied>
+								<!-- With anupamarddhir, I follow Bhandarkar. Fleet reads anupamair vvidhvasta; Agrawala has anupamair vvinyasta; Sircar reads "anupamair vvibdhasta", "which is meaningless" (as noted Agrawala) but must obviously be a typo for vidhvasta. --></l>
+							<l>
+vina<supplied reason="undefined">ya-na</supplied>ya-<lb break="no" n="12"/><unclear>supitra</unclear>-kṣānti-śauryai<unclear>r</unclear> nnirūḍhaM
+								<!-- vinaya-naya-supitra is Bhandarkar's. Agrawala (following Sircar) reads vinaya-samucitaiś ca, printing "mu" as clear, "ya-sa" as unclear, and "citaiś ca" as conjectural. Both Bhandarkar and Agrawala print śauryair with a single r after the y. The character at the end of line 11 looks like su or mu, so (though the facsimile is unclear) even if Bhandarkar's reading is correct, his su should probably be read at the end of 11, not the beginning of 12. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+caritam amala-kīrtter ggīyate yasya śubhraṃ</l>
+							<l>
+diśi diśi paritu<unclear>ṣṭ</unclear>air ā ku<unclear>mā</unclear>raṃ manuṣyaiḥ</l>
+						</lg></lg>
+					<lg n="6" met="mālinī">
+						<lg type="halfverse" n="ab">
+							<l>
+pitari divam upe<unclear>te</unclear> <lb n="13"/>viplutāṃ <unclear>va</unclear><sic>ṅ</sic>śa-lakṣmīṃ</l>
+							<l>
+bhuja-bala-vijitārir yyaḥ pratiṣṭhāpya bhūyaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+jitam iti paritoṣān <unclear>m</unclear>ātaraṃ sāsra-nettrāṃ</l>
+							<l>
+hata-ripur iva <unclear>kṛ</unclear>ṣṇo devakīm abhyu<unclear>pe</unclear><lb break="no" n="14"/><unclear>ta</unclear>ḥ</l>
+						</lg></lg>
+					<lg n="7" met="śārdūlavikrīḍita">
+						<lg type="halfverse" n="ab">
+							<l>
+sv<unclear>ai</unclear>r ddaṇḍ<unclear>aiḥ</unclear> <seg met=".."><gap reason="illegible" quantity="2" unit="character"/></seg> <unclear cert="low">ra</unclear>tyu#*t-pracalitaṃ va<sic>ṅ</sic>śaṃ pratiṣṭhāpya yo
+								<!-- For the beginning of this line Agrawala reads (svair ddaṇḍai)[#r dviṣato] (viha)tya calitaṃ. Sircar just has da(ṇḍaiḥ) . . - . - tpracalitaṃ. --></l>
+							<l>
+bāhubhyām avaniṃ vijitya hi jiteṣv ārtteṣu kṛtvā dayāM
+								<!-- jiteṣv is from Sircar; Bhandarkar reads janeṣv --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+notsi<unclear>kto</unclear> <unclear cert="low">na ca</unclear> vismitaḥ pratidinaṃ <lb n="15"/><unclear>saṃ</unclear><unclear cert="low">varddha</unclear><unclear>māna</unclear>-dyutiḥ</l>
+							<l>
+gītaiś ca stutibhiś ca vandaka-<unclear cert="low">jano</unclear> yaṃ <unclear>prā</unclear>payaty āryyatāM
+								<!-- L15. * Fleet: vandaka-jano yaṃ prāpayaty ātyyatām, "whom the bards raise to distinction with (their) songs and praises." * Bhandarkar: vṛtta-kathanaṃ yaṃ prāpayaty āryyatāṃ, "whom the narration of (his) mode of life, whether with songs or with panegyrics, is raising to the dignity of an Ārya." * Chhabra_1963: vandaka-janair yaḥ khyāpayaty āryyatām, "who is having the excellence of Aryan culture spread broadcast by the minstrels through their ballads and panegyrics" (he feels that ryaḥ or ryyaḥ are both possible and seems to imply that he thinks it's actually yax, not yaḥ). *Agrawal_1986:54-57 argues very forcefully for vṛtta-kathanaiḥ yaṃ hrepayaty āryyatā.
+* Sircar reads (prā)payaty.
+* Pandey_1980:436 quotes Sadhu Ram (VIJ 4 pp72-74) as reading vṛttakathane yaṃ hrepayaty āryyatā, "Whom his nobility makes to blush when his exploits are narrated by means of songs and praises." Pandey's own opinion: on the basis of earlier estampages vṛttakathana is impossible. (p437) hrepayati is semantically inappropriate. He agrees with Fleet's reading but translates "Whom the bards raise to the Ārya status with (their) songs and praises." He believes Skandagupta's mother was of a lower varṇa and his status as an ārya needed confirmation.
+--></l>
+						</lg></lg>
+					<lg n="8" met="śārdūlavikrīḍita">
+						<lg type="halfverse" n="ab">
+							<l>
+hūṇair yyasya samāgatasya samare dorbhyāṃ dharā kaṃpitā</l>
+							<l>
+bhīmāvartta-karasya <lb n="16"/>śatruṣu śarā <seg met="==.==.*"><gap reason="illegible" quantity="7" unit="character"/></seg> </l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<seg met="===..=.="><gap reason="illegible" quantity="8" unit="character"/></seg> vira<unclear cert="low">ci</unclear>taṃ prakhyāpito <unclear>d</unclear>ī<unclear>pt</unclear>i<unclear>mān</unclear>
+								<!-- Agrawala reads viracitā prakhyāpito vīryyatā. He cites Fleet as reading viracitaṃ prakhyāpito #ī#i#*. Sircar's conjecture is viracitaṃ prakhyāpito dīptidā. I follow Bhandarkar. --></l>
+							<l>
+								<unclear>na</unclear>dyo<unclear>ri</unclear> ##. nabhī<unclear cert="low">ṣu</unclear> lakṣyata iva śrotreṣu śārṅga-dhvaniḥ
+								<!-- Bhandarkar prints nadyo(ri) . nabhītai, which is unmetrical. Fleet: na dyo(?ti) . nabhī(?ṣu). Sircar, followed by Agrawala, na (?dyo)ti . na [= .] . -->
+								<!-- For śārṅga, Fleet and other early editors read gāṅga; śārṅga was first proposed in #Agrawal_1940:60. -->
+							</l>
+						</lg></lg>
+					<lg n="9" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="17"/>s<unclear>v</unclear>a-pituḥ kīrtti <seg met="==*"><gap reason="illegible" quantity="3" unit="character"/></seg></l><l><seg met="****.=.*"><gap reason="illegible" quantity="8" unit="character"/></seg> </l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<seg met="***"><gap reason="illegible" quantity="3" unit="character"/></seg> <unclear cert="low">muktibhir yuktā</unclear></l><l><seg met="****.=.*"><gap reason="illegible" quantity="8" unit="character"/></seg>
+								<!-- (muktibhir yuktā) is Bhandarkar's reading. --></l>
+						</lg></lg>
+					<lg n="10" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<supplied reason="undefined">na yasya</supplied> pratimā kācit</l><l>pratimāṃ tasya śārṅgiṇaḥ
+								<!-- na yasya was suggested by Chhabra_1963:546. For Bhandarkar offers prakāryyā, Fleet and Sircar "read" karttavyā.  --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="18"/>s<unclear>u</unclear>pratītaś cakāremāṃ</l><l><seg met="****.=.*"><gap reason="illegible" quantity="8" unit="character"/></seg>
+								<!-- For Bhandarkar's (and Fleet's and Sircar's) supratīta, Chhabra_1963 suggests sa pratīta. -->
+								<!-- For the lacuna Fleet conjectures yāvad ā-candra-tārakam (also retained by Sircar). Bhandarkar dismisses it on the grounds that "if yāvat is used, ā is superfluous", which is true but inconsequential; the phrase would be plausible. Bhandarkar tentatively suggests kumārasvāmi-nāmikām. Agrawala has yāvaccandrārkatārakam (probably to avoid the superfluous ā), and notes that Sircar "gives the letters without an asterisk as if they are decipherable in the facsimile; but the stone here has peeled off." In fact the closing bracket is missing from Sircar (typo?) - an asterisk may have been meant to go next to it. Agrawal_1986:63 suggests the combined restoration na yasya pratimā kācit ... kumārasvāmi-nāmikām. Willis_2009:145-146 prefers kumārasvāmi-nāmikām, adducing that bricks with the inscription śrīkumāragupta(sya) have been found at the temple site (Cunningham_1871a: plate 30). --></l>
+						</lg></lg>
+					<lg n="11" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+iha cainaṃ pratiṣṭhāpya</l><l>supratiṣṭhita-śāsanaḥ
+								<!-- The first enaṃ in l18 may refer to the god (Fleet, Bhandarkar, Bakker_2005, Willis_2009:383-384) or possibly to the pillar (Fleet_1888:56). I might note that it could very well be enāṃ instead, which would seem much more logical to me. The inscription is more than unclear, nothing is discernible in my rubbing, and Cunningham's eye copy has a few indiscernible traces (including something that looks like de and is probably cai of cainaṃ, then later on tigupta, corresponding(!) to our tiṣṭhāpya. That is to say, if pratiṣṭhāpya is so uncertain that Cunningham copied it as #tigupta, then how much more uncertain the more damaged bits could be. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+grāmam enaṃ sa vidadh<unclear>e</unclear></l><l>pituḥ pu<unclear>ṇ</unclear>yābhivṛddhaye</l>
+						</lg></lg>
+					<lg n="12" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="19"/>ato bhagavato mūrttir</l><l>iyaṃ yaś cātra <unclear>saṃ</unclear><unclear cert="low">śri</unclear><unclear>taḥ</unclear>
+								<!-- For saṃśritaḥ in l19, Fleet, Sircar and Agrawala read saṃsthitaḥ. Fleet believes this may refer to the village "which has been agreed to" or to the column "which stands here". Agrawala comments, "whatever is made here by way of donation." Bhandarkar reads saṃskritaḥ, which he understands to refer to the place of the column, which was consecrated for this purpose. Willis_2009:146-149 discusses this reading at length, arguing (on the basis of an autopsy as well as Fleet's rubbing and Cunningham's eye copy) for saṃśritaḥ. He points out that Fleet's (and his followers') sthi is unlikely, and that Cunningham's copy has śri. Willis, following Bakker, understands this to mean the village community living here. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+ubhayaṃ nirddideśāsau</l><l>pituḥ puṇyāya puṇya-dhīr iti</l>
+						</lg></lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Dhamatari Charter of Sudevarāja</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01015</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!--1. Jain, B., 'Mahasamund plates of Sudevaraja Year 3',
+Journal of the Epigraphical Society of India, vol V, 1978, pp. 93-97
+2. Shastri, A. M., Inscriptions of the Śarabhapurīyas,
+Pāṇḍuvaṁśins and Somavaṁśins, Part II Inscriptions, Motilal Bandarsidass, Delhi, 1995, pp.32-34
+-->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>kramādhigata-rājyasya</l>
+							<l><surplus>d</surplus>vikramotkhāta-vidviṣa<supplied reason="omitted">ḥ</supplied></l>
+							<!-- Seal.b. Jain does not read the extra `d', and sees the ḥ. -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l>śrīma<unclear>t-sudeva</unclear>rājasya</l>
+							<l>sthiraṃ jagati śāsana<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/><g type="mangala"/>
+svasti<supplied reason="omitted">|</supplied>
+śrīpurād vikramopanata-sāmanta-makuṭa-cūḍāmaṇi-pra
+						<lb n="2" break="no"/>bhā-prasek<choice><sic>a</sic><corr>ā</corr></choice>mb<choice><sic>a</sic><corr>u</corr></choice>dhauta-pāda-yugalo ripu-vilāsinī-sīma<supplied reason="omitted">n</supplied>to<supplied reason="omitted">d</supplied>dhara
+						<lb n="3" break="no"/>ṇa-hetur vvasu-vasudhā-go-prada<supplied reason="omitted">ḥ</supplied> parama-bhāgavato mātā-pitṛ-pādā
+						<lb n="4"/>nuddhyātaḥ śrī-mahā-durgarāja<surplus>ḥ</surplus>-putra-śr<choice><sic>i</sic><corr>ī</corr></choice>-m<choice><sic>ā</sic><corr>a</corr></choice>hā-sudevarāja<supplied reason="omitted">ḥ</supplied>
+						<!--L4. ga in durga is without a box. -->
+						<lb n="5"/>ḍakarī-bhog<choice><sic>i</sic><corr>ī</corr></choice>ya-khalapadrake prativāsinas samājñāpa
+						<lb n="6" break="no"/>yati<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+viditam astu vo yathāsmābhir ayaṃ grāma<supplied reason="omitted">s</supplied> tr<choice><sic>a</sic><corr>i</corr></choice>da<choice><sic>s</sic><corr>ś</corr></choice>a-pati-
+						<lb n="7"/>sadana-sukha-pratiṣ<choice><sic>ṭ</sic><corr>ṭh</corr></choice>ā-karo yāvad ravi-śaśi-tārā-kiraṇa-
+						<pb n="2recto"/>
+						<lb n="8"/>pratihata-ghorāndhakāraṃ jagad avatiṣ<choice><sic>ṭ</sic><corr>ṭh</corr></choice>ate
+tāvad upabhogyaḥ
+						<lb n="9"/>sanidhi<supplied reason="omitted">s</supplied> sopanidhir a-cāṭa-bhaṭa-prāveśya<supplied reason="omitted">s</supplied> sarvva-kara-visarjji
+						<!-- L9. karā must be a typo in Shastri. -->
+						<lb n="10" break="no"/>t<choice><sic>a</sic><corr>o</corr></choice> mātā-pitror ātmanaś ca puṇyābhivṛddhaye kā<choice><sic>s</sic><corr>ś</corr></choice>yapa-gotra-
+						<!-- L10. Shastri suggests emending gotra to sagotra, but this does not seem necessary. -->
+						<lb n="11"/>vājasaneyi-mādhava-caturvveda-svāmine tām<surplus>b</surplus>ra-śāsane
+						<lb n="12" break="no"/>nātis<choice><sic>ri</sic><corr>ṛ</corr></choice>ṣ<choice><sic>ṭh</sic><corr>ṭ</corr></choice>aḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+te y<choice><sic>u</sic><corr>ū</corr></choice>yam evam upalabhya ājñā-śravaṇa-vidhey<choice><sic>a</sic><corr>ā</corr></choice>
+						<!-- L12. Jain reads ajñā, emending to ājñā. -->
+						<lb n="13"/>bhūtvā yathoc<choice><sic>a</sic><corr>i</corr></choice>taṃ bhoga-bhāgam upanaya<surplus>ṃ</surplus>nta<supplied reason="omitted">ḥ</supplied> sukhaṃ prativats<supplied reason="omitted">y</supplied>atha<supplied reason="omitted">|</supplied>
+						<lb n="14"/>bhavi<choice><sic>ś</sic><corr>ṣ</corr></choice>yataś ca bhūmi-pālān anudarśayati<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l>dānād viśiṣṭam anupā<pb n="2verso" break="no"/><lb n="15" break="no"/>lana-ja<supplied reason="omitted">ṃ</supplied> pur<choice><sic>a</sic><corr>ā</corr></choice>ṇā</l>
+							<l>dharmme<choice><sic>s</sic><corr>ṣ</corr></choice>u niścita-dhiya<supplied reason="omitted">ḥ</supplied> pravadanti dharmma<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tasmā<supplied reason="omitted">d</supplied> dvijā<lb n="16" break="no"/>ya
+su-vi<choice><sic>s</sic><corr>ś</corr></choice>u<supplied reason="omitted">d</supplied>dha-kula-śrutāya</l>
+							<l>dat<supplied reason="omitted">t</supplied>ā<supplied reason="omitted">ṃ</supplied>
+bhuva<supplied reason="omitted">ṃ</supplied> bhavatu vo matir eva go<lb n="17" break="no"/>
+								<choice><sic>s</sic><corr>p</corr></choice>tu<supplied reason="omitted">M</supplied></l>
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy e<choice><sic>ś</sic><corr>ṣ</corr></choice>ā dattir anupālayitavyā<surplus>ḥ</surplus><supplied reason="omitted">|</supplied> vyāsa-gīt<choice><sic>a</sic><corr>ā</corr></choice><supplied reason="omitted">ṃ</supplied><lb n="18" break="no"/>ś cātra ślo<supplied reason="omitted">kā</supplied>n udāharanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<!-- Garuḍapurāṇa 2.42.4-->
+							<l>agner apatyaṃ prathamaṃ
+su<lb n="19" break="no"/>varṇṇa<supplied reason="omitted">ṃ</supplied></l>
+							<l>bhū<supplied reason="omitted">r</supplied>
+vvaiṣṇavī sūryya-sutāś ca gāv<choice><sic>ā</sic><corr>aḥ</corr></choice></l>
+							<!-- v2b. Jain reads gāva.-->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattās trayas tena <lb n="20" break="no"/>bhavanti lok<choice><sic>a</sic><corr>ā</corr></choice></l>
+							<l>yax kāñcana<supplied reason="omitted">ṃ</supplied> gāñ ca mahīñ ca dadyāt||</l>
+						</lg>
+					</lg>
+					<pb n="3recto"/>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="21"/><l><unclear>ṣa</unclear>ṣṭi<surplus>ṃ</surplus>-varṣa-
+sahasr<choice><sic>a</sic><corr>ā</corr></choice>ṇi</l>
+							<!-- L21. The top of ṣa is lost with the broken-off corner of the plate, but the character is practically clear. -->
+							<l>svargge modati bhūmi-daḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācche<lb n="22" break="no"/>ttā<surplus>c</surplus> cānumantā<surplus>c</surplus> ca</l>
+							<l>t<unclear>ā</unclear>ny eva narake vaseT||</l>
+							<!-- v3d. The ā of tānye connects with the e and is therefore not quite distinct, but it is quite certainly there. Compare dānācchreyo in l25, where there is a gap between the vowel marks. Shastri reads tanyeva, which is over-critical of the engraver; Jain reads tonyeva which is wrong. -->
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasu<lb n="23" break="no"/>dhā dattā</l>
+							<l>rājabhis sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya yadā bhūmis</l>
+							<l>ta<lb n="24" break="no"/>sya tasya tadā phala<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattāṃ para-dattā<choice><sic>m</sic><corr>ṃ</corr></choice> vā</l>
+							<l>yatnād rakṣa yu<lb n="25" break="no"/>dhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahī<supplied reason="omitted">ṃ</supplied> mahimatāṃ
+								<!-- v5c. Shastri emends it to mahīmatāṃ -->
+śreṣṭha</l>
+							<l>dānāc chreyo <supplied reason="omitted">'</supplied>nup<choice><sic>a</sic><corr>ā</corr></choice>lanam iti</l>
+						</lg>
+					</lg>
+					<p>
+						<lb n="26" break="no"/>sarvv<choice><sic>a</sic><corr>ā</corr></choice>dhikārādhikṛta-śrī-mahā-
+s<choice><sic>a</sic><corr>ā</corr></choice>manta indrabala-rāja<supplied reason="omitted">ḥ</supplied>
+						<!-- L26. Shastri prints mahā(sā)manta, presumably a typo for an intended mahāsa(sā)manta. The plate clearly has mahāsamanta. Jain read indra-rāja, omitting bala, which is a mistake. -->
+						<pb n="3verso"/>
+						<lb n="27"/>p<supplied reason="omitted">r</supplied>avarddhamāna-vijaya-rājye
+						<!--L27. Jain reads pavarddhamāna, but Shastri reads yavarddhamāna. Pa and ya can look very similar in the inscription, but this must be pa, not ya. -->
+						<!--L27. Shastri wants to emend rājye to rājya, but this doesn't seem really necessary. -->
+sa<choice><sic>m</sic><corr>ṃ</corr></choice>vatsa<unclear>ra</unclear>
+						<!-- L27. The ra of samvatsara seems to be followed by a vertical line and connected to it by a horizontal stroke at about one third of the height of the character. The numeral 3 is not connected to the vertical stroke. Jain reads vatsara and emends to vatsare. Shastri reads vatsarū and emends to vatsara. I (DB) refuse to believe anyone would have engraved vatsarū in place of vatsara, and the mark does not look like rū anyway. The vertical line may be an aborted character (perhaps marked as deleted by the horizontal stroke). Also, the ra taken jointly with the vertical and horizontal strokes looks much like a numeral 100 - could this plate be dated year 103 or 300? But if so, what calendar? Kalacuri 300? And why not regnal years like all(?) other Śarabha plates? -->
+						<num value="3">3</num> kārttika-dina <num value="9">9</num>
+						<lb n="28"/>śā<choice><sic>ś</sic><corr>s</corr></choice>ana<surplus>ṃ</surplus>m utkīrṇṇaṃ
+ak<choice><sic>k</sic><corr>ṣ</corr></choice>aśālika-gola<choice><sic>siṅghe</sic><corr>siṃhe</corr></choice>na <supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

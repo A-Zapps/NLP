@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (27) Charter of Nāgabhaṭa, Year 134</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00527</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-nāgabhaṭaḥ kuśalī<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="2"/>
+sarvvān evāsmad-āyuktakā<choice><sic>ñ</sic><corr>ṃś</corr></choice> c<choice><sic>a</sic><corr>ā</corr></choice>ṭa-bhaṭa-preṣaṇikādīn samājñāpayati
+					</p>
+					<p>
+						<lb n="3"/>
+viditam astu vo mayādhiṣṭhānīya-cāturvvidya-pādānāṃ āryikābhaṭṭa-
+						<lb n="4"/>
+pāda-vijñyāpyāt teṣām eva ca puṇya-yaśo <supplied reason="omitted">'</supplied>bhivṛddhy-artthaṃ udumbaragarttā-
+						<!-- L4 RT: vṛdhy. -->
+						<lb n="5"/>
+pathake nāgavarddhaṇānaka-ggr<choice><sic>a</sic><corr>ā</corr></choice>maḥ ācandrārkka-graha-nakṣatra-tārakā-
+						<lb n="6"/>
+samakālīnaḥ bali-caru-vaiśvadevotsarppaṇārtthaṃ brahmadeyo <supplied reason="omitted">'</supplied>tisṛṣṭaḥ<supplied reason="omitted">|</supplied>
+						<lb n="7"/>
+yato <supplied reason="omitted">'</supplied>dya-divasād ārabhyocitayā brahmadeya-bhuktyā bhuṃjatāṃ samāvā
+						<lb break="no" n="8"/>
+sayatāṃś ca sarvvair evāsmat-pakṣīyais samanumanta<choice><sic>vyo ti</sic><corr>vya iti</corr></choice><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+saṃ <num value="134">100 30 4</num><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="9"/>
+bhāṇḍā<choice><sic>k</sic><corr>g</corr></choice>ārikaḥ ṣaṣ<sic>ṭ</sic>idāsa dūtakaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+vaiśā śudi <num value="10">10</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-nāgabhaṭasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

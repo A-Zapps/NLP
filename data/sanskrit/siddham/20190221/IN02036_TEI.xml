@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Dharampur Stone Inscription 2</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02036</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> bhyaś ca mallakara <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> cita-tāmra-paṇa-catuṣṭayād ūrddhva <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<!--L13. paṇa from corrigenda -->
+<lb n="14"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> m iti prasāda-dvayaṃ samadhikan dattaṃ tad e
+<!--L14. CHECK Gnoli has a dot for my lost syllable. Could it be only a consonant? -->
+<lb n="15" break="no"/>vaṃ-vedibhir nna kaiścid idam apramāṇaṅ kāryyaṃ
+<lb n="16"/>ye <supplied reason="omitted">'</supplied>py asmad-ūrddhvam bhū-bhujo bhavitāras tair a
+<lb n="17" break="no"/>pi dharmma-gurubhir gguru-kṛta-prasādānu
+<lb n="18" break="no"/>rodhibhir eva bhāvyam iti samājñāpanā
+<lb n="19"/>dūtakaś cātra vārttabhogacandraḥ saṃvaT
+<lb n="20"/><num value="520">500 20</num> māgha-śukla-dvādaśyāM
+</p>
+</div>
+</body>
+</text>
+</TEI>

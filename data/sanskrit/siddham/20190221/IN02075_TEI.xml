@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Water Conduit Slab Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02075</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<!--Gnoli numbers the lines thus: 1a, 1b, 2a, 2b etc. The image of the inscr. shows a small gap between these half lines. Is Gnoli to be followed here? CHECK -->
+<ab>
+oṃ
+</ab>
+<lg n="1" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l><lb n="1"/>śauryotsāha-parākramābhaya-naya-tyāga-pratāpādibhiḥ</l>
+<l>ślāghyaiḥ svāmi-guṇair ananya-sulabhaiḥ saṃspardhayevānvite</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="2"/>p<supplied reason="undefined">ṛthv</supplied>īṃ <supplied reason="undefined">pāti nar</supplied>e<supplied reason="undefined">ndra</supplied>deva-nṛpatau vaṅśa-kramābhyāgatāṃ</l>
+<l>saṃtyakta-sva-sukhodyame para-hita-vyāpāra-ni<choice><sic>nm</sic><corr>mn</corr></choice>ātmani</l>
+</lg>
+</lg>
+<lg n="2" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l><lb n="3"/><supplied reason="undefined">tat-pādābja</supplied>-prasādād upanata-vibhavo viṣṇudevaḥ kṛtātmā</l>
+<l>lokasya brāhmaṇādes triṣavaṇa-vidhivan-mārjanādi-prapūrttyai</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="4"/>pāṣāṇa-droṇam etaṃ su-vihita-saliloddhāra-yantrodapānaṃ</l>
+<l>kṛtvā tat-puṇya-bījād bahutara-sukṛtārambham āśasta-bhūyaḥ||</l>
+</lg>
+</lg>
+<ab>
+<lb n="5"/>saṃvaT <num value="78">70 8</num> kārttika-śukla-navamyām <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+</ab>
+</div>
+</body>
+</text>
+</TEI>

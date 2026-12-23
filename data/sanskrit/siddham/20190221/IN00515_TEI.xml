@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (15) Charter of Svāmidāsa, Year 63</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00515</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-svāmidāsaḥ samājñāpayati
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīma eṣā<supplied reason="omitted">ṃ</supplied>
+						<lb n="3"/>
+nānā-gotra-vrata-caraṇa-tapaḥ-svāddhyāyopetānāṃ valkh<choice><sic>a</sic><corr>ā</corr></choice>-vāstavyāryya-cāturvvaidya-
+						<lb n="4"/>
+pādānān narmmadāpara-kūle udumbaragarttā-pathake mandara-pratyaya<sic>n</sic> damanānaka-
+						<lb n="5"/>
+grāmaṃ brahmadeya-krameṇa śāśvatam ācandrā<sic>rk</sic>a-tārakā-kālīna<surplus>ṃ</surplus>m anvaya-bho
+						<lb break="no" n="6"/>
+jyam a-cāṭa-bhaṭa-prāveśyaṃ bhogāyaivam idānīm eṣām asmābhiḥ kṛtānujñā
+						<lb break="no" n="7"/>
+tam ucitayā brahmadeya-bhuktyā bhuñjatāṃ samāvāsayat<unclear>ā</unclear><choice><sic>ś</sic><corr>ñ</corr></choice> ca sarvvair evāsma
+						<!-- L7. RT read samāvāsayataś ca, emending to samāśvāsayatāṃś ca, which is agrammatical. I think the intent was °tāñ ca; tā is probably what is actually engraved, but the top part of the ligature does look more like ś than ñ. -->
+						<lb break="no" n="8"/>
+t-pakṣa tat-kulīnārakṣika-preṣaṇika-bhaṭa-cchatrādibhiḥ samanumantavyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="9"/>
+samukhaṃ<supplied reason="omitted">|</supplied> varṣe <num value="63">60 3</num> kārttika ba <num value="8">8</num><supplied reason="omitted">|</supplied>
+						<!-- L9 RT: samukham, Karttika. -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-svāmidāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

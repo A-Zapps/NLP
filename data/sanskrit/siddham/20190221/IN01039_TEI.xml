@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kora (Perbbaṭa) Grant of Viṣṇuvarman, Year 5</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01039</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>svasti||
+				</p>
+				<lg n="1" met="anuṣṭhubh">
+					<lg type="halfverse" n="ab">
+						<l>jitaṃ bhagavatā tena</l>
+						<l>viṣṇunā yasya vakṣasi</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>śrīs svayaṃ bhāti devaś ca</l>
+						<l><lb n="2"/>nābhi-padme pitāmahaḥ</l>
+					</lg>
+				</lg>
+				<p>
+svāmi-mahāsena-mātṛ-gaṇānudhyātābhiṣiktānāṃ
+					<lb n="3"/>mānavya-sagotrāṇāṃ hāritī-putrāṇāṃ pratikṛta-svādhyāya-carccā-
+					<lb n="4"/>pāragā<unclear>ṇā</unclear>M kadambānāM amara-pratibimbasya aśvamedha-yājinaḥ|
+					<pb n="2recto"/>
+					<lb n="5"/>śrī-kṛṣṇavarmma-mahārājasya jyeṣṭha-priya-tanayena aneka-samara-saṃ<choice><sic>kaṭo</sic><corr>ghaṭṭo</corr></choice>pa
+					<!-- L5. Is saṃghaṭṭo really what Gai means? -->
+					<lb n="6" break="no"/>labdha-vijayena sarvva-śāstra-kalā-pārageṇa samyak-prajā-pālana-da
+					<lb n="7" break="no"/>kṣeṇa satya-sandhena parama-brahmaṇyena śāntivara-mahārāja-
+					<lb n="8"/>pallavendrābhiṣiktena śrī-viṣṇuvarmma-mahārājena kūḍalūr-adhiṣṭhāne
+					<pb n="2verso"/>
+					<lb n="9"/>ātmānaḥ pravarddhamāna-vijaya-saṃvatsare pañcame kārttika-paurṇamāsyāM
+					<lb n="10"/>ātman<choice><sic>i</sic><corr>aḥ</corr></choice> śreyasārthaM badirāṇāM gautama-sagotrāya śukla-
+					<lb n="11"/>yajur-vide abhijana-sampannāya mahiṣa-viṣaye perbbaṭa-grāma<supplied reason="omitted">ḥ</supplied>
+					<lb n="12"/>sāṭṭipalli-jāripoṭāntarbhūtaḥ sadakṣiṇaḥ sapānīya-pātaḥ
+					<pb n="3recto"/>
+					<lb n="13"/>a-daṇḍa-viṣṭikarābādhaḥ brahmadeya-nyāyena agrahāro dattaḥ|
+					<lb n="14"/>uktaṃ ca|| <supplied reason="omitted">yo 'paharttā sa</supplied> pañca-mahāpātaka-saṃyukto bhavati||
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

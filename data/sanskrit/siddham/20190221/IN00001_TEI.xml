@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Allahabad Praśasti of Samudragupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00001</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<unclear cert="low">yaḥ</unclear> <unclear>kulyaiḥ svai</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> #ātasa <gap reason="illegible" extent="unknown"/>
+					<lb n="2"/>
+					<unclear>yasya</unclear> <gap reason="illegible" extent="unknown"/>
+					<lb n="3"/>
+					<gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear>puṃva</unclear> <gap reason="illegible" extent="unknown"/> <unclear cert="low">tra</unclear> <gap reason="illegible" extent="unknown"/>
+					<lb n="4"/>
+					<gap reason="illegible" precision="low" quantity="1" unit="character"/>sph<choice><unclear>u</unclear><unclear>ā</unclear></choice>ra<unclear>dvaṃ</unclear> <gap reason="illegible" quantity="6" unit="character"/> <unclear cert="low">kṣaḥ sphu</unclear><unclear>ṭod</unclear><unclear cert="low">dhvaṃs</unclear>ita <gap reason="illegible" precision="low" quantity="3" unit="character"/> <unclear>p</unclear>ra<unclear>v</unclear>i<unclear>ta</unclear>ta <gap reason="illegible" extent="unknown"/>
+					<!--I've decided to set up the "first two verses" as prose. On the basis of what Fleet and others have read of the first four lines, there is in my opinion no particular reason to think they are in verse, nor to think that they are exactly two verses. Fleet and most others since him have identified the "second verse" as sragdharā, which seems impossible given the prosody and distribution of the legible fragments (in l4, we'd need 10 syllables in the 6-character lacuna [or 11 if there's no lost syllable at the beginning of the line], and 8 syllables in the 3-character lacuna). The little that remains of the first two lines may in fact belong to a sragdharā verse, and it would be logical to have the second verse in the same metre as the preceding one and several following ones - but if lines 3-4 contain a sragdharā, then the readings are wrong and/or the verse halves do not coincide with the physical lines, as they do in subsequent verses. (I can't work the pattern out with mandākrāntā either, nor with any other metre. There may also be more than 2 verses in these 4 lines.) I think it's best, at least pending a chance of autopsy, to show these lines as prose. This entails that we'll have to number the verses differently than predecessors. -->
+				</p>
+				<lg n="1" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="5"/>
+yasya <unclear cert="low">prajñānu</unclear><unclear>ṣa</unclear>ṅg<unclear>o</unclear>cita-sukha-manasaḥ śāstra-tattvārttha-bharttuḥ</l>
+						<l>
+							<seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg> stabdho <seg met=".=="><gap reason="illegible" quantity="3" unit="character"/></seg> <unclear cert="low">ha</unclear><unclear>ni</unclear> <seg met="....="><gap reason="illegible" quantity="5" unit="character"/></seg> <unclear cert="low">nocchṛ</unclear> <seg met="==.=*"><gap reason="illegible" quantity="5" unit="character"/></seg></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="6"/>
+							<supplied reason="undefined" cert="low">sa</supplied><unclear cert="low">t</unclear>-<unclear>kā</unclear>vya-śrī-vir<choice><sic>au</sic><corr>o</corr></choice>dhān budha-guṇita-guṇājñāhatān eva kṛtvā
+							<!-- I'm inclined to read xkā instead of tkā, restoring yax kāvya° instead of sat-kāvya. --></l>
+						<l>
+vidval-loke <supplied reason="omitted">'</supplied>vi<supplied reason="undefined" cert="low">nāśi</supplied> s<unclear>phu</unclear>ṭa-bahu-kavitā-kīrtti rājya<unclear>ṃ</unclear> bhunakti
+							<!-- Fleet and Bhandarkar take °kīrtti in compound with rājyam, but I prefer to see it as a separate adjective (bahuvrīhi neuter accusative). Same with [+']vināśi, which Agrawala prints as if in compound. --></l>
+					</lg></lg>
+				<lg n="2" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="7"/>
+							<supplied reason="undefined" cert="low">ā</supplied><unclear>ry</unclear>y<supplied reason="undefined" cert="low">ai</supplied><unclear>h</unclear>īty upaguhya bhāva-piśunair utkarṇṇitai romabhiḥ
+							<!-- Alternatives for the beginning: āryyo hīty (Fleet); ehy ehīty (Agrawala, following Chhabra, Indian Culture XIV.4 1948:141-50). #Goyal_1967:193n5 suggests arhyo hīty (though #Goyal_1993:20 prints āryyo hīty). I follow Bhandarkar. --></l>
+						<l>
+sabhyeṣūcchvasiteṣu tulya-kula-ja-m<unclear>l</unclear>ānānanodvī<unclear>kṣi</unclear><supplied reason="undefined">ta</supplied><unclear>ḥ</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="8"/>
+sn<unclear>e</unclear>ha-vyāluḷitena bāṣpa-guruṇā tattvekṣiṇā cakṣuṣā</l>
+						<l>
+yaḥ pitrābhihito nirīk<unclear>ṣya</unclear> nikhi<supplied reason="undefined">lāṃ</supplied> <unclear cert="low">pāhy evam</unclear> <supplied reason="undefined">u</supplied>rv<supplied reason="undefined">v</supplied>īm i<unclear>t</unclear>i
+							<!-- Alternatively, pāhi tvam for pāhy evam (Agrawala following Chhabra, ibid.) --></l>
+					</lg></lg>
+				<lg n="3" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="9"/>
+							<supplied reason="undefined">dṛ</supplied>ṣṭvā karmmāṇy anekāny amanuja-sadṛśāny a<unclear>dbhu</unclear>todbhinna-harṣā</l>
+						<l>
+bh<supplied reason="undefined">ā</supplied>vair ās<unclear>v</unclear>āda<unclear>ya</unclear><supplied reason="undefined" cert="low">ntaḥ</supplied> <seg met="......==.==."><gap reason="illegible" quantity="12" unit="character"/></seg> <supplied reason="undefined">ke</supplied>ciT</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="10"/>vīryyottaptāś ca kecic charaṇam upagatā yasya vṛtte praṇāme</l>
+						<l>
+							<supplied reason="omitted">'</supplied>py a<unclear cert="low">rtti</unclear>## <seg met="==.==......==.==.=*"><gap reason="illegible" quantity="19" unit="character"/></seg>
+							<!-- Someone (Sircar? CHECK) conjectures artti-grasteṣu. --></l>
+					</lg></lg>
+				<lg n="4" met="mandākrāntā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="11"/>saṃgrāmeṣu sva-bhuja-vijitā nityam uccāpakārāḥ</l>
+						<l>
+śvaḥ śvo māna-pra <seg met="....==.==.=*"><gap reason="illegible" quantity="12" unit="character"/></seg>
+							<!-- Part of Aśoka's "Kosambi edict" or "Schism edict" (anapayati kosaṃbiya mahamata) is clearly visible after the end of line 11, with a drawing below that looks like a liṅgapīṭha viewed from above. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="12"/>to<unclear>ṣ</unclear>ottuṅgaiḥ sphuṭa-bahu-rasa-sneha-phullair mmanobhiḥ</l>
+						<l>
+paścāttāpaṃ va <seg met="....==."><gap reason="illegible" quantity="7" unit="character"/></seg> <unclear>masya</unclear> <unclear cert="low">dviṣantaḥ</unclear>
+							<!-- I see nothing of the end of this line. Agrawala reads (?ma)sy[#ā]d vasanta(?m); I think this or something like this is originally from Fleet and Bhandarkar argues against this, perhaps saying the spring has no place in this verse - but vasantam could be an active participle, not spring. --></l>
+					</lg></lg>
+				<lg n="5" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="13"/>udvelodita-bāhu-vīryya-rabhasād ekena yena kṣaṇād</l>
+						<l>
+unmūlyācyuta-nāgasena-g<seg met="..===.==.*"><gap reason="illegible" quantity="10" unit="character"/></seg>
+							<!-- Sircar conjecturally restores the end as gaṇapatyādīn nṛpān saṅgare. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="14"/>daṇḍair grāhayataiva kota-kulajaṃ puṣpāhvaye krīḍatā</l>
+						<l>
+							<unclear>sūryye</unclear><unclear cert="low">ne</unclear> <seg met="..=.="><gap reason="illegible" quantity="5" unit="character"/></seg> <unclear>taṭa</unclear> <seg met=".===.==.*"><gap reason="illegible" quantity="9" unit="character"/></seg>
+							<!-- Someone (Sircar? CHECK) conjecturally reads sūryye nitya --></l>
+					</lg></lg>
+				<lg n="6" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="15"/>dha<unclear>rmma</unclear>-prācīra-bandhaḥ śaśi-kara-śucayaḥ kīrttayaḥ sapratānā</l>
+						<l>
+vaiduṣyaṃ tattva-bhedi praśama . . #<unclear cert="low">uku</unclear> #<unclear cert="low">y</unclear> <seg met="=."><gap reason="illegible" quantity="2" unit="character"/></seg> <unclear cert="low">mut</unclear># <seg met="=."><gap reason="illegible" quantity="2" unit="character"/></seg> tā<unclear>rttham</unclear>
+							<!-- I'm tempted to read mūrttyā for (?mut)# = --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="16"/>
+							<supplied reason="undefined" cert="low">a</supplied><unclear>ddhye</unclear><unclear cert="low">yaḥ sūkta-</unclear>mārggaḥ kavi-mati-vibhavotsāraṇaṃ cāpi kāvyaṃ</l>
+						<l>
+ko nu syā<unclear>d</unclear> yo <unclear>s</unclear>ya na syā<unclear>d guṇa i</unclear>ti v<unclear>i</unclear>duṣāṃ dhyāna-pātraṃ ya ekaḥ
+							<!-- Agrawala reads guṇa-mati with Fleet and notes that Chabra wants to read guṇa iti, "which is hardly supported from the facsimile." Bhandarkar reads guṇa iti. I think iti is no less likely than mati and makes much better sense. --></l>
+					</lg></lg>
+				<p>
+					<lb n="17"/>
+tasya vividha-samara-śatāvataraṇa-dakṣasya sva-bhuja-bala-parākkramaika-bandhoḥ parākkramāṅkasya paraśu-śara-śaṅku-śakti-prās-āsi-tomara-
+					<lb n="18"/>
+					<unclear>bh</unclear>ind<unclear>i</unclear>pāla-n<supplied reason="undefined">ā</supplied>rāca-vaitastikādy-aneka-praharaṇa-virūḍhākula-vraṇa-śatāṅka-śobhā-samudayopacita-kāntatara-varṣmaṇaḥ
+					<lb n="19"/>
+kausalaka-mahendra-māh<supplied reason="undefined">ā</supplied>kāntāraka-vyāghrarāja-kaurāḷaka-maṇṭarāja-paiṣṭapuraka-mahendragiri-kauṭṭūraka-svāmidatt-airaṇḍapallaka-damana-kañceyaka-viṣṇugopāvamuktaka-
+					<lb n="20"/>
+nīlarāja-vaiṅgeyaka-hastivarmma-pālakkakograsena-daivarāṣṭraka-kubera-kausthalapuraka-dhanañjaya-prabhṛti-sarvva-dakṣiṇāpatha-rāja-grahaṇa-mokṣānugraha-janita-pratāponmiśra-māhābhāgyasya
+					<lb n="21"/>
+rudradeva-matila-nāgadatta-candravarmma-gaṇapatināga-nāgasen-ācyutanandi-balavarmmādy-anekāryyāvartta-rāja-prasabhoddharaṇodvṛtta-prabhāva-mahataḥ paricārakīkṛta-sarvvāṭavika-rājasya
+					<lb n="22"/>
+samataṭa-ḍavāka-kāmarūpa-nepāla-karttṛpurādi-pratyanta-nṛpatibhir mmālavārjunāyana-yaudheya-mādrakābhīra-prārjuna-sanakānīka-kāka-kharaparikādibhiś ca sarvva-kara-dānājñā-karaṇa-praṇāmāgamana-
+					<lb n="23"/>
+paritoṣita-pracaṇḍa-śāsanasya <space quantity="1" unit="character"/> Aneka-bhraṣṭa-rājyotsanna-rāja-vaṃśa-pratiṣṭhāpanodbhūta-nikhila-bh<unclear>uva</unclear>na-vi<unclear>cara</unclear>ṇa-<unclear>śr</unclear>ānta-yaśasaḥ daivaputra-ṣāhi-ṣāhānuṣāhi-śaka-muruṇḍaih saimhaḷakādibhiś ca
+					<lb n="24"/>
+sarvva-dvīpa-vāsibhir ātma-nivedana-kanyopāyana-dāna-garutmad-aṅka-svaviṣaya-bhukti-śāsa<unclear>na-y</unclear>ācanādy-upāya-sevā-kṛta-bāhu-vīryya-prasara-dharaṇi-bandhasya p<sic>ri</sic>thivyām apratirathasya
+					<lb n="25"/>
+sucarita-śatālaṅkṛtāneka-guṇa-gaṇotsiktibhiś caraṇa-taḷa-pramṛṣṭānya-narapati-kīrtteḥ sāddhv-asādhūdaya-pralaya-hetu-puruṣasyācintyasya bhakty-avanati-mātra-grāhya-mṛdu-hṛdayasyānukampāvato <supplied reason="omitted">'</supplied>neka-go-śata-sahasra-pradāyina<unclear>ḥ</unclear>
+					<lb n="26"/>
+k<unclear>ṛ</unclear>paṇa-dīnānāthātura-janoddharaṇa-sa<unclear>t</unclear>tra-dīkṣā<unclear>bh</unclear>y-upaga<unclear>ta</unclear>-manasaḥ samiddhasya vigrahavato lokānugrahasya dhanada-varuṇendrāntaka-samasya sva-bhuja-bala-vijitāneka-narapati-vibhava-pratyarppaṇā-nitya-vyāpṛtāyukta-puruṣasya
+					<!-- For sattra Fleet reads santra and emends to mantra. Agrawala also reads santra and emends to kṣattra. -->
+					<!-- For °abhyupagata, Fleet and Bhandarkar read °ādyupagata. I follow Agrawala (Sircar?). -->
+					<!-- For upagata Bhandarkar reads upaganu [but emends to upagata]. -->
+					<!-- Maybe emend samiddhasya to samṛddhasya; much better sense in context. -->
+					<lb n="27"/>
+niśita-vidagdha-mati-gāndharvva-laḷitair vrīḍita-tridaśapatiguru-tumburu-nāradāder vvidvaj-janopa<unclear>j</unclear>īvyāneka-kāvya-kkriyābhiḥ pratiṣṭhita-kavirāja-śabdasya sucira-stotavyānekādbhutodāra-caritasya
+					<lb n="28"/>
+l<unclear>au</unclear>ka-samaya-kkriyānuvidhāna-mātra-mānuṣasya loka-dhāmno devasya mahārāja-śrī-gupta-prapautrasya mahārāja-śrī-ghaṭotkaca-pautrasya mahārājādhirāja-śrī-candragupta-putrasya
+					<!-- Bhandarkar prints the first word as l(o)ka; Agrawala just has loka. I believe it's in fact lauka (with the right limb of the vowel mostly gone), which could be emended to loka (compare viraudhān in l6) or read as a vṛddhi derivative, though lauka is not attested in MW only as the first member of compounds in vṛddhi. -->
+					<lb n="29"/>
+licchavi-dauhitrasya mahādevyāṃ kumāradevyām ut<choice><sic>ph</sic><corr>p</corr></choice>annasya mahārājādhirāja-śrī-samudraguptasya sarvva-pṛthivī-vijaya-janitodaya-vyāpta-nikhilāvanitalāṃ kīrttim itas tridaśa-pati-
+					<!-- The reading utphanna is shared by all editors I've seen so far, but from the facsimile, it could in fact be tpa with a blotch rather than tpha. -->
+					<lb n="30"/>
+bhavana-gamanāvāpta-laḷita-sukha-vicaraṇām ācakṣāṇa iva bhuvo bāhur ayam ucchritaḥ stambhaḥ<supplied reason="omitted">|</supplied>
+				</p>
+				<p>yasya|</p>
+				<!-- The punctuation mark is a horizontal dash, perhaps shaped like an inverted tilde (curved down, then up), and perhaps with a dot above and below it, or a crossing line. -->
+				<lg n="7" met="pṛthvī">
+					<lg type="halfverse" n="ab">
+						<l>pradāna-bhuja-vikkrama-praśama-śāstra-vākyodayair</l>
+						<l>
+uparyyupari-sañcayocchritam aneka-mārggaṃ yaśaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="31"/>punāti bhuvana-trayaṃ paśupater jjaṭānta<sic>r-gu</sic>hā-</l>
+						<l>
+nirodha-parimokṣa-śīghram iva pāṇḍu gāṅgaṃ <supplied reason="lost" cert="low">payaḥ</supplied></l>
+					</lg></lg>
+				<p>
+etac ca kāvyam eṣām eva bhaṭṭāraka-pādānāṃ dāsasya samīpa-parisarppaṇānugrahonmīlita-mateḥ
+					<lb n="32"/>khādyaṭapākikasya mahā-daṇḍanāyaka-dhruvabhūti-putrasya sāndhivigrahika-kumārāmātya-ma<supplied reason="lost">hā-daṇḍanāya</supplied>ka-hariṣeṇasya sarvva-bhūta-hita-sukhāyāstu||
+					<!-- The punctuation mark is a down-curving horizontal dash, probably curving back on itself like a flattened mirrored 6. -->
+				</p>
+				<space quantity="2" unit="line"/>
+				<p>
+					<lb n="33"/>anuṣṭhitaṃ ca parama-bhaṭṭāraka-pādānudhyātena mahā-daṇḍanāyaka-tilabhaṭṭakena|
+					<!-- The punctuation mark is a long, down-curving horizontal dash. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

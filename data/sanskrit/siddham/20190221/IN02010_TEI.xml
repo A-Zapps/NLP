@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Te-Bahal Pedestal Inscription of Mānadeva</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02010</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">saṃva</supplied>T <num value="402">400 2</num>
+</p>
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>rājñaḥ śrī-mānadevasya</l>
+<l>samyak pālayato mahīM</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>āṣāḍha-śuklasya tithau</l>
+<l>pañca-daśyāṃ śubhārtthinā</l>
+</lg>
+</lg>
+<lg n="2" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="2"/>vanijāṃ sārttha-vāhena</l>
+<l>guhamitreṇa bhaktitaḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>saṃsthāpito <supplied reason="omitted">'</supplied>tra bhagavān</l>
+<l>indro nāma divākaraḥ</l>
+</lg>
+</lg>
+<p>
+kṣetraṃ yathā gūmpaḍhśuṃ-pradeśe
+<!--L2. L.: yathāgūṃpadśuṃ-pradeśe; Dhanavajra Vajrācārya reads
+gumpadbṛṃpradeśe. -->
+<lb n="3"/>śatasya bhūmiḥ piṇḍakamāni ca
+</p>
+</div>
+</body>
+</text>
+</TEI>

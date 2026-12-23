@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mallār Grant of Jayarāja, Year 5</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01018</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+svasti<supplied reason="omitted">|</supplied>
+					<lb n="1"/>śarabhapurā<surplus>t</surplus>d vikkramopanata-sāmaṃt<surplus>t</surplus>a-cūḍā-maṇi-prabhā-prasekāmbu
+					<lb n="2" break="no"/>bhir dh<unclear>au</unclear>ta-pāda-yugalo ripu-vilāsinī-sīma<choice><sic>t</sic><corr>n</corr></choice>toddharaṇa-hetur vvasu-vasudhā-
+					<!--BD: this au definitely looks like o; it is not the o-like au that has occurred a few times in other plates. Still, I'm willing to bow to Sircar, let's accept it as an unclear au. Same for the au in line 8. -->
+					<lb n="3"/>go-pradaf parama-bhāgavato mātā-pit<choice><sic>ri</sic><corr>ṛ</corr></choice>-pādānuddhyātaḥ śrī-mahā-jayarājaḥ
+					<!--L3. visarga indicated with two horizontal strokes (ddhyātaḥ). -->
+					<lb n="4"/>a<unclear>ṃ</unclear>t<surplus>t</surplus>aranālakīya-kada<surplus>ṃ</surplus>mbapadrullake prativāsi-k<unclear>u</unclear>ṭumbinas samā
+					<lb n="5" break="no"/>jñāpayati|
+					<!-- L5. jñāpayati| daṇḍa indicated by visarga-like mark. -->
+				</p>
+				<p>
+viditam astu vo yathāsmābhir ayaṃ grāmas tridaśa-pati-
+					<lb n="6"/>sadana-sukha-pratiṣṭhā-karo yāvad ravi-śaśi-tār<unclear>ā</unclear>-kiraṇa-pratihata-
+					<pb n="2recto"/>
+					<lb n="7"/>ghorā<choice><sic>d</sic><corr>n</corr></choice>dha-kāra<supplied reason="omitted">ṃ</supplied> jagad avatiṣṭhate tāvad upabho<choice><sic>jya</sic><corr>gyaḥ</corr></choice> sa-nidhis sopanidh<subst><del rend="corrected">ī</del><add place="overstrike">i</add></subst>
+					<!--L7. BD: I've looked at the facsimile and I don't really think it's a correction of ī to i, but let's believe Sircar. In this inscription i is a circle over the character (often not closed at the left), and ī is an identical circle (also not necessarily closed on the left, see śrī in line 3), with a dot in the middle. The one here has something near the top of the circle, which may be a scratched-out middle dot. -->
+					<lb n="8" break="no"/>r acāṭa-bhaṭa-prāv<choice><sic>ai</sic><corr>e</corr></choice>śya<supplied reason="omitted">ḥ</supplied> sarvva-kara-visarjjitax k<unclear>au</unclear>tsa-sagotra-brāhmaṇa-kapa
+					<lb n="9" break="no"/>rd<unclear>d</unclear>isvāminas somoparāge mātā-pitror ātmanaś ca puṇyābhiv<choice><sic>ra</sic><corr>ṛ</corr></choice>ddha
+					<lb n="10" break="no"/>ye udaka-pūrvva<unclear>ṃ</unclear> tām<surplus>b</surplus>ra-śāsanenāti<unclear>s</unclear>ṛṣṭa<supplied reason="omitted">ḥ</supplied><unclear>|</unclear> <surplus>s</surplus>te yūyam evam upala
+					<!--L10. D. Balogh: Sircar interprets the mark after atisṛṣta as a visarga, but I am quite certain it is a punctuation mark. For a parallel case of punctuation applied before a superfluous word-final s, see IN01019 line 12. -->
+					<lb n="11" break="no"/>bhyā<unclear>s</unclear>yājñā-śravaṇa-vidheyā bhūtvā yathocita-bhoga-bhāgam upanayaṃt<surplus>t</surplus>aḥ sukhaṃ
+					<!-- L11 upanayaṃttaḥ: visarga indicated with two horizontal strokes. -->
+					<lb n="12"/>prativa<supplied reason="omitted">t</supplied>syatha| bhaviṣyataś ca bhūmipān anudarśayati|
+					<!-- L12. both daṇḍas: one horizontal stroke and one dot above, one below. -->
+				</p>
+				<lg n="1" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>dānā<unclear>d vi</unclear>śiṣṭa
+							<pb n="2verso" break="no"/>
+							<lb n="13" break="no"/>m anupālanajaṃ purāṇā<surplus>t</surplus></l>
+						<l>dharmmeṣu niścita-dhiyaf pravada<surplus>ṃ</surplus>nti dharmma<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						<!--v1b. DB: Sircar prints dharmma (emending to dharmmaM), but notes that "there appear to be an anusvāra sign above rmma and the faint trace of a final m to its right". In the rubbing, the anusvāra is clear; the faint trace to the right of the character is beyond the margin, doesn't look like a halanta M to me, and a halanta M would be inconsistent with the orthography of the plate (compare goptuṃ in the next line), so I prefer to dismiss it as noise. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<lb n="14"/><l>tasmā<supplied reason="omitted">d</supplied> dvijāya suviśuddha-kula-śrutāya</l>
+						<l>dattāṃ bhuvaṃ bhavatu vo mati<lb n="15" break="no"/>r eva goptu<choice><sic>ṃ</sic><corr>M</corr></choice>M</l>
+					</lg>
+				</lg>
+				<ab><del><unclear>matir eva goptuṃ</unclear></del><space quantity="1" unit="character"/></ab>
+				<p>
+bhavad<choice><sic>v</sic><corr>bh</corr></choice>ir apy eṣā dattir anupāla<lb n="16" break="no"/>yitavyā| vyāsa-gītāṃś cātra ślokān udāharaṃ<surplus>t</surplus>ti|
+					<!-- L16. first daṇḍa: one horizontal stroke and one dot above, one below.
+second daṇḍa: two horizontal strokes. -->
+				</p>
+				<lg n="2" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l>agner apatyaṃ <lb n="17"/>prathamaṃ suvarṇṇaṃ</l>
+						<!-- v2a. Two horizontal strokes after suvarṇṇaṃ. -->
+						<l>bhūr vvaiṣṇavī sūryya-sutāś ca gāvaḥ</l>
+						<!-- v2b. visarga: two horizontal strokes. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>dattās traya<lb n="18" break="no"/>s tena bhavaṃ<surplus>t</surplus>ti lokā</l>
+						<l>yax kāñcanaṃ gā<surplus>ṃ</surplus>ñ ca mahīñ ca dadyā<unclear>t</unclear></l>
+					</lg>
+				</lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><pb n="3recto"/><lb n="19"/>ṣa<surplus>ṃ</surplus>ṣṭi-varṣa-sahasrāṇi</l>
+						<l>svargge modati bhūmidaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ācchettā cānumaṃ<lb n="20" break="no"/>t<surplus>t</surplus>ā ca</l>
+						<l>tā<surplus>ṃ</surplus>ny eva narake vaset</l>
+					</lg>
+				</lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā dattā</l>
+						<l>rāja<surplus>ḥbh</surplus>bhis sa<lb n="21" break="no"/>garādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhūmis</l>
+						<l>tasya tasya tadā <lb n="22"/>phala<surplus>ṃ</surplus>m iti</l>
+					</lg>
+				</lg>
+				<p>
+sva-mukhājñayā| u<choice><sic>kt</sic><corr>tk</corr></choice>īrṇṇaṃ acalasiṅghena<supplied reason="omitted">|</supplied>
+					<!-- L22. daṇḍa: one horizontal stroke and one dot above, one below.-->
+					<lb n="23"/>pravarddhamāna-vijaya-saṃv<surplus>v</surplus>atsara pa<surplus>ṃ</surplus>ñca <num value="5">5</num> kārttika-diso <num value="5">5</num><supplied reason="omitted">||</supplied>
+					<!--D. Balogh: Sircar suggests emending diso to divasāḥ. I wonder; diso seems like a very strange mistake. Could we have a weekday here? di for divasa or dina and so for soma? Probably not though, I guess the weekday would come after the number. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

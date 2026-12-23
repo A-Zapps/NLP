@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Hiṭnahebbāgilu Grant of Mṛgeśavarman, Year 7</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01040</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab>
+					<lb n="1"/>siddhaM||
+					<!-- L1. Gai: siddham written between lines 1 and 2. -->
+				</ab>
+				<lg n="1" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>jayati surāsura-makuṭa-praṇihita-maṇi-kiraṇa-khaci<unclear>ta-caraṇa-yugaḥ</unclear></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="2"/>daṇḍa-kamaṇḍalu-hastaf padma-pravarāsano brahmā||</l>
+					</lg>
+				</lg>
+				<p>
+svasti<supplied reason="omitted">|</supplied> vijaya-vaija
+					<lb n="3" break="no"/>yantyāM svāmi-mahāsena-mātṛ-gaṇānudhyātābhiṣiktasya mānavya-
+					<lb n="4"/>sagotrasya hāritī-putrasya pratikṛta-svādhyāya-carccā-pāra<supplied reason="omitted">ga</supplied>sya
+					<pb n="2recto"/>
+					<lb n="5"/>kadambānāM dharmma-mahārājasya śrī-vijaya-śiva-mṛgeśa-varmmaṇa<unclear>ḥ</unclear>
+					<lb n="6"/>saṃvatsare saptame m<choice><sic>a</sic><corr>ā</corr></choice>rggaśira-māsi śukla-pakṣa-daśamyām anayānu
+					<lb n="7" break="no"/>pūrvyā aneka-janmāntaropārjjita-vipula-viśiṣṭa-puṇya-skandha<unclear>ḥ</unclear>
+					<lb n="8"/>mahati samara-saṃkaṭe sva-bhuja-bala-parākramāvāp<supplied reason="omitted">t</supplied>a-viśāla-
+					<!-- L8. Gai repeats line number 8, i.e. labels line 9 as 8. -->
+					<pb n="2verso"/>
+					<lb n="9"/>vibhavaiśvaryyaḥ samyak-prajā-pālana-dakṣaḥ sarvva-jīva-bandhuḥ
+					<lb n="10"/>deva-dvija-guru-prājña-janābhyarccana-paraḥ dvija-varebhyo <supplied reason="omitted">'</supplied>jasra
+					<lb n="11" break="no"/>m aneka-go-sahasra-nava-kṣetra-hala-ṣaṇ-ṇivarttanī grāma-hiraṇyānnādi
+					<lb n="12" break="no"/>naika-vidha-pradāna-nityaḥ yudhiṣṭhira iva dharmma-jñaḥ pratarddana iva
+					<pb n="3recto"/>
+					<lb n="13"/>satya-vādī viṣṇur iva brahmaṇyaḥ śrī-vijaya-śiva-mṛgeśavarmma-dharmma-
+					<lb n="14"/>mahārājaḥ brāhmaṇāya ātharvvaṇikāya aupagahani-sago
+					<lb n="15" break="no"/>trāya veda-vedāṅga-vide piṅgalasvāmi-putrāya sarvva-svāmine
+					<lb n="16"/>kiṟu nīrillli-grāmaM sapānīya-pātaM sadakṣiṇaM brahmadeya-
+					<!-- L16."Dravidan ṛ" in kuṛu -->
+					<pb n="3verso"/>
+					<lb n="17"/>samayena abhaṭa-praveśam antaxkara-viṣṭikam parihṛta-
+					<lb n="18"/>paṅgotkoṭaM dattavāN<supplied reason="omitted">|</supplied> yo <supplied reason="omitted">'</supplied>syābhirakṣitā sa tat-puṇya-phala-bhā
+					<lb n="19" break="no"/>g bhavati|| api cātra bhīṣma-gīta-ślokaḥ||
+				</p>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>pūrvva-dattā<sic>n</sic> dvijātibhyo</l>
+						<l><lb n="20"/>yatnād rakṣa yudhiṣṭhira</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>mahīm mahīmatāṃ śreṣṭha</l>
+						<l>dānāc chreyo <supplied reason="omitted">'</supplied>nupālanaM||</l>
+					</lg>
+				</lg>
+				<p>
+					<lb n="21"/>idañ ca rāma-gīta-ślokaḥ||
+				</p>
+				<lg n="3" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>yānīha dānāni purā narendrair</l>
+						<l>dattāni dharmmārtha-yaśa<lb n="22" break="no"/>s-karāṇi</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>dharmmānurodhān nṛpa-gauravāc ca</l>
+						<l>mayāpy anujñāta-phalāni tāni</l>
+					</lg>
+				</lg>
+				<p>
+idañ ca||
+					<lb n="23"/>yo <supplied reason="omitted">'</supplied>syāpaharttā sa pañca-mahāpātaka-saṃyukto bhavaty uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā <lb n="24"/>bhuktā</l>
+						<l>rājabhis sagarādihiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhūmis</l>
+						<l>tasya tasya tadā phalam iti</l>
+					</lg>
+				</lg>
+				<p>
+kīrttivare
+					<lb n="25" break="no"/>ṇa likhitā paṭṭikā|
+					<!-- L25. is written at the end of the line. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

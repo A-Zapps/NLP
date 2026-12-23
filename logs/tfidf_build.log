@@ -1,0 +1,9 @@
+[tfidf] pass 1: 514085 distinct n-grams -> 312106 kept (min_df=2) in 29.8s
+[tfidf] pass 2: matrix (144265, 312106), nnz=30847640 in 65.9s
+[tfidf] saved index to C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\cache\tfidf_char35*
+
+query id=251446: m aurelio commodo antonino aug pio fel germ max_trib pot viii _ m au_ ma_ sevir august idem qq et qu
+  #1 id=251445 score=0.4185 text='m aurelio caesari _ trib pot_ a egrilius faustus sevir aug idem qq et qquennalis'
+  #2 id=256568 score=0.3203 text='l aelio commodo imp antonini aug pii p p fil l naevius saecularis et p sulpicius'
+  #3 id=245846 score=0.2745 text='imp caes m aurelio commodo antonino aug divi m antonini pii germ sarm fil _'
+  #4 id=202349 score=0.2553 text='imp caes m aurelio commodo antonino aug pio felici sar germ britannico pont max '

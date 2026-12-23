@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Harigaon Stone Inscription of Amsuvarma 1</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02041</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">svasti kailāsa-kū</supplied>ṭa-bhavanāt para-hita-nirata-pravṛttitayā kṛta-yuga-
+<lb n="2"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> kārānukārī bhagavat-paśupati-bhaṭṭāraka-pādānudhyāto
+<!--L2.  L. has . . pari . ānakirī -->
+<lb n="3"/><supplied reason="undefined">ba</supplied>ppa-pāda-parigṛhītaḥ śrī-mahā-sāmantāṃśuvarmā kuśalī kariṣyamā
+<lb n="4" break="no"/>ṇa-prasādāṃs tan-maryādā-paṇa-grahaṇādhikṛtāṃś ca vartamānān bhavi
+<lb n="5" break="no"/>ṣyataś ca samājñāpayati viditam bhavatu bhavatāṃ sarvatra rāja-prasā
+<!--L5.   L.: rājā prasā° -->
+<lb n="6" break="no"/>deṣu kṛta-prasādair maryādā-nimittaṃ yāvantaḥ paṇā deyās teṣām * <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<!--L6.   L. has yena st . . . .  for yāvantaḥ etc. -->
+<lb n="7"/>yathocita-dānena mā bhūd ubhayeṣāṃ sā <gap reason="illegible" precision="low" quantity="3" unit="character"/> ī <gap reason="illegible" precision="low" quantity="2" unit="character"/> mayā pūrva-rājānuvṛ
+<!--L7. ubhayeṣāṃ sā :  L.: utkūya sā -->
+<lb n="8"/>ttyā yathocita-pradānāya <gap reason="illegible" precision="low" quantity="10" unit="character"/> likhito yatra
+<!--L8. yatra : L.: yo tra -->
+<lb n="9"/>śrī-devyāḥ pu <num value="3">3</num> pa <num value="1">1</num> aroḥ pu <num value="3">3</num> pa <num value="1">1</num> <unclear cert="low">śrī</unclear>-kula-devasya <gap reason="illegible" precision="low" quantity="3" unit="character"/> <supplied reason="undefined">pu</supplied> <num value="3"> 3</num> pa <num value="1">1</num> ṣaṣṭhī-de
+<!--L9.  L.: omits śrīkula° . . . (pu) 3 -->
+<lb n="10" break="no"/>va-kulasya pu <num value="3">3</num> pa <num value="1">1</num> śrī-bhaṭṭāraka-pādānām pratyekaṃ pu <num value="25">20 5</num> mahā-balādhyakṣa
+<!--L10. pu 20 5 :  L. has pu . pa . ; pādānām from corrigenda -->
+<lb n="11" break="no"/>sya pu <num value="25">20 5</num> prasādādhikṛtasya pu <num value="25">20 5</num> abhiṣeka-hasti<supplied reason="undefined">naḥ</supplied> pu <num value="3">3</num> pa <num value="1">1</num> abhiṣe
+<lb n="12" break="no"/>kāśvasya pu <num value="3">3</num> pa <num value="1">1</num> dhāvakagecchiṃḍhākasya pu <num value="3">3</num> pa <num value="1">1</num> bhāṇḍa-<unclear cert="low">bhā</unclear><supplied reason="undefined">raka</supplied>sya pu <num value="2">2</num> pa <num value="2">2</num>
+<!--L12. Gnoli has italics within square brackets here... that is confusing; it is unclear and supplied at the same time? CHECK -->
+<!--L12.  L.: dhāvakagecchim-ākasya; °bhā<supplied reason="undefined">raka</supplied>sya is omitted by L. -->
+<lb n="13"/>cāmara-dhārasya pu <num value="2">2</num> pa <num value="2">2</num> dhvaja-manuṣyasya pu <num value="2">2</num> pa <num value="2">2</num> de <gap reason="illegible" precision="low" quantity="3" unit="character"/> #ānāṃ pu <num value="2">2</num>
+<!--L13. ānāṃ : L.: nāṃ -->
+<lb n="14"/>pa <num value="2">2</num> pānīya-karmāntikasya pu <num value="2">2</num> pa <num value="2">2</num> pīṭhādhyakṣasya pu <num value="1"><unclear cert="low">1</unclear></num> <gap reason="illegible" precision="low" quantity="3" unit="character"/> nāṃ pu <num value="2"><unclear cert="low">2</unclear></num>
+<!--L14.  has pu 2 pa 2 .raṇ . āṃ pu -->
+<lb n="15"/>pa <num value="2">2</num> puṣpa<unclear cert="low">sa</unclear>vāka-vāhasya pu <num value="2">2</num> pa <num value="2">2</num> nandī-śaṅkha-vādayoḥ pu <gap reason="illegible" precision="low" quantity="2" unit="character"/> bhaṭa-
+<!--L15. L.: puṣpapatākavāhasya;  L.: pu . bha . ṭānā -->
+<lb n="16"/>nāyakasya pu <num value="2">2</num> pa <num value="2">2</num> aśvasyārghe pu <num value="7">7</num> pa <num value="2">2</num> dakṣiṇa-dvārasya pu <num value="1">1</num> pa <num value="4">4</num> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<!--L16.  L. omits 7 -->
+<lb n="17"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> sya pu <num value="1">1</num> pa <num value="4">4</num> pratolyāḥ pu <num value="1">1</num> pa <num value="4">4</num> paścima-dvārasya pu <num value="1">1</num> pa <num value="4">4</num> ā <gap reason="illegible" precision="low" quantity="1" unit="character"/> sya pu <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<!--L17.  L. has . . . pu .(for ā - sya pu -)  -->
+<lb n="18"/>pa <num value="4">4</num> māna-gṛha-dvārasya pu <num value="1">1</num> pa <num value="4">4</num> madhyama-dvārasya pu <num value="1">1</num> pa <num value="4">4</num> uttara-dvārasya pu <num value="1">1</num> pa <num value="4">4</num>
+<lb n="19"/>sammārjayitryāḥ pu <num value="1">1</num> pa <num value="4">4</num> yadi <sic>yatrāyāṃ</sic> viśvāsika-nāyakayoḥ pu <num value="20">20</num>
+<!--L19.  L. reads sammarjayitryāḥ; yatrāyāṃ is yātrāyāṃ ? (Gnoli) -->
+<lb n="20"/><num value="20">20</num> tad evaṃ-vedibhir asmat-pāda-prasāda-pratibaddha-jīvanair anyair vā na kaiści
+<lb n="21" break="no"/>d ayam prasādo <supplied reason="omitted">'</supplied>nyathā karaṇīyo bhaviṣyadbhir api bhūpatibhir guru-kṛta-
+<lb n="22"/>prasādānuvartibhir eva bhāvyam iti svayam ājñā saṃvaT <num value="30">30</num> jyeṣṭha-śukla-ṣaṣṭhyāM
+</p>
+</div>
+</body>
+</text>
+</TEI>

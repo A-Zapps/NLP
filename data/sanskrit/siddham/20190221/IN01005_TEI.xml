@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mallār Charter of Pravararāja</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01005</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!--Ep. In. 34 pp. 51-52 -->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/><l>mānamātra-sutasyedaṃ</l>
+							<l>sva-bhujopārjjita-<unclear>kṣ</unclear>ite<unclear>ḥ</unclear></l>
+						</lg>
+						<lb n="seal.2"/>
+						<lg type="halfverse" n="cd">
+							<l>śrīmat-pravararājasya</l>
+							<l>śāsanaṃ <unclear>śat</unclear>ru-śā<unclear>sa</unclear>na<choice><sic>ṃ</sic><corr>M</corr></choice><unclear>||</unclear></l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/><g type="mangala"/>
+svasti
+śrīpurād v<choice><sic>ī</sic><corr>i</corr></choice>kramopanata-sāma<surplus>ṃ</surplus>nta-makuṭa-cūḍāmaṇi-prabhā-
+						<lb n="2"/>prasekāmbu-dhauta-pāda-yugalo ripu-vilāsinī-sīma<surplus>ṃ</surplus>ntoddharaṇa-he
+						<lb n="3" break="no"/>tu<choice><sic>vasur vva</sic><corr>r vvasu-va</corr></choice>sudhā-go-pradaḥ parama-bhāgavato mātā-pitṛ-pādānu
+						<lb n="4" break="no"/>ddhyātaś śrī-mahā-pravara-rājaḥ
+						<!-- L4. i.e. -ānudhyātaś-->
+śaṅkhacakrābhog<choice><sic>i</sic><corr>ī</corr></choice>ya-mitra-grāmake pra
+						<lb n="5" break="no"/>tivāsina<unclear>ḥ</unclear> samājñāpayati<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+viditam astu vo yathāsmābhir ayaṃ grā
+						<lb n="6" break="no"/>maḥ t<choice><sic>ṛ</sic><corr>ri</corr></choice>daśapati-sadana-sukha-pratiṣṭhā-karo yāvad ravi-śaśi-tārā-
+						<pb n="2recto"/>
+						<lb n="7"/>k<unclear>i</unclear>raṇa-pratihata-ghorāndhakāraṃ jagad avatiṣṭhate tāvad upabhogyaḥ
+						<lb n="8"/>sanidhis sopanidhir acāṭa-bhaṭa-prāveśy<choice><sic>ā</sic><corr>a</corr></choice>ḥ sarvva-k<choice><sic>ā</sic><corr>a</corr></choice>ra-visarjjitaḥ mā
+						<lb n="9" break="no"/>tā-pitror āt<unclear>ma</unclear>naś ca puṇyābhivṛddhaye bhāradvāja-sagotra-<choice><sic>v</sic><corr>b</corr></choice>ahv-ṛca-dāmoda
+						<!-- L9. "subscript m is cut off by the hole..." -->
+						<lb n="10" break="no"/>raga<unclear>ṇa</unclear>-putra-śubhacandrasvāmine tām<surplus>b</surplus>ra-śāsanenātis<choice><sic>ri</sic><corr>ṛ</corr></choice>ṣṭaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="11"/>te yūyam evam upalabhyājñā-śravaṇa-vidhey<unclear>ā</unclear> bhūtvā yathocita-bhāga-
+						<lb n="12"/>bhogam upanayantas s<unclear>u</unclear>kha<supplied reason="omitted">ṃ</supplied> prativatsyatha<supplied reason="omitted">|</supplied>
+bhaviṣyataś ca bhū
+						<pb n="2verso" break="no"/>
+						<lb n="13" break="no"/>mi-pālān anudarśśayati<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l>dānād viśiṣṭam anupālana-jaṃ <choice><sic>ṣ</sic><corr>p</corr></choice>urāṇā</l>
+							<l><lb n="14"/>dharmmeṣu niścita-dhiyaf pravada<choice><sic>ṃt</sic><corr>n</corr></choice>ti
+dharmma<supplied reason="omitted">M</supplied></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tasmā<supplied reason="omitted">d</supplied> dvijāya <choice><sic>śu</sic><corr>su</corr></choice>-vi<choice><sic>ṣ</sic><corr>ś</corr></choice>uddha-kula-<lb n="15"/>śrutāya</l>
+							<l>dattā<unclear>ṃ</unclear> bhuvaṃ bhavatu vo matir eva goptu<supplied reason="omitted">M</supplied>| </l>
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy e<unclear>ṣā</unclear>
+						<lb n="16"/>dattir anupālayita<unclear>vy</unclear>ā<supplied reason="omitted">|</supplied>
+vyāsa-gītāṃś ca ślokān udāharanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<!-- Garuḍapurāṇa 2.42.4-->
+							<l>a<lb n="17" break="no"/>gner apatyaṃ prathamaṃ suvarṇṇa<unclear>ṃ</unclear></l>
+							<l>bhūr vvaiṣṇavī sūryya-sutāś ca gāvaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><unclear>dattā</unclear>
+								<pb n="3recto" break="no"/>
+								<lb n="18" break="no"/><unclear>s tra</unclear>yas tena bhava<surplus>ṃ</surplus>nti lokā</l>
+							<l>yaḥ kāñcanaṃ gāñ ca mahīñ ca dadyāt</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣṭ<choice><sic>ī</sic><corr>i</corr></choice>-<lb n="19"/>varṣa-sa<surplus>ṃ</surplus>hasrāṇi</l>
+							<l>svargge modati bhūmi-daḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācchettā cānumantā ca</l>
+							<l>tā<lb n="20" break="no"/>ny eva narake vaset</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā dattā</l>
+							<l>rājabhis sagarādi<lb n="21" break="no"/>bhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya yadā bhūmi<supplied reason="omitted">s</supplied></l>
+							<l>tasya tasya tadā phala<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattā<unclear>ṃ</unclear> pa
+								<lb n="22" break="no"/>ra-<unclear>dattāṃ</unclear> vā</l>
+							<l>yatnād rakṣa yudhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahī<supplied reason="omitted">ṃ</supplied> mah<unclear>ī</unclear>matāṃ śreṣṭha</l>
+							<l>dānāc chreyo<lb n="23"/> <supplied reason="omitted">'</supplied>nupālanam iti||</l>
+							<!-- v5c. Should it not be mahimatāṃ? -->
+						</lg>
+					</lg>
+					<p>
+pravarddhamāna-vijaya-saṃ<unclear>va</unclear><choice><sic>tu</sic><corr>T</corr></choice>
+						<num value="3">3</num> pauṣa-dina <num value="2">2</num><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<pb n="3verso"/>
+utkīrṇṇaṃ golasi<choice><sic>ṅgh</sic><corr>ṃh</corr></choice>ena<supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

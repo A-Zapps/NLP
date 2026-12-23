@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Gadhwa Donation 4 of the Time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00030</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+jitaṃ bhagavatā|
+					<!-- The punctuation sign is a horizontal stroke. -->
+				</p>
+				<p>
+pa<unclear>ra</unclear><supplied reason="lost">mabhāgavata-mahārājādhirāja-</supplied><lb n="2"/>śrī-kumā<unclear>ragu</unclear>pta<unclear>sya rā</unclear>jya-<supplied reason="lost">saṃvatsare</supplied> <gap reason="lost" extent="unknown"/>
+					<lb n="3"/>divase <num value="10">10</num> <unclear>as</unclear><supplied reason="lost">yāṃ divasa-pūrvvāyāṃ</supplied> <gap reason="lost" extent="unknown"/>
+					<lb break="no" n="4"/>rā pā<unclear>ṭalipu</unclear>tra <gap reason="lost" extent="unknown"/>
+					<lb n="5"/><gap reason="illegible" quantity="2" unit="character"/> sadā-sa<sic>t</sic>ra-sā<unclear>mā</unclear><supplied reason="lost">nya</supplied> <gap reason="lost" extent="unknown"/>
+					<lb n="6"/><supplied reason="undefined">da</supplied><unclear>ttā</unclear> dī<unclear>nā</unclear>rāḥ <num value="10">10</num> <unclear cert="low">ta</unclear> <gap reason="lost" extent="unknown"/>
+					<lb break="no" n="7"/>ti sattre ca dīnārās tray<unclear>a</unclear> <gap reason="lost" extent="unknown"/><supplied reason="omitted">||</supplied>
+				</p>
+				<p>
+					<supplied reason="lost">yaś cainaṃ dharmma-skandaṃ vyucchi</supplied><lb break="no" n="8"/>ndyāt sa pañca-mahā-pā<supplied reason="lost">takaiḥ saṃyuktaḥ syād iti</supplied><supplied reason="omitted">||</supplied>
+				</p>
+				<p>
+					<gap reason="lost" extent="unknown"/><lb n="9"/>goyindā lakṣmā <gap reason="lost" extent="unknown"/>
+					<!-- Bhandarkar (1981:294n4) observes that the last line seems to be in a different hand and may be the signature of the donor. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

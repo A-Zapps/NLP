@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (10) Charter of Bhuluṇḍa, Year 56</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00510</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpaya
+						<lb break="no" n="2"/>
+ti sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānī
+						<lb break="no" n="3"/>
+mo <supplied reason="omitted">'</supplied>sya bhagaval-lokodadhi-pāśupatācāryya-pratiṣṭhāpitaka-piñcchi
+						<lb break="no" n="4"/>
+kānaka-grā<add place="below">ma</add>-mātṛ-sthāna-devakulasya piñcchikānakam eva grāmaṃ saha-
+						<!-- L4 RT māṭri -->
+						<lb n="5"/>
+bhadradattavāṭaka-grāma-vāṭa-kacchena devāgrāhāra-mātṝṇā<supplied reason="omitted">ṃ</supplied> bali-caru-
+						<lb n="6"/>
+satra-dhūpa-gandha-pu<choice><sic>jya</sic><corr>ṣpa</corr></choice>-mālyopayojya-bhogāyaivam i<unclear>dā</unclear>nīm asyā
+						<lb break="no" n="7"/>
+smābhix k<choice><sic>a</sic><corr>ṛ</corr></choice>tānujñasya devāgrāhāra-bhu<choice><sic>jya</sic><corr>ktyā</corr></choice> bhuñjatāṃ devaprasādaka-pāśu
+						<lb break="no" n="8"/>
+patādyānām anujñ<choice><sic>a</sic><corr>ā</corr></choice>yatāṃ <add place="below">ca</add> sarvvair evāsmadīyair a<supplied reason="omitted">nu</supplied>manta<unclear>vyaM</unclear><supplied reason="omitted">|</supplied> samukhaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="56">50 6</num>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+						<choice><sic>a</sic><corr>ā</corr></choice>śva<choice><sic>p</sic><corr>y</corr></choice>u śu <num value="13">10 3</num><supplied reason="omitted">|</supplied> mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

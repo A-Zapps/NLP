@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Hlugal Devi Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02016</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti mānagṛhāt parama-daivata-bappa-bha
+<lb n="2" break="no"/>ṭṭāraka-mahārāja-śrī-pādānuddhyātaḥ śruta-na
+<lb n="3" break="no"/>ya-dayā-dāna-dākṣiṇya-puṇya-pratāpa-vikasi
+<lb n="4" break="no"/>ta-sita-kīrttir bhaṭṭāraka-mahārāja-śrī-vasanta
+<lb n="5" break="no"/>devaḥ kuśalī <supplied reason="undefined">catu</supplied>rṣv adhikaraṇeṣu dharmma-
+<!--L5. devaḥ :  Bh.I.: °senaḥ; caturṣv : Bh.I. omits the reading-->
+<lb n="6"/>stha <gap reason="illegible" precision="low" quantity="12" unit="character"/> ṇikām ca kuśa
+<!--L6. stha : Bh.I.: sthāna ; nikām :  Bh.I.: reads ṇekāś -->
+<lb n="7" break="no"/><supplied reason="undefined">lam pṛṣṭvā samājñāpayati</supplied> viditam astu vo <add place="below">mayā</add>
+<!--L7. ... samājñāpayati :  Certain integration. Bh.I. leaves it blank;
+The word mayā is written below astu vo-->
+<lb n="8"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> liṅgval
+<!--L8. Bh.I.: liṅkhala  -->
+<lb n="9"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> kūthera
+<lb n="10"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> raṇāya
+<lb n="11"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> <supplied reason="undefined">bha</supplied>ṭṭāraka
+<!--L11. Bh.I. omits the integration bha° -->
+<lb n="12"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> vya teṣām <unclear cert="low">tra</unclear>
+<!--L12. Bh.I.: śapyet teṣān tra -->
+<lb n="13"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> kāryyeṣu sa<unclear cert="low">dvai</unclear>
+<!--L13. Bh.I.: dikāryyeṣu sadvi -->
+<lb n="14"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> mayāpi teṣāṃ
+<lb n="15"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> mocita <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="16"/><gap reason="illegible" precision="low" quantity="17" unit="character"/>
+<lb n="17"/><supplied reason="undefined">asmat-pā</supplied>dopajīvibhir aya<supplied reason="undefined">ṃ</supplied> <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<!--L17. CsK: there is a dot at the beginning of this line; it is a bit ambiguous. CHECK -->
+<!--L17. asmatpā : Doubtless integration. CHECK CsK: is this what some would call an emendation?
+Bh.I.: tpā° ; ayaṃ is omitted by Bh.I.  -->
+<lb n="18"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> yaś cemām ājñām ullaṅghya
+<lb n="19"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> tasyāhaṃ dṛḍhaṃ maryyā<supplied reason="undefined">da</supplied> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<!--L19. tasyāhaṃ : Bh.I.: dvā tasyāhaṃ; If the reading dvā is correct,
+ullaṅghy(anyathā kuryāt kārayed) vā could be integrated.
+Bh.I. omits the integration da -->
+<lb n="20"/>iti samājñāpanā| saṃvaT <num value="435">400 30 5</num> <supplied reason="undefined">āśva</supplied>
+<lb n="21" break="no"/>yuji śukla-diva <num value="1">1</num> dūtakaḥ sarvva-daṇḍa-nā
+<lb n="22" break="no"/>yaka-mahā-pratihāra-ravigupta iti||
+<lb n="23"/>brahmuṅi ca mahī-śīle vyavaharatīti<supplied reason="omitted">||</supplied>
+<!--L23. brahmuṅi : Bh.I.: brāhmuṇi -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

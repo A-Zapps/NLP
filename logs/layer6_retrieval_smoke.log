@@ -1,0 +1,30 @@
+[sample] 3 held-out queries (seed=42)
+[pool] aeneas training retrieval pool: 144196 ids
+[tfidf] matrix (144265, 312106); masking 69 non-pool train docs
+[progress] 3/3 evaluated=3 excluded=0 elapsed=9.2s
+
+[evaluated] 3 queries, excluded (no relevant candidates): 0
+
+=== Overall retrieval (recall@k / hit@k / precision@k) ===
+  k | system           |   recall |    hit | precision |    n |  mean_rel
+  1 | aeneas_embedding |   0.0003 | 0.6667 |    0.6667 |    3 |    3899.3
+  5 | aeneas_embedding |   0.0005 | 0.6667 |    0.4000 |    3 |    3899.3
+ 10 | aeneas_embedding |   0.0006 | 0.6667 |    0.3333 |    3 |    3899.3
+ 20 | aeneas_embedding |   0.0012 | 0.6667 |    0.3500 |    3 |    3899.3
+  1 | tfidf_char35     |   0.0000 | 0.3333 |    0.3333 |    3 |    3899.3
+  5 | tfidf_char35     |   0.0001 | 0.3333 |    0.2667 |    3 |    3899.3
+ 10 | tfidf_char35     |   0.0005 | 0.6667 |    0.2667 |    3 |    3899.3
+ 20 | tfidf_char35     |   0.0015 | 1.0000 |    0.2667 |    3 |    3899.3
+
+=== By period (k=5) ===
+  Crisis & Severan (193-284)             aeneas_embedding n=  1 recall@5=0.0009 hit@5=1.0000
+  Crisis & Severan (193-284)             tfidf_char35     n=  1 recall@5=0.0000 hit@5=0.0000
+  High Empire (97-192)                   aeneas_embedding n=  1 recall@5=0.0000 hit@5=0.0000
+  High Empire (97-192)                   tfidf_char35     n=  1 recall@5=0.0000 hit@5=0.0000
+  Late Antiquity & later (>=285)         aeneas_embedding n=  1 recall@5=0.0005 hit@5=1.0000
+  Late Antiquity & later (>=285)         tfidf_char35     n=  1 recall@5=0.0004 hit@5=1.0000
+
+[saved] results\smoke\retrieval_overall.csv
+[saved] results\smoke\retrieval_by_period.csv
+[saved] results\smoke\retrieval_by_region.csv
+[saved] results\smoke\retrieval_predictions.csv

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Karamdanda Liṅga of the Reign of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00025</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><lb n="1"/>namo mahādevāya|</p>
+				<!-- The punctuation mark is "expressed by a curve" according to Bhandarkar (1981:281n3). It is very unclear on the facsimiles I have, but may look like a question mark without a dot. -->
+				<p>ma<unclear>hārājādhirāja-śrī-ca</unclear><supplied reason="undefined">ndragupta-pādā</supplied><lb break="no" n="2"/>nudhyātasya catu<choice><sic>dhu</sic><corr>r-u</corr></choice>dadhi-salilāsvādita-ya<supplied reason="undefined">śaso mahārājā</supplied><lb break="no" n="3"/>dhirāja-śrī-kumāraguptasya vijaya-rājya-saṃvatsara-<unclear>śa</unclear><supplied reason="undefined">te</supplied> saptadaśo<unclear>ttare</unclear> <lb n="4"/>kārttika-māsa-daśama-divase syā<sic>n</sic> divasa-pūrvvāyāṃ cchand<unclear>ogyācāryyā</unclear>śvavāji-<lb n="5"/>sagottra-kuram<unclear>ā</unclear>ra<choice><unclear>v</unclear><unclear>ṇ</unclear></choice>ya-bhaṭṭasya putro viṣṇupālita-bhaṭṭas tasya putro mahārā<lb break="no" n="6"/><choice><sic>jadhijājā</sic><corr>jādhirāja</corr></choice>-śrī-candraguptasya mantrī kumārāmātyaś śikharasvāmy abhūt tasya putraḥ <lb n="7"/>pṛthivīṣeṇo mahārājādhirāja-śrī-kumāraguptasya mantrī kumārāmātyo na<lb break="no" n="8"/>ntaraṃ ca mahābalādhikṛtaḥ bhagavato mahādevasya pṛthivīśvara ity evaṃ samākhyātasy<choice><sic>a</sic><corr>ā</corr></choice><lb break="no" n="9"/>syaiva bhagavato yathā-karttavya-dhārmmika-karmmaṇā pāda-śuśrūṣaṇāya bhagavac-chai<lb break="no" n="10"/>leśvara-svāmi-mahādeva-pāda-mūle āyodhyaka-nānā-gottra-caraṇa-tapaḥ-<lb n="11"/>svādh<supplied reason="undefined">y</supplied>āya-<supplied reason="undefined" cert="low">mantra-sū</supplied>t<supplied reason="undefined">r</supplied>a-bhāṣ<unclear>ya</unclear>-<unclear cert="low">p</unclear><supplied reason="undefined" cert="low">ravacana-pāraga</supplied> <gap reason="illegible" quantity="2" unit="character"/> #i <gap reason="illegible" quantity="1" unit="character"/> <unclear>s*s*</unclear>d* d<unclear>e</unclear>vad<unclear>r</unclear>oṇ<supplied reason="undefined">y</supplied><unclear>āṃ</unclear>
+					<!-- Bhandarkar (1981:282n4) dismisses Konow's reading of mantrī in lines 6 and 7 and asserts that the correct reading is mantri. The diacritic is in fact different from both the standard i and the standard ī of the inscription, being a horizontally mirrored version of ī. My impression is that it resembles ī more than it does i, and in any case śrī in line 7 is inscribed with an identical diacritic, so my vote is for ī. -->
+					<!-- As Bhandarkar (1981:282n6) points out, the erroneous sya at the end of l8 is followed by a horizontal strike at the height of the top of the character, "perhaps placed there wrongly instead of being placed vertically as a top mātrā." I might add that this sya extends beyond the right margin observed in the other lines, so we probably have eyeskip here: samākhyāta/syaiva was first inscribed, and then corrected by the addition of sy(ā) at the end of l7. A less likely scenario would be that samākhyātasyaiva is the intended reading, and the engraver began syai at the end of l7, then decided it was outside the margin, marked it for deletion with the horizontal stroke and re-inscribed it at the beginning of l8. However, asyaiva bhagavato seems to make good sense, referring to the liṅga on which the inscription is placed. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

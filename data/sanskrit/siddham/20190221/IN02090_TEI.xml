@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Stone Inscription 6</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02090</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="2"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="3"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="4"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="5"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="6"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="7"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="8"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> <supplied reason="undefined">yas tv</supplied> imām ājñām a<supplied reason="undefined">t</supplied>i<supplied reason="undefined">kramyā</supplied>nyathā kuryuḥ kārayeyur vāsmābhi
+<lb n="10"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> bhūpatibhiḥ pūrva-rāja-kṛta-prasādānupālanasya vyavahita-
+<lb n="11"/>manobhir <gap reason="illegible" precision="low" quantity="4" unit="character"/> dṛḍha <gap reason="illegible" precision="low" quantity="5" unit="character"/> īyā iti svayam ājñā| dūtakaś cātra bhaṭṭāraka-śrī-jayade
+<lb n="12" break="no"/><supplied reason="undefined">va</supplied> <gap reason="illegible" precision="low" quantity="9" unit="character"/> <unclear cert="low">gha</unclear>-pauṣa-śukla-pañcamyāM|
+</p>
+</div>
+</body>
+</text>
+</TEI>

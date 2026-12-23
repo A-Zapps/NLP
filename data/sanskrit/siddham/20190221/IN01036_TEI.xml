@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bannahaḷḷi Grant of Kṛṣṇavarman II, Year 7</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01036</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<g type="mangala"/>
+						<!-- L1. the maṅgala sign is said to be"before the space between line 2 and 3". How to
+markup this?-->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/>svasti||
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>jayaty udrikta-daityеndra-</l>
+							<l>bala-vīryya-vimarddanaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="2"/>jagat-pravṛtti-saṃhāra-</l>
+							<l>sṛṣṭi-māyādharо hariḥ</l>
+						</lg>
+					</lg>
+					<p>
+						<lb n="3"/>svāmi mahāsеna-mātṛ-gaṇānudhyātābhiṣiktānāṃ mānavya-
+						<lb n="4"/>sagоtrāṇāṃ hāritī-putrāṇāṃ pratikṛta-svādhyāya-carccā-pārāṇāṃ
+						<pb n="2recto"/>
+						<lb n="5"/>śrī-kadambānāṃ kṛṣṇavarmma-dharmma-mahārājasya aśvamеdha-yājinaḥ
+						<lb n="6"/>anеka-samara-saṃkaṭоpalabdha-vijaya-kīrttеḥ vidyā-vinītasya
+						<lb n="7"/>kaikеya-sutāyām utpannеna śrī-viṣṇuvarmma-dharmma-mahārājеna
+						<lb n="8"/>g<choice><sic>a</sic><corr>ā</corr></choice>ndharvva-hasti-śikṣā-dhanur-vvеdеṣu vatsarājеndrārjuna-samеna
+						<pb n="2verso"/>
+						<lb n="9"/>śabdārttha-nyāya-viduṣоtpādita<choice><sic>sya</sic><corr>ḥ</corr></choice> putra<supplied reason="omitted">ḥ</supplied> śrī-siṃhavarmmā kadaṃbāṇāṃ
+						<lb n="10"/>mahārāj<choice><sic>ā</sic><corr>о</corr></choice> vikrāntо <supplied reason="omitted">'</supplied>nеka-vidyā-viśāradas tasya sūnunā śrī-kṛṣṇavarmma-
+						<lb n="11"/>mahārājеna sva-vīryya-bala-parākramоpārjjita-rājya-śriyā
+						<lb n="12"/>parama-brahmaṇyеna samyak-prajā-pāla<supplied reason="omitted">na</supplied>-dakṣеṇa kṣīṇa-lоbhеna
+						<lb n="13"/>varddhamāna-vijaya-rājya-saṃvatsarе saptamе kārttika-māsе
+						<pb n="3recto"/>
+						<lb n="14"/>āpūryyamāṇa-pakṣе pañcamyāṃ jyеṣṭhā-nakṣatrе kauśika-sagоtrāya
+						<lb n="15"/>vеda-pāragāya ṣaṭ-karmma-niratāya āhitāgnayе viṣṇuśarmma-nāma
+						<lb n="16" break="no"/>dhеyāya ātma-niśrеyasārtthaṃ vaḷḷāvi-viṣayе koḷa-nallūra-
+						<lb n="17"/>nāma-grāmо dattaḥ sa-pānīya-pāta<choice><sic>ḥ</sic><corr>ṃ</corr></choice> sarvva-parihāraḥ<supplied reason="omitted">|</supplied> tuṭhiyalla-gоtra-
+						<lb n="18"/>pravarеṇa samayācāra-sa<unclear>ṃ</unclear>pannеna sva-karmmānuṣṭhāna-tatparеṇa
+						<pb n="3verso"/>
+						<lb n="19"/>rāja-pūjitеna gо-sahasra-pradātrā haridatta-śrеṣṭhinā upadеṣaḥ
+						<lb n="20"/>kṛtaḥ<supplied reason="omitted">||</supplied> atra manu-gītā ślоkā bhavanti||
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā bhuktā</l>
+							<l><lb n="21"/>rājabhis sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya yadā bhūmi<supplied reason="omitted">s</supplied></l>
+							<l>tasya tasya <lb n="22"/>tadā phala<choice><sic>ṃ</sic><corr>M</corr></choice>||</l>
+						</lg>
+					</lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>svaṃ dātuṃ sumahac chakyaṃ</l>
+							<l>duxkham anyārttha-pālanaM</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="23"/>dānam vā pālanaṃ vеti</l>
+							<l>dānāc chrеyо <supplied reason="omitted">'</supplied>nupālanaM</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="4recto"/><lb n="24"/>sva-dattāṃ para-dattāṃ vā</l>
+							<l>yо harеta vasundharā<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ṣaṣṭi-varṣa-sahasrāṇi</l>
+							<l><lb n="25"/>ghоrе tamasi pacyatе</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>adbhir ddattaṃ tribhir bhuktaṃ</l>
+							<l>sadbhiś ca paripālita<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+							<!-- v4b. The edition may read paripālitāṃ, not sure. -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="26"/>еtāni na nivarttantе</l>
+							<l>pūrvva-rāja-kṛtāni ca</l>
+						</lg>
+					</lg>
+					<p>
+yо <supplied reason="omitted">'</supplied>sya lоbhān mоhād vā
+						<lb n="27" break="no"/>bhihartt<choice><sic>a</sic><corr>ā</corr></choice> sa pañca-mahā-pāta<add place="below">ka</add>-saṃyuktо bhavati<supplied reason="omitted">||</supplied> svasty astu gо-brāhmaṇеbhyaḥ<supplied reason="omitted">||</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

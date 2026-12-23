@@ -1,0 +1,122 @@
+[sample] 100 held-out inscriptions (id % 10 == 3, no existing gaps, 50..750 normalised chars)
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\latin_benchmark_instances.csv (1000 damaged texts)
+[progress] 10/1000 (id=187743 N=20 unknown) cer=0.2436 time=0.3s
+[progress] 20/1000 (id=188103 N=20 unknown) cer=0.2361 time=0.8s
+[progress] 30/1000 (id=191133 N=20 unknown) cer=0.0144 time=12.1s
+[progress] 40/1000 (id=192953 N=20 unknown) cer=0.1208 time=0.7s
+[progress] 50/1000 (id=194303 N=20 unknown) cer=0.0000 time=7.3s
+[progress] 60/1000 (id=196143 N=20 unknown) cer=0.1887 time=3.7s
+[progress] 70/1000 (id=197503 N=20 unknown) cer=0.2113 time=3.9s
+[progress] 80/1000 (id=198053 N=20 unknown) cer=0.0676 time=0.5s
+[progress] 90/1000 (id=200963 N=20 unknown) cer=0.2951 time=0.3s
+[progress] 100/1000 (id=201643 N=20 unknown) cer=0.0238 time=5.6s
+[progress] 110/1000 (id=202183 N=20 unknown) cer=0.1413 time=1.5s
+[progress] 120/1000 (id=202503 N=20 unknown) cer=0.1690 time=3.9s
+[progress] 130/1000 (id=202783 N=20 unknown) cer=0.1452 time=0.6s
+[progress] 140/1000 (id=205153 N=20 unknown) cer=0.3455 time=0.3s
+[progress] 150/1000 (id=212503 N=20 unknown) cer=0.2647 time=5.0s
+[progress] 160/1000 (id=216663 N=20 unknown) cer=0.2184 time=0.2s
+[progress] 170/1000 (id=222443 N=20 unknown) cer=0.1600 time=2.9s
+[progress] 180/1000 (id=222653 N=20 unknown) cer=0.1852 time=2.3s
+[progress] 190/1000 (id=222813 N=20 unknown) cer=0.1688 time=1.3s
+[progress] 200/1000 (id=223213 N=20 unknown) cer=0.1552 time=3.0s
+[progress] 210/1000 (id=226033 N=20 unknown) cer=0.0769 time=2.9s
+[progress] 220/1000 (id=226563 N=20 unknown) cer=0.1494 time=4.2s
+[progress] 230/1000 (id=237713 N=20 unknown) cer=0.2885 time=2.8s
+[progress] 240/1000 (id=239273 N=20 unknown) cer=0.1667 time=2.6s
+[progress] 250/1000 (id=244913 N=20 unknown) cer=0.0847 time=1.6s
+[progress] 260/1000 (id=246603 N=20 unknown) cer=0.0370 time=3.9s
+[progress] 270/1000 (id=246623 N=20 unknown) cer=0.1149 time=1.2s
+[progress] 280/1000 (id=249913 N=20 unknown) cer=0.3400 time=0.5s
+[progress] 290/1000 (id=250083 N=20 unknown) cer=0.0531 time=1.2s
+[progress] 300/1000 (id=251073 N=20 unknown) cer=0.0833 time=2.1s
+[progress] 310/1000 (id=255513 N=20 unknown) cer=0.0900 time=3.8s
+[progress] 320/1000 (id=256233 N=20 unknown) cer=0.0938 time=6.8s
+[progress] 330/1000 (id=256643 N=20 unknown) cer=0.1500 time=1.5s
+[progress] 340/1000 (id=262443 N=20 unknown) cer=0.0585 time=2.5s
+[progress] 350/1000 (id=263313 N=20 unknown) cer=0.2308 time=3.9s
+[progress] 360/1000 (id=265733 N=20 unknown) cer=0.3115 time=0.1s
+[progress] 370/1000 (id=269823 N=20 unknown) cer=0.2254 time=3.7s
+[progress] 380/1000 (id=276703 N=20 unknown) cer=0.1212 time=1.2s
+[progress] 390/1000 (id=282013 N=20 unknown) cer=0.1569 time=0.8s
+[progress] 400/1000 (id=282393 N=20 unknown) cer=0.0769 time=0.8s
+[progress] 410/1000 (id=283043 N=20 unknown) cer=0.3654 time=0.1s
+[progress] 420/1000 (id=285743 N=20 unknown) cer=0.2642 time=1.5s
+[progress] 430/1000 (id=286453 N=20 unknown) cer=0.1748 time=0.4s
+[progress] 440/1000 (id=415013 N=20 unknown) cer=0.3214 time=0.5s
+[progress] 450/1000 (id=425283 N=20 unknown) cer=0.1053 time=5.7s
+[progress] 460/1000 (id=504773 N=20 unknown) cer=0.0784 time=4.5s
+[progress] 470/1000 (id=570673 N=20 unknown) cer=0.0776 time=1.0s
+[progress] 480/1000 (id=578523 N=20 unknown) cer=0.1037 time=2.1s
+[progress] 490/1000 (id=580443 N=20 unknown) cer=0.0985 time=7.0s
+[progress] 500/1000 (id=590613 N=20 unknown) cer=0.1579 time=0.4s
+[progress] 510/1000 (id=4001573 N=20 unknown) cer=0.2549 time=2.8s
+[progress] 520/1000 (id=4001673 N=20 unknown) cer=0.1884 time=2.6s
+[progress] 530/1000 (id=4202673 N=20 unknown) cer=0.2836 time=0.2s
+[progress] 540/1000 (id=5300073 N=20 unknown) cer=0.3000 time=0.3s
+[progress] 550/1000 (id=5503383 N=20 unknown) cer=0.1972 time=3.9s
+[progress] 560/1000 (id=5600053 N=20 unknown) cer=0.0000 time=3.9s
+[progress] 570/1000 (id=5601343 N=20 unknown) cer=0.1587 time=2.7s
+[progress] 580/1000 (id=6500013 N=20 unknown) cer=0.1538 time=4.0s
+[progress] 590/1000 (id=8501493 N=20 unknown) cer=0.0809 time=6.6s
+[progress] 600/1000 (id=10501163 N=20 unknown) cer=0.0745 time=2.5s
+[progress] 610/1000 (id=10600243 N=20 unknown) cer=0.1974 time=4.1s
+[progress] 620/1000 (id=12001383 N=20 unknown) cer=0.2727 time=1.4s
+[progress] 630/1000 (id=12200693 N=20 unknown) cer=0.1455 time=2.8s
+[progress] 640/1000 (id=12401813 N=20 unknown) cer=0.2373 time=0.8s
+[progress] 650/1000 (id=13300383 N=20 unknown) cer=0.2254 time=0.8s
+[progress] 660/1000 (id=13801073 N=20 unknown) cer=0.2308 time=4.4s
+[progress] 670/1000 (id=14800713 N=20 unknown) cer=0.1000 time=3.4s
+[progress] 680/1000 (id=14801653 N=20 unknown) cer=0.2333 time=2.6s
+[progress] 690/1000 (id=14805143 N=20 unknown) cer=0.0639 time=2.0s
+[progress] 700/1000 (id=15100463 N=20 unknown) cer=0.1037 time=1.9s
+[progress] 710/1000 (id=19100713 N=20 unknown) cer=0.1705 time=3.6s
+[progress] 720/1000 (id=20000063 N=20 unknown) cer=0.3051 time=0.3s
+[progress] 730/1000 (id=22000523 N=20 unknown) cer=0.0833 time=3.3s
+[progress] 740/1000 (id=22200703 N=20 unknown) cer=0.1429 time=3.9s
+[progress] 750/1000 (id=22200743 N=20 unknown) cer=0.2656 time=0.6s
+[progress] 760/1000 (id=23102423 N=20 unknown) cer=0.2639 time=0.2s
+[progress] 770/1000 (id=23200103 N=20 unknown) cer=0.0672 time=4.5s
+[progress] 780/1000 (id=23600033 N=20 unknown) cer=0.0809 time=7.2s
+[progress] 790/1000 (id=24000163 N=20 unknown) cer=0.1059 time=0.7s
+[progress] 800/1000 (id=24502123 N=20 unknown) cer=0.1791 time=4.2s
+[progress] 810/1000 (id=25700313 N=20 unknown) cer=0.1313 time=2.2s
+[progress] 820/1000 (id=26100423 N=20 unknown) cer=0.1067 time=1.4s
+[progress] 830/1000 (id=27600153 N=20 unknown) cer=0.2143 time=1.0s
+[progress] 840/1000 (id=30700393 N=20 unknown) cer=0.1385 time=4.4s
+[progress] 850/1000 (id=31800073 N=20 unknown) cer=0.0848 time=7.0s
+[progress] 860/1000 (id=32900363 N=20 unknown) cer=0.2500 time=0.6s
+[progress] 870/1000 (id=33400053 N=20 unknown) cer=0.1343 time=4.4s
+[progress] 880/1000 (id=35200733 N=20 unknown) cer=0.0185 time=3.3s
+[progress] 890/1000 (id=36101323 N=20 unknown) cer=0.1146 time=4.1s
+[progress] 900/1000 (id=37801763 N=20 unknown) cer=0.0808 time=4.3s
+[progress] 910/1000 (id=39700583 N=20 unknown) cer=0.3103 time=3.0s
+[progress] 920/1000 (id=40300663 N=20 unknown) cer=0.1696 time=0.2s
+[progress] 930/1000 (id=42600153 N=20 unknown) cer=0.2208 time=1.1s
+[progress] 940/1000 (id=46300093 N=20 unknown) cer=0.2329 time=0.6s
+[progress] 950/1000 (id=53200413 N=20 unknown) cer=0.1919 time=0.2s
+[progress] 960/1000 (id=53701583 N=20 unknown) cer=0.0759 time=1.1s
+[progress] 970/1000 (id=57700043 N=20 unknown) cer=0.2000 time=1.5s
+[progress] 980/1000 (id=65600183 N=20 unknown) cer=0.1429 time=4.5s
+[progress] 990/1000 (id=67400753 N=20 unknown) cer=0.0301 time=16.2s
+[progress] 1000/1000 (id=75900013 N=20 unknown) cer=0.2346 time=0.4s
+
+=== Mean CER (lower is better) ===
+gap_size |      known |    unknown
+----------------------------------
+       1 |     0.0005 |     0.0124
+       3 |     0.0072 |     0.0441
+       5 |     0.0147 |     0.0521
+      10 |     0.0399 |     0.0999
+      20 |     0.1211 |     0.1626
+
+=== Exact match rate (higher is better) ===
+gap_size |      known |    unknown
+----------------------------------
+       1 |     0.9500 |     0.8600
+       3 |     0.7100 |     0.5100
+       5 |     0.6100 |     0.3500
+      10 |     0.4200 |     0.0900
+      20 |     0.1000 |     0.0200
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\latin_restoration_summary.csv

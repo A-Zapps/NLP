@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Amaravati Graffito 493 of 1913</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00202</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><gap reason="lost" extent="unknown"/> gāme vāthavasa gaha-patisa vākāṭakasa gaha-patiki<unclear>n</unclear>i <gap reason="lost" extent="unknown"/>
+					<!-- Gahapati Vākāṭaka may be a predecessor of the Vākāṭakas. -->
+					<lb n="2"/><gap reason="lost" extent="unknown"/> <unclear cert="low">t</unclear><unclear>i</unclear>nā therena bodhikena bhariyāya camunāya sa-bhātukeh<unclear>i</unclear> <gap reason="lost" extent="unknown"/>
+					<lb n="3"/><gap reason="lost" extent="unknown"/> #<unclear>u</unclear>kehi sa-nāti-mita-baṃdhavehi ca apaṇo āyu-vadhanika-<unclear>pu</unclear> <gap reason="lost" extent="unknown"/>
+					<!-- L3. Chanda reads apano and Mirashi prints that (though he may have just copied Chanda's text without studying the inscriptions). I don't know how the reading apaṇo fits in the phonology of this Prakrit, but the character definitely looks like ṇo, not no. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

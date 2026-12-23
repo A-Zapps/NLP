@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Pasupati Pillar of Chandesvara Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02065</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<lg n="1" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l><lb n="1"/>samyag-jñānādi-yuktaḥ saka <lb n="2" break="no"/><supplied reason="undefined">la</supplied>-guṇa-gaṇaṃ kṣobhayitvā pra <lb n="3" break="no"/><supplied reason="undefined">dhā</supplied>nam</l>
+<l>brahmādi-sthāvarānta <lb n="4" break="no"/>ñ jagad idam akhilaṃ yo sṛja <lb n="5" break="no"/>d viśvarūpam|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>ājīvyaṃ sarvva- <lb n="6"/>puṃsāṃ giri-taru-gahanaṃ yaḥ karo <lb n="7" break="no"/>ty eka-rūpam</l>
+<l>pāyāt so <supplied reason="omitted">'</supplied>dya prasa <lb n="8" break="no"/>nnaḥ smara-tanu-dahanaś chattra-ca <lb n="9" break="no"/>ṇḍesvaro vaḥ||</l>
+<!--v1d. Bh.I.: dahanac -->
+</lg>
+</lg>
+<p>
+svasti śrī-jiṣṇugupta
+<lb n="10" break="no"/>sya pravarddhamāna-vijaya-rājye ā
+<lb n="11" break="no"/>cārya-bhagavat-pranarddanaprāṇakau
+<lb n="12" break="no"/>śikena bhagavata<surplus>ḥ</surplus>ś chatra-caṇḍeśvarasya
+<!--L12. Bh.I.: bhagavataś chatra° -->
+<lb n="13"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> kū-grāme praṇālikāyāś ca kha
+<!--L13. Bh.I. reads kūgrāme only -->
+<lb n="14" break="no"/><supplied reason="undefined">ṇḍa</supplied>-sphuṭita-samādhānārtham uddi
+<!--L14. FN5 says:"Bh.I.: °dharma°", but not clear where this goes; my guess is: for °dhānā° -->
+<lb n="15" break="no"/><supplied reason="undefined">śya</supplied> muṇḍaśṛṅkhalika-pāśupatācā
+<lb n="16" break="no"/>rya-parṣadi vārā<unclear cert="low">ha</unclear>svāmiuma
+<lb n="17" break="no"/>somā <gap reason="illegible" precision="low" quantity="1" unit="character"/> krasomakhaḍukānāñ ca aśī
+<!--L17. Bh.I.: - - - - somakhaḍḍukānāñ -->
+<lb n="18" break="no"/><supplied reason="undefined">ti</supplied> <gap reason="illegible" precision="low" quantity="1" unit="character"/> piṇḍaka-mānikānāṃ bhū-pratipādi
+<!--L18.  Bh.I.: bhū --> (?) (I guess Bh.I. means an upadhmānīya...) -->
+<lb n="19" break="no"/><unclear cert="low">tāḥ</unclear> <supplied reason="undefined">tā</supplied>sāṃ pradeśā likhyante pikhū-
+<lb n="20"/>grāme ma <num value="10">10</num> ṣāphanādūlake mā <num value="20">20</num>
+<!--L20. Bh.I.: sāmāno° -->
+<lb n="21"/>pāgumake mā <num value="5">5</num> po-grāme mā <num value="2">2</num> khū
+<lb n="22" break="no"/>lapriṅ-grāme mā <num value="9">9</num> bhūyo mā <num value="15">10 5</num> vi
+<!--L22. Bh.I.: °preṅ° -->
+<lb n="23" break="no"/><supplied reason="undefined">ṅ</supplied>śatikayaite athānyāś catur-vviṅśatikayā
+<!--L23. Bh.I.: vi - - - kayaite -->
+<lb n="24"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> yac ca ke <gap reason="illegible" precision="low" quantity="3" unit="character"/> atra vimśatimānikā
+<lb n="25"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> māsa<unclear cert="low">va</unclear>da <gap reason="illegible" precision="low" quantity="2" unit="character"/> śeṣā śṛṅkhalikapā
+<!--L25. Bh.I.: - - - - - śeṣāḥ -->
+<lb n="26"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> mā <gap reason="illegible" precision="low" quantity="3" unit="character"/> vārāhasvāmi-prabhṛtibhi#
+<lb n="27"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> yoktavyā pālana-yojyaṃ deśa <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="28"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">ki</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> n* stambha-likhita
+<!--L28. Bh.I. omits lines 27-28 -->
+<!-- (The two last lines are worn away and illegible.) : -->
+<lb n="29"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="30"/><gap reason="lost" quantity="1" unit="line"/>
+</p>
+</div>
+</body>
+</text>
+</TEI>

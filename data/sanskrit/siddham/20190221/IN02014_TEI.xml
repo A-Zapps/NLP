@@ -1,0 +1,388 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Harigaon Pilaster Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02014</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="1"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="***"><gap reason="lost" quantity="3" unit="character" /></seg> ṣa yatātmane</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="2"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="**"><gap reason="lost" quantity="2" unit="character" /></seg> dhiyaiṣa te namaḥ</l>
+</lg>
+</lg>
+<lg n="2" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="3"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l>pratideha-ni<unclear cert="low">mṛ</unclear> <seg met=".*"><gap reason="lost" quantity="2" unit="character" /></seg> </l>
+<!--v2b. CHECK  Gnoli gives: pratidehanimṛ - , but then how can it be an anuṣṭubh?   -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="4"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="**"><gap reason="lost" quantity="2" unit="character" /></seg> vikīrṇṇa-bhānunā</l>
+</lg>
+</lg>
+<lg n="3" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="5"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="***"><gap reason="lost" quantity="3" unit="character" /></seg> sarvvam ātmani</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="6"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="**"><gap reason="lost" quantity="2" unit="character" /></seg> śinīvakāntar <seg met="*"><gap reason="lost" quantity="1" unit="character" /></seg> </l>
+<!--v3d: Gnoli actually gives: kāntar. (with dot), but the * will do here.  -->
+</lg>
+</lg>
+<lg n="4" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="7"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="***"><gap reason="lost" quantity="3" unit="character" /></seg> yena tejasā</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="8"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="**"><gap reason="lost" quantity="2" unit="character" /></seg> viteva bhāsate</l>
+</lg>
+</lg>
+<lg n="5" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="9"/> <seg met="****.=.*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="**"><gap reason="lost" quantity="2" unit="character" /></seg> pathena saugatāḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="10"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="****"><gap reason="lost" quantity="4" unit="character" /></seg> t-patir bhavaiḥ</l>
+</lg>
+</lg>
+<lg n="6" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="11"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="****.=."><gap reason="lost" quantity="7" unit="character" /></seg> yā</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="12"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="****.="><gap reason="lost" quantity="6" unit="character" /></seg> ryyata</l>
+</lg>
+</lg>
+<lg n="7" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="13"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="****"><gap reason="lost" quantity="4" unit="character" /></seg> na vāraṇe</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="14"/> <seg met="****.==*"><gap reason="lost" quantity="8" unit="character" /></seg> </l>
+<l> <seg met="****."><gap reason="lost" quantity="5" unit="character" /></seg> darugnam</l>
+<!--v7. Gnoli thinks that this is an anuṣṭubh. How? CHECK
+"L." thinks that this is an upajāti (and, as a matter of fact, vv. 7-20), which might be OK. -->
+</lg>
+</lg>
+<p>
+<!-- This paragraph is probably verse:"verses" 8-10.
+Metre to be figured out. CHECK -->
+<lb n="15"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> sa prabuddhya
+<lb n="16"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> jeyuḥ
+<lb n="17"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> mārtaṇḍa <gap reason="illegible" precision="low" quantity="12" unit="character"/>
+<lb n="18"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> raye <gap reason="illegible" precision="low" quantity="10" unit="character"/> mittha
+<lb n="19"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> <unclear cert="low">ka</unclear>raṇādṛtena nityam <gap reason="illegible" precision="low" quantity="12" unit="character"/>
+<lb n="20"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> kim iha s<unclear cert="low">v</unclear>asti-vācya-śeṣa <gap reason="illegible" precision="low" quantity="3" unit="character"/> kathitan na <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+</p>
+<lg n="11" met="upajāti">
+<!-- For the time being, I follow Gnoli's numbering.  -->
+<lg type="halfverse" n="ab">
+<l><lb n="21"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> parān nāstikatām prapannais</l>
+<l>trayī-nirodhi <seg met="..=.="><gap reason="lost" quantity="5" unit="character" /></seg> naḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="22"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> vya <seg met="=="><gap reason="lost" quantity="2" unit="character" /></seg> ṣyata nādya loke</l>
+<l>dharmmā <seg met=".="><gap reason="lost" quantity="2" unit="character" /></seg> <unclear cert="low">syo</unclear> yadi nābhaviṣyaḥ</l>
+</lg>
+</lg>
+<lg n="12" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="23"/> <seg met="*=."><gap reason="lost" quantity="3" unit="character" /></seg> vedam pratikīrṇṇa-vāktvād</l>
+<l>anādi-niṣṭhaṃ <seg met="..=.="><gap reason="lost" quantity="5" unit="character" /></seg> <unclear cert="low">ṣa</unclear> ca</l>
+<!--v12b. hypermetrical? ca is suspicious CHECK -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="24"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> kathaṃ veda ihābhaviṣyat</l>
+<l>tvam bhāratādiṃ yadi nā<supplied reason="undefined">rac</supplied>iṣyaḥ</l>
+</lg>
+</lg>
+<lg n="13" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="25"/><supplied reason="undefined">pra</supplied>māṇa-śuddhyā viditārttha-tatvaḥ</l>
+<l>prakampyamānam <seg met="..=.="><gap reason="lost" quantity="5" unit="character" /></seg> ṣṭhaiḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="26"/> <seg met="*"><gap reason="lost" quantity="1" unit="character" /></seg> <supplied reason="undefined">dha</supplied>rmmam ittha<supplied reason="undefined">ṃ</supplied> jagato hitaiṣī</l>
+<l>na prātaniṣyad yadi <seg met="=.=="><gap reason="lost" quantity="4" unit="character" /></seg> ḥ</l>
+</lg>
+</lg>
+<lg n="14" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="27"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> ṣmya-mātrāśrayaṇād abhīkṣṇaṃ</l>
+<l>kutārkkikais t <seg met="=..=.="><gap reason="lost" quantity="6" unit="character" /></seg> ṇa</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="28"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> vyacaiṣīn na pṛthak pramāṇaṃ</l>
+<l>kathan tad asthātum iha <seg met="=.="><gap reason="lost" quantity="3" unit="character" /></seg> pa<unclear cert="low">ḥ</unclear></l>
+<!--v14d. This is how Gnoli give this line, but in this way it is hypermetrical. CHECK -->
+</lg>
+</lg>
+<lg n="15" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="29"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> pi ca prāṇa-viyoga-hetur</l>
+<l>nna pratyavāya <seg met="..=."><gap reason="lost" quantity="4" unit="character" /></seg> thaiṣā</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="30"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> tvam eva prativetsi samyaṅ</l>
+<l>na veditānyo bhuvi kaści<supplied reason="undefined">d asti</supplied></l>
+</lg>
+</lg>
+<lg n="16" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="31"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> stuti syād anuvādato vā</l>
+<l>stutyeṣu vācām dvitaya <seg met=".=*"><gap reason="lost" quantity="3" unit="character" /></seg> </l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="32"/><supplied reason="undefined">stu</supplied>tir guṇānāṃ vidhinā na satvān</l>
+<l>na cānuvādas tvayi <seg met="=.=="><gap reason="lost" quantity="4" unit="character" /></seg> </l>
+</lg>
+</lg>
+<lg n="17" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="33"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> na-dharmmaṃ sakalaṃ nyahimsīs</l>
+<l>tvan naiva rāgādir ayaṃ nya <seg met="=*"><gap reason="lost" quantity="2" unit="character" /></seg> </l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="34"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> iṇīṃ vaiṣayikīñ ca tṛṣṇāṃ</l>
+<l>vidhūya śuddhas tvam iti <seg met=".=="><gap reason="lost" quantity="3" unit="character" /></seg> </l>
+</lg>
+</lg>
+<lg n="18" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="35"/> <seg met="*=."><gap reason="lost" quantity="3" unit="character" /></seg> kāmādy-avivikta-rūpaṃ</l>
+<l>yadi vyavāriṣyata <seg met="=.=*"><gap reason="lost" quantity="4" unit="character" /></seg> </l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="36"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg> smṛtīṇām agateḥ śrutīnāṃ</l>
+<l>tad adya loke niyataṃ vya <seg met="=*"><gap reason="lost" quantity="2" unit="character" /></seg> </l>
+</lg>
+</lg>
+<lg n="19" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="37"/><supplied reason="undefined">vi</supplied>pāṭya mohān amṛtaṃ vyasṛkṣat</l>
+<l>svayañ ca dharmmādi jagaty a<unclear cert="low">tī</unclear>ṣṭha<supplied reason="undefined">T</supplied></l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="38"/> <seg met="*="><gap reason="lost" quantity="2" unit="character" /></seg>  tvayāgāj jagati pratiṣṭhān</l>
+<l>tvam eva dharmmaṃ vividhān atiṣṭhi# </l>
+<!--v19d. atiṣṭhi probably for vidhivānvatiṣṭha(ḥ) (Gnoli) -->
+</lg>
+</lg>
+<lg n="20" met="upajāti">
+<lg type="halfverse" n="ab">
+<l><lb n="39"/> <seg met="*=."><gap reason="lost" quantity="3" unit="character" /></seg> van duṣpratipādam etat</l>
+<!--v20a. Gnoli gives *== , which must be wrong. CHECK-->
+<l>svarggādi śabdopanibandhamā<supplied reason="undefined">tram</supplied></l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="40"/> <seg met="*=."><gap reason="lost" quantity="3" unit="character" /></seg> d astīti jano grahīṣyad</l>
+<l>bhavān ihaivaṃ yadi na vya<unclear cert="low">ne</unclear>kṣya<supplied reason="undefined">t</supplied></l>
+<!--v20d. L.: vyanakṣya<supplied reason="undefined">t</supplied> -->
+</lg>
+</lg>
+<lg n="21" met="rucirā">
+<lg type="halfverse" n="ab">
+<l><lb n="41"/> <seg met=".=."><gap reason="lost" quantity="3" unit="character" /></seg> tā kumatibhir aṃhasāvṛtaiḥ</l>
+<l>kutarkkikaiḥ katham api saugatād<supplied reason="undefined">ibhiḥ</supplied></l>
+<!--v21b. L.: saugatair a *  -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="42"/> <seg met=".="><gap reason="lost" quantity="2" unit="character" /></seg> <supplied reason="undefined">t</supplied>vayi prathita-giri <unclear cert="low">prabhāv</unclear> iyam</l>
+<!--v21c. ed.: prabhāv is uncertain. -->
+<l>payo-nidhau sarid iva vindati sthitim</l>
+<!--v21d. L.: vindate -->
+</lg>
+</lg>
+<lg n="22" met="śikhariṇī">
+<!-- CHECK CORRECT metre chart, where it is given as śikharinī -->
+<lg type="halfverse" n="ab">
+<l><lb n="43"/> <seg met=".====="><gap reason="lost" quantity="6" unit="character" /></seg> d viniyata-pādārtthādyanugamāt</l>
+<!--v22a. Unmetrical, should it read padārttha- ?  -->
+<l>tava śrutvā kāvyaṃ sapadi manuṣāgamya <seg met="..*"><gap reason="lost" quantity="3" unit="character" /></seg> </l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="44"/> <seg met=".==="><gap reason="lost" quantity="4" unit="character" /></seg> rtyya <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg> da <seg met=".."><gap reason="lost" quantity="2" unit="character" /></seg> paramārtthānusaraṇe</l>
+<!--v22c.  L.: .=== (rtthatvādahana)  -->
+<!--v22c. should the markup rather be: rtyya## <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg>, to show that it is a long syllable?  -->
+<l>dadhāty uccair mmohaṃ sapadi gata-vidyeṣ#a#i <seg met=".*"><gap reason="lost" quantity="2" unit="character" /></seg> </l>
+<!--v22d. L.: vidyeṣṭani -->
+</lg>
+</lg>
+<lg n="23" met="śikhariṇī">
+<!-- CHECK CORRECT metre chart, where it is given as śikharinī -->
+<lg type="halfverse" n="ab">
+<l><lb n="45"/> <seg met=".==="><gap reason="lost" quantity="4" unit="character" /></seg> śāstre manu-yama-bṛhaspaty-uśanasāṃ</l>
+<l>vidhānaṃ kṛtyānām asugama-padāṃ loka <seg met="..*"><gap reason="lost" quantity="3" unit="character" /></seg> </l>
+<!--v23b.  L.: kṛtyānām aśa .. padāṃ -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="46"/> <seg met=".==="><gap reason="lost" quantity="4" unit="character" /></seg> naivaṃ prativiṣayam ādhūya nipuṇaṃ</l>
+<l>phalenaivāśeṣaṃ tvam idam ama <seg met="==...*"><gap reason="lost" quantity="6" unit="character" /></seg> </l>
+</lg>
+</lg>
+<lg n="24" met="praharṣiṇī">
+<lg type="halfverse" n="ab">
+<l><lb n="47"/> <seg met="==="><gap reason="lost" quantity="3" unit="character" /></seg> n nṛpa-caritānuvādi-bhāvāt</l>
+<l>pādādeḥ pratiniyatan tataś ca kāvya<supplied reason="undefined">M</supplied></l>
+<!--v24b.  L.: pāṭhādeḥ -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="48"/> <seg met="==="><gap reason="lost" quantity="3" unit="character" /></seg> r anukathanād apīha śāstraṃ</l>
+<!--v24c. L.: (te)r  -->
+<l>tvaṃ śakter idam api bhāratādy akārṣī<supplied reason="undefined">ḥ</supplied></l>
+</lg>
+</lg>
+<lg n="25" met="praharṣiṇī">
+<lg type="halfverse" n="ab">
+<l><lb n="49"/> <seg met="==="><gap reason="lost" quantity="3" unit="character" /></seg> bhava-jala-dhau vivarttamānān</l>
+<l>rāgādi-prapata-dhiyaḥ pragāḍhamo<supplied reason="undefined">hān</supplied></l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="50"/> <seg met="=="><gap reason="lost" quantity="2" unit="character" /></seg> yāstvim iti vidhāya mukti-mārggaṃ</l>
+<!--v25c. Scan is blurred, but seems like ==. at the beginning of this line. -->
+<!--v25c. L.: yastam -->
+<l>sācīnām bhuvi puruṣāṅ karoṣi mant<supplied reason="undefined">raiḥ</supplied></l>
+<!--v25d. ed.: "25 The reading sācīnām (meaning?) seems to me to be certain:
+L. reads jācīnām"  -->
+</lg>
+</lg>
+<lg n="26" met="mañjubhāṣiṇī">
+<!--CHECK ADD metre to list
+..=.=...=.=.=
+-->
+<lg type="halfverse" n="ab">
+<l><lb n="51"/>su<supplied reason="undefined">kh</supplied>i<supplied reason="undefined">nā</supplied> vivikta-vacasā tvayā satā</l>
+<!--v26a. L. omits sukhinā -->
+<l>kṛpayā parārttha-viniveśi-buddhinā</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="52"/>ja<supplied reason="undefined">ga</supplied>to hitāya sukṛte ha bhārate</l>
+<l>bhuvi vāṅmayaṃ sakalam eva darśśitam</l>
+</lg>
+</lg>
+<lg n="27" met="mālinī">
+<lg type="halfverse" n="ab">
+<l><lb n="53"/>vidita-vividha-dharmmo veditā vāṅmayānān</l>
+<l>niravadhikam amitthyā-śānta-rāgādi-doṣaM</l>
+<!--v27b. L. reads amitthyāśāṅgarāgādidoṣ(am) and adds in a note:
+"La lecture du composé qui termine le premier vers est embarrassante, mais il semble
+pourtant contenir une série de mots à double entente:
+doṣa 'péché' et 'nuit' (doṣā); rāga 'passion' et 'rougeur' (du crépuscule);
+āśā 'espérance' et 'horizon'" -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="54"/> <seg met="..."><gap reason="lost" quantity="3" unit="character" /></seg> rava-parārtthas tad bhāvān moha-jālan</l>
+<l>timiram iva vivasvān aṃśubhiḥ prakṣiṇoti</l>
+</lg>
+</lg>
+<lg n="28" met="malinī">
+<lg type="halfverse" n="ab">
+<l><lb n="55"/>prativiṣaya-niyogāt pālakatvāc ca tāsān</l>
+<l>nipuṇa-tad-avabodhāt tad-vivekād adoṣ<supplied reason="undefined">āt</supplied></l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="56"/>jagati tad-upadeśāt tvaṃ mithas tad-vibhāgād</l>
+<l>upahita iva mūrttis tryātmanām attra vācām</l>
+<!--v28 upahita: L.: upacita; 28 L. reads tryātmanā mantravācām and adds in a note:"Tryātmanā, si la lecture en est exacte, est un mot nouveau qui semble signifier 'celui qui a pour essence les trois: Brahma, Viṣṇu, Śiva, ou la trayī' - M. Barth me suggére la correction tryātmanāṃ mantravācām 'le triple Veda'" -->
+</lg>
+</lg>
+<lg n="29" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l><lb n="57"/>sauksmyā<supplied reason="omitted">d</supplied> durbbodham īśaṃ sthitam api sakalaṃ lokam āvṛtya tanvā</l>
+<l>vāg-buddhyor apy atītā-<lb n="58" break="no"/>karam api munibhiḥ svāgamād yāta-tatvam</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>vidyārūpaṃ viśuddhe<supplied reason="omitted">ḥ</supplied> padam an-atiśaya- <lb n="59"/>kṣīṇa-saṃsāra-bandham</l>
+<l>syād ātmānan na jātu tvam iva kathayitā kaścid anyo dvitīyaḥ</l>
+</lg>
+</lg>
+<lg n="30" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l><lb n="60"/>pratyādhāra-sthitatvāt pṛthag api na pṛthak tat-svarūpāviśeṣāt</l>
+<l>nityaṃ dharmmair ayogā<lb n="61" break="no"/>t punar api na tathā sarvva-kālāpratīteḥ</l>
+<!--v30b. L. suggests correcting sarvakālapratīteḥ -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>nāśotpādādy-ayogāt sthitam api <lb n="62"/>jagatas sarvva-gaṃ vyāpi-bhāvāt</l>
+<l>caitanyaṃ rūpa-pakṣa-sthitam api kathaye<lb n="63" break="no"/>t ko nu loke tvad-anyaḥ</l>
+</lg>
+</lg>
+<lg n="31" met="rucirā">
+<lg type="halfverse" n="ab">
+<l>niraṃhasaṃ durita-bhidaṃ vivekinaṃ</l>
+<l>tamo-muṣaṃ śami<lb n="64" break="no"/>ta-bhavaṃ vipaścitam</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>girām patiṃ sudhiyam asaṅgi-cetasaṃ</l>
+<l>mayodi<lb n="65" break="no"/>taṃ vacanam upaitu te sadā</l>
+</lg>
+</lg>
+<lg n="32" met="malinī">
+<lg type="halfverse" n="ab">
+<l>śamita-bhava-bhayena kṣāyiṇājñāna-rāśeḥ</l>
+<l><lb n="66"/>svayam upahita-dhāmnā vedya-pāraṅgatena</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>jagad aparajasedaṃ tat tva<lb n="67" break="no"/>yā sarvvam ārād</l>
+<l>viyad iva timirāṇām kṣāyake<choice><sic>n</sic><corr>ṇ</corr></choice>āvabhāti</l>
+</lg>
+</lg>
+<lg n="33" met="malinī">
+<lg type="halfverse" n="ab">
+<l><lb n="68"/>guṇa-puruṣa-viveka-jñāna-sambhinna-janmā</l>
+<l>vyati-yuta-viṣayānāṃ tvaṃ <lb n="69"/>girāṃ saṃvivekī</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>jagati ghana-virūḍha-vyāpi-sammoha-bhedī</l>
+<l>cyuta-jaga<lb n="70" break="no"/>d-anirodhaḥ khe śaśīva cakāḥsi</l>
+</lg>
+</lg>
+<lg n="34" met="malinī">
+<lg type="halfverse" n="ab">
+<l>tad aham iti nunūṣad bhinna-saṃsāra-<lb n="71"/>bandham</l>
+<l>vitamasam arajaskaṃ tvāṅ garīyāṃsam ādyam</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>katham api pari <lb n="72" break="no"/>laghvīṃ svān nibadhnāmi vācam</l>
+<!--v34c. L. reads paralaghvīm and adds in a note: "au lieu de paralaghvīṃ lire plutôt parilaghvīṃ" -->
+<l>tad iha pitari me tvaṃ saṃpadas saṃvidhatsva</l>
+<!--v34d.  saṃvidhatsva from corrigenda-->
+</lg>
+</lg>
+<p>
+<lb n="73"/>bhagavato dvaipāyanasya stotraṅ kṛtam anuparameṇa
+</p>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Seal Inscription of Avantivarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00149</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Restorations in lines 1 to 6 are based on %IN00144, %IN00145 and %IN00146; the restoration in l7 is based on %IN00148 and %I-150. -->
+					<!-- -->
+					<lb n="1"/>catus-samudrātikkrānta-k<unclear>ī</unclear>rtt<unclear>i</unclear>ḥ prat<unclear>ā</unclear>p<unclear>ā</unclear>nur<unclear>ā</unclear>go<unclear>pa</unclear><supplied reason="lost">natānya-rājo varṇṇāśrama-vyavasthāpana-pravṛtta</supplied>-<lb n="2"/>cakkraś cakkradhara iva prajānām artti-haraḥ śrī-<supplied reason="lost">mahārāja-harivarmmā tasya puttras tat-pādānudhyāto jaya</supplied><lb break="no" n="3"/>sv<unclear>ā</unclear>minī-bhaṭṭārikā-devyām utpannaḥ śrī-<supplied reason="lost">mahārājādityavarmmā tasya puttras tat-pādānudhyāto harṣaguptā</supplied>-<lb n="4"/>bhaṭṭārikā-devyām utpannaḥ śrī-mahārāj<supplied reason="lost">eśvaravarmmā tasya puttras tat-pādānudhyāta upaguptā-bhaṭṭārikā</supplied>-<lb n="5"/>devyām utpann<unclear>o</unclear> mahārājādhirā<supplied reason="lost">ja-śrī</supplied>-īśānavarmmā tasya puttras ta<supplied reason="lost">t-pādānudhyāto</supplied> <lb n="6"/>lakṣmīvatī-bhaṭṭārikā-ma<unclear>hādevyā</unclear>m utpanno mahārājādhirāja-śrī-śarvvavarmmā <lb n="7"/>tasya puttras tat-pādā<supplied reason="lost">nudhyāta indra</supplied>-bhaṭṭārikā-mahādevyām utpannaḥ parama-māheśvar<unclear>o</unclear> <lb n="8"/><supplied reason="lost">mahārā</supplied>jādhirāja-śrī-avantivarmmā maukhariḥ<supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

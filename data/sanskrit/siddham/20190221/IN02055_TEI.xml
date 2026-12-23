@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Thimi Fragment of Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02055</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>yanā
+<lb n="2"/>m aśeṣanai
+<lb n="3"/>guror vvāsudevasya
+<lb n="4"/>rtthe bhūyād ity asmā<supplied reason="undefined">bh</supplied>i
+<lb n="5"/>ṇanusmaraṇam i
+<lb n="6"/>dbhiḥ sarvair anusamaṃ #e
+<!--L6. L. gives sa ca raṅgasamaṃsa(m)e -->
+<lb n="7"/>s tāvad ākraṣṭavyo yaṃ
+<lb n="8"/>vāsau na sampannātika
+<lb n="9"/>tik <gap reason="illegible" precision="low" quantity="2" unit="character"/> dhānyamāni
+<!--L9. After this line, the Gnoli says: Some lines illegible.
+CHECK if next gap etc. is OK in this way. -->
+<gap reason="illegible" precision="low" quantity="2" unit="line"/>
+<lb n="10"/>dbhir api
+<lb n="11"/><supplied reason="undefined">sv</supplied>ayam ājñā dū<supplied reason="undefined">takaś cā</supplied>t<supplied reason="undefined">ra</supplied> devapa
+</p>
+</div>
+</body>
+</text>
+</TEI>

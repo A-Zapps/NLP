@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (8) Charter of Bhuluṇḍa, Year 55-56</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00508</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍa<supplied reason="omitted">s</supplied> samājñāpaya
+						<lb break="no" n="2"/>
+ti sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo
+						<lb n="3"/>
+						<supplied reason="omitted">'</supplied>sya bharadvāj<choice><sic>o</sic><corr>a</corr></choice>-sagotra-dakkānna-brāhmaṇasya ghoṣakapadraka-nāma-grāmaṃ
+						<lb n="4"/>
+brahmadeya-kulāgrāhāra-nyāy<choice><sic>a</sic><corr>e</corr></choice>na a-bhāgam a-cāṭa-bhaṭa-prā<unclear>ve</unclear>śyam ācandrā
+						<lb break="no" n="5"/>
+						<sic>rk</sic>a-tārakā-kālīnam anvaya-bhojya<supplied reason="omitted">ṃ</supplied> bhogāyaivam idānīm asyā<choice><sic>sr</sic><corr>sm</corr></choice>ābhiḥ kritā
+						<lb break="no" n="6"/>
+nujñasyocitayā brahmadeya-bhuktyā bhu<choice><sic>j</sic><corr>ñj</corr></choice>ata<supplied reason="omitted">ḥ</supplied> <choice><sic>ma</sic><corr>kṛ </corr></choice>śatas samāvāsayata
+						<lb break="no" n="7"/>
+ś ca sarvvair evāsmat-pakṣa-tat-kulīnārakṣ<choice><sic>a</sic><corr>i</corr></choice>ka-pre<choice><sic>m</sic><corr>ṣ</corr></choice>aṇika-bhaṭa-cchatrādibhiḥ
+						<lb n="8"/>
+samanumantavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+pratihārād<unclear>y</unclear>akarṇṇa <unclear>dū</unclear>takaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="55">50 5</num> jyeṣṭha śu <num value="7">7</num><supplied reason="omitted">|</supplied>
+						<lb n="9"/>
+kapaṭa-ś<choice><sic>a</sic><corr>ā</corr></choice>sanasyāya<supplied reason="omitted">ṃ</supplied> ś<supplied reason="undefined">ru</supplied>t<supplied reason="undefined">v</supplied>ā tāmra-ś<choice><sic>a</sic><corr>ā</corr></choice>s<choice><sic>ā </sic><corr>a</corr></choice>nam anuṣāṣṭhā li s<supplied reason="undefined">v</supplied>amukhājñā<supplied reason="omitted">|</supplied>
+						<!-- L9 RT's note to li in print: The intended reading seems to be anusṛṣṭvā li[khitam*]. -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+va<choice><sic>jā</sic><corr>rṣe</corr></choice> <num value="56">50 6</num><supplied reason="omitted">|</supplied> mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

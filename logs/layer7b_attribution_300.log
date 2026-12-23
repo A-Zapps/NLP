@@ -1,0 +1,55 @@
+[sample] 300 held-out queries (id % 10 == 3, region_sub + valid dates, clean text 25..767)
+[progress] 10/300 top1=0.500 mean_date_err=25.7y (last 0.13s)
+[progress] 20/300 top1=0.550 mean_date_err=22.7y (last 0.14s)
+[progress] 30/300 top1=0.500 mean_date_err=17.9y (last 0.14s)
+[progress] 40/300 top1=0.500 mean_date_err=15.9y (last 0.16s)
+[progress] 50/300 top1=0.440 mean_date_err=14.5y (last 0.16s)
+[progress] 60/300 top1=0.483 mean_date_err=13.6y (last 0.12s)
+[progress] 70/300 top1=0.529 mean_date_err=12.1y (last 0.05s)
+[progress] 80/300 top1=0.512 mean_date_err=10.7y (last 0.06s)
+[progress] 90/300 top1=0.511 mean_date_err=12.3y (last 0.06s)
+[progress] 100/300 top1=0.510 mean_date_err=12.6y (last 0.06s)
+[progress] 110/300 top1=0.491 mean_date_err=12.7y (last 0.07s)
+[progress] 120/300 top1=0.517 mean_date_err=12.7y (last 0.15s)
+[progress] 130/300 top1=0.538 mean_date_err=15.8y (last 0.10s)
+[progress] 140/300 top1=0.564 mean_date_err=14.8y (last 0.22s)
+[progress] 150/300 top1=0.553 mean_date_err=15.0y (last 0.41s)
+[progress] 160/300 top1=0.544 mean_date_err=14.2y (last 0.06s)
+[progress] 170/300 top1=0.559 mean_date_err=13.5y (last 0.07s)
+[progress] 180/300 top1=0.572 mean_date_err=13.1y (last 0.06s)
+[progress] 190/300 top1=0.563 mean_date_err=14.7y (last 0.14s)
+[progress] 200/300 top1=0.540 mean_date_err=15.4y (last 0.07s)
+[progress] 210/300 top1=0.557 mean_date_err=15.5y (last 0.07s)
+[progress] 220/300 top1=0.577 mean_date_err=15.2y (last 0.07s)
+[progress] 230/300 top1=0.591 mean_date_err=15.5y (last 0.07s)
+[progress] 240/300 top1=0.600 mean_date_err=15.1y (last 0.07s)
+[progress] 250/300 top1=0.612 mean_date_err=15.3y (last 0.07s)
+[progress] 260/300 top1=0.627 mean_date_err=14.8y (last 0.10s)
+[progress] 270/300 top1=0.633 mean_date_err=14.7y (last 0.14s)
+[progress] 280/300 top1=0.636 mean_date_err=14.4y (last 0.09s)
+[progress] 290/300 top1=0.641 mean_date_err=14.4y (last 0.06s)
+[progress] 300/300 top1=0.640 mean_date_err=14.2y (last 0.16s)
+
+=== Attribution summary (95% bootstrap CI) ===
+  n_queries: 300
+  province_top1_accuracy: 0.64
+  province_top1_ci_low: 0.586667
+  province_top1_ci_high: 0.693417
+  province_top5_accuracy: 0.82
+  province_top5_ci_low: 0.773333
+  province_top5_ci_high: 0.86
+  date_mean_error_years: 14.223
+  date_mean_error_ci_low: 10.968
+  date_mean_error_ci_high: 17.94
+  date_median_error_years: 0.0
+  date_in_range_rate: 0.57
+  date_in_range_ci_low: 0.513333
+  date_in_range_ci_high: 0.623333
+  date_mean_error_mode_years: 16.063
+  date_mean_error_mode_ci_low: 12.342
+  date_mean_error_mode_ci_high: 20.481
+  date_median_error_mode_years: 0.0
+  seed: 42
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\attribution_eval_300.csv
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\attribution_summary_300.csv

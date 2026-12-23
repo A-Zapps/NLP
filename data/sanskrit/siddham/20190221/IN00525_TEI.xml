@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (25) Charter of Bhaṭṭāraka, Year 129</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00525</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ <unclear>pa</unclear>ramabhaṭṭāraka-pādānuddhyāto mahārāja-bhaṭṭārakaḥ kuśalī<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakān bodhayaty
+					</p>
+					<p>
+astu vo viditaṃ yathā
+						<!-- L2 RT: viditam -->
+						<lb n="3"/>
+boṭilāraśva-pathake śītalanaginī-padraka-grāmo mayā valkhā-
+						<lb n="4"/>
+cāturvvidya-samūhasya sva-puṇyāpyāyanārtthaṃ brahmadeyo
+						<lb n="5"/>
+dattaḥ ācandrārkka-graha-na<unclear>kṣ</unclear>atra-tārakā-kālīnaḥ bhogāyaiva
+						<lb break="no" n="6"/>
+m idānīm eṣām ucitayā brahmadeya-bhuktyā bhuñjatāṃ samāvā
+						<lb break="no" n="7"/>
+sayatāṃ ca sarvvair evāsmat-pakṣa-tat-kulīnārakṣika-preṣaṇi
+						<lb break="no" n="8"/>
+ka-bhaṭa-cchatrādibhis samanumantavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+saṃ <num value="127">100 20 <unclear>9</unclear></num> śrāvaṇa ś<choice><sic>a</sic><corr>u</corr></choice>
+						<num value="10">10</num><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<!-- L8 RT read the date as 127, but it is very probably 129. See Balogh_Kiss_2019 -->
+						<lb n="9"/>
+jayanātha-dūtakaḥ<supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-bhaṭṭārakasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

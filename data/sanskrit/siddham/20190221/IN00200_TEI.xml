@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Ganj Inscription of Vyāghradeva</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00200</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>vākāṭakā<choice><sic>ṇ</sic><corr>n</corr></choice>ā<supplied reason="omitted">ṃ</supplied> ma<g type="ornament"/>hārāja-śr<supplied reason="undefined">ī</supplied>-
+					<!-- L1. The 8-spoked wheel figure occupies the width of about 4 characters in line 1. -->
+					<lb n="2"/>pṛthiv<choice><sic>i</sic><corr>ī</corr></choice>ṣeṇa-pādānuddhyāto vyāghrade
+					<!-- L2. Unlike IN00198 and IN00199, the character pṛ definitely has only an ṛ mātrā. -->
+					<lb break="no" n="3"/>vo mātā-pitro<supplied reason="omitted">ḥ</supplied> pu<choice><sic>n</sic><corr>ṇ</corr></choice>yārtthe kṛtam iti<supplied reason="omitted">|</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

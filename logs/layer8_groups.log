@@ -1,0 +1,30 @@
+[groups] 503 groups for 518 texts; 10 multi-text groups covering 25 texts
+[title links] 1; [text links] 17
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00066.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00070.xml jaccard=0.5029
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00067.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml jaccard=0.5062
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00072.xml jaccard=0.5014
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml jaccard=0.5045
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00075.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00077.xml jaccard=0.5162
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml jaccard=0.6174
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml jaccard=0.5213
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml jaccard=0.5221
+  text link siddham:IN00053 ~ siddham:IN00054 jaccard=0.6062
+  text link siddham:IN00094 ~ siddham:IN00095 jaccard=0.7456
+  text link siddham:IN02005 ~ siddham:IN02006 jaccard=0.6842
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00004.xml ~ dharma:tfb-maitraka-epigraphy:Maitraka_04_furui_2019_09_20 jaccard=0.5026
+  text link siddham:IN00144 ~ siddham:IN00145 jaccard=0.5113
+  text link siddham:IN00145 ~ siddham:IN00146 jaccard=0.5203
+  text link siddham:IN00135 ~ siddham:IN00136 jaccard=0.6791
+  text link siddham:IN00135 ~ siddham:IN00137 jaccard=0.6398
+  text link siddham:IN00136 ~ siddham:IN00137 jaccard=0.627
+
+=== 10 example groups ===
+
+Group 1 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00067.xml) size=4
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00067.xml: L. D. Institute plates of Dhruvasena II, [Valabh─½] year 319, M─ürga┼¢ira ┼¢u 13
+      text[:110]: svasta vijayaskandh─üv─ür─üc chivabh─ügapurav─üsak─üt prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übh
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml: Nogawa plates of Dhruvasena II, [Valabh─½] year 320, Bhadrapada ba. 5
+      text[:110]: svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhogasaß╣üsaktaprah─üra ┼¢atalabdhap
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00072.xml: Nogawa plates of Dhruvasena II, [Valabh─½] year 321, Caitra ba. 3
+      text[:110]: svasti vijayaskandh─üv─ür─üd vaitapall─½v─üsak─üt prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhoga 
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml: Malila plates of Dhruvasena II, [Valabh─½] year 323, ─Çß╣ú─üß╕ìha ┼¢u. 5

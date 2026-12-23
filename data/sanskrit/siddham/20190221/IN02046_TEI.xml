@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Stone Inscription 1</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02046</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><gap reason="illegible" precision="low" quantity="8" unit="character"/> deva <gap reason="illegible" precision="low" quantity="11" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> <unclear cert="low">ṇa</unclear> pūṇyo
+<!--L2. Bh.I. omits ṇa  -->
+<lb n="3"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> yaṃ vaḥ prasādī-kṛ<supplied reason="undefined">taḥ</supplied> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<!--L3. Bh.I. reads rāyāvaḥ  -->
+<lb n="4"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> <unclear cert="low">n</unclear>u<unclear cert="low">jñaḥ</unclear> phṛthūl-kṣetraṃ <unclear cert="low">pū</unclear>rva <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L4. Bh.I. has jñaḥ pṛthūkṣetram pūrva  -->
+<lb n="5"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> maṅgalasya kṣetram tato bharata-śrā <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<!--L5. 4 Bh.I. has lasya  -->
+<!--L5. Bh.I. reads bharataś ca  -->
+<lb n="6"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> tula-kṣetram tatas tegval-prā <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">ā</unclear>dityaguptasya kṣetram pūrva-da <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> ṭṭā-kṣetram tatas tegvalnārāyaṇe <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L8. Bh.I. has <supplied reason="undefined">kṣe</supplied>tram  -->
+<!--L8. Bh.I. reads °yaṇa  -->
+<lb n="9"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> s tegval-pradīpa-gauṣṭhikānām tasyā bhūmer dakṣiṇa <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> dakṣiṇa-rāja-kulasya dakṣiṇa-paścimena <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="11"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> pāñcālikānām paścimena parvata <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<!--L11. pāñcālikānām from corrigenda -->
+<lb n="12"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> paścimottareṇa parvata-bhūmir dakṣiṇa <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<!--L12. Bh.I. omits r dakṣiṇa  -->
+<lb n="13"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> parikṣipteyaṃ bhūmir ity avagamya na kaiścid asma
+<lb n="14" break="no"/>t-pādopajīvibhir ayaṃ prasādo <supplied reason="omitted">'</supplied>nyathā karaṇīyo ya<supplied reason="undefined">s tv etā</supplied>
+<!--L14. Bh.I. reads kaiści<supplied reason="undefined">d apy a</supplied>| smatpādo°  -->
+<!--L14. Bh.I. has yaḥ - -  -->
+<lb n="15" break="no"/>m ājñām anādṛtyānyathā kuryāt kārayed vā tam aham utpatha-<supplied reason="undefined">gā</supplied>
+<lb n="16" break="no"/>minam niyatam anuśāsitāsmi bhaviṣyadbhir api bhūpa<supplied reason="undefined">tibhir gu</supplied>
+<lb n="17" break="no"/>ru-kṛta-prasādānuvartibhir eva bhavitavyam iti dūta<supplied reason="undefined">kaś cā</supplied>
+<!--L17. Bh.I. has bhūpati<supplied reason="undefined">bhi</supplied>| - - kṛta  -->
+<!--L17. Bh.I. has dūta<supplied reason="undefined">ko</supplied>| tra, equally good  -->
+<lb n="18" break="no"/>tra rāja-putra-vikramasenaḥ saṃvaT <num value="535">500 30 5</num> śrā<supplied reason="undefined">vaṇa</supplied>-
+<lb n="19"/>śukla-divā saptamyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

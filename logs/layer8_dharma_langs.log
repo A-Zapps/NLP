@@ -1,0 +1,32 @@
+
+=== tfa-sii-epigraphy @ ee6061138af736912ef91f1cfa5e7829999fd848 ===
+  xml files: 198
+  files containing any Sanskrit edition/foreign text: 3
+  edition div languages: {'tam-Latn': 183, None: 4, 'san-Latn': 3, 'tam': 2}
+  foreign xml:lang values: {None: 3102}
+  Sanskrit characters inside <foreign>: 0
+  in-file licence strings: {'CC BY-SA 4.0': 167}
+  LICENCE.txt starts: Attribution 4.0 International ======================================================================= Creative Commons
+  XML parse failures: 0
+
+=== tfb-maitraka-epigraphy @ b7a8ff33acb59c187b05c10e0f99a5a83fa7e116 ===
+  xml files: 177
+  files containing any Sanskrit edition/foreign text: 173
+  edition div languages: {None: 1, 'san-Ltn': 1, 'san-Latn': 172}
+  foreign xml:lang values: {None: 122}
+  Sanskrit characters inside <foreign>: 0
+  in-file licence strings: {'CC BY-SA 4.0': 172}
+  LICENCE.txt starts: Attribution 4.0 International ======================================================================= Creative Commons
+  XML parse failures: 2
+    Maitraka02-Arlo.xml: Opening and ending tag mismatch: TEI line 4 and teiHeader, line 85, column 17 (file:/C:/Users/SAI%20SRIVATSAVA/OneDrive/Desktop/potfolideo/ancient-inscriptions/external/dharma/tfb-maitraka-epigraphy/text-archive/Maitraka02-Arlo.xml, line 85)
+    maitraka_02_ollett_2019-09-18.xml: Opening and ending tag mismatch: app line 112 and ab, line 126, column 14 (file:/C:/Users/SAI%20SRIVATSAVA/OneDrive/Desktop/potfolideo/ancient-inscriptions/external/dharma/tfb-maitraka-epigraphy/text-archive/maitraka_02_ollett_2019-09-18.xml, line 126)
+
+=== tfb-licchavi-epigraphy @ 10d40ca26784d450537e01dc040cf9bb68293783 ===
+  xml files: 1
+  files containing any Sanskrit edition/foreign text: 0
+  edition div languages: {}
+  foreign xml:lang values: {}
+  Sanskrit characters inside <foreign>: 0
+  in-file licence strings: {}
+  LICENCE.txt starts: Attribution 4.0 International ======================================================================= Creative Commons
+  XML parse failures: 0

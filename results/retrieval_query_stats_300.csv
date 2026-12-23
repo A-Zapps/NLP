@@ -1,0 +1,6 @@
+group,n_queries,mean_date_range_width_years,median_date_range_width_years,min_date_range_width_years,max_date_range_width_years,mean_relevant_candidates
+all,300,84.24,75,0,299,3484.63
+Crisis & Severan (193-284),52,78.92,59,0,229,1100.42
+High Empire (97-192),84,95.13,99,0,299,2377.4
+Late Antiquity & later (>=285),99,91.58,99,0,299,6582.12
+Republican & Early Empire (<=96),65,63.23,49,0,150,2105.14

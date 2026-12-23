@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Siroli Inscription of Naravarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00147</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Gai seems practically certain that the Śarvavarman mentioned in the inscription is the Maukhari ruler and father of Avantivarman. I think this is doubtful. -->
+					<lb n="1"/>mahārājādhirāja-śr<choice><sic>i</sic><corr>ī</corr></choice>-pa<unclear>ra</unclear><lb break="no" n="2"/>meśvara-ś<surplus>v</surplus>arvvavarmma-pādānuddhyāta<unclear>ḥ</unclear> <lb n="3"/>śrī-mahālaya-vṛddheśvara-de<unclear>va</unclear>-<lb n="4"/>kula-kārāpaka-kṣatriya-<unclear>na</unclear><lb break="no" n="5"/>ravarmma mātā-pitror ātmana<lb break="no" n="6"/>ś ca puṇyāpyāyanāya <surplus><unclear>||</unclear></surplus> śvi<unclear>ta</unclear>-<unclear>pā</unclear><unclear cert="low">tha</unclear>-<lb n="7"/><unclear>pān</unclear><choice><sic><unclear>i</unclear></sic><corr>ī</corr></choice><unclear>ya</unclear>-saṃgraha<supplied reason="omitted">ḥ</supplied> kṛta<supplied reason="omitted">ḥ</supplied>||
+					<!-- Gai does not read a visarga at the end of l2. It is quite clear on his photograph, but if he did not read it, then the dots may perhaps be random. -->
+					<!-- Gai emends °varmma in l5 to °varmmaṇā. Probably right. -->
+					<!-- In l6, as Gai notes, there seems to be an unnecessary double daṇḍa after °āpyāyanāya. I should note that if this is a double daṇḍa, it is quite different from the one at the end of the inscription. This one is much smaller and has no hook or horizontal extension. Given the other uncertainties after this point, the daṇḍa is questionable. Could it be an inserted character? -->
+					<!-- Gai comments that śvita means "white" and here it may be understood as "clear". While I have no better interpretation, this seems too much of a stretch to me. The only alternative I can offer is to read paścina, taking the unclear and unnecessary double daṇḍa as a poorly executed pa, Gai's ta as na, and the whole meaning paścima - but this is again not very convincing. -->
+					<!-- Gai reads pā at the end of l6 and notes that the character is superfluous. He reads nothing after it, but there is definitely something there, much clearer than the purported pā which could, from Gai's photo, be just about anything. This last character looks like tha, or possibly "20". I cannot make sense of either, but the reading "pāniya-saṃgraha" in l7 (which Gai understands as "water-reservoir") also seems a bit doubtful; this bit at the end of l6 could be compounded to the not-quite-clear pāniya. -->
+					<!-- Gai emends kṛta at the end to kāritaḥ, which seems reasonable, but given the uncertainties, I'd rather leave it alone. -->
+					<!-- The final punctuation seems to be a pair of large verticals, the left one supplemented with a hook to the left at the top, and the right-hand one with a straight line to the right, at about half height. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

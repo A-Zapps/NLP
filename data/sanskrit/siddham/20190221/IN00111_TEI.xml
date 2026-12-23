@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Tusam Rock Inscription of Somatrāta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00111</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="unidentified01">
+					<lg type="halfverse" n="ab">
+						<!-- The layout, rhyme and metrical cadence suggests the first two lines are a verse, but it is not anything I can identify. This has been noted by others too (see references in metadata table); Venkatasubbiah calls the metre Gītikā, but I am not sure this should be adopted. The same(?) metre also occurs in IN00178, the Ajanta Cave Inscription of Varahadeva. -->
+						<l><lb n="1"/>jitam abhīkṣṇam eva jāmbavatī-</l>
+						<!-- Fleet says there is an o mātrā over the ma of jitam abhīkṣṇa, which is "not connected in any way with the m" and "altogether superfluous and unmeaning". The mātrā is clear on Bird's eye copy, but not on Fleet's rubbing. -->
+						<l>vadanāravindorjjitāḷinā|</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="2"/>dānavāṅganā-mukhāmbhoja-</l>
+						<l>lakṣmī-tuṣāreṇa viṣṇunā|</l>
+					</lg></lg>
+				<p><lb n="3"/>aneka-puruṣābhyāgatāryya-sātvata-yogācāryya-<lb n="4"/>bhagavad-bhakta-yaśastrāta-prapautrasyācāryya-viṣṇutrāta-pautrasyācāryya-<lb n="5"/>vasudatta-p<unclear>u</unclear>trasya rāvaṇyām utpannasya gotama-sagotrasyācāryyopāddhyāya-<lb n="6"/>yaśastrāt<unclear>ān</unclear>ujasyācāryya-somatrātasyedaṃ bhagavat-pādopayo<lb break="no" n="7"/>jyaṃ kuṇḍam uparyy āvasathaḥ ku<lb break="no" n="8"/>ṇḍaṃ cāparaṃ<supplied reason="omitted">||</supplied>
+					<!-- The yo of yogācāryya in l3 is "anomalous" as Fleet notes. On the rubbing it looks a bit like cho. It must be yo nonetheless. -->
+					<!-- In the eye copy, the daṃ of somatrātasyedaṃ in l6 is missing (along with the e of sye), but it is discernible in the rubbing. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

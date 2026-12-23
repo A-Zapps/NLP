@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mathura Jaina Image Inscription of the time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00022</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>siddhaM|
+					<!-- The punctuation sign is blurred but may be a horizontal stroke after the halanta m. -->
+				</p>
+				<p>
+parama-bhaṭṭāraka-m<choice><sic>ā</sic><corr>a</corr></choice>hārājādhirāja-śrī-kumāraguptasya v<supplied reason="undefined">i</supplied>jaya-<choice><sic>rājya</sic><corr>rājye</corr></choice> <num value="107">100 7</num> <supplied reason="undefined">adhi</supplied>ka-<supplied reason="undefined" cert="low">śrāva</supplied>ṇa-māsa-<unclear>di</unclear><supplied reason="undefined">va</supplied><unclear>sa</unclear> <num value="20">20</num>
+					<!-- Bhandarkar's (di)[#va](sa) 20 is in my opinion way too short. I see nothing of di, but there is space for 3 or 4 characters before sa, and for one after sa before the 20. -->
+					<!-- Bühler read the date as 100 10 3; Agrawala seems to concur. -->
+				</p>
+				<p>
+asyā<unclear>ṃ pū</unclear><supplied reason="undefined">r</supplied><unclear>vv</unclear><supplied reason="undefined">ā</supplied>y<unclear>ā</unclear><supplied reason="undefined">ṃ</supplied> k<unclear>o</unclear>ṭṭ<unclear>i</unclear>yā gaṇ<choice><sic>a</sic><corr>ā</corr></choice>
+					<!-- Bhandarkar is more certain of asyāṃ pūrvvāyāṃ than I am here; I've marked it up the better to indicate the damage, but perhaps revert to a more confident reading, since this too could hardly be anything else. -->
+					<lb break="no" n="2"/>d vidyādharī<supplied reason="undefined">t</supplied>o śākhāto datilācā<supplied reason="undefined">r</supplied>yya-prajñāpit<unclear>ā</unclear>ye śāmāḍhyāye bhaṭṭibhavasya dhītu guhamittra-pāli<unclear>ta</unclear>-prārt<unclear>thā</unclear>-rikasy <supplied reason="undefined">kuṭumb</supplied>iṇīye pratimā pratiṣṭhāpi<unclear>tā</unclear>
+					<!-- the mā in śāmāḍhyāye actually looks like a clear ha, but then so does the mā in kumāragupta above, so probably correct. -->
+					<!--Bühler reads grahamittra; Bhandarkar says it's "doubtless" guhamittra. -->
+					<!--Bhandarkar interprets prārtthārika as "a lapidary", standing for Skt prāstārika. Bühler reads it as prā(tā)rika or possibly prābhārika. I find Bhandarkar's interpretation unconvincing and would add a third option, prācārika, though I'm not sure what that might mean (ask Paul Dundas if it's attested anywhere? perhaps one who follows the pracāra, conduct, for lay believers?) -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

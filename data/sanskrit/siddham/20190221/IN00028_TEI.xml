@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Damodarpur Charter 2 (GE 128) of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00028</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1recto"/><lb n="1"/>sa<supplied reason="undefined">ṃ</supplied> <num value="128">100 20 8</num> vaiśākha di <num value="13">10 3</num> para<unclear>ma-daiva</unclear>ta-parama-bhaṭṭāraka-mahārājādhirāja-<unclear>śrī-</unclear><supplied reason="undefined">kumā</supplied><lb break="no" n="2"/>ragupte pṛthivī-patau <unclear>tat-pāda</unclear>-parigṛhītasya pu<unclear>ṇḍra</unclear>vardhana-bhuktāv upa<unclear>rika-ci</unclear>rātadatta<unclear>sya</unclear> <lb n="3"/>bhogenā<unclear>nuva</unclear>ha<unclear>mānaka</unclear>-koṭiva<unclear>rṣa</unclear>-viṣaye tan-niyuktaka-ku<unclear>mā</unclear>rāmātya-ve<unclear>tra</unclear><lb break="no" n="4"/>varmmaṇi adhiṣṭhānā<unclear>dhika</unclear>ra<unclear>ṇañ ca</unclear> nagara-<unclear>śre</unclear>ṣṭhi-dhṛtipāla-sārthavā<unclear>ha</unclear>-<sic><unclear>v</unclear></sic><unclear>andhumi</unclear>tra-pra<unclear>tha</unclear><lb break="no" n="5"/>ma-kulika-dhṛtimitra-prathama-kāyastha-<unclear>śaṃva</unclear>pāla-puro<unclear>ge</unclear> sa<sic>m</sic>vyava<unclear>hara</unclear>ti <supplied reason="undefined">yataḥ</supplied> sa<gap reason="illegible" extent="unknown"/><lb n="6"/>vijñāpitaṃ a<unclear>rha</unclear>tha mama pa<unclear>ñca</unclear>-mahāyajña-pravarttanāyānuvṛttāpradākṣaya-nī<supplied reason="undefined" cert="low">vīdharmma-</supplied><lb n="7"/>maryyādayā dātum iti<supplied reason="omitted">|</supplied>
+					<!-- Basak read the date as 129. -->
+					<!-- I can't make out śāṃvapāla in the facsimile, so can't tell if it could be śu instead (see IN00026/A6). -->
+				</p>
+				<p>
+etad-vijñāpyam upalabhya pustapā<unclear>la</unclear>-risidatta-jayana<unclear>ndi-vi</unclear><supplied reason="undefined">bhudattānām ava</supplied><lb break="no" n="8"/>dhāraṇayā dīyatām ity u<unclear>tpa</unclear>nne etasmād ya<unclear>thā</unclear>nuvṛtta-traidīnāri<unclear>kya-ku</unclear>lyavāpe<unclear>na</unclear> <pb n="1verso"/><lb n="9"/><unclear>dva</unclear>yam upa<unclear>saṃgṛ</unclear>hya <unclear>airā</unclear>vatāg<choice><unclear>u</unclear><unclear>o</unclear></choice>-rājye paści<choice><sic>ṇ</sic><corr>m</corr></choice>a-diśi paṇca-dro<unclear>ṇā</unclear><lb n="10"/>aragha<unclear>ṭṭa</unclear>-pānakaiś ca <choice><sic>sahiteti</sic><corr>sahitā iti</corr></choice> dattāḥ<supplied reason="omitted">|</supplied> tad uttara-kālaṃ sa<sic>m</sic>vyavahāribhiḥ <unclear>dharmmam avekṣyā</unclear>nu<unclear>ma</unclear><lb break="no" n="11"/>ntavyāḥ<supplied reason="omitted">|</supplied> api ca bhūmi-dāna-<choice><sic>samvaddhām</sic><corr>sambaddhāv</corr></choice> imau ślokau bhavataḥ<supplied reason="omitted">|</supplied>
+					<!-- in B1, °ago is Basak's reading, °agu is Bhandarkar's suggestion. In B1-2 (droṇā araghaṭṭa) I follow Bhandarkar; Basak's (uninterpreted) reading is dro(ṇā)/(ma)kāḥ ha(ṭṭa). Sircar emends to droṇātmakāḥ (agreeing with a supplied bhūmayaḥ). Sircar (cited by Lielukhine, not checked in SI) also says that "arahaṭṭa" is F. W. Thomas's suggestion and "is difficult to accept." -->
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+pūrvva-dattāṃ dvijāti<unclear>bhyo</unclear></l><l><lb n="12"/>yatnād rakṣa yudhiṣṭhira</l>
+					</lg><lg type="halfverse" n="cd"><l>
+mahīṃ mahī<sic>v</sic>atāṃ śreṣṭha</l><l>dānāc chreyo nupālanaṃ</l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+vahubhir vvasudhā dattā</l><l>dī<unclear>ya</unclear>te ca <lb n="13"/>punaḥ punaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+yasya yasya yadā bhūmis</l><l>tasya tasya tadā phalam iti</l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

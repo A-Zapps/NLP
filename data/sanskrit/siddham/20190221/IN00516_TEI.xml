@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (16) Charter of Svāmidāsa, Year 65</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00516</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-svāmidāsa
+						<lb break="no" n="2"/>
+s samājñāpayati sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñāta
+						<lb break="no" n="3"/>
+m astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya vatsa-sagotra paṃca-brāhmaṇa
+						<lb break="no" n="4"/>
+sya vaṇavāsinyā<choice><sic>v</sic><corr>p</corr></choice>arottareṇa dadhipañcaka-pratyaya-kṣe
+						<lb break="no" n="5"/>
+tra<unclear>ṃ</unclear> brahmadeya-kkrameṇa śāśvatam ācandrā<sic>rk</sic>a-tārakā-kālīnaṃ
+						<lb n="6"/>
+putra-pautrānvaya-bhojyaṃ bhogāyaivam idānīm asyāsmābhiḥ
+						<lb n="7"/>
+kṛtānujñasyocitayā brahmadeya-bhuktyā <unclear>bhu</unclear>ṃjataḥ kṛṣataḥ kṛ
+						<lb break="no" n="8"/>
+ṣāpayataś ca sarvvair evāsmat-pakṣa tat-kulīnārakṣika-preṣa
+						<lb break="no" n="9"/>
+ṇika-bhaṭa-cchatrādibhiḥ samanumantavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varāha-pratīhāra dū
+						<lb break="no" n="10"/>
+takaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="65">60 5</num> vaiśākha śu <num value="6">6</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-svāmidāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

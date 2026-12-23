@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Deopatan Base of Image of Hari-Hara Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02026</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<ab>
+<lb n="1"/>oṃ
+</ab>
+<lg n="1" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>patyor nnau paśya he śrīr yyugalam amithunaṃ śūla-bhṛc-chārṅga-pāṇyor</l>
+<l>ekaikasyātra kin tan na sukaram anayos tau yad ekatra pṛktau|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>mūrtti<supplied reason="undefined">ṃ</supplied> tya<supplied reason="undefined">ktveva</supplied> <lb n="2"/>nūnaṃ sakhi madana-ripor evam uktvā bhavānyā</l>
+<l>yo dṛṣṭo jātu tasmai satatam iha namo <supplied reason="omitted">'</supplied>stv arddhaśaurīśvarāya||</l>
+</lg>
+</lg>
+<p>
+saṃvaT <num value="489">400 80 9</num> prathamāṣādha-
+<lb n="3"/>śukla-dvitīyāyām bhaṭṭāraka-mahārāja-śrī-gaṇadeve kālam aparimitaṃ samājñāpayati parama-daivata-śrī-bhaumagupta-pādānuddhyāto vidi
+<lb n="4" break="no"/>ta-vinayaḥ śaśvat kuśala-karmmaṇy upahita-paramānugrahaḥ prakṛṣṭa-kula-janmā divam upagatayor mmātāpitror ātmanaś ca puṇyopacitaye
+<!--L4. The ed. actually reads prakṛṣta  -->
+<lb n="5"/>svāmivārttaḥ sakala-bhuvana-sambhava-sthiti-pralaya-kāraṇam anādi-nidhanaṃ bhagavantam iha śaṅkaranārāyaṇasvāminaṃ pratiṣṭhāpitavān<supplied reason="omitted">|</supplied> api ca<supplied reason="omitted">|</supplied>
+</p>
+<lg n="2" met="mandākrāntā">
+<lg type="halfverse" n="ab">
+<l><lb n="6"/>yo <supplied reason="omitted">'</supplied>sau sarvva-tri-bhuvana-guruḥ śreyasāñ cādhivāso</l>
+<l>yasmin baddhā niyamita-phalāḥ sampadaḥ puṇya-bhājāM|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>nānā-rūpaṃ bhuvanam akhilaṃ <lb n="7"/>dhāryyate yena cedaṃ</l>
+<l>tasmin bhaktir na bhavati vṛthā śuddha-cittāśayānām||</l>
+</lg>
+</lg>
+<lg n="3" met="mandākrāntā">
+<lg type="halfverse" n="ab">
+<l>bhinne puṃsāṃ jagati ca tathā devatā-bhakti-bhāve</l>
+<l>pakṣa-grāha-bhramita-<lb n="8"/>manasām pakṣa-vicchitti-hetoḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>ity arddhābhyāṃ samuparacitaṃ yan murārīśvarābhyām</l>
+<l>ekaṃ rūpaṃ śaradi-jaghana-śyāma-gauraṃ tad avyāt||</l>
+</lg>
+</lg>
+<lg n="4" met="vasantatilaka">
+<lg type="halfverse" n="ab">
+<l>puṇyāni ye <lb n="9"/><supplied reason="omitted">'</supplied>py ubhaya-loka-sukhāvahāni</l>
+<l>kurvvanti hi pratidinaṃ vigatābhimānāḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>kṛtvāpi te <supplied reason="omitted">'</supplied>tra vidhivad viṣayopabhogaṃ</l>
+<l>svaiḥ karmmabhiḥ sukṛtino diva <lb n="10" break="no"/>m āvasanti||</l>
+</lg>
+</lg>
+<lg n="5" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>puṃsāṃ pāpa-kṛtām adhaḥ sukṛtinām ūrddhvaṅ-gatir ddhīmatām</l>
+<l>ity evaṃ pravicintya niścita-matiḥ samprajñayā prajñayā</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>dṛṣṭādṛṣṭa-<lb n="11"/>vidhi-prayoga-nipuṇo vārttaḥ sva-puṇyāptaye</l>
+<l>mūrttiṅ keśava-śaṅkarārddha-racitām asthāp<choice><sic>e</sic><corr>a</corr></choice>yad bhaktitaḥ||</l>
+</lg>
+</lg>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Deopatan Stone Inscription 2</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02074</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<gap reason="lost" quantity="10" unit="line"/>
+<!--L1-10. Gnoli:"Lines 1-10-which were presumably written in verses-are worn away and illegible" -->
+<lb n="11"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānu
+<lb n="12" break="no"/>dhyātaḥ parama-bhaṭṭāraka-mahārājādhirāja-śrī-narendradevaḥ kuśali <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> dhikṛt * <gap reason="illegible" precision="low" quantity="2" unit="character"/> ca <gap reason="illegible" precision="low" quantity="9" unit="character"/> ya <gap reason="illegible" precision="low" quantity="2" unit="character"/> ṅ* <gap reason="illegible" precision="low" quantity="2" unit="character"/> ma <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="14"/>samājñāpayati viditam bhavatu bhavatāṃ satā <gap reason="illegible" precision="low" quantity="3" unit="character"/> la <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">yasāyū</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> i <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> <unclear cert="low">cca</unclear>ra <gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">su</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> to <gap reason="illegible" precision="low" quantity="1" unit="character"/> sthitim* <gap reason="illegible" precision="low" quantity="2" unit="character"/> pa <gap reason="illegible" precision="low" quantity="3" unit="character"/> ñca<unclear cert="low">hatataṭā</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="16"/>pra <gap reason="illegible" precision="low" quantity="3" unit="character"/> prasāda <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">ca sta</unclear> #i <gap reason="illegible" precision="low" quantity="2" unit="character"/> rthaṃ vedibhir bhavadbhiḥ <gap reason="illegible" precision="low" quantity="6" unit="character"/> dhi <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="17"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> r asmat-prasāda-pratibaddha-jīvanaiḥ kaiścid api nava-gṛham praviśyā
+<lb n="18" break="no"/>lpatarāpi bādhā na kartavyā yas tv imām avilaṅghanīyām asmākīnām ājñām anā
+<lb n="19" break="no"/>dṛtyānyathā kuryāt kārayed vā taṃ vayaṃ rājājñā-pratīpa-gāminam atyarthan na marṣayi
+<lb n="20" break="no"/>ṣyāmo ye <supplied reason="omitted">'</supplied>pi cāsmad-ūrdhvam bhūpatayo bhavitāras tair api samyak-prajānupālana <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="21"/><unclear cert="low">ta</unclear>sucaritam abhīṣṭānāṃ sampadām kāraṇam manyamānair iha kalyāṇāyur-ārogya-
+<lb n="22"/>rājya-śriyām upacayāyāmutrāpi cābhyudayāya dharma-gurutayā pūrva-rāja-pra
+<lb n="23" break="no"/>sādānuvartanam prati satatam avahita-manobhir bhāvyañ cira-kāla-sthitaye cāsya
+<lb n="24"/>prasādasya śīlā-paṭṭaka-śāsanañ ca prasādī-kṛtam iti svayam ājñāpi cā
+<lb n="25" break="no"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ya <gap reason="illegible" precision="low" quantity="1" unit="character"/> ñci-rehaṅ kāryam utpadyate tac ca svayam pāñcālikair nirṇetuṃ na śakya<supplied reason="undefined">te ta</supplied>
+<lb n="26" break="no"/>d<supplied reason="undefined">ā</supplied> tad antarāsanena vicārayitavyaṃ yāś ca goṣṭhyo nava-gṛha-pratibaddhās t * <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="27"/>cāṭa-bhaṭānām apraveśyā eva yā cāsyāvasthā tāmra-śāsane likhitābhūt t * <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="28"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> vasthayā <gap reason="illegible" precision="low" quantity="1" unit="character"/> ikā <gap reason="illegible" precision="low" quantity="2" unit="character"/> nivāsi-madhsūdanasvāmī pāñcālika-sāmānya iti
+<lb n="29"/><supplied reason="undefined">dūta</supplied>kaś ca daṇḍa-nā<supplied reason="undefined">ya</supplied>ko nṛpa-devaḥ saṃvaT <num value="71">70 1</num> kārtika-śukla-dvitīyāyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

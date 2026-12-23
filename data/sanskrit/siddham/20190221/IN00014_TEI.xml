@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Udayagiri Cave 8 Inscription of the Time of Candragupta II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00014</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>siddham</ab>
+					<!-- Siddham is written on the left margin, just before the beginning of line 3. -->
+				</div>
+				<div type="textpart" subtype="body">
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="1"/>
+								<unclear>ya</unclear>d a<unclear>ṃ</unclear>tar-jjyotir arkkābham</l><l>u<unclear>r</unclear>vvy<unclear>ā</unclear><supplied reason="undefined">m</supplied> <seg met="**.=.*"><gap reason="illegible" quantity="6" unit="character"/></seg>
+								<!-- Bhandarkar suggests urvvyām asulabhaṃ nṛṣu. Sircar: urvvyāṃ bhāti nirantaram. Willis (2009, with suggestions from Whitney Cox and Hans Bakker): urvvyāṃ tu durlabhaṃ nṛṣu. --></l></lg><lg type="halfverse" n="cd"><l>
+								<seg met="****.="><gap reason="illegible" quantity="6" unit="character"/></seg> -vyāpi</l><l>candragu<unclear>ptākhya</unclear>m adbhutaM <num value="1">1</num>
+								<!-- Bhandarkar suggests tat sudhī-hṛdaya-vyāpi for the lacuna (Willis accepts). Sircar: divā-vibhāvarī-vyāpi. --></l>
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="2"/>
+vikramāvakraya-krītā</l><l>dāsya-nyagbhūta-<unclear>pā</unclear>rtthiv<unclear>ā</unclear></l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<seg met="***"><gap reason="illegible" quantity="3" unit="character"/></seg> m anusaṃraktā</l><l>dharmma <seg met="**.=.*"><gap reason="illegible" quantity="6" unit="character"/></seg> <num value="2">2</num>
+								<!-- Note Fleet reads mānasaṃraktā; Bhandarkar is says it looks more like m anu and conjectures pṛthvī yam anusaṃraktā and dharma-san-naya-pālitā for the lacunae. The u mātrā under n is indeed quite conspicuous, unlikely to be a flaw in the rock. Sircar suggests the restoration yasya śāsana-saṃraktā dharmajñasya vasundharā. --></l>
+						</lg></lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="3"/>
+tasya rājādhirājarṣer</l><l>acin<supplied reason="undefined">t</supplied>yo <seg met="*."><gap reason="illegible" quantity="2" unit="character"/></seg> <supplied reason="undefined" cert="low">ka</supplied>rmmaṇaḥ
+								<!-- Fleet suggests acintyojjvala or acintyoddhata (but where? not in CII3, that I can see); Bhandarkar votes for acintyodāra. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+anvaya-prāpta-sācivyo</l><l>vyā <seg met="**"><gap reason="illegible" quantity="2" unit="character"/></seg> <supplied reason="undefined">san</supplied>dh<supplied reason="undefined">i</supplied>v<supplied reason="undefined">i</supplied>grah<unclear>e</unclear> <num value="3">3</num>
+								<!-- Fleet restores the lacuna as vyāpṛtasandhivigrahaḥ; Bhandarkar says this makes no sense and is unmetrical to boot (as pointed out already by Bühler; the second and the third syllable is not supposed to be simultaneously short). Bhandarkar conjectures vyāsṛṣṭas sandhivigrahe --></l>
+						</lg></lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="4"/>
+kautsaś śāba iti khyāto</l><l>vīrasenaḥ kulākhyayā</l>
+						</lg><lg type="halfverse" n="cd"><l>
+śabdārttha-nyāya-loka-jñax</l><l>kavif pāṭaliputrakaḥ <num value="4">4</num></l>
+						</lg></lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="5"/>
+kṛtsna-pṛthvī-jayārtthena</l><l>rājñaiveha sahāgataḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+bhaktyā bhagavataś śambhor</l><l>gguhām etām akāraya<unclear>T</unclear> <num value="5"><unclear>5</unclear></num></l>
+						</lg></lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,16 @@
+[parsed] 518 records -> C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\sanskrit\sanskrit_parsed.jsonl
+  siddham_20190221                  427 texts,   465286 chars
+  dharma_tfb-maitraka-epigraphy      88 texts,   333715 chars
+  dharma_tfa-sii-epigraphy            3 texts,      903 chars
+  total chars: 799904, records with '#': 217
+  DHARMA skipped XML: 2
+    tfb-maitraka-epigraphy/Maitraka02-Arlo.xml: XMLSyntaxError: Opening and ending tag mismatch: TEI line 4 and teiHeader, line 85, column
+    tfb-maitraka-epigraphy/maitraka_02_ollett_2019-09-18.xml: XMLSyntaxError: Opening and ending tag mismatch: app line 112 and ab, line 126, column 14 
+
+--- sample siddham: siddham:IN00001 ---
+  constituted: # ─ütasa # sphura # ita # raita # yasya ß╣àgcita-sukha-manasaß╕Ñ ┼¢─üstra-tattv─ürttha-bharttuß╕Ñ # stabdho # sa-vya-┼¢r─½-virodh─ün budha-guß╣çita-guß╣ç─üj├▒─ühat─ün eva kß╣¢tv─ü vidval-loke 'vin─ü┼¢i sß╣¡a-bahu-kavit─ü-k─½rtti r─üjya bhunakti ─üyai─½t
+  diplomatic:   # ─ütasa # sphura # ita # raita # yasya ß╣àgcita-sukha-manasaß╕Ñ ┼¢─üstra-tattv─ürttha-bharttuß╕Ñ # stabdho # -vya-┼¢r─½-viraudh─ün budha-guß╣çita-guß╣ç─üj├▒─ühat─ün eva kß╣¢tv─ü vidval-loke vi sß╣¡a-bahu-kavit─ü-k─½rtti r─üjya bhunakti y─½ty upaguhy
+
+--- sample dharma: dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00002.xml ---
+  constituted: svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasapatna maß╣çß╕ìal─übhogasaß╣üsaktasaß╣üprah─üra┼¢atalabdhaprat─üpaß╕Ñ prat─üpopanatad─ünam─ün─ürjjavop─ü rjjit─ünur─ügo nuraktamolabhß╣¢tamitra┼¢reß╣ç─½bal─üv─üptar─üja┼¢r─½ß╕Ñ paramam─ühe┼¢va
+  diplomatic:   svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasapatna maß╣çß╕ìal─übhogasaß╣üsaktasaß╣üprah─üra┼¢atalabdhaprat─üpaß╕Ñ prat─üpopanatad─ünam─ün─ürjjatop─ü rjjit─ünur─ügo nuraktamolabhß╣¢tamitra┼¢reß╣ç─½bal─üv─üptar─üja┼¢r─½ß╕Ñ paramam─ühe┼¢va

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Adisvara Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02059</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti mānagṛhād aneka-dig-antara-prathita-pṛthu-parākramo licchavi-kulālaṅkāra-bhūto bhaṭṭāra
+<lb n="2" break="no"/>ka-mahārāja-śrī-dhruvadevas tat-puraḥsaraḥ kailāsa-kūṭa-bhavanād asulabha-nṛpati-guṇāvabhāsi
+<lb n="3" break="no"/>ta-sakala-mahī-maṇḍalo bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyātaḥ
+<lb n="4"/>śrī-jiṣṇuguptaḥ kuśalī choguṃyūbīsāmātalañjū-grāmeṣu nivāsam upagatān kuṭumbinaḥ pradhāna-pu
+<lb n="5" break="no"/>rassarān kuśalenā<supplied reason="undefined">bhā</supplied>ṣya samājñāpayati viditam bhavatu bhavatāṃ rāja-putra-nandavarmaṇā
+<!--L5. Gnoli actually prints rājāputra here.  -->
+<lb n="6"/>sva-pitū rāja-putra-jiṣṇuvarmaṇo mātur vatsadevyā bhrātṛṇāñ ca śrī-bhīmavarma-prabhṛtīnāṃ sva
+<lb n="7" break="no"/>r-loka-sukhopabhoga-paramparāviccheda-hetor bhagavato nātheśarasya pratiṣṭhānaṃ yad tad asyai
+<lb n="8" break="no"/>va pratipādanāya vijñaptair asā <gap reason="illegible" precision="low" quantity="2" unit="character"/> salañju-grāmeṣu <gap reason="illegible" precision="low" quantity="5" unit="character"/> dakṣiṇa-paścimottarā
+<lb n="9" break="no"/>ṇām atisṛ<supplied reason="undefined">ṣṭe</supplied>na <gap reason="illegible" precision="low" quantity="2" unit="character"/> ya <gap reason="illegible" precision="low" quantity="19" unit="character"/> <unclear cert="low">sa</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">khaś</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> ko
+<lb n="10" break="no"/>ṭṭaṅ kṛtvā prati<supplied reason="undefined">pād</supplied>ita <gap reason="illegible" precision="low" quantity="7" unit="character"/> bhi <gap reason="illegible" precision="low" quantity="10" unit="character"/> paripālanīya <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="11"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> tra pā <gap reason="illegible" precision="low" quantity="2" unit="character"/> tra <gap reason="illegible" precision="low" quantity="25" unit="character"/>
+<lb n="12"/>pra<unclear cert="low">ta</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> pratipa <gap reason="illegible" precision="low" quantity="12" unit="character"/> ñca <gap reason="illegible" precision="low" quantity="2" unit="character"/> kṣapay<unclear cert="low">air</unclear> ati <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> vipāka <gap reason="illegible" precision="low" quantity="16" unit="character"/> t tad-anuṣ <gap reason="illegible" precision="low" quantity="2" unit="character"/> rha <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">ti</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> yamo <unclear cert="low">sya</unclear>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="17" unit="character"/> <supplied reason="undefined">dūtaka</supplied>ś cātra yuvarāja-śrī-viṣṇugupta iti
+</p>
+</div>
+</body>
+</text>
+</TEI>

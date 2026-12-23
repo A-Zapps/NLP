@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kisipidi Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02025</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<!--Regmi XLI
+CHECK: it shouldn't be Regmi XLII, should it?
+Metadata says: #Regmi_1983a:37-38, 39-40, which is a bit confusing.
+CHECK: Again, it is unclear what ()s and square brackets mean in Regmi.
+My conjecture is this:
+()s are supplied, square brackets are unclear. -->
+<p>
+<lb n="1"/><unclear cert="low">oṃ</unclear> svasti mānagṛhād bappa-pādānu<unclear cert="low">dhyā</unclear>to bhaṭṭāraka-
+<lb n="2"/>mahārāja-śrī-gaṇadevaḥ kuśalī śītāṭikā-
+<lb n="3"/>tale kicapriciṅ-grāme yathā pradhāna-brāhmaṇa-
+<lb n="4"/>purassarān sarvvān eva kuṭumbinaḥ kuśalam pṛṣṭvā
+<lb n="5"/>mānayati pūrvva-rājabhir yyuṣmākaṃ kuthera-śuly-adhikara
+<!--L5. śulyadhi- sic in Regmi. -->
+<lb n="6" break="no"/>ṇābhyān na praveṣṭavyam ity anugrahaḥ kṛto <supplied reason="omitted">'</supplied>dhunā mayā
+<lb n="7"/>sarvva-daṇḍa-nāyaka-mahā-pratihāra-śrī-bhaumagupta-vijñā
+<lb n="8" break="no"/>pitena liṅgval-māpcokādhikaraṇabhyāñ cāparādha-ddhā
+<!--L8. karaṇabhyāñ sic in Regmi. -->
+<lb n="9" break="no"/>reṇa caturbhir apy adhikaraṇair nna praveṣṭavyam iti sthiti-pa
+<lb n="10" break="no"/>ṭṭakeṇa prasādaḥ kṛtas tad yūyam evaṃ viditvā yathaiva pūrvvam ājñā-
+<lb n="11"/>śravaṇa-vidheyās tathaivāvalagana-<unclear cert="low">parā bhūtvā nirvvṛta-viśvastāḥ</unclear>
+<!--L11. parā etc. is conjectural, says Regmi CHECK: does this mean that square brackets are supplied rather than unclear, which was my impression?  -->
+<lb n="12"/>sukham prativatsyatha ye cāsmad-<choice><sic>b</sic><corr>v</corr></choice>aṃśyā <unclear cert="low">rājāno bhavitāras tai</unclear>
+<lb n="13" break="no"/>r api dharmma-gurūbhir gurū-kṛta-prasādānuvarttibhir iyam ā
+<lb n="14" break="no"/>jñā pratipālanīyeti dūtakaś cāttra bavbhruvarmmā brahmuṅ
+<lb n="15"/>prasādaguptavārtte vyavaharatīti|| saṃvaT <num value="482">400 80 2</num>
+<lb n="16"/>śrāvaṇa-śukla-pratipadi <num value="1">1</num>
+</p>
+<!-- Gnoli's reconstruction of IN02022-25:
+<p>
+<lb n="1"/>oṃ svasti mānagṛhād bappa-pādānuddhyāto bhaṭṭāraka-ma
+<lb n="2" break="no"/>hārāja-śrī-gaṇadevaḥ kuśalī śītāṭikātale tegval-<supplied reason="undefined">grā</supplied>
+<lb n="3" break="no"/>me yathā-pradhāna-brāhmaṇa-purassarān sarvvān eva ku
+<lb n="4" break="no"/>ṭumbinaḥ kuśalam pṛṣṭvā mānayati pūrvva-rājabhir yyu
+<lb n="5" break="no"/>ṣmākaṃ kūtherśully-adhikaraṇābhyān na praveṣṭavyam ity a
+<lb n="6" break="no"/>nugrahaḥ kṛtako <supplied reason="omitted">'</supplied>dhunā mayā sarvva-daṇḍa-nāyaka-
+<lb n="7"/>mahā-pratihāra-śrī-bhaumaguptānujñāpitena liṅgval
+<lb n="8" break="no"/>māpcokādhikaraṇābhyām pañcāparādha-dvāreṇa ca
+<lb n="9" break="no"/>turbhir apy adhikaraṇair nna praveṣṭavyam iti sthiti-paṭṭa
+<lb n="10" break="no"/>keṇa prasādaḥ kṛtas tad yūyam evam viditvā yathai
+<lb n="11" break="no"/>va pūrvvam ājñā-śravaṇa-vidheyās tathaivāvalagana-pa
+<lb n="12" break="no"/>rā bhūtvā nirvṛta-viśvastāḥ sukham prativatsyatha ye cā
+<lb n="13" break="no"/>smad-vaṃśyā rājāno bhavitāras tair api dharmma-gurubhi
+NOTE :L13. bhavitāras from corrigenda
+<lb n="14" break="no"/>r guru-kṛta-prasādānuvarttibhir iyam ājñā prati
+<lb n="15" break="no"/>pālanīyeti dūtakaś cāttra vastra varmmā brahmuṃ
+NOTE L15. vastra:  reading doubtful. brahmuṃ: Cf. inscr. XIII. line 23. and XV, line 14
+<lb n="16"/>prasādaguptavārtte vyavaharatīti saṃvaT
+<lb n="17"/><num value="482">400 80 2</num> śrāvaṇa-śukla-pratipadi<supplied reason="omitted">||</supplied>
+</p>-->
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,16 @@
+probe record id=264593 len=106: d m memoriae aciliae quartillae theseus caesaris n ser ver ppositus pedisequis f f coniugi optumae b m d s
+beam=  1 known n=1  time=    3.6s n_preds=1 gap='o' top_contains_gap=True top_score=0.9570
+beam=  1 unk n=1    time=    0.4s n_preds=1 gap='o' top_contains_gap=True top_score=0.9164
+beam=  1 known n=5  time=    1.0s n_preds=1 gap='rtill' top_contains_gap=True top_score=0.7807
+beam=  1 unk n=5    time=    2.5s n_preds=1 gap='rtill' top_contains_gap=False top_score=0.6591
+beam=  1 known n=20 time=    3.8s n_preds=1 gap='aciliae quartillae t' top_contains_gap=False top_score=0.0017
+beam=  1 unk n=20   time=    1.2s n_preds=1 gap='aciliae quartillae t' top_contains_gap=False top_score=0.7744
+beam= 10 known n=1  time=    0.2s n_preds=10 gap='o' top_contains_gap=True top_score=0.9570
+beam= 10 unk n=1    time=   11.0s n_preds=10 gap='o' top_contains_gap=True top_score=0.9164
+beam= 10 known n=5  time=    2.9s n_preds=10 gap='rtill' top_contains_gap=True top_score=0.7819
+beam= 10 unk n=5    time=   35.0s n_preds=10 gap='rtill' top_contains_gap=False top_score=0.6591
+beam= 10 known n=20 time=   13.0s n_preds=10 gap='aciliae quartillae t' top_contains_gap=False top_score=0.0030
+beam= 10 unk n=20   time=   42.3s n_preds=10 gap='aciliae quartillae t' top_contains_gap=False top_score=0.7744
+beam=100 known n=1  time=    0.3s n_preds=25 gap='o' top_contains_gap=True top_score=0.9570
+beam=100 unk n=1    time=  234.7s n_preds=100 gap='o' top_contains_gap=True top_score=0.9164
+beam=100 known n=5  time=   21.3s n_preds=100 gap='rtill' top_contains_gap=True top_score=0.7819

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Grant of Samudragupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00003</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/><g type="mangala"/>
+						<!-- The mangala sign, which Bhandarkar transcribes as "oṃ," is to the left of the margin and perhaps slightly above the first line. It is very unclear on my facsimile but seems to resemble a figure 8. Sircar calls it a symbol "for siddhaṃ later pronounced as oṃ siddhiḥ or siddhir astu". -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>svast<supplied reason="undefined">i</supplied><supplied reason="omitted">|</supplied> mahā-nau-hasty-aśva-jaya-skandhāvārānandapura-vāsakāt <unclear>sar</unclear>vvarā<unclear>joc</unclear>ch<unclear>e</unclear>ttu<supplied reason="omitted">f</supplied> pṛthivyām apratirathasya catur-udadhi-sali<unclear>l</unclear>ā<unclear>s</unclear>vā
+						<!-- Lielukhine reports that Sastri (1931?) read the place as nūpuravāsakāt. Actually, nū is possible (there is a similar nū in the Kahaum inscr), but then we'd have to read the na of skandhāvārāna as a halanta n, for which there is no indication. -->
+						<!-- Bhandarkar suggets reading °ucchettu as °ucchettā, and also emends all the following genitives to nominative - I say just accept the text as it is; there's been plenty of discussion of the conflict of these genitives with the nominative in L4. -->
+						<lb break="no" n="2"/>dita-yaśaso dhanada-varuṇendrānta<supplied reason="omitted">ka</supplied>-samasya kṛtānta-paraśor nyāyāgatāneka-go-hiraṇya-koṭi-pradasya cirotsa<unclear>nn</unclear>ā<lb break="no" n="3"/>śvamedhāharttur mmahārāja-śrī-gu<supplied reason="omitted">pta</supplied>-prapauttrasya mahārāja-śrī-ghaṭotkaca-pauttrasya mahārā<unclear>jādhi</unclear>rāja-<unclear>śrī-candragupta</unclear>-puttra
+						<lb break="no" n="4"/>sya licchavi-dauhittrasya mahādevyāṅ kumāradevyām utpannaf parama-bhāgava<unclear>to mahā</unclear><supplied reason="undefined">rājādh</supplied><unclear>i</unclear><supplied reason="undefined">rāja</supplied>-śrī-<unclear>samu</unclear><supplied reason="undefined">dragu</supplied>ptaḥ vāvi<unclear>r</unclear>i<unclear>k</unclear>ṣya<unclear>ra</unclear>-
+						<!-- Lielukhine had tāvi(rguṇya) as his guess for the toponym. I follow Bhandarkar but all I see is (vāvi#ri#ṣya). Bhandarkar seems to have seen a plain ri here [not a subscript r], since he transcribes the name as Vāvirikshyara in his translation. -->
+						<lb n="5"/>vaiṣay<unclear>i</unclear>ka-bhadrapuṣkaraka-grāma-kri<unclear>vilā</unclear>-vaiṣayika-<unclear>pūrṇṇanā</unclear>ga-grā<unclear>mayoḥ brāhmaṇa-puroga</unclear>-grā<unclear>ma</unclear>-valatkoṣābhyām āha<supplied reason="omitted">|</supplied>
+						<!-- Ghosh reads the second viṣaya as Krimilā; Bhandarkar says estampages don't support this, but Krivilā is "practically the same thing as" Krimilā -->
+						<!-- Note that on the basis of the Gaya plate, the dual is not because there is one koṣa officer for each village, but because there is a pair: a brāhmaṇapuroga and a grāmavalatkoṣa? -->
+					</p>
+					<p>
+						<lb n="6"/>eva<unclear>ṃ</unclear> cāha<supplied reason="omitted">|</supplied> viditam bo bhavatv eṣau grā<unclear>m</unclear>au <unclear>mayā mā</unclear>tā-pittror ātmana<unclear>ś ca puṇyābhivṛddha</unclear>ye jayabhaṭṭi-svāmine
+						<!-- Bhandarkar has evañ cāha without any indication of uncertainty, but the thing after va looks like cā, not ñcā to me. Lielukhine has eva[#ṃ] and there's definitely a dot over the va, though it may or may not be an anusvāra. Lielukhine (probably citing Sircar) also suggests emending to evaṃ cārtho vidito. This seems unnecessarily to me, but if emending, then perhaps less invasive to emend to etaṃ cārthaṃ viditaṃ, a credible if incorrect construction. For the next bit, I think it could be viditamvo as easily as viditambo. -->
+						<!-- There is a dot like an anusvāra above the ta of viditam, but Ghosh_1939-40:53n1 says this is a hole due to damage. -->
+						<lb n="7"/><gap reason="lost" precision="low" quantity="4" unit="character"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> <unclear>sopari</unclear>karo<unclear>ddeśenāgrahāratvenātisṛṣ</unclear>ṭaḥ tad yuṣmābhir asya
+						<lb n="8"/>ttr<unclear>ai</unclear>vidyasya śro<unclear>ttr</unclear>avyam ājñā ca karttavyā <unclear>sarvve ca samu</unclear>citā grā<supplied reason="omitted">ma</supplied>-pratyā<unclear>yāmeyā</unclear> hira<unclear>ṇ</unclear>yādayo deyā na <choice><sic>caitā</sic><corr>ceta</corr></choice>f pra
+						<!-- Bhandarkar reads ca (printing it as clearly legible) before ttraividyasya at the beginning of l8; there may or may not be a character there, but it seems unnecessary and is not read by Ghosh, nor by Agrawala. -->
+						<!-- For śrottravyam, previous editors read śrottavyam (which may be a simple mistake under the influence of karttavyā), but I think the character is more likely to be ttra, and this is a credible hypersanskritisation. -->
+						<!-- Bhandarkar prints kartavyā, but the text is clearly karttavyā.-->
+						<!-- Bhandarkar reads grā[+ma]pratyāye(na), but (na) is out of the question. Lielukhine has pratya[+yā]meya. I believe the correct reading is pratyāyāmeyā, though the diacritics on the two yā-s bend to the left rather than to the right. -->
+						<!-- grā[+ma] should perhaps be marked up as an abbreviation rather than as omitted character? Probably not, abbreviation in a compound would be funny. -->
+						<!-- Lielukhine reads na cetaf for na caitāf, which seems to make more sense; the characters, however, doo look like caitāf so I've added this as an emendation. Sircar emends to caitat.-->
+						<lb break="no" n="9"/><unclear>bhṛ</unclear>ty anena ttraividyenānya-grāmādi-karada-kuṭumbi-kā<unclear>rukāda</unclear>yaf praveśayi<unclear>ta</unclear>vyā <unclear>a</unclear>nyathā niyatam āgrahārā<unclear>kṣepaḥ</unclear>
+						<!-- For my anyathā Bhandarkar and Agrawala read nānyathā, but a full vowel A fits what is visible of the inscription, is phonologically correct, and matches the Gaya version which has manyathā, obviously a misreading of Anyathā. Ghosh in fact does read (a)nyath(ā). -->
+						<lb n="10"/><unclear>sy</unclear>ād iti<g type="closer"/>
+						<!-- L10. iti is followed by some sort of damaged punctuation sign (a figure 6 rotated 90 degrees clockwise?), then 3 short horizontal strokes, then a space of about 5 akṣaras. I'm marking up the sign combination as a closer glyph; space marked as part of the date paragraph. -->
+					</p>
+					<p>
+						<space quantity="5" unit="character"/> sambat <num value="5">5</num> <space quantity="1" unit="character"/> māgha di <num value="2">2</num> <space quantity="1" unit="character"/> ni<choice><unclear>b</unclear><unclear>v</unclear></choice>addha<choice><unclear>ḥ</unclear><unclear>M</unclear></choice>
+						<lb n="11"/>anugrāmākṣapaṭalādhikṛta-mahāpīlūpati-mahāvalādhikṛta gopasvām<supplied reason="omitted">y</supplied>-ādeśa-likhitaḥ
+						<!-- Bhandarkar actually reads anyagrām° at the beginning, but even his editor adds a footnote (p227n22) that "the reading seems to be anu" and it does. It is, however, clearly anya in the Gaya plate - but is that any better? And why should we prefer the testimony of a forged document which seems to have a number of copying errors? Maybe anu+grāmam indeclinable, in compound, the chief notary (akṣapaṭalādhikṛta) in charge of each and every (anu-) village? Sounds to me more plausible than "officer of another village" (Sharma, Names in Gupta Inscriptions) or "of Anyagrāma" (Bhandarkar). -->
+						<lb n="12"/><supplied reason="lost" cert="low">dūtaḥ</supplied> <supplied reason="undefined">ku</supplied><unclear cert="low">mā</unclear>ra-śrī-candraguptaḥ
+						<!-- Bhandarkar prints [#dūtaḥ kumā] as a single supplied bit. In fact we have, before the clear ra, a single smudged character that may be ma (or any number of other things), preceded by a larger blotch 2-3 characters in extent, which seems a bit small to cover "dūtaḥ ku". So while kumāra sounds plausible, I have very strong doubts about dūtaḥ. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

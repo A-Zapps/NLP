@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sohnag Seal Inscription of Avantivarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00148</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>catus-samudrātikkrānta-kīrttiḥ pratāpānurāgopanatānya-rāj<choice><sic>ā</sic><corr>o</corr></choice>
+varṇṇāśrama-vyavastḥāpana-pravṛtta-<lb n="2"/>cakkraś cakkradhara iva prajānām artti-haraḥ śrī-mah<unclear>ā</unclear>rāja-harivarmm<unclear>ā</unclear> tasya puttras tat-pādānuddhyāto ja<lb break="no" n="3"/>yasvāminī-bhaṭṭārikā-devyām utpannaḥ
+śrī-mahārājādityavarmmā tasya puttras tat-pādānuddhyāto <sic>jayasvāminī</sic>-<lb n="4"/>bhaṭṭārikā-devyām utpannaḥ śrī-mahārājeśvaravarmmā tasya puttras tat-pādānuddhyāta upaguptā-bhaṭṭārikā-<lb n="5"/>devyām utpanno mahārājādhirāja-śrī-īśāna-varmmā tasya puttras tat-pādānuddhyāto <lb n="6"/>lakṣmīvatī-bhaṭṭārikā-mahādevyām utpanno mahārājādhirāja-śrī-śarvvavarmmā <lb n="7"/>tasya puttras tatpādānuddhyāta <unclear>indra</unclear>-bhaṭṭārikā-mahādevyām utpanna<supplied reason="omitted">ḥ</supplied> parama-māheśvaro <lb n="8"/>mahārājādhirāja-śrī-<unclear>avantivarmmā</unclear> maukhariḥ<supplied reason="omitted">||</supplied>
+					<!-- Note the repetition of the name Jayasvāminī in l3; the mother of Īśvaravarman should be Harṣaguptā. Probably a scribal mistake. -->
+					<!-- Vats notes that the last two lines are badly worn throughout, and that the name of Avantivarmmā is "quite distinct" in the original even though it is quite illegible in the photograph. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

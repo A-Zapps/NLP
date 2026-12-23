@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Belora Charter Fragment B3 of Pravarasena II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00161</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="3recto"/>
+					<!-- I number the pages of these Belora plates as they would have stood in a three-plate document, though I restart line numbers in each. -->
+					<lb n="1"/>ucitā<choice><sic>ś</sic><corr>ṃ</corr></choice> cāsya pūrvva-rājānumatāṃ cāturvvaidya-grāma-maryyādā<choice><sic>n</sic><corr>m</corr></choice> vitarāmas<supplied reason="omitted">|</supplied> tad yathā a-kara-dāyi
+					<lb n="2"/>a-bhaṭa-cch<choice><sic>a</sic><corr>ā</corr></choice>tra-prāveśya a-pārampara-go-balivarddaḥ a-puṣpa-kṣ<choice><sic>i</sic><corr>ī</corr></choice>ra-sandoha a-cārāsana-ca
+					<lb break="no" n="3"/>rmmāṅgāra a-lavaṇa-<space type="hole" quantity="1" unit="character"/>klinna-kleṇi-khanakaḥ sarvva-veṣṭi-parihāra-parihṛtaḥ sa-nidhiḥ sopa
+					<lb break="no" n="4"/>nidhiḥ sa-k<choice><sic>li</sic><corr>ḷ</corr></choice>ptopak<choice><sic>li</sic><corr>ḷ</corr></choice>pta <choice><sic>a</sic><corr>ā</corr></choice>candrāditya-kālīya<unclear>ḥ</unclear> putra-pautrānugāmikaḥ bhuñjat<choice><sic>ā</sic><corr>o</corr></choice>
+					<lb n="5"/>na kenacid vyāghāta<unclear>x ka</unclear>rttavyaḥ sarvva-k<choice><sic>ṛ</sic><corr>ri</corr></choice>yābhis sa<supplied reason="omitted">ṃ</supplied>rakṣitavyaf parivarddhayitavyaś ca| yaś c<choice><sic>a</sic><corr>ā</corr></choice>smac-chā
+					<lb break="no" n="6"/>sanam agaṇayamānaḥ svalpām api paribādhā<choice><sic>n</sic><corr>ṅ</corr></choice> kuryyāt <choice><sic>kārayira</sic><corr>kārayeta</corr></choice> vā asya brāhmaṇair vveditasya
+					<pb n="3verso"/>
+					<lb n="7"/>sa-daṇḍa-nigraha<supplied reason="omitted">ṃ</supplied> kuryyāma||
+					<!-- In l1 Mirashi prints cāturrvaidya in CII5, but correctly with rvvai in E24. -->
+					<!-- I do not supply endings in line 2. Mirashi carefully corrects everything to a neuter to agree with grāmadvayam, noting that the masculine forms used here were "blindly copied" from a standard text in which the donation was grāmaḥ. But on the one hand we cannot be sure at all that this plate went with a grāmadvaya donation, and on the other, we did have a masculine instead of neuter very close to grāmadvaya. -->
+					<!-- Mirashi emends veṣṭi in l3 to viṣṭi. -->
+					<!-- Much of this face is next to illegible in the rubbing. In l3, Mirashi corrects to kiṇva-kreṇi, but I only keep his reading of the original, which may, however, be incorrect. -->
+					<!-- In l4 Mirashi prints a-klipto° in CII5 (emending to sa-kḷpto°); his text is correctly sa-klipto in EI24 (so the emendation in CII5 is probably only for the ḷ and the neuter ending, and the a is a typo in the main text). -->
+					<!-- The punctuation sign in l5 seems to be a short dash. -->
+					<!-- The punctuation sign in l7 is a double short dash, much like a colon. -->
+				</p>
+				<p>
+asmi<supplied reason="omitted">ṃ</supplied>ś ca dharmmādara-karaṇe atītāneka-rāja-<choice><sic>dattāṃ </sic><corr>datta-</corr></choice>sañcint<surplus>y</surplus>ana-paripā
+					<lb break="no" n="8"/>lana<supplied reason="omitted">ṃ</supplied> kṛta-pu<choice><sic>n</sic><corr>ṇ</corr></choice>yānukīrttana-parihārārtthaṃ na kīrttayāmaḥ<supplied reason="omitted">|</supplied> vyāsa-gītau cātra ślokau pramāṇī-
+					<lb n="9"/>karttavyau|
+					<!-- In l8 Mirashi prints the anusvāra of °ārtthaṃ as supplied (in both his editions). The anusvāra seems clear in the rubbing. -->
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattām para-dattā<supplied reason="omitted">ṃ</supplied> v<surplus>v</surplus>ā <space quantity="1" unit="character"/></l><l>hared <choice><sic>vā</sic><corr>yo</corr></choice> vai vasundharā<supplied reason="omitted">ṃ</supplied><space quantity="1" unit="character"/></l>
+					</lg><lg type="halfverse" n="cd"><l>gavā<supplied reason="omitted">ṃ</supplied> śata-sahasrasya|</l><l>hantur ha<lb break="no" n="10"/>rati duṣkṛta<supplied reason="omitted">ṃ</supplied>| <space type="hole" quantity="2" unit="character"/></l>
+						<!-- L10. After duṣkṛta, Mirashi in EI prints a single daṇḍa and supplies another; in CII5 he prints a supplied double daṇḍa followed by an original double daṇḍa! There certainly is something after ta; it may be a very small halanta M or a punctuation sign. Given the tiny halanta T in the next verse, perhaps this is a trace of a similarly tiny M. -->
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><choice><sic>ṣaṣṭhi</sic><corr>ṣaṣṭiṃ</corr></choice> varṣa-sahasrāṇi <space quantity="1" unit="character"/></l><l>svargge modati bhūmi-daḥ<supplied reason="omitted">ḥ</supplied>|</l>
+					</lg><lg type="halfverse" n="cd"><l>ācchettā cā<lb break="no" n="11"/>numantā ca <space quantity="1" unit="character"/></l><l>tāny eva narake vaseT</l>
+						<!-- The halanta T in l11 is a very small subscript form. -->
+					</lg></lg>
+				<p>saṃvatsare <sic>ekādaśame</sic> <num value="11">10 1</num> kārttika-śukla-pakṣa-
+					<lb n="12"/>trayodaśyā<supplied reason="omitted">ṃ</supplied> <num value="13">10 3</num> sen<choice><sic>a</sic><corr>ā</corr></choice>patau citravarmmāṇinā likhita<supplied reason="omitted">M</supplied>|<g type="closer"/>
+					<!-- Senāpatau in l12 is probably meant for senāpatinā, though Mirashi does not say so. -->
+					<!-- For citravarmmāṇinā, Mirashi suggests haplography for citravarmmamaṇinā. -->
+					<!-- The final punctuation seems to be a horizontal dash, slightly longer than those in the text. Mirashi says that "There is an ornamental mark after this [daṇḍa] followed by two daṇḍas and a horizontal stroke." Only some traces are discernible in the rubbing; the mark may be a circle consisting of about 8 dots with another dot at the centre, possibly followed by some additional verticals and a horizontal. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Junagadh Rock Inscription 1 of the Time of Skandagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00032</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<g type="mangala"/> <unclear>s</unclear>iddhaM<supplied reason="omitted">|</supplied>
+				</p>
+				<!-- Bhandarkar says there is an 'oṃ' at the beginning, expressed by a symbol and omitted by Fleet. Agrawala does not print it and I see nothing on the facsimile, but added <g> markup. siddham is written out in letters; I'm not sure if the final m is a halanta form but what else could it be? -->
+				<lg n="1" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+śriyam abhimata-bhogyāṃ naika-kālāpanītāṃ</l>
+						<l>
+tridaśa<unclear>pa</unclear>ti-sukhārtthaṃ yo <unclear>ba</unclear>ler ājahāra|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+kamala-nila<unclear>ya</unclear>nā<unclear>yā</unclear>ḥ śāśvataṃ dhāma lakṣmyāḥ</l>
+						<l>
+							<lb n="2"/>sa jayati vijitārttir vviṣṇur atyanta-jiṣṇuḥ||
+							<!-- I'm not sure about the daṇḍas in this inscr. Bhandarkar prints most of the verse-final double daṇḍas as supplied along with the verse numbers, but prints the double daṇḍa at the end of v2 separately as unclear, and adds in a note that it's indicated by two horizontals. He also prints most, but not all, of the half-verse-final single daṇḍas as supplied. Agrawala prints most single and double daṇḍas as original (except the single daṇḍa at the half of v4, which I've marked up as supplied; also, from v13 onward, both Bhandarkar and Agrawala print single original daṇḍas at ends, supplying double daṇḍas). The facsimile is too blurred to decide for certain. This should be checked in the original, or at least a good photo. --></l>
+					</lg></lg>
+				<lg n="2" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+tad-anu jayati śaśvaT śrī-<unclear>pari</unclear>kṣipta-vakṣāḥ
+							<!-- Note no saṃdhi at caesura, halanta (small subscript) T in śaśvat*śrī. --></l>
+						<l>
+sva-bhuja-janita-vīryo rājarājā<unclear>dhirā</unclear>jaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear>na</unclear>rapati-<lb n="3"/><unclear>bh</unclear>ujagānāṃ māna-darppotphaṇānāṃ</l>
+						<l>
+pratikṛti-<unclear>ga</unclear>ruḍājñā<unclear>ṃ</unclear> nirvviṣī<unclear>ṃ</unclear> cāvakarttā||</l>
+						<!-- This nirvviṣī bit is not convincing at all. Need a look at the stone, but can't this be nirvviśeṣavakarttā or something else. -->
+					</lg></lg>
+				<lg n="3" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+nṛpati-guṇa-niketaḥ skandaguptaḥ pṛthu-śrīḥ</l>
+						<l>
+catur-udadhi-<unclear cert="low">jal</unclear>āntāṃ sphīta-paryanta-deśāM|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="4"/>avanim avanatāri<sic>r y</sic>a<sic>ḥ c</sic>akārātma-saṃsthāṃ
+							<!-- Both Bhandarkar and Agrawala print single rya, so I've kept it and marked up as sic. --></l>
+						<l>
+pitari sura-sakhitvaṃ <unclear>prāpta</unclear>vaty ātma-śaktyā||</l>
+					</lg></lg>
+				<lg n="4" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+api ca jitam <supplied reason="undefined">e</supplied>va tena prathayaṃti yaśāṃsi yasya ripavo pi <supplied reason="undefined">|</supplied>
+							<!-- For api, Fleet prints āpi, which seems to make no sense and is unmetrical (unless availing of muta cum liquida licence at prathayaṃti). Sircar notes this and prints āpa instead, remarking that it "practically" says jitameva tena iti. Bhandarkar just prints api without any note; so does Agrawala. I assume that āpi is a typo in Fleet. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+āmūla-bhagna-darppā niva<supplied reason="undefined" cert="low">rttitā</supplied> mleccha-deśeṣu||
+							<!-- Bhandarkar prints darpā, but Agrawala has rpp. -->
+							<!-- The conjecture nivarttitā is from Bhandarkar. Fleet's conjecture is nirvacanā, which Sircar also adopts. Agrawala prints niva[#santyo]; I don't know what this is supposed to agree with. -->
+							<!-- Agrawala also notes that "mleccha-deśeṣu" is "not quite distinct" in Fleet's facsimile, but "quite certain" in Indraji's eye-copy. --></l>
+					</lg></lg>
+				<lg n="5" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="5"/>krameṇa buddhyā nipuṇaṃ pradh<unclear>ārya</unclear></l>
+						<l>
+dhyātvā ca kṛtsnān guṇa-<unclear>doṣa-hetūn</unclear>|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vyap<unclear>e</unclear>tya sarvān manujendra-putrāṃl</l>
+						<l>
+lakṣmīḥ <unclear>svayaṃ</unclear> yaṃ varayāṃ cakāra||</l>
+					</lg></lg>
+				<lg n="6" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<unclear>ta</unclear>smin nṛpe <unclear>śā</unclear>sati naiva kaścid</l>
+						<l>
+dha<unclear>rmmā</unclear>d apeto manujaḥ prajāsu|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="6"/><unclear>ārtto</unclear> daridro vyasanī kadary<unclear>o</unclear></l>
+						<l>
+daṇḍena vā yo bhṛśa-pīḍitaḥ <unclear>s</unclear>yā<unclear>t</unclear>||
+							<!-- For daṇḍena vā, Fleet's original reading, adopted by Agrawala, was daṇḍ(yo) na vā. #Agrawal_1940:59 (possibly also Agrawal_1986a:28, but this needs rechecking) says daṇḍyo is Fleet's but there is no subscript y (he examined the original stone). He argues for daṇḍena, which is more than plausible. --></l>
+					</lg></lg>
+				<lg n="7" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<unclear>e</unclear>vaṃ sa jitvā pṛthivīṃ samagrāṃ</l>
+						<l>
+bhag<unclear>nā</unclear>gra-da<supplied reason="undefined">rppān</supplied> dviṣataś ca <unclear>kṛ</unclear>tv<unclear>ā</unclear>|
+							<!-- Both Bhandarkar and Agrawala print darpān with single p, and Agrawala only marks n as unclear, nothing as supplied. I take it this is all quite unclear and stick with a supplied double p. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+sarvveṣu deśeṣu vidhāya gopt<choice><sic>ṛ</sic><corr>ṝ</corr></choice>n</l>
+						<l>
+saṃcintayā<unclear>m ā</unclear>sa bahu-prakāraM||</l>
+					</lg></lg>
+				<lg n="8" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+syāt ko nurūpo <lb n="7"/>matimān vin<choice><sic>i</sic><corr>ī</corr></choice>to</l>
+						<l>
+medhā-smṛtibhy<unclear>ā</unclear>m anape<unclear>ta-bhā</unclear>vaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+satyārjav<unclear>au</unclear>dārya-nayopapa<unclear>nno</unclear></l>
+						<l>
+							<unclear>mādhurya</unclear>-dākṣiṇya-<unclear>ya</unclear>śonvitaś ca||</l>
+					</lg></lg>
+				<lg n="9" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+bhakto nurak<unclear>to</unclear> nṛ-v<unclear>i</unclear>ś<unclear>e</unclear>ṣa-yuktaḥ</l>
+						<l>
+sarvvopadhābhiś ca viśuddha-buddhiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+ānṛṇya-bhāvopagat-āntarātmā<surplus>ḥ</surplus></l>
+						<l>
+sarvvasya lokasya hite pravṛttaḥ||</l>
+					</lg></lg>
+				<lg n="10" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="8"/>nyāyārjane rthasya ca kaḥ samarthaḥ</l>
+						<l>
+syād arjitasyāpy atha rakṣaṇe ca|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+gopāyitasyāpi <unclear>ca</unclear> vṛddhi-hetau</l>
+						<l>
+vṛddhasya pātra-pratipādanāya||</l>
+					</lg></lg>
+				<lg n="11" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+sarvveṣu bhṛtyeṣv api saṃhateṣu</l>
+						<l>
+yo me praśiṣyān nikhilān surāṣṭrāN|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+āṃ jñātam ekaḥ khalu parṇadatto</l>
+						<l>
+bhārasya tasyodvahane samarthaḥ||</l>
+					</lg></lg>
+				<lg n="12" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="9"/>evaṃ viniścitya nṛpādhipena</l>
+						<l>
+naikān aho-rātra-gaṇān sva-matyā|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+yaḥ saṃniyukto rthanayā kathaṃcit</l>
+						<l>
+samyak-surāṣṭrāvani-pālanāya||</l>
+					</lg></lg>
+				<lg n="13" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+niyujya devā varuṇaṃ pratīcyāṃ</l>
+						<l>
+svasthā yathā nonmanaso babhūvu<unclear>ḥ</unclear>|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+pūrvvetarasyāṃ diśi parṇadattaṃ</l>
+						<l>
+niyujya rājā dhṛtimāṃs tathābhūT|</l>
+					</lg></lg>
+				<lg n="14" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="10"/>tasyātmajo hy ātmaja-bhāva-yukto</l>
+						<l>
+dvidheva cātmātma-vaśena nītaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+sarvvātmanātmeva ca rakṣaṇīyo</l>
+						<l>
+nityātmavān ātmaja-kānta-rūpaḥ|</l>
+					</lg></lg>
+				<lg n="15" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+rūpānurūpair lalitair vicitraiḥ</l>
+						<l>
+nitya-pramodānvita-sar<sic>v</sic>a-bhāvaḥ|
+							<!-- Both Bhandarkar and Agrawala print sarva with single v. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+prabuddha-padmākara-padmavaktro</l>
+						<l>
+nṛṇāṃ śaraṇyaḥ śaraṇ-āgatānāM|</l>
+					</lg></lg>
+				<lg n="16" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="11"/>abhavad bhuvi cakrapālito sāv</l>
+						<l>
+iti nāmnā prathitaḥ priyo janasya|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+sva-guṇair anupaskṛtair udātt<unclear>ai</unclear>ḥ</l>
+						<l>
+pitaraṃ yaś ca viśeṣayāṃ cakāra|</l>
+					</lg></lg>
+				<lg n="17" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+kṣamā prabhutvaṃ vinayo nayaś ca</l>
+						<l>
+śauryaṃ vinā śaurya-mah<supplied reason="undefined" cert="low">ā</supplied>rccanaṃ ca|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear cert="low">vākya</unclear>ṃ damo dānam adīnatā ca</l>
+						<l>
+dākṣiṇyam ānṛṇyam aś<unclear>ū</unclear>nyatā ca|</l>
+					</lg></lg>
+				<lg n="18" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+sauṃdaryam āryetara-nigrahaś ca</l>
+						<l>
+avismayo dhairyam udīrṇatā ca|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="12"/>ity evam ete tiśayena yasminn</l>
+						<l>
+avipravāsena guṇā vasanti|</l>
+					</lg></lg>
+				<lg n="19" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+na vidyate sau sakale pi loke</l>
+						<l>
+yatropamā tasya guṇaiḥ kriyeta|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+sa eva kārtsnyena guṇānvitānāṃ</l>
+						<l>
+babhūva n<choice><sic>ṛ</sic><corr>ṝ</corr></choice>ṇām upamāna-bhūtaḥ|
+							<!-- Note that nṛṇām is legitimate (and was left uncorrected above), but here it would be unmetrical and nṝṇām is required for the metre. --></l>
+					</lg></lg>
+				<lg n="20" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+ity evam etān adhikān ato nyān</l>
+						<l>
+guṇān par<unclear>ī</unclear>kṣya svayam eva pitrā|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+yaḥ saṃniyukto nagarasya rakṣāṃ</l>
+						<l>
+viśiṣya pūrvān pracakāra samyaK|
+							<!-- L12. The facsimile is useless, so I can only assume that we have a halanta K here. --></l>
+					</lg></lg>
+				<lg n="21" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="13"/>āśritya v<choice><sic>i</sic><corr>ī</corr></choice>ryaṃ <unclear cert="low">sva-bhuja</unclear>-dvayasya
+							<!-- Bhandarkar reads (uncertainly) subhuja. Agrawala (Sircar?) has svabhuja, which is far more plausible. --></l>
+						<l>
+svasyaiva nānyasya narasya darpaṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+nodvejayām āsa ca kaṃcid evam</l>
+						<l>
+asmin pure caiva śaśāsa <choice><sic>duṣṭāḥ</sic><corr>duṣṭān</corr></choice>|</l>
+					</lg></lg>
+				<lg n="22" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<!-- Agrawala (but not Bhandarkar) gives indravajrā as the metre of this verse, but I prefer to just use upajāti even for pure indra/upendra metres, especially in such a long upajāti passage. Also, v21 above is also indravajrā in the first 3 lines, but the 4th is an upendra line - so Chabra's conjecture is metrically sound. -->
+						<l>
+viśrabdham alpena śaśāsa yo smin</l>
+						<l>
+kālena lokeṣu sa-nāgareṣu|
+							<!-- I follow Bhandarkar's reading here. Agrawala (Sircar?) reads visraṃbham alpe na śaśāma yo smin kāle na lokeṣu. Need to CHECK original; what seems most plausible to me would be to read viśrambham (note ś vs s and m vs ṃ), and follow Bhandarkar in interpreting the rest. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+yo lālayām āsa ca paura-vargān</l>
+						<l>
+							<seg met="*=."><gap reason="illegible" quantity="3" unit="character"/></seg> putrān su-parīkṣya doṣāN|
+							<!-- For the lacuna, Bhandarkar (Fleet?) conjectures svān eva, which doesn't look very good (eva for iva?). His editor (Chabra?) offers piteva instead, which is plausible. Agrawala (Sircar?) conjectures svasyeva, which is OK but feels a bit awkward. --></l>
+					</lg></lg>
+				<lg n="23" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+saṃraṃjayāṃ ca prakṛtīr babhūva</l>
+						<l>
+pūrva-smitābhāṣaṇa-māna-dānaiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="14"/>niryantraṇānyonya-gṛha-praveśai<supplied reason="undefined">ḥ</supplied></l>
+						<l>
+saṃvarddhita-prīti-gṛhopacāraiḥ|</l>
+					</lg></lg>
+				<lg n="24" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+brahmaṇya-bhāvena pareṇa yuktaḥ</l>
+						<l>
+śaklaḥ śucir dāna-paro yathāvaT|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+prāpyān sa kāle viṣayān siṣeve</l>
+						<l>
+dharmārthayoś cā<supplied reason="undefined">py a</supplied>virodhanena|</l>
+					</lg></lg>
+				<lg n="25" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+yo <seg met="=.==.."><gap reason="illegible" quantity="6" unit="character"/></seg> parṇadattāt</l>
+						<l>
+sa nyāyavān atra kim asti citraṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+muktā-kalāpāmbuja-padma-śītāc</l>
+						<l>
+candrāt kim uṣṇaṃ bhavitā kadāciT|</l>
+					</lg></lg>
+				<lg n="26" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="15"/>athā krameṇāmbuda-kāla āgat<unclear>e</unclear>
+							<!-- Bühler 1891:220-221n3 argues for reading āgato, taking ambudakāla as nominative. He feels toyaṃ cannot be the subject of an intransitively used vavarṣa, but admits that varṣaṃ varṣati is attested in such a construction. --></l>
+						<l>
+n<unclear>i</unclear>dāgha-kālaṃ pravidārya toyadaiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vavarṣa toyaṃ bahu saṃtataṃ ciraṃ</l>
+						<l>
+sudarśanaṃ yena bibheda cātvarāT|</l>
+					</lg></lg>
+				<lg n="27" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+saṃvatsarāṇām adhike śate tu</l>
+						<l>
+triṃśadbhir anyair api ṣaḍbhir eva|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+rātrau dine prauṣṭhapadasya ṣaṣṭhe</l>
+						<l>
+gupta-prakāle gaṇanāṃ vidhāya|</l>
+					</lg></lg>
+				<lg n="28" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="16"/>imāś ca yā raivatakād vinirgatā<supplied reason="undefined">ḥ</supplied></l>
+						<l>
+palāśinīyaṃ sikatā-vilāsinī|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+samudra-kāntāḥ cira-bandhanoṣitāḥ</l>
+						<l>
+punaḥ patiṃ śāstra-yathocitaṃ yayuḥ|</l>
+					</lg></lg>
+				<lg n="29" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+avekṣya varṣāgama-jaṃ mahodbhramaṃ</l>
+						<l>
+mahodadher ūrjayatā priyepsunā|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+aneka-tīrānta-ja-puṣpa-śobhito</l>
+						<l>
+							<lb n="17"/>nadīmayo hasta iva prasāritaḥ|</l>
+					</lg></lg>
+				<lg n="30" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+viṣādya<unclear>mānāḥ khalu sarvato ja</unclear>nāḥ</l>
+						<l>
+kathaṃ kathaṃ kāryam iti pravādinaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+mitho hi pūrvāpara-rātram utthitā</l>
+						<l>
+vicintayāṃ cāpi babhūvur utsukāḥ|</l>
+					</lg></lg>
+				<lg n="31" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+apīha loke sakale sudarśanaṃ</l>
+						<l>
+pumā<choice><sic>ṃ</sic><corr>n</corr></choice> hi durdarśanatāṃ gataṃ kṣaṇāT|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="18"/>bhaven nu sāmbho-nidhi-tulya-darśanaṃ
+							<!-- Instead of sāmbhonidhi, Sircar reads so [+']mbhonidhi. I myself would expect yo [+']mbhonidhi but an autopsy is needed for this. --></l>
+						<l>
+su-darśanaṃ <seg met="=..=.=.*"><gap reason="illegible" quantity="8" unit="character"/></seg> <supplied reason="undefined">||</supplied></l>
+					</lg></lg>
+				<lg n="32" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<seg met=".=.==."><gap reason="illegible" quantity="6" unit="character"/></seg> vaṇe sa bhūtvā</l>
+						<l>
+pituḥ parāṃ bhaktim api pradarśya|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+dharmaṃ purodhāya śubhānubandhaṃ</l>
+						<l>
+rājño hitārthaṃ nagarasya caiva|</l>
+					</lg></lg>
+				<lg n="33" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+saṃvatsarāṇām adhike śate tu</l>
+						<l>
+							<lb n="19"/>triṃśadbhir anyair api saptabhiś ca|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+pra <seg met="=.==.."><gap reason="illegible" quantity="6" unit="character"/></seg> śāstra-vettā
+							<!-- Fleet read cettā here. Bhandarkar, Sircar and Agrawala all go for vettā, plausibly. --></l>
+						<l>
+							<unclear cert="low">viśve</unclear> py anujñāta-mahā-prabhāvaḥ|
+							<!-- Bhandarkar reads viśvo, uncertainly. Agrawala's (Sircar's?) viśve sounds more logical. --></l>
+					</lg></lg>
+				<lg n="34" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+ājya-praṇāmai<sic>ḥ</sic> vibudhān atheṣṭvā</l>
+						<l>
+dhanair dvijātīn api tarpayitvā|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+paurāṃs tathābhyarcya yathārha-mānaiḥ</l>
+						<l>
+bhṛtyāṃś ca pūjyān suhṛdaś ca dānaiḥ|</l>
+					</lg></lg>
+				<lg n="35" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="20"/>graiṣmasya māsasya tu pūrva-pa<unclear>kṣe</unclear></l>
+						<l>
+							<seg met=".=.=="><gap reason="illegible" quantity="5" unit="character"/></seg> <unclear>pra</unclear>thame hni samyaK|
+							<!-- L20. The facsimile is useless, so I can only assume that we have a halanta K here. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+māsa-dvayenādaravān sa bhūtvā</l>
+						<l>
+dhanasya kṛtvā vyayam aprameyaM|</l>
+					</lg></lg>
+				<lg n="36" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+āyāmato hasta-śataṃ samagraṃ</l>
+						<l>
+vistārataḥ ṣaṣṭir athāpi cāṣṭau|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="21"/>utsedhato nyat puruṣāṇi <unclear cert="low">sapta</unclear></l>
+						<l>
+							<seg met=".=.="><gap reason="illegible" quantity="4" unit="character"/></seg> <unclear>ha</unclear>sta-śata-dvayasya|</l>
+					</lg></lg>
+				<lg n="37" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+babandha yatnān mahatā nṛdevān</l>
+						<l>
+							<unclear cert="low">abhyarcya</unclear> samyag ghaṭitopalena|
+							<!-- Bhandarkar construes samyag in comp with ghaṭita. Given that samyak seems to be a favourite fillup word of the poet, I think it's just an adverb. I have doubts about nṛdevān abhyarcya though, I'd expect something about construction here, not ritual. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+a-jāti-duṣṭa<sic>m</sic> prathitaṃ taṭākaṃ</l>
+						<l>
+sudarśanaṃ śāśvata-kalpa-kālaM|</l>
+					</lg></lg>
+				<lg n="38" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="22"/>api ca sudṛḍha-setu-prā<unclear cert="low">nta</unclear>-vinyasta-śobha-</l>
+						<l>
+ratha-caraṇa-samāhva-krauṃca-haṃsāsa-dhūtaM|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vimala-salila <seg met="===.==.=="><gap reason="illegible" quantity="9" unit="character"/></seg></l>
+						<l>
+bhuvi ta <seg met="...==="><gap reason="illegible" quantity="6" unit="character"/></seg> da#<unclear>ā</unclear>rkaḥ śaśī ca|
+							<!-- Sircar reads ne before rkaḥ. My conjecture would be to read yāvad arkaḥ śaśī ca, but need to check original to see if it fits what we have. --></l>
+					</lg></lg>
+				<lg n="39" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="23"/>nagaram api ca bhūyād vṛddhimat-paura-juṣṭaṃ
+							<!-- Bhandarkar construes vṛddhimat as separate; I prefer to see it as in compound with paura. --></l>
+						<l>
+dvija-bahu-śata-gīta-brahma-nirnaṣṭa-pāpaṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+śatam api ca samānām īti-durbhikṣa <seg met="=*"><gap reason="illegible" quantity="2" unit="character"/></seg></l>
+						<l>
+							<seg met="......===.==.=="><gap reason="illegible" quantity="15" unit="character"/></seg> <supplied reason="undefined">||</supplied></l>
+					</lg></lg>
+				<p>
+					<unclear>iti suda</unclear>rśana-taṭāka-saṃskāra-graṃtha-racanā <unclear>sa</unclear>māptā||
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

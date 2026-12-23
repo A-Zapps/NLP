@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Manawar Charter of Rudradāsa, Year 69</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00532</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition. Re-edited by Dániel Balogh from the image at http://museumsofindia.gov.in/repository/record/nat_del-78-63-22444. RT = Ramesh & Tewari; M = Mirashi_1981a; J = Jain_U_1981; W = Wakankar_2002. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-rudradāsas samājñāpayati sarvvān e<supplied reason="undefined">vā</supplied>
+						<lb break="no" n="2"/>
+smat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya kāśyapa-sagotra-<unclear>bhagava</unclear><unclear cert="low">ddro</unclear>
+						<!-- L3. RT: bhagava××. M: bhāgajana. J: (nāgārju)na. W: bhagavatyena. My own reading is tentative but more likely than any of the other attempts.  -->
+						<lb n="3"/>
+						<choice><sic>n</sic><corr>ṇ</corr></choice>a-brāhmaṇasya dāsilakapallī-pathake s<choice><sic>u</sic><corr>ū</corr></choice>nya-grāmaka<unclear>ṃ</unclear> bhūtilakhaṭṭakaṃ brahmadeyam <unclear>ā</unclear>-
+						<!-- L3. RT: dāśilaka. M and J correctly dāsilaka. W: dāsilika.
+RT: śūnya; M: bhutya. J: bhṛtya. W: sūnya.
+RT & W: khaddakaṃ. M: kh(e)ṭṭakaṃ. J khaṭṭakaṃ (which seems most likely to me). -->
+						<lb n="4"/>
+candrā<sic>rk</sic>a-tārakā-kālīnaṃ putra-p<choice><sic>o</sic><corr>au</corr></choice>trānvaya-bhojyaṃ bhogāyaivam idānīm asyāsmābhiḥ
+						<!-- L4. RT ārka typo?  -->
+						<!-- L4. RT °ānvaya-bhogā° eyeskip?  -->
+						<lb n="5"/>
+kṛtānujñasyaitam ucitayā brahmadeyāgrāhāra-bhuktyā bhuñjataḥ kṛṣataḥ kṛṣā
+						<!-- L5. RT °syai(va)m. M: °syeta(da)bhucitayā(!); W correctly °syaitam (J. °syetam). -->
+						<lb break="no" n="6"/>
+payatas samāvāsayataś ca sarvvair evāsmat-pakṣa-tat-kulīnārakṣika-bhaṭa-cchatrājñā-
+						<lb n="7"/>
+vinirggatakādibhiḥ samanumantavyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+bhaṭṭīśvaradatta-dūtakaM<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="69">60 9</num>
+						<!-- L8 RT read the date as 67, but it is correctly 69. See Balogh_Kiss_2019 -->
+						<lb n="8"/>
+caitra śu di <num value="12">10 2</num><supplied reason="omitted">|</supplied>
+						<!-- L8. The short last line is close to, but not flush with, the right margin.  -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-rudradāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, top to bottom, characters rotated 90° clockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

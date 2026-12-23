@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kalaikuri-Sultanpur Plate of the Time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00074</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><pb n="1recto"/>
+					<!-- The editions of Sircar_1943a, Sanyal and Agrawala (who may be copying Sircar SI) differ in many small details, e.g. over what they show as clear and unclear. I'm keeping track only of major editorial differences, and mark the text up according to my reading of the facsimile. -->
+					<lb n="1"/>svasti<supplied reason="omitted">|</supplied> śṛṅgavera-vaitheya-pūrṇṇak<unclear>au</unclear>ś<unclear>i</unclear>k<unclear>ā</unclear>yāḥ āyuktakā<unclear>cyuta</unclear>dās<unclear>o</unclear> dh<supplied reason="lost">i</supplied>kara<unclear>ṇañ ca ha</unclear>stiśīrṣe <unclear>vibhītak</unclear>y<unclear>āṃ gulmagandhi</unclear>
+					<lb break="no" n="2"/>kā<unclear>yā</unclear>ṃ <unclear>dhā</unclear>nyapāṭalikāyāṃ sa<unclear>ṃ</unclear>gohāl<sic>i</sic>ṣu brāhmaṇādīn grāma-kuṭumbi<supplied reason="undefined">naḥ k</supplied>uśalam anuvarṇya bo<unclear>dhayant</unclear>i<supplied reason="omitted">|</supplied> <supplied reason="undefined">vi</supplied>ditam bo
+					<lb n="3"/>bhaviṣyati yathā iha-vīthī-kulika-bhīma-kāyastha-prabhucandra-rudradāsa-devadatta-lakṣmaṇa-kā<unclear>ntide</unclear>va-śambhudatta-kṛṣṇa
+					<lb break="no" n="4"/>dāsa-pustapāla-si<sic><unclear>ṅha</unclear></sic>nandi-yaśodāmabhiḥ vīthī-mahattara-kumāradeva-gaṇḍa-prajāpati-uma<unclear>yaśa-rā</unclear>maśarmma-jyeṣṭha
+					<lb break="no" n="5"/>dāma-svāmicandra-harisi<sic>ṅ</sic>ha-kuṭumbi-yaśoviṣṇu-kumāraviṣṇu-kumārabhava-kumārabhūti-kumāra-ya<unclear cert="low">śogu</unclear>pta-vailina<unclear cert="low">ka</unclear>-
+					<!-- As Sanyal's editor notes, the first character of l5 actually looks like do, not dā. -->
+					<!-- The segmentation of the names may be different in places; editors seem to agree on most. I'd expect a guy called kumārayaśas after all the kumāra-somethings. -->
+					<!-- At the end, Sircar reads ya(?śa)#1#stavai(?khi)lina(?ka); Sanyal sees ya(śogu)pta-vailinandi while Agrawala has ya(śogu)pta-vailinaka. Sanyal's editor also remarks that the last character does not look like ndi. -->
+					<lb n="6"/>śivakuṇḍa-vasuśiv-āparaśiva-dāmarudra-prabhamitra-kṛṣṇamitra-maghaśarmma-īśvaracandra-rudra-bhava<unclear>svā</unclear><unclear cert="low">mideva</unclear>
+					<!-- For prabhamitra, Sanyal and Agrawala read prabhumitra. I agree with Sanyal's editor: the character is definitely bha; compare prabhu in l3 and bhava in l8. -->
+					<!-- At the end I follow the reading suggested by Sanyal's editor and adopted by Agrawala. Sanyal himself read bhavanā(tha)#1#, while Sircar read nothing after bhava. Segmentation is arbitrary. -->
+					<!-- I think an initial ī is rare enough to deserve comment. Initial i in this inscription looks like :| while this ī character is :|° (single dot, not circle, to the right of the bar). -->
+					<lb n="7"/>śrīnātha-hariśarmma-guptaśarmma-suśarmma-hari-alātasvāmi-brahmasvāmi-mahāsenabhaṭṭa-<unclear>ṣaṣṭhirā</unclear><supplied reason="undefined">ma</supplied>-<unclear>gu</unclear> <gap reason="illegible" quantity="4" unit="character"/> <supplied reason="undefined">śa</supplied>
+					<!-- Editors readings for the end of the line - Sircar_1943a: svā(?mya) #3# (?rū)paśa - Sanyal: ṣaṣṭhirā(ma)-gu . . . . (śa) - Agrawala: ṣaṣṭhi(rāta) ga #3# śa (proposing to restore Gaṇapati or Guhapati). I can imagine a number of other possibilities, e.g. svāmi for ṣaṣṭhi; datta and śarmma for the next two characters; and bra[#hm]aśa for the last 3. -->
+					<lb break="no" n="8"/>rmma-uṇṭaśarmma-kṛṣṇadatta-nandadāma-bhavadatta-ahiśarmma-s<unclear>o</unclear>maviṣṇu-lakṣmaṇaśa<unclear>r</unclear><supplied reason="undefined">mma</supplied>-<unclear cert="low">kānti-dho</unclear>vv<unclear>oka</unclear>-kṣemaśarmma-śu
+					<!-- For uṇṭaśarmma, Sircar reads ruṣṭaśarmma. Both seem equally possible and this is at least meaningful. -->
+					<!-- Sircar and Agrawala read #?2# dhovvoka; Sanyal has dhaivvaka, and his editor says the reading seems to be kānti-dhovvoka. -->
+					<lb break="no" n="9"/>kkraśarmma-sarp<unclear>p</unclear>apālita-kaṅkuṭi-viśvaśaṅkara-jayasvāmi-kaivarttaśarmma-himaśarmma-<unclear>p</unclear>u<unclear>ran</unclear>da<unclear>ra-ja</unclear>yaviṣṇu-<unclear cert="low">uma</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+					<lb n="10"/>si<sic>ṅ</sic>hatta-bonda-nārāya<sic>n</sic>adāsa-vīranāga-rājyanāga-guhamahi-bhavanātha-guhaviṣṇu-śarvva-ya<unclear cert="low">śo</unclear>vi<unclear>ṣṇu-taṅ</unclear>ka-kuladāma <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+					<!-- All editors emend siṅhatta to siṅhadatta. -->
+					<!-- Sanyal's editor says it's ṭakka, not taṅka. Sircar reads śarvvaviṣṇuvi #3# kuladāsa #2#. The character after vi is indiscernible, but certainly a ligature. The one after that (ta/ṭa) is just a trace, could be ṭa, not ta, perhaps dha or ba.The next one is imo definitely not ṅka; could be ssa or kṣa. Then kuladāma seems plausible, though it looks more like dī and sa is possible instead of ma. Sanyal also reads a va at the very end of the line, which I cannot see. -->
+					<lb n="11"/>śrīgu<unclear>ha</unclear>viṣṇu-rāmasvāmi-kā<unclear>ma</unclear>nakuṇḍa-ratibhadra-acyutabhadra-loḍhaka-prabhakīrtti-jayada<unclear cert="low">tta</unclear>-<unclear>ko</unclear>bha<unclear cert="low">ka</unclear>-acyuta-naradeva-bhava-
+					<!-- For the name I tentatively read as kobhaka, Sircar (uncertainly) and Agrawala (certainly) have kālaka, Sanyal just has kā..., and his editor suggests kāluka. Perhaps combine to koluka? lu is more plausible than la. -->
+					<lb n="12"/>bhavarakṣita-piccakuṇḍa-pravarakuṇḍa-śarvvadāsa-gopāla-purogāḥ vayaṃ ca vijñāpitāḥ<supplied reason="omitted">|</supplied>
+				</p>
+				<p>iha vīthyām apratikara-khila-kṣetra
+					<lb break="no" n="13"/>sya śaśvat-kālopabhogāyākṣaya-nīvyā dvi-dīnārikya-khila-kṣetra-kulya-bāpa-vikraya-maryādayā icchemahi prati
+					<lb n="14"/>prati mātā-pitroḥ puṇyābhivṛddhaye pauṇḍravarddhanaka-cāturvvedya-vāj<sic>i</sic>saneya-caraṇābhyantara-brāhmaṇa-deva
+					<lb break="no" n="15"/>bhaṭṭa-amaradatta-mahāsenadattānāṃ pañca-mahāyajña-pravarttanāya nava-kulya-bāpā<unclear>n kr</unclear>ītvā dātuṃ<supplied reason="omitted">|</supplied> ebhir evo<unclear>pa</unclear>
+					<lb break="no" n="16"/>ri-nirddiṣṭaka-grāmeṣu khila-kṣetrāṇi vidyante tad arhathāsmattaḥ aṣṭādaśa-dīnārān gṛhīt<unclear>v</unclear>ā etān nava-kulya-b<unclear>ā</unclear><supplied reason="lost">pā</supplied>
+					<pb break="no" n="1verso"/>
+					<lb break="no" n="17"/>ny anumoday<supplied reason="undefined">i</supplied>tu<supplied reason="undefined">ṃ</supplied><supplied reason="omitted">|</supplied>
+				</p>
+				<p>yataḥ eṣā<supplied reason="undefined">ṃ</supplied> kulika-bhīm-ād<unclear>ī</unclear>nāṃ vijñāpyam upalabhya pustapāla-si<sic>ṅ</sic>hanandi-<unclear>yaśo</unclear><supplied reason="undefined">dāmnoś cā</supplied>
+					<!-- The restoration of the illegibly corroded end of the line is shared by all editors (though Sanyal spells "dāmnośca a", presumably to account for the space of 4-5 characters). I could also imagine dāmnor a; the ca seems superfluous to me. -->
+					<lb break="no" n="18"/>vadhāraṇayāvadhṛto sty ayam iha vīthyām apratikara-khila-kṣettrasya śaśvat-kālopabhogāyākṣayanīvyā dvi-dī<unclear>nā</unclear>
+					<!-- The character ttra is quite unclear but it does seem to be ttra, whereas above kṣetra was repeatedly spelt with a single t. -->
+					<!-- The gā in bhogāya is funny. The character was obviously intended as gā, so I'm transcribing it as such, but it looks (almost but not quite) like gra. The intent is probably an ā mātrā attached to the lower right. -->
+					<lb break="no" n="19"/>rikya-kulya-bāpa-vikkrayo nuvṛttas tad dīyatāṃ nāsti virodhaḥ kaścid<supplied reason="omitted">|</supplied> ity avasthāpya kulika-bhīm-ādibhyo aṣṭādaśa
+					<lb n="20"/>dīnārān upasa<sic>ṅ</sic>haritakān āyīkṛtya hastiśīrṣa-vibhītakyāṃ dhānyapāṭalikā-<unclear>gu</unclear><supplied reason="undefined">lma</supplied><unclear>ga</unclear>ndhikā-grāmeṣu <unclear>v</unclear>i<unclear>bh</unclear>ī<unclear cert="low">ta</unclear> <gap reason="illegible" quantity="1" unit="character"/>
+					<!-- Agrawala attempts to reconstruct the end as viṣikhā-nadyāṃ (dyāṃ in the next line, that is). Earlier editors just transcribe a lacuna after grāmeṣu. I think the second vowel mātrā is ī, not i. The last character is absolutely illegible. I might hazard vibhītakyādyāṃ, but this doesn't really make sense. -->
+					<lb break="no" n="21"/>dyāṃ dakṣiṇ-oddeśeṣu aṣṭau kulya-bāpāḥ dhānyapāṭalikā-grāmasya paścimottaroddeśe <gap reason="illegible" quantity="1" unit="character"/> dy<unclear>o</unclear> <gap reason="illegible" quantity="1" unit="character"/> <unclear>ta-pa</unclear>rikhā-veṣṭi<unclear>ta</unclear>
+					<!-- The "mo" of paścimottara looks rather like ṇa. Compare l11 of IN00026 (Damodarpur plate 1) where the reading is paścinattar° emended to paścimottar° - that could be the same case. In l7 of the present inscription, mo looks the same, so this is not a "typo" here. -->
+					<!-- For the damaged bit near the end of l21, Sircar reads (?sadyaḥkhāta); Sanyal: (ā)dyakhāta; Agrawala: (ṣvā)dyakhāta. The first unclear character is imo completely unrecognisable; dy may or may not have a vowel mātrā above it; the next unclear character looks to me quite different from khā just a few characters onward in this line; after that, ta seems to have something below it (tsa? tma?) and the subscript thing also seems to be connected to pa, unless it's ma or something else (though parikhā makes good sense). I could also imagine ādyapathaḥ (or [°ddeśe]ṇādyapathaḥ, as in l23 below. In this case the visarga seems to be a later insertion, wedged below (tha) and the following pa and slightly below the regular placement. -->
+					<lb break="no" n="22"/><sic>m</sic> uttar<unclear>e</unclear>ṇa vāṭā-nadī paścimena gulmagandhikā-grāma-<sic>sīmānam</sic> iti kulya-bāpa<unclear>m eko</unclear> gulm<sic>ā</sic>gandhikāyāṃ pūrvv<unclear>e</unclear>
+					<lb break="no" n="23"/>ṇ ādyapathaḥ paścima-pradeśe droṇa-bāpa-dvayaṃ hastiśīrṣa-prāveśya-tāpasa<supplied reason="undefined">po</supplied><unclear>tta</unclear>ke dayitāpottake ca vi
+					<lb break="no" n="24"/>bhītaka-prāveśya-citravātaṅgare <unclear>yāva</unclear><supplied reason="omitted">t</supplied> kulya-bāpāḥ sapta droṇa-bāpāḥ ṣat eṣu yathopari-nirddiṣṭaka-grāma-pra
+					<!-- Sanyal's editor notes that yāva appears to be written on an erasure and is doubtful. There may indeed be correction here, perhaps "yāvat" corrected to "eva ku"; I could also imagine a scenario where the text first inscribed was kulyabā, corrected to yāva ku. -->
+					<lb break="no" n="25"/>deśeṣv eṣāṃ kulika-bhīma-kāyastha-prabhucandra-rudradāsādīnāṃ mātā-pitroḥ puṇyābhivṛddhaye brā<unclear>hmaṇa</unclear>
+					<lb n="26"/>devabhaṭṭasya kulya-bāpāḥ pañca ku <num value="5">5</num> amaradattasya kulya-bāpa-dvayaṃ mahāsenadattasya kulya-bā<supplied reason="undefined">pa-dvayaṃ</supplied>
+					<lb n="27"/> ku <num value="2">2</num> eṣāṃ trayāṇām pañca-mahāyajña-pravarttanāya nava-kulya-bāpāni pradattāni<supplied reason="omitted">|</supplied>
+				</p>
+				<p>tad=yuṣmākaṃ <gap reason="illegible" quantity="3" unit="character"/> <unclear cert="low">ni</unclear><unclear>vedya</unclear>
+					<!-- At the end, Agrawala prints nivedya as clear and emends ti at the beginning of the next line to te. (This is also the reading/emendation suggested by Sanyal's editor.) Previous editors read nothing after yuṣmākaṃ. The suggestion is plausible. I could also imagine reading bhi instead of ti at the beginning of the next line, to give us abhilikhyate - but then we need a different reading for this line end here. -->
+					<lb break="no" n="28"/>ti likhyate ca<supplied reason="omitted">|</supplied> samupasthita-kāla<unclear>m a</unclear>py anye viṣayapatayaḥ āyuktakāḥ kuṭumbino dhikaraṇikā vā sambyava
+					<!-- See note to prev line for the ti at the beginning of l28. -->
+					<!-- For kālam apy, Sanyal's editor proposes the alternative kālaṃ ye py (he actually says kālaṃ yē=apy=anye, but I don't think ye apy is possible from the facsimile). -->
+					<lb break="no" n="29"/>hāriṇo bhaviṣyanti tair api bhūmi-dāna-phalam avekṣya akṣaya-nīvy anupālanīyā<supplied reason="omitted">|</supplied> uktañ ca mahā<unclear>bhā</unclear>ra<unclear>te bhagava</unclear>
+					<lb break="no" n="30"/>tā vyāsena<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+sva-dattāṃ para-dattām bā</l><l>yo hare<supplied reason="omitted">ta</supplied> vasundharāṃ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+sa viṣṭhāyāṃ k<sic>ri</sic>mir bhūtvā</l><l>pi<unclear>tṛbhiḥ</unclear> saha pa<supplied reason="undefined">cyate</supplied></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+							<supplied reason="undefined">ṣa</supplied><unclear>ṣṭiṃ varṣa-sahasrā</unclear><supplied reason="undefined">ṇi</supplied></l><l><lb n="31"/>svargge vasati bhūmidaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+ākṣeptā cānuma<supplied reason="undefined">ntā</supplied> ca</l><l>tāny eva narake vaseT
+							<!-- The halanta T does not look very different from a regular ta, but perhaps it is sightly lower, and the top of it is linked to the left to the previous character. --></l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+kṛśāya kṛśa-vṛttāya</l><l>vṛtti-kṣīṇāya sīda<supplied reason="undefined">te</supplied> <supplied reason="omitted">|*</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear>bhūmiṃ</unclear> <lb n="32"/>vṛttikarī<sic>n</sic> da<sic>tv</sic>ā</l><l>s<supplied reason="undefined">ukh</supplied>ī bhavati kāmada<supplied reason="omitted">ḥ</supplied></l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+bahubhi<unclear>r vasudhā</unclear> bhuktā</l><l>bhujyate ca punaḥ puna<supplied reason="omitted">ḥ</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l>
+yasya yasya yadā bhū<supplied reason="undefined">mis</supplied></l><l><supplied reason="undefined">tasya</supplied> <unclear>tasya</unclear> <lb n="33"/>ta<unclear>dā</unclear> phalaṃ</l>
+					</lg></lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+pūrvva-dattāṃ dvijātibhyo</l><l>yatnād <choice><sic>rakṣya</sic><corr>rakṣa</corr></choice> <supplied reason="undefined">yu</supplied><unclear>dhi</unclear>ṣṭhira</l>
+					</lg><lg type="halfverse" n="cd"><l>
+mahīm mahimatāṃ śreṣṭha</l><l>dānā<unclear>c chreyo nu</unclear><supplied reason="undefined">pāla</supplied><unclear>na</unclear><unclear cert="low">m iti</unclear>
+							<!-- Sanyal reads the end as pālanam Iti, supplying daṇḍas in between. His editor notes that it seems to be pālanam=iti. I can make out na, and there is something that looks like an i mātrā after it, which probably belongs to mi. --></l>
+					</lg></lg>
+				<p><unclear cert="low">likhitaṃ</unclear>
+					<!-- I'm pretty sure there are 3 or 4 further characters after the end of the verse. None of the previous editors transcribe or mention it. It looks like #isatina, but I'm transcribing it as a very tentative likhitaṃ. -->
+					<lb n="34"/>sa<unclear>ṃ</unclear> <del><unclear cert="low">mba</unclear></del><sic>vv</sic>aT <space quantity="1" unit="character"/> <num value="120">100 20</num> <space quantity="6" unit="character"/> vaiśākha di <num value="1">1</num><supplied reason="omitted">||</supplied>
+					<!-- Line 34 is squeezed into very little vertical space and contains characters only in two places, near the centre of the line and near the end. The word sa(ṃ)vvat begins below ma of mahīm; vaiśākha begins below the yo of chreyo. -->
+					<!-- Between sa(ṃ) and vvat there is another character that Sircar_1943a:24n44 takes to be a deleted character, perhaps mba. Other editors do not mention it. -->
+					<!-- The halanta T of saṃvvat is again linked at the top to the previous character. -->
+					<!-- Sircar and Agrawala read the date as 120. But N. B. Sanyal in Sen_1942:xii.n says it is 121, and Sanyal_1955-56 reiterates 121. Sircar_1943a:26n says he is aware of the faint scratches Sanyal sees as "1" but these are much further away from 20 than 20 is from 100 and thus they cannot be a third numeral. Sanyal_1955-56:66n3 insists that "The sign is distinct in the original" (to which he had access, while Sircar worked from inked impressions alone), while Sanyal's editor (ibid.) says "The reading 20 1 seems be [sic] supported neither by the original nor by the impressions" But this needs checking in hardcopy; my digital versions are badly scanned at the critical point and the note may not in fact say "20 1" but something else, and may have the missing "to" after seems. In my opinion the sign does look quite distinct, but I agree completely with Sircar that if it were a 1 rather than an accidental scratch, it would be much closer to the 20. The character above the place where the 1 should be (tāṃ of mahimatāṃ) does extend down to this line, but there would have been plenty of space below it to fit in a horizontal dash. I should also add that this line is much longer than the 1 after vaiśākha at the end of this line and the 2-s above in this plate, which again implies that it's an accidental scratch. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

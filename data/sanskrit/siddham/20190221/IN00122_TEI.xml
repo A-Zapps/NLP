@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Calcutta Museum Broken Buddha Image Inscription of the 5th Century</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00122</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>deya-dharmo yaṃ śākya-bhikṣor dharmadāsasya<supplied reason="omitted">|</supplied> ya
+					<lb break="no" n="2"/>d attra puṇyaṃ tan mātā-pittro<supplied reason="omitted">ḥ</supplied> sarva-sa<sic>tv</sic>ānāṃ cā
+					<lb break="no" n="3"/><supplied reason="lost">nuttara-jñānāvāptaye stu||</supplied>
+					<!-- Fleet is certain that this Mahānāman is the same as the author of IN00119. Tournier_2014:36-37 discusses this problem with references. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

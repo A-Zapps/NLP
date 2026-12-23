@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Banepa Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02039</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">sva</supplied>sti mānagṛhād anavagīta <gap reason="illegible" precision="low" quantity="14" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> tāhita-pratāpa-dhanyā <gap reason="illegible" precision="low" quantity="3" unit="character"/> <supplied reason="undefined">bappa-pādānuddhyāto licchavi-kula-ketur bhaṭṭāraka</supplied>-
+<lb n="3"/><supplied reason="undefined">ma</supplied>hārāja-śrī-śidevaḥ ku<supplied reason="undefined">śalī</supplied> <gap reason="illegible" precision="low" quantity="10" unit="character"/> <supplied reason="undefined">ku</supplied>-
+<!--L3. For °śivadevaḥ -->
+<lb n="4" break="no"/><supplied reason="undefined">ṭu</supplied>mbinaḥ kuśalam ābhāṣya <supplied reason="undefined">samājñāpayati viditam bhavatu bhavatām yathānena</supplied>
+<lb n="5"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ka-vidyāmaya-parijñāna <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> viśeṣa-vādena dig-antara-visāri <gap reason="illegible" precision="low" quantity="2" unit="character"/> sāmanta <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">naśa</unclear> <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> śeṣa <gap reason="illegible" precision="low" quantity="1" unit="character"/> manma-maṇḍalena ma<supplied reason="undefined">hārājā</supplied>dhirāja-śrī-sāmantā<supplied reason="undefined">-ṃśuvarmmaṇā</supplied> <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> m pradhāryya tada <gap reason="illegible" precision="low" quantity="7" unit="character"/> kleśāpahāri <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> śikharasvāminā <gap reason="illegible" precision="low" quantity="6" unit="character"/> prāveśyako <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> grāmaḥ kṛto <supplied reason="omitted">'</supplied>sya co <gap reason="illegible" precision="low" quantity="5" unit="character"/> <supplied reason="undefined">mār</supplied>ggas tam anusṛtya <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="11"/><supplied reason="undefined">deva</supplied>kulam tatah pūrvva-dakṣi<supplied reason="undefined">ṇena</supplied> <gap reason="illegible" precision="low" quantity="5" unit="character"/> <supplied reason="undefined">nu</supplied>sṛtya śuśāna <gap reason="illegible" precision="low" quantity="1" unit="character"/> ha <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> pūrvveṇa tekhuṃdul-srotas t <gap reason="illegible" precision="low" quantity="6" unit="character"/> mārgga-goṭana-kṣetra <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> parvvata-mūlam dakṣiṇena <gap reason="illegible" precision="low" quantity="5" unit="character"/> tataḥ paścimena <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> dakṣiṇena #elantī-nadī <gap reason="illegible" precision="low" quantity="3" unit="character"/> paścimacandreśvara <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ṅ-grāmas tata uttareṇa dakṣiṇeśvaras tataḥ parvvata-mūlam pūrvva <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="16"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> pānīya-mārgga ity etat-sīma-parikṣiptas tasyātra cira-kā<supplied reason="undefined">la-sthitaye</supplied>
+<lb n="17"/>śilā-paṭṭaka-śāsanan tebhyo dattam iti kaiścid mat-pāda-prasād<supplied reason="undefined">opajīvi</supplied>
+<lb n="18" break="no"/><supplied reason="undefined">bhi</supplied>r anyair vvā nātra sūkṣmāpi pīḍā kāryyā y<supplied reason="undefined">e tv i</supplied>mām ājñām <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="19"/><supplied reason="undefined">nya</supplied>thā kuryuḥ kārayeyur vvā <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="20"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> licchavi-<supplied reason="undefined">va</supplied>ṅśa-kramāga <gap reason="illegible" precision="low" quantity="10" unit="character"/> <supplied reason="undefined">dharmma-gu</supplied>
+<lb n="21" break="no"/><supplied reason="undefined">rubhi</supplied>r gguru-kṛta-prasādānuvarttibhir iyam ā<supplied reason="undefined">jñā samyak pratipālanī</supplied>
+<lb n="22" break="no"/><supplied reason="undefined">yeti samājñāpanā dūtaka</supplied>ś cātra <gap reason="illegible" precision="low" quantity="4" unit="character"/> gomī <supplied reason="undefined">saṃvaT</supplied> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="23"/>śrāvaṇa-māse <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+</p>
+</div>
+</body>
+</text>
+</TEI>

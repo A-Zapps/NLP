@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Tusam Graffiti 2 on Smaller Rock</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00115</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab>
+					<lb n="1"/>gautama-sagotreṇa rāvaṇ<unclear>i</unclear>-
+					<lb n="2"/>p<unclear cert="low">au</unclear>treṇa ācārya acala-bhaṭṭaka
+					<lb n="3"/><unclear cert="low">pu</unclear>ttreṇa
+					<!-- Pratap Chandra Ghosh reads (l1) rāvaṇya; (l2) putreṇa, -bhaṭṭa; (l3) *threṇa. There is nothing in the eye copy above rāvaṇa, but I assume Rāvaṇi may be Somatrāta, the author of IN00111. This would make the inscription two generations later than %IN00111. There is also no subscript ya here; what we have below the ṇa on the eye copy looks like a ka, hence my reading bhaṭṭaka in l2. As for pautreṇa, the eye copy is clearly putreṇa in l2, but this doesn't seem to make sense. In the eye copy, the first character of l3 is unrecognisable, the second is clearly ttre. -->
+				</ab>
+			</div>
+		</body>
+	</text>
+</TEI>

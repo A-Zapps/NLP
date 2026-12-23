@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Vidisha Inscription of Rāmagupta on the Image of Candraprabha</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00005</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>bhagavato rhataḥ candraprabhasya pratimeyaṃ kāritā ma
+					<lb break="no" n="2"/>hārājādhirāja-śrī-rāmaguptena upadeśāt pāṇipā
+					<lb break="no" n="3"/>trika-candrakṣamācāryya-kṣamana-śramaṇa-praśiṣya-ācā
+					<!-- Bhandarkar notes that kṣamā in the name are slightly blurred. It's candrakṣamaṇācāryya in B. -->
+					<lb break="no" n="4"/>ryya-sarppasena-kṣamaṇa-śiṣyasya golakyāntyā-satputtrasya celū-kṣamaṇasyeti||
+				</p>
+				<!-- Bhandarkar reads the name as Cella-kṣamaṇa; Agrawala reads Celū. #Willis_2009:333n277 is convinced of celū; for comparison citing mū "in line 7 of the Indor copper-plate" [this is probably l8 of %IN00035] and lla in line 7 of the Mandasor Inscription of Naravarman (%IN00017). -->
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kurud Charter of Narendra</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01014</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- 1. M. G. Dikshit, 'Kurud Plates of Narendra, Year 24',
+Epigraphia Indica vol XXXI, pp.263-66
+2. Shastri, A. M., Inscriptions of the Śarabhapurīyas,
+Pāṇḍuvaṁśins and Somavaṁśins, Part II Inscriptions,
+Motilal Bandarsidass, Delhi, 1995, pp.8-11
+-->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>khaḍga-<unclear>dhā</unclear>rā-jita-bhuva<supplied reason="omitted">ḥ</supplied></l>
+							<l>śarabhāt prāpta-janmanaḥ|</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l>nṛpate<unclear>ś śrī</unclear>-narendrasya</l>
+							<l><unclear>śā</unclear>sanaṃ ripu-<unclear>śā</unclear>sana<supplied reason="omitted">M|</supplied></l>
+							<!--seal.d: FN: "ripuśāsinaḥ on the PiparJula plates." -->
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/><g type="mangala"/>
+svasti<supplied reason="omitted">|</supplied>
+vijaya-skandhā<unclear>vā</unclear>rāt tilakeśvara-vāsakāt parama-bhāga
+						<lb n="2" break="no"/>vato mātā-pitṛ-pādānuddhyātaḥ śrī-mahārāja-narendraḥ cullāḍa-
+						<lb n="3"/>sīm<choice><sic>a</sic><corr>ā</corr></choice>
+bhogīya-keśavake brāhmaṇa-purassarān prativāsi-
+						<lb n="4"/>kuṭumbinas samājñāpayati<supplied reason="omitted">|</supplied>
+viditam astu vaḥ yathāya<supplied reason="omitted">ṃ</supplied>
+grāma<supplied reason="omitted">ḥ</supplied>
+						<!-- Dikshit shows the anusvāra in yathāyaṃ and the visarga in grāmaḥ as unclear, not supplied. -->
+						<lb n="5"/>parama-bhaṭṭāraka-pādai<supplied reason="omitted">ḥ</supplied>
+bh<sic>a</sic>śrutasvāmine dhāraṇi-sagotrāya
+						<!-- L5. It appears as bhāśruta below. -->
+						<pb n="2recto"/>
+						<lb n="6"/>gaṅgāy<choice><sic>a</sic><corr>ā</corr></choice><supplied reason="omitted">ṃ</supplied>
+majjana<supplied reason="omitted">ṃ</supplied> kurvvadbhi<supplied reason="omitted">ḥ</supplied>
+						<!-- L6. phs supply dbhis instead (sandhi) -->
+tāla-patra-śāsanena sva-puṇyābhivṛ
+						<lb n="7" break="no"/>ddhaye dattakaḥ<supplied reason="omitted">|</supplied> tac ca tāla-patra-śāsana<supplied reason="omitted">ṃ</supplied>
+g<choice><sic>ri</sic><corr>ṛ</corr></choice>ha-dā<choice><sic>gh</sic><corr>h</corr></choice>e
+dagdham ity adhi
+						<lb n="8" break="no"/>karaṇāvadhāraṇayā prāk-prabh<choice><sic>ri</sic><corr>ṛ</corr></choice>ty avyavaccheda-bhogenāya<supplied reason="omitted">ṃ</supplied> grā
+						<lb n="9" break="no"/>mo bhujyata iti|| adhunā bhāśrutasvāmi-putra-śaṅkhasvāmine
+						<lb n="10" break="no"/>parama-bhaṭṭāraka-pādānā<supplied reason="omitted">ṃ</supplied> puṇyāpyāyanād eva
+						<!-- L10. Dikshit suggests emending puṇyāpyāyanād eva to puṇyāpyāyanāyaiva. -->
+tāmra-śāsa
+						<pb n="2verso" break="no"/><lb n="11" break="no"/>nenānumodita ity
+						<!--L11. Shastri reads -nenānumoditaḥ ity. D. Balogh: the rubbing is unclear, but if Shastri's visarga is not a typo, he must have viewed the left-hand side of I as a visarga. -->
+evaṃ upalabhyāsyājñā-śravaṇa-vidheyā
+						<lb n="12"/>bhūtvā yath<choice><sic>o</sic><corr>ā</corr></choice>kālam
+ucita-bhoga-bhāga-dhānya-h<unclear>i</unclear>raṇyāder upa
+						<!-- L12. Shastri prints hiraṇyādor. Typo. -->
+						<lb n="13" break="no"/>nayaṃ kar<supplied reason="omitted">i</supplied>ṣyatheti||
+						<!-- L13. Dikshit reads karṣyith=eti-->
+bhaviṣyataś ca bhūpā<supplied reason="omitted">n</supplied> kuśalopetam
+anu<lb n="14" break="no"/>darśayati|| dūtakam adhikaraṇa<supplied reason="omitted">M</supplied>||
+vyāsa-gītā<supplied reason="omitted">ṃ</supplied>ś cātra ślokān udāha
+						<!-- L14. Shastri reads caka for cātra. Typo. -->
+						<lb n="15" break="no"/>ranti||
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā dattā</l>
+							<l>rājabhis sagarādibhi<supplied reason="omitted">ḥ</supplied>|</l>
+							<!-- v1b. Dikshit reads sāgarādhibhiḥ. Typo. -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya <pb n="3recto"/><lb n="16"/>yadā bhūmis</l>
+							<l>tasya tasya tadā phala<supplied reason="omitted">M</supplied>||</l>
+						</lg>
+					</lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>pūrvva-dattāṃ dvijātibhyo</l>
+							<l>ya<lb n="17" break="no"/>tnād rakṣa yudhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahīṃ mahimatāṃ śreṣṭha</l>
+							<!-- v2c. Shastri wants to emend to mahīmatāṃ. -->
+							<l>dānāc chreyo <supplied reason="omitted">'</supplied>nupāla
+								<!-- v2d. Shastri's typo: dānācchrayo. -->
+								<lb n="18" break="no"/>na<supplied reason="omitted">M</supplied>||</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣṭi-varṣa-sahasrāṇi</l>
+							<l>svargge modati bhūmi-daḥ</l>
+							<!-- v3b. o in modati: part of it attached to the top, part of
+it at the lower part part of m.-->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācche<lb n="19" break="no"/>ttā cānumantā<surplus>c</surplus>ca</l>
+							<l>tāny eva narake vaseT</l>
+						</lg>
+					</lg>
+					<p>
+pravarddhamāna-vija<lb n="20" break="no"/>ya-rājya-sa<choice><sic>v</sic><corr>ṃ</corr></choice>vatsare
+caturvvi<choice><sic>ṅ</sic><corr>ṃ</corr></choice>śatime
+						<num value="24">20 4</num> vaiśākha-di <num value="4">4</num>
+						<lb n="21"/>utk<choice><sic>i</sic><corr>ī</corr></choice>rṇṇaṃ śrīdatteneti||
+						<!-- End indicated by two curved strokes. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

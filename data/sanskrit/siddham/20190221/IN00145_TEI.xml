@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Intact Seal Inscription of Śarvavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00145</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>catus-samudrātikkrānta-kīrttiḥ pratāpānurāgopanatānya-rāj<choice><sic>ā</sic><corr>o</corr></choice>
+varṇṇāśrama-vyavastḥā<lb break="no" n="2"/>pana-pravṛtta-cakkraś cakkradhara iva prajānām artti-hara<supplied reason="omitted">ḥ</supplied> śr<choice><sic>i</sic><corr>ī</corr></choice>-mahārāja-harivarmmā tasya <lb n="3"/>puttras tat-pādānuddhy<supplied reason="undefined">ā</supplied>to jayasvāminī-bhaṭṭārikā-devyām utpannaḥ
+śrī-mahārāj-ādityava<lb break="no" n="4"/>rmmā tasya puttras tat-p<supplied reason="undefined">ā</supplied>dānuddhyāto harṣaguptā-bhaṭṭārikā-devyām utpannaḥ śrī-mahārā<lb break="no" n="5"/>jeśvaravarmmā tasya puttras tat-pādānuddhyāta upaguptā-bhaṭṭārikā-devyām utpanno <lb n="6"/>mah<unclear>ā</unclear>rājādhirāja-śr<choice><sic>i</sic><corr>ī</corr></choice>-īśāna-varmmā tasya puttras tat-pādānuddhyāto lakṣmīva<lb break="no" n="7"/>tī-bhaṭṭārikā-mahādevyām utpannaḥ parama-māheśvaro ma<lb break="no" n="8"/>hārājādhirāja-śrī-śarvvavarmmā maukhariḥ<supplied reason="omitted">||</supplied>
+					<!-- In tatpādānuddhyāta in line 4 Sastri says the ā of tpā is "obliterated". There is no trace whatsoever visible of an ā mātrā here, though the mātrā is clear in the Asirgadh seal. -->
+					<!-- The ā of mahā in l6 is "not to be seen" according to Sastri; I believe there is an ā mātrā both here and on the Asirgadh drawing, but it's a plain horizontal one with a downward hook rather than an ornate erect mātrā. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

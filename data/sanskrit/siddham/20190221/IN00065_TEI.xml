@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Paharpur Charter of the Time of Budhagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00065</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><pb n="1recto"/><lb n="1"/>svasti<supplied reason="omitted">||</supplied> puṇḍra<unclear>varddha</unclear>nād āyuktak<choice><unclear>ā</unclear><unclear>aḥ</unclear></choice> āryya-nagara-śreśṭhi-purogañ cādhiṣṭhānādhikaraṇam dakṣiṇāṃśaka-vītheya-nāgiraṭṭa-
+					<!-- This inscription has spaces (for punctuation) at least in the verses near the end. My facsimile is terrible, so I have not used it, but the spaces should be shown on the basis of a decent image. -->
+					<!-- Dikshit reads āyuktakaḥ. His editor (Dikshit_1929-30:65n5) notes that the plate "correctly" gives āyuktakā and thus there would have been several āyuktakas. Agrawala opts to read āyuktaka and cites (without specific reference) Sircar as reading āyuktakā and proposing several āyuktakas. I do not know if Sircar was the editor of EI in 1931 or if he says so in SI. I personally feel āyuktaka is not likely; there is certainly something after the ka, which may be an ā mātrā or the upper dot of a visarga (while the lower dot could be what looks like the thick end of the right arm of ka). The text has many superfluous visargas so the reading is not unlikely. -->
+					<lb n="2"/>māṇḍalika-palāśāṭṭa-pārśvika-vaṭa-gohālī-jambudeva-prāveśya-pṛṣṭhima-pottaka-goṣāṭapuñjaka-mūla-nāgiraṭṭa-prāveśya-
+					<lb n="3"/>nitva-gohālīṣu brāhmaṇottarān mahattarādi-kuṭumbinaḥ kuśalam anuvarṇṇyānubodhayanti<supplied reason="omitted">|</supplied>vijñāpayaty asmān brāhmaṇa-nātha
+					<lb break="no" n="4"/>śarmmā etad-bhāryyā rāmī ca<supplied reason="omitted">|</supplied> yuṣmākam ihādhiṣṭhān-ādhikaraṇe dvi-dīnārikkya-kulya-vāpena śaśvat-kālopabhogyākṣaya-nīvī-samudaya-vāhyā
+					<lb break="no" n="5"/>pratikara-khila-kṣetra-vāstu-vikkrayo nuvṛttas tad arhathānenaiva kkrameṇāvayos sakāśād dīnāra-trayam upasaṅgṛhyāvayo<supplied reason="omitted">ḥ</supplied> sva-puṇy-āpyā
+					<lb break="no" n="6"/>yanāya vaṭa-gohālyām avāsyāṅ kāśika-pañca-stūpa-nikāyika-nigrantha-śramaṇācāryya-guhanandi-śiṣya-praśiṣyādhiṣṭhita-vihāre
+					<!-- Dikshit emends avāsyāṅ to evāsyāṅ. Agrawala leaves it as is, but I do not know how he interprets that. I have no better idea than evāsyāṃ, though this sounds unnecessary. Dikshit's editor (p62n3) also notes, "Navy-Āvakāśikāyāṃ of the Faridpur grants 2 and 3. Ind. Ant., Vol. XXXIX, pp. 200 and 204."-->
+					<lb n="7"/>bhagavatām arhatāṃ gandha-dhūpa-sumano-dīpādy-artha<sic>n</sic> tala-vāṭaka-nimittañ ca a eva vaṭa-gohālīto vāstu-droṇa-vāpam adhyarddhañ ja
+					<!-- Dikshit and Agrawala both emend a eva to ata eva, which would be very out of place here. I have no better suggestion. There is a very conspicuous round dot over the va, so the reading may be evaṃ; no idea about the a or whatever it is. -->
+					<lb break="no" n="8"/>mbudeva-prāveśya-pṛṣṭhima-pottak<choice><sic>e</sic><corr>ā</corr></choice>t kṣetraṃ droṇa-vāpa-catuṣṭayaṃ goṣāṭapuñjād droṇa-vāpa-catuṣṭayam mūla-nāgiraṭṭa-
+					<!-- Dikshit emends pottaket to pottake; Agrawala leaves as is. Given that all other villages are in ablative or suffixed with -taḥ, the intended form must have been pottakāt. -->
+					<lb n="9"/>prāveśyā-nitva-gohālītaḥ arddha-trika-droṇa-vāpān ity evam adhyarddhaṃ kṣetra-<subst><del rend="corrected">droṇa</del><add place="overstrike">kulya</add></subst>-vāpam akṣaya-nīvyā dātu<damage>m i<supplied reason="undefined">ti</supplied></damage> <supplied reason="omitted">|</supplied>
+					<!-- Dikshit reads dātum i(ty atra) yataḥ. Agrawala has dātum i(ti)[+|] yataḥ. The plate is damaged here, but I think the subscript ya should be visible if the reading really were ity atra. Agrawala's simple iti, on the other hand, is far too short. My best guess is iti tatra. What I see as ta may have been what Dikshit read as tra. -->
+				</p>
+				<p><damage><supplied reason="undefined">tatra</supplied></damage> yataḥ prathama-
+					<lb n="10"/>pustapāla-divākaranandi-pustapāla-dhṛtiviṣṇu-virocana-rāmadāsa-haridāsa-śaśinandi-<damage><unclear>su</unclear>prabha-<unclear>manu</unclear>da<supplied reason="lost">ttā</supplied><unclear>nā</unclear></damage>m avadhāraṇa
+					<!-- Dikshit reads the damaged locus as °nandiṣu prathamanu ### (nā)m. I follow Agrawala's reconstruction, but my markup is a bit more cautious than his. bha is quite clear and does not look like tha to me. -->
+					<lb break="no" n="11"/>yāvadhṛtam asty asmad-adhiṣṭhānādhikaraṇe dvi-dīnārikkya-kulya-vāpena śaśvat-kālopabhogyākṣaya-nīvī-sa<damage>mu<unclear>daya-vā</unclear>h</damage>yāpratikara-
+					<lb n="12"/><supplied reason="lost">khila</supplied>-kṣetra-vāstu-vikkrayo nuvṛttas tad yad yuṣmā<sic>m</sic> brāhmaṇa-nātha-śarmmā etad-bhāryyā rāmī ca palāśāṭṭa-pārśvika-vaṭa-gohālī-<unclear cert="low">sthaya</unclear>
+					<!-- Dikshit and Sircar both emend yuṣmām to yuṣmān. My intuition would be yuṣmākam. -->
+					<!-- At the end, Agrawala (Sircar?) reads sth(āyi). The penultimate character does not look like stha to me, perhaps better sva? -->
+					<pb n="1verso"/><lb n="13"/><supplied reason="lost">kāśi</supplied>ka-pañca-stūpa-kula-nikāyika-ācāryya-nigrantha-guhanandi-śiṣya-praśiṣyādhiṣṭhita-sad-vihāre ar<sic>a</sic>hatām gandha-<unclear>dhūp</unclear>ādy-upayogāya
+					<lb n="14"/><supplied reason="lost">tala-v</supplied>āṭaka-nimittañ ca tatraiva vaṭa-gohālyāṃ vāstu-droṇa-vāpam adhyarddhaṃ kṣetrañ jambudeva-prāveśya-pṛṣṭhima-pottake <damage>droṇa-vāpa</damage>-catuṣṭayaṃ
+					<lb n="15"/>goṣāṭapuñjād droṇa-vāpa-catuṣṭayaṃ mūla-nāgiraṭṭa-prāveśya-nitva-gohālīto droṇa-vāpa-dvayam āḍha<damage>vā<supplied reason="lost">pa-dva</supplied>y-ā</damage>dhikam ity evam a
+					<!-- Both Dikshit and Agrawala read the damaged section as āḍhavāpa-dvayādhikam, showing padva as unclear, not as a conjecture. In any case, Dikshit_1929-30:61 says (essentially) that an āḍhavāpa is 1/4 of a droṇavāpa "according to various ancient authorities", so this should be correct, since the area is said in l8 to be arddha-trika-droṇavāpa. -->
+					<lb break="no" n="16"/>dhyarddhaṃ kṣetra-kulya-vāpam prārtthayate tra na kaścid virodhaḥ guṇas tu yat parama-bhaṭṭāraka-pādānām artthopacayo dharmma-ṣaḍ-bhāg-āpyāya
+					<!-- Dikshit's editor emends prārtthayate to prārthayete; Agrawala actually reads prārttha(ye)te. My intuition says prārtthyate. -->
+					<lb break="no" n="17"/>nañ ca bhavati tad evaṅ kriyatām<supplied reason="omitted">|</supplied> ity anenāvadhāraṇā-kkrameṇāsmād brāhmaṇa-nātha-śarmmata etad-bhāryyā-rāmiyāś ca dīnāra-tra
+					<lb break="no" n="18"/>yam āyīkṛtyaitābhyāṃ vijñāpitaka-kramopayogāyopari-nirddiṣṭa-grāma-gohālikeṣu tala-vāṭaka-vāstunā saha kṣetraṃ
+					<lb n="19"/>kulya-vāpa adhyarddho <supplied reason="omitted">'</supplied>kṣaya-nīvī-dharmmeṇa dattaḥ<supplied reason="omitted">|</supplied> ku <num value="1">1</num> dro <num value="4">4</num><supplied reason="omitted">|</supplied>
+				</p>
+				<p>tad yuṣmābhiḥ sva-karmmaṇ-āvirodhi-sthāne ṣaṭka-naḍair-apa
+					<!-- Compare svakarṣaṇāvirodhi in the Baigram plate (IN00061, l18), where Basak notes that this must be intended in the Paharpur plate as well. -->
+					<lb break="no" n="20"/>viñcchya dātavyo <supplied reason="omitted">'</supplied>kṣaya-nīvī-dharmmeṇa ca śaśvad ācandrārkka-tāraka-kālam anu-pālayitavya iti<supplied reason="omitted">|</supplied>
+					<!-- Dikshit's editor (Dikshit_1929-30:63n3) notes that N. P. Chakravarti connects apaviñchya with the Bengali word bāchhā meaning to select or choose. Not very convincing but keep in mind. -->
+				</p>
+				<p>sa<sic>M</sic> <num value="159">100 50 9</num>
+					<lb n="21"/>māgha di <num value="7">7</num><supplied reason="omitted">|</supplied>
+				</p>
+				<p>uktañ ca bhagavatā vyāsena<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+sva-dattāṃ para-dattāṃ vā</l><l>yo hareta vasundharāM</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="22"/>sa viṣṭhāyāṃ k<sic>ri</sic>mir bhūtvā</l><l>pitṛbhis saha pacyate</l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+ṣaṣṭi-varṣa-sahasrāṇi</l><l>svargge vasati bhūmidaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="23"/>ākṣeptā cānumantā ca</l><l>tāny eva narake vaseT</l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+rājabhir vvahubhir dattā</l><l>dīyate ca punaḥ punaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+yasya yasya <lb n="24"/>yadā <sic>bhūmi</sic></l><l>tasya tasya tadā phalaM</l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+pūrvva-dattāṃ dvijātibhyo</l><l>yatnād rakṣa yudhiṣṭhira</l>
+					</lg><lg type="halfverse" n="cd"><l>
+mahīm mahimatāṃ śreṣṭha</l><l><lb n="25"/>dānāc chreyo nupālanaṃ
+							<!-- Dikshit emends mahimatāṃ to matimatāṃ. His editor notes that mahimatāṃ is also correct. I Thought it ought to be mahīmatāṃ. --></l>
+					</lg></lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+vindhyāṭavīṣv anambhasṣu</l><l>śuṣka-koṭara-vāsina<supplied reason="omitted">ḥ</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<sic>kṛṣnāhino</sic> hi jāyante</l><l>deva-dāyaṃ haranti ye</l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

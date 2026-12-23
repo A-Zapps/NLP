@@ -1,0 +1,33 @@
+period,system,k,n_queries,mean_relevant_candidates,recall_at_k,hit_at_k,precision_at_k
+Crisis & Severan (193-284),aeneas_embedding,1,15,1131.73,0.001191,0.466667,0.466667
+Crisis & Severan (193-284),aeneas_embedding,5,15,1131.73,0.002717,0.666667,0.28
+Crisis & Severan (193-284),aeneas_embedding,10,15,1131.73,0.004015,0.666667,0.22
+Crisis & Severan (193-284),aeneas_embedding,20,15,1131.73,0.006963,0.733333,0.196667
+Crisis & Severan (193-284),tfidf_char35,1,15,1131.73,0.001111,0.4,0.4
+Crisis & Severan (193-284),tfidf_char35,5,15,1131.73,0.002493,0.466667,0.226667
+Crisis & Severan (193-284),tfidf_char35,10,15,1131.73,0.004123,0.533333,0.193333
+Crisis & Severan (193-284),tfidf_char35,20,15,1131.73,0.007884,0.6,0.186667
+High Empire (97-192),aeneas_embedding,1,29,2183.55,0.000211,0.206897,0.206897
+High Empire (97-192),aeneas_embedding,5,29,2183.55,0.001527,0.689655,0.310345
+High Empire (97-192),aeneas_embedding,10,29,2183.55,0.00303,0.689655,0.303448
+High Empire (97-192),aeneas_embedding,20,29,2183.55,0.004901,0.724138,0.262069
+High Empire (97-192),tfidf_char35,1,29,2183.55,0.000272,0.241379,0.241379
+High Empire (97-192),tfidf_char35,5,29,2183.55,0.001001,0.448276,0.186207
+High Empire (97-192),tfidf_char35,10,29,2183.55,0.001712,0.586207,0.17931
+High Empire (97-192),tfidf_char35,20,29,2183.55,0.003539,0.793103,0.175862
+Late Antiquity & later (>=285),aeneas_embedding,1,30,6111.7,3.2e-05,0.3,0.3
+Late Antiquity & later (>=285),aeneas_embedding,5,30,6111.7,0.000216,0.633333,0.4
+Late Antiquity & later (>=285),aeneas_embedding,10,30,6111.7,0.001031,0.7,0.426667
+Late Antiquity & later (>=285),aeneas_embedding,20,30,6111.7,0.001559,0.766667,0.446667
+Late Antiquity & later (>=285),tfidf_char35,1,30,6111.7,4.8e-05,0.433333,0.433333
+Late Antiquity & later (>=285),tfidf_char35,5,30,6111.7,0.000222,0.666667,0.36
+Late Antiquity & later (>=285),tfidf_char35,10,30,6111.7,0.000651,0.7,0.366667
+Late Antiquity & later (>=285),tfidf_char35,20,30,6111.7,0.001444,0.733333,0.368333
+Republican & Early Empire (<=96),aeneas_embedding,1,26,1726.96,1.3e-05,0.076923,0.076923
+Republican & Early Empire (<=96),aeneas_embedding,5,26,1726.96,0.001593,0.423077,0.130769
+Republican & Early Empire (<=96),aeneas_embedding,10,26,1726.96,0.001922,0.461538,0.107692
+Republican & Early Empire (<=96),aeneas_embedding,20,26,1726.96,0.003066,0.615385,0.090385
+Republican & Early Empire (<=96),tfidf_char35,1,26,1726.96,8e-06,0.038462,0.038462
+Republican & Early Empire (<=96),tfidf_char35,5,26,1726.96,0.000686,0.269231,0.076923
+Republican & Early Empire (<=96),tfidf_char35,10,26,1726.96,0.000839,0.307692,0.057692
+Republican & Early Empire (<=96),tfidf_char35,20,26,1726.96,0.001825,0.423077,0.061538

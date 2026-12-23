@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kesaribedā Donation of Arthapati</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01003</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/><!--BD: Better to keep the pb tag inside the p element. Only put pb outside p/ab/lg when there is marginal text that needs to be handled with textpart divs. -->
+					<lb n="1"/>svasti<supplied reason="omitted">|</supplied>
+puṣkaryyāḥ maheśvara-mahāsenātisṛṣṭa-rājyavibha<supplied reason="omitted">va</supplied>ḥ
+tri-pat<unclear>ā</unclear>
+					<lb n="2" break="no"/>kā-dhvajaḥ nala-nṛpati-kulānvayaḥ
+śrī-mahārājārtthapati-bhaṭṭārakaḥ
+					<lb n="3"/> keselaka-grāme brāhma<choice><sic>ne</sic><corr>ṇo</corr></choice>ttarān
+					<!-- brāhmaṇottarān is the Ed.'s reading. The printed text reads
+brāhmam-ettarān [? scan blurred] --><!--BD: I think Sircar wanted to print brāhmanettarān (but ended up with me), which seems to be the original reading; emend ne to ṇo. -->
+kuṭumbinaś śīrṣakañ cājñāpaya<supplied reason="omitted">ti|</supplied>
+				</p>
+				<p>
+					<pb n="2recto"/>
+					<lb n="4"/>yūyam asmābhi<unclear>ḥ</unclear>
+					<!--L4. FN "The Rithapur inscription [IN01001] has also this reading. The reading intended seems to be yathāyaṃ." ? -->
+kautsa-sagotrāya durgg<choice><sic>a</sic><corr>ā</corr></choice>ryyāya
+ravirāryyāya ravidattāryyāya
+					<!-- L4. FN: "After this name [ravidattāryya], the upper part of a letter, which may be an ill-formed cha [i.e. ca] is visible. Below this and the preceding letter, there are traces of three akṣaras which look like māttarā. Whether this is meant for a correction in the line or for the insertion of a new name in the list of the donees cannot be satisfactorily determined."
+BD: Pls. quote Sircar's fn on ravirāryyāya. The "rā" looks very strange, seems to be a correction from something with ū, perhaps pū. -->
+p<choice><sic>ū</sic><corr>u</corr></choice>tra-pauttrika<supplied reason="omitted">M</supplied>
+					<lb n="5"/>artthapati-bha<choice><sic>ṭa</sic><corr>ṭṭā</corr></choice>rakasy<choice><sic>a</sic><corr>ā</corr></choice>nugrahārttha<supplied reason="omitted">M</supplied>
+udaka-pūrvva<supplied reason="omitted">ṃ</supplied> datta ācandra-tārakam
+abhaṭa-praveśa<supplied reason="omitted">ḥ</supplied> sarvva-kara-
+					<lb n="6"/>visarjjitaḥ avahaḥ<supplied reason="omitted">|</supplied> na kenaci<unclear>t</unclear> kiñc<choice><sic>a</sic><corr>i</corr></choice>d
+vaktavyāḥ<supplied reason="omitted">|</supplied> yataḥ bhavadbhi<unclear>ś ca</unclear>
+					<pb n="2verso"/>
+					<lb n="7"/>dhruva-karmmāntārambh<choice><sic>e</sic><corr>ai</corr></choice>ḥ
+sunirvṛta-viśvastair vvastavya<supplied reason="omitted">ṃ</supplied> viṣayocitāś
+ca śuśrū<choice><sic>ś</sic><corr>ṣ</corr></choice>ā<supplied reason="omitted">ḥ</supplied>
+					<lb n="8"/>karttavyā hiraṇyādayaś ca pratyāy<choice><sic>a</sic><corr>ā</corr></choice>
+deyāḥ<supplied reason="omitted">|</supplied> tataś ca bhaṭ<supplied reason="omitted">ṭ</supplied>āraka-rājasy<choice><sic>a</sic><corr>ā</corr></choice>
+					<lb n="9" break="no"/>pyāyana<supplied reason="omitted">M|</supplied> asmābhiḥ
+parituṣṭ<choice><sic>a</sic><corr>ai</corr></choice>r datta<supplied reason="omitted">ḥ|</supplied>
+yaḥ kaściT vyapeta-dharmmā
+				</p>
+				<!--BD: Better to put the pb tab inside the lg, right before the lb. -->
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+							<pb n="3recto"/><lb n="10"/>rāgā<supplied reason="omitted">d</supplied> drohāt pralobhād vā</l><l>grāme kiñcit pralopayet</l>
+					</lg>
+					<lg type="halfverse" n="cd"><l>
+sa mahāpātak<choice><sic>a</sic><corr>air</corr></choice>
+							<lb n="11"/>yuktaḥ</l><l>pañcabhi<supplied reason="omitted">r</supplied> nnarakaṃ vrajet</l>
+					</lg>
+				</lg>
+				<p>
+					<!--BD: Enclose the prose in p (or ab). -->
+uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ṣaṣṭ<choice><sic>ī</sic><corr>iṃ</corr></choice>
+varṣa-sahasrāṇi</l>
+						<!-- ṣaṣtiṃ sic!; rather ṣaṣti- -->
+						<lb n="12"/><l>s<unclear>va</unclear>rgge nandati bhūmidaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ākṣeptā c<choice><sic>a</sic><corr>ā</corr></choice>numa<unclear>ntā</unclear> ca</l>
+						<l>tāny eva narake vas<choice><sic>avati</sic><corr>ed iti</corr></choice></l>
+					</lg>
+				</lg>
+				<!--Not crystal clear if the FN here ("Read vaset [2*] iti.") means that it is an emendation or a re-evaluation of the facsimile. --><!--BD: Means emendation. For some reason "read x" is standard usage for emendation. -->
+				<!--BD: open a p tag here and close it at the end. -->
+				<p>
+					<pb n="3verso"/>
+					<lb n="13"/>saṃvva 7
+					<!--FN: "The figure has been so formed as to look like the letter re." -->
+mārggaśīrṣa-mās<choice><sic>a</sic><corr>i</corr></choice>
+					<!--Not crystal clear if the FN here ("Read māsi.") means that it is an emendation or a re-evaluation of the facsimile. --><!--BD: Means emendation, as above. I find the emendation overzealous though; the intent was, I'm pretty sure, not the locative of the rare word mās, but a form of the much more common word māsa. Either meant to be in compound, but without sandhi, or meant to be locative, with non standard sandhi. -->
+amāvāsyāM
+					<!-- L13 FN after amāvasyāM: "The the first two akṣaras of the following word have cursive form."--><!--BD: The comment should include precise location info in such cases. -->
+likhita<supplied reason="omitted">ṃ</supplied> sva-mu<choice><sic>h</sic><corr>kh</corr></choice>ā
+					<lb n="14" break="no"/>jñāptena rahasyādhikṛta-cullena<g type="closer"/>
+					<!-- FN: "Read mukh-ājñaptena." The Ed. adds: "The form ājñaptena is also correct" see vol. XXVII p.44 n.6 -->
+					<!--BD: Sircar prints °ādhikṛtena, but the plate clearly has °ādhikṛta. I've corrected the text. -->
+					<!--BD: Add <g type="closer" /> instead of the double daṇḍa at the end. (See footnote 6.) -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

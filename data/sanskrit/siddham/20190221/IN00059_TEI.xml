@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Gadhwa Donation 6</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00059</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Any number of lines before the first extant line may be lost. Judged from the other Gadhwa donations, the number of missing lines is probably 5 or so. -->
+					<lb n="1"/> <supplied reason="lost" cert="low">sadā</supplied> <supplied reason="lost">sat</supplied>tra-sāmānya-bhoja<unclear>ne</unclear> <gap reason="lost" extent="unknown"/>
+					<lb n="2"/> prati suvarṇṇair ekānna-vi<sic>n</sic>śatibhi<supplied reason="undefined">ḥ</supplied> <gap reason="lost" extent="unknown"/>
+					<!-- Fleet prints viṅśati. The upper part looks more like n, and this is what Agrawala prints. -->
+					<lb n="3"/> kāritaḥ<supplied reason="omitted">|</supplied> brā<unclear>hma</unclear>ṇo mayika <gap reason="lost" extent="unknown"/>
+					<lb n="4"/> dvayaṃ <num value="2">2</num> karoṭa <num value="2">2</num> bra <gap reason="lost" extent="unknown"/>
+					<!-- karoṭa is quite unclear, and though Fleet translates "basin", the word is L only in MW (though there are many obvious cognates, some of which are actually attested). Actually, it looks more like karauṭa or possibly karaiṭa in the photo. -->
+					<!-- The numbers could instead be punctuation marks (double horizontal strokes). -->
+					<lb n="5"/> yugaṃ <num value="1">1</num> koṭṭayba suku<unclear>ṇ</unclear> <gap reason="lost" extent="unknown"/>
+					<!-- koṭṭayba is not very convincing either; could be kojastha or a number of other things. In my opinion ṭṭa is practically impossible. -->
+					<!-- Here too the number could be a punctuation mark (single horizontal stroke), and Agrawala in fact prints it as a daṇḍa. -->
+					<!-- The last character is printed as n in Fleet; I see nothing recognisable but ṇ (with Agrawala) is perhaps more likely. -->
+					<lb n="6"/> dakṣiṇa-kūla-kañcaḍaṃ pak<unclear>ṣa</unclear> <gap reason="lost" extent="unknown"/><supplied reason="omitted">||</supplied>
+					<!-- Here Cunningham reads dakṣiṇa kulakaṇade pakṣa and notes that there is a Kulaka Nadī flowing past the ruins. But the character after ka is definitely not na. -->
+					<lb n="7"/> ya<unclear>ś</unclear> <supplied reason="lost">c</supplied>ainaṃ vy<supplied reason="lost">u</supplied>cchin<supplied reason="undefined">dy</supplied>ā<supplied reason="undefined">t sa pañcabhir mmahā</supplied>
+					<lb break="no" n="8"/> <supplied reason="undefined">pā</supplied>takais sa<supplied reason="undefined">ṃ</supplied>yukta<unclear>ḥ</unclear> <supplied reason="undefined">s</supplied><unclear>y</unclear><supplied reason="undefined">ād iti||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

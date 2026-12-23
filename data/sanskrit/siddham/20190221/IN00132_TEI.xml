@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mallasarul Charter of Vijayasena</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00132</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab>
+						<lb n="margin.1"/> <supplied reason="undefined">mahā</supplied>rāja-vijaya<unclear>se</unclear>nasya
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<lg n="1" met="āryā">
+						<lg type="halfverse" n="ab">
+							<l><lb n="1"/><gap reason="lost" precision="low" quantity="8" unit="character"/> <supplied reason="lost">lo</supplied>ka-nāthaḥ yaḥ puṃsāṃ sukṛta-karmma-phala-hetuḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>satya-tapo-maya-mūrttir lloka-dvaya-sādhano dharmmaḥ</l>
+						</lg></lg>
+					<!-- For the lost beginning, Sircar conjecturally supplies a mangala symbol, followed by svasti| jayati śrī. This is unmetrical (hypermetrical to begin with, and the pattern .-. is not permitted in the third foot). He also notes that "some" suggest trilokanātha for Viṣṇu, but with homage to dharma in the second half of this verse and santaḥ (~saṃgha) in the next verse, the flavour seems to be Buddhist, so one would expect homage to the Buddha here. However, trilokanātha is metrically correct. Alternatively one could hypothesize sa lokanāthaḥ. -->
+					<lg n="2" met="upagīti">
+						<lg type="halfverse" n="ab">
+							<l>tad-anu jita da<choice><sic>n</sic><corr>m</corr></choice>bha-lobhā jaya<lb break="no" n="2"/><supplied reason="lost">nti</supplied> <gap reason="lost" precision="low" quantity="1" unit="character"/> <unclear cert="low">#ya</unclear> <unclear>pa</unclear>rah<supplied reason="lost">i</supplied>tārthāḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>ni<unclear>rmma</unclear>tsarāḥ sucaritaḥ para-loka-jigīṣavaḥ santaḥ</l>
+						</lg></lg>
+					<!-- For danbha in l1, Sircar prints damta; he too emends to dambha, like Majumdar. This is probably a typo in Sircar. -->
+					<!-- At the beginning of l2, Sircar tentative restores jayanti cirāya. This is again unmetrical; the pattern .-. is not permitted in the fifth foot. Also, I don't think there is a full ya at the beginning; however, there does seem to be a subscript ya there. This would mean that the lost syllable preceding this is a heavy one, which in turn means that the one with the subscript ya must also be heavy to give us four morae for this foot. The size of the lacuna also indicates that there is probably only one akṣara lost between the expected nti and the one with the subscript ya. So e.g. jayanti nityaṃ would be metrically correct and would correspond to what I can see in the rubbing. -->
+					<p>pṛthivīṃ pṛthur iva prathita-pratāpa-naya-śauryy<unclear>e</unclear> mahārājādhirāja-śrī-gopa<lb break="no" n="3"/><supplied reason="lost">can</supplied><unclear cert="low">dr</unclear><supplied reason="lost">e</supplied> praśāsati tad-anujñaptāyāṃ puṇyottara-janapadādhyāsitāyā<supplied reason="omitted">ṃ</supplied> satata-dharmma-kriyā-varddhamānāyāṃ varddhamāna-bhuktau pūjyān varttamānopasthita<surplus>ta</surplus>-kārttākṛtika-ku<lb break="no" n="4"/>mārāmātya-c<unclear>au</unclear>r<unclear>o</unclear>ddharaṇikoparikaudraṅgikāgrahārikaurṇasthānika-bhogapatika-viṣayapati-tad<choice><sic>a</sic><corr>ā</corr></choice>yuktaka-hiraṇya-sāmudāyika-pattalakāvasathika-devadroṇī-samva<lb break="no" n="5"/>ddhādīn vidhivat sampūjya vakkattaka-vīthī-samvaddhārddhakarakāgrahārīṇa-mahattara-himadattaḥ nirvṛta-vāṭakīya-mahattara-su<supplied reason="omitted">va</supplied>rṇṇayaśā<supplied reason="omitted">ḥ</supplied> kapistha-vāṭakāgrah<unclear>ā</unclear>rīṇa-<lb n="6"/>mahattara-dhanasvām<choice><sic>i</sic><corr>ī</corr></choice> vaṭavallakāgrahārīṇa-mahattara-ṣaṣṭhidatta-śrīdattau koḍḍavīrāgrahārīṇa-bhaṭṭa-vāmanasvām<choice><sic>i</sic><corr>ī</corr></choice> godhagrāmāgrahārīṇa-mahidatta-rājya<lb break="no" n="7"/>dattau śālmali-vāṭakīya-jīvasvām<choice><sic>i</sic><corr>ī</corr></choice> vakkattakīya-khāḍgi-hariḥ madhu-vāṭakīya-khāḍgi-goika<supplied reason="omitted">ḥ</supplied> khaṇḍajoṭikeya-khāḍgi-bhadranand<choice><sic>i</sic><corr>ī</corr></choice> vindhapureya-vāhanāyaka-<lb n="8"/>hari-prabh<choice><sic>u</sic><corr>ṛ</corr></choice>tayo vīthy-adhikaraṇañ ca vijñāpayanti<supplied reason="omitted">|</supplied>
+						<!-- For pṛthur iva in l2, Majumdar suggests pṛthuvat while Sircar proposes pṛthāv iva. While both improve the grammar, they are in my opinion overzealous. -->
+						<!-- For the beginning of l3, Majumdar feels "no hesitation in restoring" gopacandre. He notes that of the first character in this line, the lower portion seems to be a triangle with an acute angle pointing downward, i.e. it must be ca. This is not quite visible in the rubbing. He also says that the second character was a conjunct with a subscript r. This can be more or less made out in the rubbing; the bit above the r may also well be d (compare dra of audraṅgika in l4). Sircar accepts Majumdar's restoration, which is indeed plausible. -->
+					</p>
+					<p>pūjya<surplus>ṃ</surplus>-mahārāja-vijayasenena vayam abhyarthitā icche ham eta<supplied reason="omitted">d</supplied>-vīthī-samvaddha-vettragarttā-grāme yuṣmabhyo ya<lb break="no" n="9"/>thā-nyāy<choice><sic>a</sic><corr>e</corr></choice>nopakrīyāṣṭau kulyavāpān mātā-pittror ātmanaś ca puṇyābhivṛddhaye kalpāntara-sthāyinyā pravṛttyā puttra-pauttrānvaya-bhogyatvena kauṇḍinya-sagottrāya <lb n="10"/>vāhvṛca-vatsasvāmin<choice><sic>o</sic><corr>e</corr></choice> pañca-mahā-yajña-pravarttanāya pratipā<choice><sic>v</sic><corr>d</corr></choice>ayitum iti<supplied reason="omitted">|</supplied>
+						<!-- For iccheham in l8, Majumdar corrects to iccheyam, and Sircar to icchaye or icchāmi. I don't know what is wrong with icche [']ham, which Sircar prints in his main text - perhaps not standard but I'm sure I've seen this form. It's correct in class 6 ātmanepada. -->
+					</p>
+					<p>yato smābhir asyābhyartha<supplied reason="omitted">na</supplied>yāvadhṛtam asty <choice><sic>o</sic><corr>e</corr></choice>ṣo nukramaḥ ubhaya-loka-vijigīṣu<unclear>bhi</unclear><lb break="no" n="11"/><supplied reason="lost">s</supplied> <unclear>s</unclear><supplied reason="lost">ā</supplied>dhubhiḥ kriyamāṇa-puṇya-skandheṣu śrī-param<choice><sic>ā</sic><corr>a</corr></choice>-bhaṭṭāraka-p<choice><sic>a</sic><corr>ā</corr></choice>dānāṃ dharmma-ṣaḍ-bhāgo<supplied reason="omitted">pa</supplied>cayo smākam api pratipālayatāṃ kīrtti-śreyobhyāṃ yogaḥ<supplied reason="omitted">|</supplied> uktañ ca<supplied reason="omitted">|</supplied>
+						<!-- Majumdar reads asyoṣo in l10, correcting to asyaiṣo. Sircar is correct in reading astyoṣo and emending to asty eṣo. -->
+						<!-- Majumdar and Sircar supply a visarga at the end of l10 and print an unclear (sā) in l11. Not that it matters much, but I think part of a subscript s (but nothing more) is visible at the beginning of l11, which means that the first character must have been ssā and there is no need to supply a visarga. -->
+					</p>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>yaḥ kriyāṃ dharmma-saṃyu<lb break="no" n="12"/>ktāṃ</l><l>manasāpy abhinandati</l>
+						</lg><lg type="halfverse" n="cd"><l><supplied reason="omitted">va</supplied>rddhate sa yadheṣṭe<choice><unclear>c</unclear><unclear>v</unclear></choice>a</l><l>śukla-pakṣa ivoḍurāṬ</l>
+						</lg></lg>
+					<!-- In l12 Majumdar reads yatheṣṭeva; his editor says the reading seems to be yadheṣṭe ca but the intent may have been yatheṣṭaṃ ca. Sircar adopts the editor's reading and emendation. I see no better solution, but this is quite lame. -->
+					<!-- The halanta Ṭ in l12 (the first I've ever come across) seems no different from a regular ṭa, though there may be some sort of sign below it. -->
+					<p>tat sampadyatām asyābhiprāya ity asma<choice><sic>n</sic><corr>d</corr></choice>-vāra-kṛtair anena dattaka-dīnārā<supplied reason="omitted">n</supplied> vīthyāṃ samvibhajyāsma<choice><sic>n</sic><corr>d</corr></choice>-vettra<lb break="no" n="13"/>garttā-grāme ṣṭābhyaḥ kulyavāpebhyo yathocitaṃ dānaṃ ta<unclear>d</unclear>-vīthī-samudaya eva pranāyya<unclear>ṃ</unclear> voḍhavyam ity avacūrṇyāṣṭau kulya-vāpā mahārāja-vijayasenasya datt<choice><sic>o</sic><corr>ā</corr></choice>ḥ<supplied reason="omitted">|</supplied> <lb n="14"/><supplied reason="lost">anenā</supplied>pi rājñāsmai kauṇḍinya-sagottrāya vāhvṛca-vatsasvāmine pañca-mahā-yajña-pravarttanāya tāmra-p<surplus>r</surplus>aṭṭena pratipāditā<supplied reason="omitted">ḥ|</supplied>
+					</p>
+					<!-- For pranāyya(ṃ) in l13, Majumdar reads pranāryya and emends to praṇāyya. I follow Sircar's reading, who then emends to prāṇāyyaṃ, "honestly" (MW: proper, fit, suited). -->
+					<p>
+atha <surplus>ca</surplus> caiṣāṃ <sic>caturṣu</sic> dikṣu sīmā bhavanti pū<lb break="no" n="15"/><supplied reason="lost">rvvasyāṃ di</supplied>śi godha-grāma sīmā<supplied reason="omitted">|</supplied> <sic>dakṣiṇyāṃ</sic> godha-grām<choice><sic>ā</sic><corr>a</corr></choice> <unclear>e</unclear>va<supplied reason="omitted">|</supplied> uttarasyāṃ vaṭavallakāgrahāra sīmā<supplied reason="omitted">|</supplied> paścimasyāṃ diśi arddhena āmra-garttikā sīmā kīlakāś cāttra kama<unclear>lā</unclear><pb break="no" n="1verso"/><lb break="no" n="16"/>kṣa-mālāṅkitā<supplied reason="omitted">ś</supplied> caturṣu dikṣu nyastā bhavanty<supplied reason="omitted">|</supplied> evam eṣāṃ kṛta-sīmāṅkānām asya brāhmaṇasya pañca-mahā-yajña-pravarttanenopabhuñjānasya na <lb n="17"/>kenacid etad-va<sic>n</sic>śa-jenānyatamena vā svalp<choice><sic>a</sic><corr>ā</corr></choice>py āvādhā hasta-prakṣepo vā k<unclear>ā</unclear>ryyaḥ<supplied reason="omitted">|</supplied> evam avadhṛte yo tha karoti sa vadhyaḥ pañcabhir mma<lb break="no" n="18"/>hā-pātakaiḥ sopapātakaiḥ saṃyuktaḥ syād<supplied reason="omitted">|</supplied> api ca<supplied reason="omitted">|</supplied>
+					</p>
+					<!-- Neither Majumdar nor Sircar note that there is an indent before kṣa in l16. The corner is broken off, and may have been rounded or left blank to begin with. This line begins about 1 character further in than the second line on this face, and that in turn begins 2-3 characters further in than the next three lines. Thus the reading kamalākṣa may be correct, but it's also possible that another character or two have been lost at the beginning of this line, and lā at the end of the previous page is far from certain. -->
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>nāsya devā na pitaro</l><l>haviḥ piṇḍaṃ samāpnuyuḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><unclear>chi</unclear>nna-mastakavat tālaḥ</l><l>apra<lb break="no" n="19"/>tiṣṭhaḥ patiṣyati</l>
+						</lg></lg>
+					<!-- For mastakavat tālaḥ in l18, Sircar reads mastakavettālaḥ and emends to mastaka-vetālaḥ (then hypercorrects to °vetālo hy). I see no e mātrā over the va. The characters masta are not clear in the facsimile and there may actually be an e mātrā over the presumed sta. I don't see why a palm tree would become apratiṣṭha if its head were cut off, but a vetāla seems even more bizarre. I could perhaps imagine reading mūlakavat, though this is not very likely; the second character does not look like la. -->
+					<p>
+bhūmi-dānāpaharaṇa-pratipālana-guṇa-do<choice><sic>s</sic><corr>ṣ</corr></choice>a-vyañjakāḥ ārṣāḥ ślokā bhavanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l><l><lb n="20"/>svargge nandati bhūmidaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>ākṣeptā cānumantā ca</l><l>tāny eva narake vaseT</l>
+						</lg></lg>
+					<lg n="6" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>āsphoṭayanti pitaraḥ</l><l>pravalganti pitāmahāḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>bhūmi-do <lb n="21"/>sma<choice><sic>n</sic><corr>t</corr></choice>-kule jātaḥ</l><l>sa naḥ santārayiṣyati</l>
+						</lg></lg>
+					<lg n="7" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>yat kiñci<choice><sic>n</sic><corr>t</corr></choice> kurute pāpaṃ</l><l>naro lobha-sam<choice><sic>ā</sic><corr>a</corr></choice>nvitaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>api go-carmma-māttreṇa</l><l>bhūmi-dānena śudhyati</l>
+						</lg></lg>
+					<lg n="8" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>pū<lb break="no" n="22"/>rvva-dattāṃ dvijātibhyo</l><l>yat<unclear>n</unclear>ād rakṣa yudhiṣṭhira </l>
+						</lg><lg type="halfverse" n="cd"><l>bhūmiṃ bhūmi<supplied reason="omitted">ma</supplied>tāṃ śreṣṭha</l><l>dānāc chreyo nupālanaṃ</l>
+							<!-- In l22 I follow Majumdar and Sircar's restoration bhūmimatāṃ; other solutions would also be conceivable. -->
+						</lg></lg>
+					<lg n="9" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>iyaṃ rāja-śatair ddattā</l><l>dīyate ca punaḥ <lb n="23"/>punaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>yasya yasya yadā bhūmis</l><l>tasya tasya tadā phalaṃ</l>
+						</lg></lg>
+					<lg n="10" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>taḍit-taraṅga-vahulāṃ</l><l>śriyaṃ matvā ca marttyānāṃ</l>
+						</lg><lg type="halfverse" n="cd"><l>na dharmma-sthitaya<lb break="no" n="24"/>s sadbhiḥ</l><l>yuktā loke vilopituM</l>
+							<!-- marttyānāṃ in l23 is unmetrical, as noted by Sircar. The character ca is smudged but plausible; ma is clear; rttya is quite clear tough its ā mātrā is not; nāṃ is unclear. Could this be marttyakāṃ? Or a completely different word in place of ca marttyānāṃ? -->
+							<!-- There is a halanta M in l24 (though earlier, there have been anusvāras at verse ends). It is a simplified full-size character looking sort of like a la or an exaggerated tilde. -->
+						</lg></lg>
+					<p>
+ku <num value="8">8</num><supplied reason="omitted">|</supplied> <space quantity="2" unit="character"/> dūtakaḥ śubhadatto<supplied reason="omitted">|</supplied> likhitaṃ sāndhivigrahika-bhogacandreṇa<supplied reason="omitted">|</supplied> <lb n="25"/>tāpitaṃ pustapāla-jayadāsena<supplied reason="omitted">|</supplied> samv<surplus><unclear>v</unclear></surplus>a<unclear>T</unclear> <num value="3">3</num> <space quantity="6" unit="character"/> śrāva di <num value="27">20 7</num>
+						<!-- In line 24 the text from śubhadatto to the end of the next line seems to be of slightly smaller, more condensed and less neat characters. It was presumably written afterward in a space left blank. Some of it may even have been written over an erased earlier portion - there seem to be some traces in the space before dūtakaḥ, and the word dūtakaḥ itself seems like {×dū×}dūta{×ta×}kaḥ, i.e. with deleted characters. -->
+						<!-- In l25 Majumdar reads saṃvvad, correcting to saṃvat. I'm not sure about the subscript v, which may be just some damage. Sircar reads saṃvva 33; I hate to contradict Sircar, but that character does not look like 30 to me - I think it's a halanta T with some damage. -->
+						<!-- For the second digit of the day, Sircar reads 4 and says in his note that Majumdar reads 4, which is probably a typo for 7, which is Majumdar's reading. Sircar refers to EI 24 p153, text line 46 for the use of this symbol for 4. EI24 p153 is the Cuttack Museum Plates of Mādhavavarman (incidentally edited by N G Majumdar and published after his death); the symbol there has some resemblance to the one here, but the two are far from identical. I accept Majumdar's original interpretation as 7. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

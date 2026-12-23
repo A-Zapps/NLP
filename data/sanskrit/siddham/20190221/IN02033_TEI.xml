@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Budha Nilkanth Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02033</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti mānagṛhāc chruta-naya-vinaya-śauryya-dhairyya-vīryyādy-aśeṣa-
+<lb n="2"/>sad-guṇa-gaṇādhāro liccavi-kula-ketur bhaṭṭāraka-mahārāja-śrī-śi
+<lb n="3" break="no"/>vadevaḥ kuśalī āṅlābakasapitā-narasiṃhobhaya-pāñcālī
+<!--L3.  1 Bh.I. has kuśalī - - - - pitā narasimho bhaya - - - -   -->
+<lb n="4"/>nivāsino yathāpradhānaṅ grāma-kuṭumbinaḥ kuśalam ābhāṣya
+<lb n="5"/>samājñāpayati viditam bhavatu bhavatāṃ yathānena pṛthu-sa
+<lb n="6" break="no"/>mara-sampāta-nirjayādhigata-śauryya-pratāpopahata-saka
+<!--L6.  2 Bh.I.: °pratāpāpahata° -->
+<lb n="7" break="no"/>la-śatru-pakṣa-prabhāvena samyak-prajā-pālana-pariśramopārjji
+<lb n="8" break="no"/>ta-śubhra-yaśobhivyāpta-diṅmaṇḍalena śrīmahāsā<add place="below">ma</add>ntāmśuvarmma
+<lb n="9" break="no"/>ṇā yuṣmad-dhita-vidhānāya vijñāpitena mayaitad-gauravā
+<lb n="10" break="no"/><supplied reason="undefined">d yuṣmad-anukampa</supplied>yā ca kūther-vṛtty-adhikṛtānāṃ samucita
+<!--L10. In this line Bh.I. reads nyadhikṛtānā samucita - - only -->
+<lb n="11" break="no"/><supplied reason="undefined">s tri-kara-mātra-sādhanāyaiva praveśo lekhya-dāna</supplied>
+<lb n="12"/>pañcāparādhādy-arthan tv apraveśa iti prasādo vaḥ kṛ
+<lb n="13" break="no"/>tas tad evaṃ-vedibhir asmac-caraṇa-talopajīvibhir anyair vā
+<lb n="14"/>na kaiścid ayam prasādo <supplied reason="omitted">'</supplied>nyathā karaṇīyo yas tv etām ājñāṃ vilaṅghyā
+<lb n="15" break="no"/>nyathā kuryyāt kārayed vā tam aham atitarā<supplied reason="undefined">n na</supplied> marṣayiṣyā
+<lb n="16" break="no"/>mi bhāvibhir api bhūpatibhir dharmma-gurubhir gguru-kṛta-prasā
+<lb n="17" break="no"/>dānuvarttibhir iyam ājñā samyak pratipālanīyā dūtakaś cātra
+<lb n="18"/>vipravarmmagomī saṃvaT <num value="518">500 10 8</num> prathamāṣāḍha-śukla-dvādaśyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

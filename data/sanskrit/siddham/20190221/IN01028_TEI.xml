@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Maḷavaḷḷi Inscription of a Kadamba King</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01028</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>siddhaM|| jayati bhagavāN maḷapaḷidevo vaijayantī-damma-mahārājādhirājo patikata sājjhāyi-caccā-paro kadambāṇaM rājā śivakhadavammaṇā mānavya-sagottena hāritī-puttena vaijayantī-patinā
+					<lb n="2"/>puvva-dattīti sotvena parityaktheṇa manasā <gap reason="illegible" quantity="3" precision="low" unit="character"/> pisa mātulāya bitīyaṃ dattaṃ koṇṇinya-sagottāya kosikī-puttāya koṇḍamāṇa-kula-tilakāya sirināga-dattāya puvvocitāgāmā
+					<!-- L2. The gap tag is for three dots in the ed. It could be more or less characters. The photo of the plate is useless. -->
+					<lb n="3"/>somapaṭṭi koṅgi-nagara mariyasā karipendūlā paramuccuṇḍī kundamuccuṇḍī kappennalā kundatapuka veḷakki vegūra koṇatapuka ekkaṭhṭhāhāra sahalā ete gāmā abhaṭa-ppavesaṃ
+					<!-- L3. Read ekkaṭṭhāhāra? Or ekkaṭṭāhāra, as in Gai's summary? -->
+					<lb n="4"/>saṃsiddhikaṃ savva-parihāreṇa diṇṇaṃ āyu-balaṃ vaddati <num value="4">4</num> savva-ccharaṃ paḍama sarada-pakhaṃ bitīya divasaṃ paḍama nakkhattaṃ rohiṇiyaṃ sampadattaṃ ca tad eva bhogaṃ mahā-saraṇṇa maḷapaḷidevāya| uktaṃ khaṇḍo viśvakammā
+					<!-- L4. Or is it saradapakravaṃ?-->
+					<lb n="5"/>bahmaṃ dejjaṃ se kadambesu ṛdhamāte visasattu cātuvejjaṃ siddhitaṃ nigama-viditaṃ ca evaṃ rājā āṇapayati nāgadattena appakate ucita-saile tambhe likhāpitaṃ<supplied reason="omitted">|</supplied> jayati lokanātho nandatu go-bbamhāṇa<supplied reason="omitted">|</supplied> siddhir astu<supplied reason="omitted">|</supplied> śrīr astu<supplied reason="omitted">|</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

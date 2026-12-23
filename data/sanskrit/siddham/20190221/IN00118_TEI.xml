@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mathura Buddha Image Inscription of GE 230</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00118</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>deya-dharmo yaṃ ya<unclear>śā</unclear>-vihāre śākya-bhikṣuṇyar jayabhaṭṭāyār<supplied reason="omitted">|</supplied> yad atra puṇyaṃ tad bhavatu sarvva-sa
+					<lb break="no" n="2"/><choice><sic>tvanam</sic><corr>ttvānām</corr></choice> anuttara-jñānāvāptaye| saṃvatsaraḥ <num value="230">200 30</num>|
+					<!-- In l1 rmo is executed with regular r and subscript ma, and rja is likewise. -->
+					<!-- In l1 Fleet reads yaśā as clear and emends to yaśo. -->
+					<!-- In l1 Fleet emends to bhikṣuṇyā jayabhaṭṭāyāḥ, which is plausible, but I'm not really certain about the reading. The original stone Fleet worked with may be clearer, but on the rubbing, rja is not very convincing; just possibly, the reading could be śākya-bhikṣuṇy-akṣayabhaṭṭāyār. This leaves us with just one non-standard ending instead of two. -->
+					<!-- The punctuation mark before the date is a single dash. -->
+					<!-- For the date, I bow to Fleet's reading of 230, but Dowson reads it as 280, and the second numeral does look much more like 80 than 30 to me. See also next comment on the mark after the second numeral. -->
+					<!-- After the date, Fleet reads a punctuation mark, while Dowson describes it as a faint mark which could be the remains of the numeral 1. From what I can see on the facsimile, it does not resemble either the dash before the date or a numeral 1. It could perhaps be the (p-like) top of a numeral 4, with the (k-like) bottom part lost. I could also imagine a numeral 8 or 9. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

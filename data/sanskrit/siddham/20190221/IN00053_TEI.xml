@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Seal Legend 1 of Kumāragupta II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00053</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+sa<unclear>r</unclear>vva-r<unclear>ā</unclear>jocch<unclear>e</unclear>ttuf pṛthivyām apratirathasya mahārāja-śrī-gupta-prapauttrasya ma<unclear>h</unclear>ār<unclear>ā</unclear>ja-śrī-gha<unclear>ṭ</unclear>otka<unclear>ca-p</unclear>au<unclear>ttrasya mahā</unclear><lb break="no" n="2"/>rājādhirāja-ś<unclear>r</unclear>ī-candragupta-puttrasya licchavi-dauhittrasya mahādevyāṃ kumāradevyām utpannasya mahārājādhirāja-<lb n="3"/><unclear>śrī-sa</unclear>mudraguptsya puttras tat-parigṛhīto mahādevyā<sic>n</sic> dattadevyām utpannas s<unclear>va</unclear>yaṃ cāpratirathaf parama<unclear>bh</unclear>āga<lb break="no" n="4"/><unclear>vato ma</unclear>hārājādhir<unclear>ā</unclear>ja-śrī-candrag<unclear>u</unclear>ptas tasya puttras <unclear>ta</unclear>t-p<unclear>ā</unclear>d<unclear>ā</unclear>nudh<unclear>y</unclear>āto mahādevyāṃ dhruvadevyām utpanno mah<unclear>ā</unclear>rā<lb break="no" n="5"/>jādhirāja-śrī-kumāraguptas ta<unclear>s</unclear>ya puttras tat-pādānuddhyāto mahādevyām anantadevyām utpanno mahā<lb break="no" n="6"/>r<unclear>ā</unclear>jādhirāja-śrī-puruguptas tasya puttras tat-pādānuddhyāt<unclear>o</unclear> mahādevyāṃ śrī-candradevyām utpann<unclear>o</unclear> mahā<lb break="no" n="7"/>rājādhirāja-śrī-narasiṃhagup<unclear>ta</unclear>s tasya puttras tat-pādānuddhyāto mahādevyāṃ śrī-<unclear>m</unclear>ittrade<lb break="no" n="8"/><unclear>vyā</unclear>m u<unclear>tpanna</unclear>f parama-bhāgavato mahārājādhirāja-śrī-kumāraguptaḥ<supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

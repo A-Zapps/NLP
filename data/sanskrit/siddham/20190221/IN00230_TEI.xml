@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Eran Pillar Graffito S2</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00230</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally edited by Dániel Balogh from photos of the original. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab>
+					<!--L1. The hand closely resembles the Budhagupta inscription and is unlike any of the other graffiti. The match is not complete, for instance this one has rounded śa (and perhaps ga), while both of those have angular tops in IN00041. But it is still possible that this is the signature of the principal inscription's engraver, in a slightly different script. -->
+					<lb n="1"/>kailāsa-ja<unclear>g</unclear>a<unclear>c-cha</unclear>śāṅkenotkī<unclear>r</unclear>ṇṇa<unclear>ṃ</unclear> <unclear cert="low">to</unclear>na<unclear>ka</unclear><unclear cert="low">ṃ</unclear>
+					<!--L1. Prinsep: kalābhuja-śāmbhu-śāṅkenotkīrṇa sukṛtaṃ, "Well executed in sculpture, by Kalábhuja Shambhu the Shánka or stone-cutter" -->
+					<!--L1. There may be vestiges of another character before the text transcribed here, but it does not seem to be a weathered śrī, and most likely the lines are just features of the stone. -->
+				</ab>
+			</div>
+		</body>
+	</text>
+</TEI>

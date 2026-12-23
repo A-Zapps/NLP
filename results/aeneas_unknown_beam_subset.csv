@@ -1,0 +1,181 @@
+id,gap_size,beam_width,gap_truth,prediction,cer,exact_match,runtime_seconds
+194303,3,1, di,imp caes m opell severus macrinus pius aug cosul procosul trib pot opellius diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.014493,0,4.74
+194303,3,3, di,imp caes m opell severus macrinus pius aug cosul procosul trib pot opellius diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.014493,0,2.64
+194303,3,5, di,imp caes m opell severus macrinus pius aug cosul procosul trib pot opellius diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.014493,0,3.3
+194303,5,1,tueru,imp caes m opell severus macrinus pius aug cosul procosul trib pot opell diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.0,1,0.83
+194303,5,3,tueru,imp caes m opell severus macrinus pius aug cosul procosul trib pot opell diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.0,1,2.91
+194303,5,5,tueru,imp caes m opell severus macrinus pius aug cosul procosul trib pot opell diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.0,1,4.31
+194303,10,1,uptas rest,imp caes m opell severus macrinus pius aug cosul procosul trib pot opell diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.0,1,2.27
+194303,10,3,uptas rest,imp caes m opell severus macrinus pius aug cosul procosul trib pot opell diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.0,1,5.37
+194303,10,5,uptas rest,imp caes m opell severus macrinus pius aug cosul procosul trib pot opell diadumenianus nobilissimus caes vias et pontes vetustate corruptas restituerunt cura agente ael tricciano leg augg pr pr ab aq m p xlv,0.0,1,8.18
+197503,3,1,il ,i o m m antonius valens mil coh ii lucensiu vixit nn xxv mil nn v h f c,0.0,1,1.43
+197503,3,3,il ,i o m m antonius valens mil coh ii lucensiu vixit nn xxv mil nn v h f c,0.0,1,1.85
+197503,3,5,il ,i o m m antonius valens mil coh ii lucensiu vixit nn xxv mil nn v h f c,0.0,1,2.73
+197503,5,1,iu vi,i o m m antonius valens mil coh ii lucensium vixit nn xxv mil nn v h f c,0.014085,0,0.95
+197503,5,3,iu vi,i o m m antonius valens mil coh ii lucensis vixit nn xxv mil nn v h f c,0.014085,0,1.53
+197503,5,5,iu vi,i o m m antonius valens mil coh ii lucensis vixit nn xxv mil nn v h f c,0.014085,0,8.8
+197503,10,1,nn xxv mil,i o m m antonius valens mil coh ii lucensiu vixit mil nn v h f c,0.098592,0,0.54
+197503,10,3,nn xxv mil,i o m m antonius valens mil coh ii lucensiu vixit mil nn v h f c,0.098592,0,3.94
+197503,10,5,nn xxv mil,i o m m antonius valens mil coh ii lucensiu vixit mil nn v h f c,0.098592,0,5.57
+198053,3,1,eli,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar l aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iulium geminium marcianum legatum pro pr,0.0,1,1.95
+198053,3,3,eli,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar l aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iulium geminium marcianum legatum pro pr,0.0,1,3.54
+198053,3,5,eli,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar l aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iulium geminium marcianum legatum pro pr,0.0,1,17.12
+198053,5,1,sar l,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iulium geminium marcianum legatum pro pr,0.007117,0,1.11
+198053,5,3,sar l,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iulium geminium marcianum legatum pro pr,0.007117,0,2.56
+198053,5,5,sar l,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iulium geminium marcianum legatum pro pr,0.007117,0,4.0
+198053,10,1,ulium gemi,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar l aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iunium marcianum legatum pro pr,0.032028,0,0.4
+198053,10,3,ulium gemi,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar l aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iunium marcianum legatum pro pr,0.032028,0,6.54
+198053,10,5,ulium gemi,imp caesar m aurelius antoninus augustus pontifex maximus trib potest xvi cos iii et imp caesar l aurelius verus augustus trib potest ii cosul ii d antonini fili divi hadriani nepotes divi traiani parthici pronepotes divi nervae abnep per p iunium marcianum legatum pro pr,0.032028,0,9.25
+200963,3,1,pat,sex cocceio vibiano procosuli provinciae af patrono m d d p p,0.0,1,0.55
+200963,3,3,pat,sex cocceio vibiano procosuli provinciae af patrono m d d p p,0.0,1,0.98
+200963,3,5,pat,sex cocceio vibiano procosuli provinciae af patrono m d d p p,0.0,1,10.16
+200963,5,1,nciae,sex cocceio vibiano procosuli provinc af patrono m d d p p,0.04918,0,0.48
+200963,5,3,nciae,sex cocceio vibiano procosuli provinc af patrono m d d p p,0.04918,0,2.19
+200963,5,5,nciae,sex cocceio vibiano procosuli provinc af patrono m d d p p,0.04918,0,2.93
+200963,10,1,uli provin,sex cocceio vibiano procosuli provinciae af patrono m d d p p,0.0,1,2.35
+200963,10,3,uli provin,sex cocceio vibiano procosuli provinciae af patrono m d d p p,0.0,1,4.54
+200963,10,5,uli provin,sex cocceio vibiano procosuli provinciae af patrono m d d p p,0.0,1,6.21
+201643,3,1,ust,m calpurnio faustino civitas thugg patrono ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.0,1,1.16
+201643,3,3,ust,m calpurnio faustino civitas thugg patrono ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.0,1,2.12
+201643,3,5,ust,m calpurnio faustino civitas thugg patrono ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.0,1,9.23
+201643,5,1,patro,m calpurnio faustino civitas thugg patrono ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.0,1,1.55
+201643,5,3,patro,m calpurnio faustino civitas thugg patrono ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.0,1,3.34
+201643,5,5,patro,m calpurnio faustino civitas thugg patrono ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.0,1,20.55
+201643,10,1,g patrono ,m calpurnio faustino civitas thugg ob ob merita eius ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.126984,0,7.14
+201643,10,3,g patrono ,m calpurnio faustino civitas thuggensis ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.063492,0,4.83
+201643,10,5,g patrono ,m calpurnio faustino civitas thuggensis ob merita et ipsius et patris eius faustini curatoribus iulio rogato mucio kapitone,0.063492,0,19.59
+202503,3,1,s d,bom memoe esidorus bixt in pe anos lxx pls ms et requiebit sub die xi men obris ind iiii,0.239437,0,4.69
+202503,3,3,s d,bom memoe esidorus bixt in pe anos lxx pls ms annos xi men obris ind iiii,0.070423,0,1.97
+202503,3,5,s d,bom memoe esidorus bixt in pe anos lxx pls ms annos xi men obris ind iiii,0.070423,0,2.69
+202503,5,1,esido,bom memoe severus bixt in pe anos lxx pls ms s d xi men obris ind iiii,0.056338,0,0.7
+202503,5,3,esido,bom memoe petrus bixt in pe anos lxx pls ms s d xi men obris ind iiii,0.070423,0,1.59
+202503,5,5,esido,bom memoe petrus bixt in pe anos lxx pls ms s d xi men obris ind iiii,0.070423,0,11.44
+202503,10,1,ms s d xi ,bom memoe esidorus bixt in pe anos lxx pls et recessit sub die men obris ind iiii,0.197183,0,4.04
+202503,10,3,ms s d xi ,bom memoe esidorus bixt in pe anos lxx pls minus men obris ind iiii,0.112676,0,2.08
+202503,10,5,ms s d xi ,bom memoe esidorus bixt in pe anos lxx pls minus men obris ind iiii,0.112676,0,3.04
+202783,3,1,dis,l pompeio pap cereali salviano flamini splendissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.016129,0,0.33
+202783,3,3,dis,l pompeio pap cereali salviano flamini splendissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.016129,0,1.78
+202783,3,5,dis,l pompeio pap cereali salviano flamini splendissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.016129,0,18.98
+202783,5,1,ereal,l pompeio pap celeri salviano flamini splendidissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.024194,0,1.31
+202783,5,3,ereal,l pompeio pap celeri salviano flamini splendidissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.024194,0,2.58
+202783,5,5,ereal,l pompeio pap celeri salviano flamini splendidissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.024194,0,3.77
+202783,10,1,cunia feci,l pompeio pap cereali salviano flamini splendidissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.0,1,3.09
+202783,10,3,cunia feci,l pompeio pap cereali salviano flamini splendidissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.0,1,6.62
+202783,10,5,cunia feci,l pompeio pap cereali salviano flamini splendidissimus ordo decrevit silia l f pompeia heres sua pecunia fecit marito optimo,0.0,1,9.78
+223213,3,1,xvi,d m s aninia patricia nn xxxii pia in suis h s e s t t l,0.034483,0,0.18
+223213,3,3,xvi,d m s aninia patricia nn xxxiii pia in suis h s e s t t l,0.034483,0,1.32
+223213,3,5,xvi,d m s aninia patricia nn xxxiii pia in suis h s e s t t l,0.034483,0,1.65
+223213,5,1, suis,d m s aninia patricia nn xxxxvii pia in suis h s e s t t l,0.0,1,1.07
+223213,5,3, suis,d m s aninia patricia nn xxxxvii pia in suis h s e s t t l,0.0,1,1.91
+223213,5,5, suis,d m s aninia patricia nn xxxxvii pia in suis h s e s t t l,0.0,1,2.75
+223213,10,1,ricia nn x,d m s aninia patricia nn xxxvii pia in suis h s e s t t l,0.017241,0,2.0
+223213,10,3,ricia nn x,d m s aninia patricia nn xxxvii pia in suis h s e s t t l,0.017241,0,3.92
+223213,10,5,ricia nn x,d m s aninia patricia nn xxxvii pia in suis h s e s t t l,0.017241,0,5.07
+249913,3,1,vir,a egrili primitivi vivir aug et qquennalis heredes,0.0,1,0.62
+249913,3,3,vir,a egrili primitivi vivir aug et qquennalis heredes,0.0,1,1.39
+249913,3,5,vir,a egrili primitivi vivir aug et qquennalis heredes,0.0,1,4.75
+249913,5,1,ennal,a egrili primitivi vivir aug et qquennalis heredes,0.0,1,1.09
+249913,5,3,ennal,a egrili primitivi vivir aug et qquennalis heredes,0.0,1,2.19
+249913,5,5,ennal,a egrili primitivi vivir aug et qquennalis heredes,0.0,1,3.02
+249913,10,1,ivir aug e,a egrili primitivi vivir et qquennalis heredes,0.08,0,3.67
+249913,10,3,ivir aug e,a egrili primitivi vivir et qquennalis heredes,0.08,0,4.14
+249913,10,5,ivir aug e,a egrili primitivi vivir et qquennalis heredes,0.08,0,7.68
+255513,3,1,sib,d m s. licinia pompeia q v an xlvi mensibus vii d xv l lepidius lepidianus maritus eius coiugi b m f.,0.01,0,1.1
+255513,3,3,sib,d m s. licinia pompeia q v an xlvi mensibus vii d xv l lepidius lepidianus maritus eius coiugi b m f.,0.01,0,1.94
+255513,3,5,sib,d m s. licinia pompeia q v an xlvi mensibus vii d xv l lepidius lepidianus maritus eius coiugi b m f.,0.01,0,12.24
+255513,5,1,xlvi ,d m s. licinia pompeia q v an xxviii mesibus vii d xv l lepidius lepidianus maritus eius coiugi b m f.,0.03,0,1.58
+255513,5,3,xlvi ,d m s. licinia pompeia q v an xxviii mesibus vii d xv l lepidius lepidianus maritus eius coiugi b m f.,0.03,0,3.1
+255513,5,5,xlvi ,d m s. licinia pompeia q v an xxviii mesibus vii d xv l lepidius lepidianus maritus eius coiugi b m f.,0.03,0,3.73
+255513,10,1,dianus mar,d m s. licinia pompeia q v an xlvi mesibus vii d xv l lepidius lepidus maritus eius coiugi b m f.,0.03,0,1.71
+255513,10,3,dianus mar,d m s. licinia pompeia q v an xlvi mesibus vii d xv l lepidius lepidus maritus eius coiugi b m f.,0.03,0,3.25
+255513,10,5,dianus mar,d m s. licinia pompeia q v an xlvi mesibus vii d xv l lepidius lepidus maritus eius coiugi b m f.,0.03,0,3.95
+285743,3,1,tro,niger tertullius severus matronis et adganais v s l m,0.0,1,0.68
+285743,3,3,tro,niger tertullius severus matronis et adganais v s l m,0.0,1,1.11
+285743,3,5,tro,niger tertullius severus matronis et adganais v s l m,0.0,1,6.4
+285743,5,1,ius s,niger tertulli f et c terentius severus matronis et adganais v s l m,0.283019,0,4.07
+285743,5,3,ius s,niger tertulli f severus matronis et adganais v s l m,0.037736,0,1.72
+285743,5,5,ius s,niger tertulli f severus matronis et adganais v s l m,0.037736,0,2.53
+285743,10,1,s et adgan,niger tertullius severus matronis varvais v s l m,0.132075,0,0.85
+285743,10,3,s et adgan,niger tertullius severus matronis mais v s l m,0.150943,0,1.73
+285743,10,5,s et adgan,niger tertullius severus matronis mais v s l m,0.150943,0,2.02
+570673,3,1,vix,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium studioso eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac reverentissimo m gavius charinus. fatis caecilius ferox filius.,0.0,1,1.48
+570673,3,3,vix,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium studioso eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac reverentissimo m gavius charinus. fatis caecilius ferox filius.,0.0,1,2.34
+570673,3,5,vix,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium studioso eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac reverentissimo m gavius charinus. fatis caecilius ferox filius.,0.0,1,7.49
+570673,5,1, reve,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium studioso eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac merentissimo m gavius charinus. fatis caecilius ferox filius.,0.013699,0,0.96
+570673,5,3, reve,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium studioso eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac merentissimo m gavius charinus. fatis caecilius ferox filius.,0.013699,0,2.13
+570673,5,5, reve,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium studioso eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac merentissimo m gavius charinus. fatis caecilius ferox filius.,0.013699,0,19.48
+570673,10,1,studioso e,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac reverentissimo m gavius charinus. fatis caecilius ferox filius.,0.041096,0,0.28
+570673,10,3,studioso e,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac reverentissimo m gavius charinus. fatis caecilius ferox filius.,0.041096,0,13.95
+570673,10,5,studioso e,somno orestilla filia. q caecilio feroci kalatori sacerdotii titialium flavialium eloquentiae vixit annis xv mense i diebus xxiiii filio optumo ac reverentissimo m gavius charinus. fatis caecilius ferox filius.,0.041096,0,19.33
+4001573,3,1,ann,d l aem nanv mil l iiii it qui vix an xxxxviiii min xx nus fil her s,0.352941,0,3.88
+4001573,3,3,ann,d l aem nanv mil l iiii it xviii vix an xxxviii min xx nus fil her s,0.352941,0,7.51
+4001573,3,5,ann,d l aem nanv mil l iiii it qui vixit ann xxxiii min xx nus fil her s,0.333333,0,11.06
+4001573,5,1,nv mi,d l aem nat del vix ann xlv mil l iiii it ann min xx nus fil her s,0.294118,0,4.0
+4001573,5,3,nv mi,d l aem natus mil l iiii it ann min xx nus fil her s,0.058824,0,2.25
+4001573,5,5,nv mi,d l aem natus mil l iiii it ann min xx nus fil her s,0.058824,0,10.61
+4001573,10,1,min xx nus,d l aem nanv mil l iiii it ann xxxv aemil marcianus fil her s,0.27451,0,3.52
+4001573,10,3,min xx nus,d l aem nanv mil l iiii it ann xxxiii mil ann xiiii fil her s,0.313725,0,5.85
+4001573,10,5,min xx nus,d l aem nanv mil l iiii it ann xxxiii mil ann xiiii fil her s,0.313725,0,7.39
+5300073,3,1,fec,civitatem effitui m ad auxilium ulem quam negot e v orum ra,0.033333,0,0.44
+5300073,3,3,fec,civitatem efectui m ad auxilium ulem quam negot e v orum ra,0.016667,0,0.8
+5300073,3,5,fec,civitatem efectui m ad auxilium ulem quam negot e v orum ra,0.016667,0,11.09
+5300073,5,1,lium ,civitatem effectui m ad auxilium laurentium consulem quam negot e v orum ra,0.25,0,3.9
+5300073,5,3,lium ,civitatem effectui m ad auxilium maximum proconsulem quam negot e v orum ra,0.25,0,10.73
+5300073,5,5,lium ,civitatem effectui m ad auxilium consulem quam negot e v orum ra,0.066667,0,16.04
+5300073,10,1,m ad auxil,civitatem effectui t per t iulium aemilium ulem quam negot e v orum ra,0.25,0,5.16
+5300073,10,3,m ad auxil,civitatem effectui m aemilium per aemilium ulem quam negot e v orum ra,0.216667,0,10.78
+5300073,10,5,m ad auxil,civitatem effectui t per aemilium aemilium ulem quam negot e v orum ra,0.233333,0,16.68
+5600053,3,1,res,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot v cos iii restituit cxlix,0.0,1,0.87
+5600053,3,3,res,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot v cos iii restituit cxlix,0.0,1,1.85
+5600053,3,5,res,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot v cos iii restituit cxlix,0.0,1,18.45
+5600053,5,1,ot v ,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot cos iii restituit cxlix,0.018349,0,1.19
+5600053,5,3,ot v ,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot cos iii restituit cxlix,0.018349,0,1.74
+5600053,5,5,ot v ,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot cos iii restituit cxlix,0.018349,0,6.98
+5600053,10,1, trib pot ,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot v cos iii restituit cxlix,0.0,1,2.93
+5600053,10,3, trib pot ,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot v cos iii restituit cxlix,0.0,1,6.52
+5600053,10,5, trib pot ,imp caesar divi traiani parthici f divi nervae nepos adrianus aug pont max trib pot v cos iii restituit cxlix,0.0,1,11.93
+13300383,3,1,a m,c nynnius charito vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.0,1,1.0
+13300383,3,3,a m,c nynnius charito vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.0,1,1.54
+13300383,3,5,a m,c nynnius charito vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.0,1,5.87
+13300383,5,1,xit a,c nynnius charito vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.0,1,1.31
+13300383,5,3,xit a,c nynnius charito vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.0,1,2.92
+13300383,5,5,xit a,c nynnius charito vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.0,1,4.27
+13300383,10,1,to vixit a,c nynnius chariton vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.014085,0,2.68
+13300383,10,3,to vixit a,c nynnius chariton vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.014085,0,5.62
+13300383,10,5,to vixit a,c nynnius chariton vixit annis lxxxxiiii et pontia meroe vixit annis lxx,0.014085,0,11.44
+14805143,3,1,lla,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus r p aequicul ser ark cum aequicula bassilla et aequiculo aproniano fil pec sua fecit l d d d,0.0,1,1.37
+14805143,3,3,lla,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus r p aequicul ser ark cum aequicula bassilla et aequiculo aproniano fil pec sua fecit l d d d,0.0,1,3.41
+14805143,3,5,lla,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus r p aequicul ser ark cum aequicula bassilla et aequiculo aproniano fil pec sua fecit l d d d,0.0,1,5.33
+14805143,5,1,a et ,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus r p aequicul ser ark cum aequicula bassilla aequiculo aproniano fil pec sua fecit l d d d,0.013699,0,0.94
+14805143,5,3,a et ,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus r p aequicul ser ark cum aequicula bassilla aequiculo aproniano fil pec sua fecit l d d d,0.013699,0,5.5
+14805143,5,5,a et ,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus r p aequicul ser ark cum aequicula bassilla aequiculo aproniano fil pec sua fecit l d d d,0.013699,0,34.64
+14805143,10,1, p aequicu,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus res apronianus dec col ser ark cum aequicula bassilla et aequiculo aproniano fil pec sua fecit l d d d,0.073059,0,10.41
+14805143,10,3, p aequicu,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus rubl ser ark cum aequicula bassilla et aequiculo aproniano fil pec sua fecit l d d d,0.041096,0,14.36
+14805143,10,5, p aequicu,pro salute ordinis et populi signa serapis et isidis cum ergasteris suis et aediculam in scholam permittente ordine apronianus rubl ser ark cum aequicula bassilla et aequiculo aproniano fil pec sua fecit l d d d,0.041096,0,21.49
+19100713,3,1,duc,hic viri fortes venerunt a pecunia sua curante nicolavo severo et quintino cos vi kal nov homines n viiii,0.204545,0,5.62
+19100713,3,3,duc,hic viri fortes venerunt curante nicolavo severo et quintino cos vi kal nov homines n viiii,0.056818,0,12.09
+19100713,3,5,duc,hic viri fortes venerunt curante nicolavo severo et quintino cos vi kal nov homines n viiii,0.056818,0,15.24
+19100713,5,1,uinti,hic viri fortes venerunt duce nicolavo severo et quintiano cos vi kal nov homines n viiii,0.011364,0,1.21
+19100713,5,3,uinti,hic viri fortes venerunt duce nicolavo severo et quintiano cos vi kal nov homines n viiii,0.011364,0,2.24
+19100713,5,5,uinti,hic viri fortes venerunt duce nicolavo severo et quintiano cos vi kal nov homines n viiii,0.011364,0,4.47
+19100713,10,1, cos vi ka,hic viri fortes venerunt duce nicolavo severo et quintino o cosulibus iiii kal nov homines n viiii,0.125,0,4.41
+19100713,10,3, cos vi ka,hic viri fortes venerunt duce nicolavo severo et quintino cosulibus kal nov homines n viiii,0.056818,0,5.94
+19100713,10,5, cos vi ka,hic viri fortes venerunt duce nicolavo severo et quintino cosulibus kal nov homines n viiii,0.056818,0,13.91
+22200743,3,1,us ,d m s rusticano coiugi me veria x an xl se viv rusticanus si fe,0.03125,0,0.46
+22200743,3,3,us ,d m s rusticanae coiugi me veria x an xl se viv rusticanus si fe,0.03125,0,1.09
+22200743,3,5,us ,d m s rusticano coiugi me veria x an xl se viv rusticanus si fe,0.03125,0,1.94
+22200743,5,1,se vi,d m s rusticanus coiugi me veria x an xl m v rusticanus si fe,0.0625,0,0.42
+22200743,5,3,se vi,d m s rusticanus coiugi me veria x an xl m v rusticanus si fe,0.0625,0,8.75
+22200743,5,5,se vi,d m s rusticanus coiugi me veria x an xl m v rusticanus si fe,0.0625,0,13.24
+22200743,10,1,coiugi me ,d m s rusticanus v lxx h s e d m s severia x an xl se viv rusticanus si fe,0.265625,0,4.81
+22200743,10,3,coiugi me ,d m s rusticanus v lxx h s e d m s severia x an xl se viv rusticanus si fe,0.265625,0,8.68
+22200743,10,5,coiugi me ,d m s rusticanus severia x an xl se viv rusticanus si fe,0.140625,0,13.95
+30700393,3,1,rid,ceioniae laudiceni filiae suae fec nt qui vixit ann sex diebus xxvi,0.061538,0,1.3
+30700393,3,3,rid,ceioniae laudiceni filiae suae fec nt qui vixit ann sex diebus xxvi,0.061538,0,2.09
+30700393,3,5,rid,ceioniae laudiceni filiae suae fec nt qui vixit ann sex diebus xxvi,0.061538,0,3.49
+30700393,5,1,iae s,ceioniae lauridi filiae suae fec nt qui vixit ann sex diebus xxvi,0.0,1,1.16
+30700393,5,3,iae s,ceioniae lauridi filiae suae fec nt qui vixit ann sex diebus xxvi,0.0,1,2.39
+30700393,5,5,iae s,ceioniae lauridi filiae suae fec nt qui vixit ann sex diebus xxvi,0.0,1,12.7
+30700393,10,1,qui vixit ,ceioniae lauridi filiae suae fec nt vixit ann sex diebus xxvi,0.061538,0,1.33
+30700393,10,3,qui vixit ,ceioniae lauridi filiae suae fec nt vixit ann sex diebus xxvi,0.061538,0,2.46
+30700393,10,5,qui vixit ,ceioniae lauridi filiae suae fec nt vixit ann sex diebus xxvi,0.061538,0,3.75

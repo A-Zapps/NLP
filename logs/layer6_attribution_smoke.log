@@ -1,0 +1,16 @@
+[sample] 3 held-out queries (id % 10 == 3, region_sub + valid dates, clean text 25..767)
+[progress] 3/3 top1=0.667 mean_date_err=0.0y (last 0.15s)
+
+=== Attribution summary ===
+  n_queries: 3
+  province_top1_accuracy: 0.666667
+  province_top5_accuracy: 0.666667
+  date_mean_error_years: 0.0
+  date_median_error_years: 0.0
+  date_in_range_rate: 1.0
+  date_mean_error_mode_years: 1.667
+  date_median_error_mode_years: 0.0
+  seed: 42
+
+[saved] results\smoke\attribution_eval.csv
+[saved] results\smoke\attribution_summary.csv

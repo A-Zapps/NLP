@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Susuniya Inscription of Candravarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00126</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>puṣkaraṇādhipater mmahārāja-śrī-si<sic>ṅ</sic>havarmmaṇaḥ putrasya
+					<lb n="2"/>mahārāja-śrī-candravarmmaṇaḥ kṛtiḥ<supplied reason="omitted">|</supplied>
+					<!-- Mātrās for i and e are not readily distinguishable. The one in dhi is clearly I, but all the others (both śrī-s, pater, siṅha and kṛtiḥ) look more or less the same. The additional stroke in pateḥ, as seen in Shastri's rubbing, is not visible in photographs. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

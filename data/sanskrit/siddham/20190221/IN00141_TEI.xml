@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Jaunpur Inscription of a Successor of Īśvaravarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00141</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="uncertain">
+					<lg type="halfverse" n="ab">
+						<l><lb n="1"/><gap reason="lost" extent="unknown"/></l>
+						<l><gap reason="lost" extent="unknown"/><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><gap reason="lost" extent="unknown"/></l>
+						<l><gap reason="lost" extent="unknown"/> <unclear cert="low">rikṣayo</unclear><unclear>gaM</unclear>||</l>
+						<!-- The beginning of the extant part is badly damaged. I transcribe Cunningham's eye copy except that I read yo instead of his ya (and Fleet's tentative la), and gaM with Fleet instead of his gala. (Note that v8 in l6 ends with an anusvāra, not a halanta M, so maybe we have something else here too?) Thaplyal reads r (printed as र्, so perhaps he saw a superscript r here?), followed by dots, then a tentative kṣa and la, and a "clear" gaM. -->
+						<!-- The punctuation character is a double vertical. -->
+						<!-- With Fleet, I assume that verse punctuation was consistently a single daṇḍa at half-verses and a double one at verse ends (though there is no single punctuation at the end of l4 - but this could have been omitted because of the line end). The bit before the double daṇḍa in l1 does not look like the end of a śārdūlavikrīḍita. However, with 72 lost characters, a śārdūlavikrīḍita would be a perfect fit for the lost section. But assuming a prose invocation at the beginning, the verse could be a little shorter. If it's śārdūla, then my conjecture yogam cannot stand; we'd need a long vowel for the kṣ and a short one for the y. -->
+						<!-- At the beginning of l2 we probably have 16 + 2*19 + 15 + 1 syllables lost, which gives 72 (as estimated by Fleet) if we add 2 punctuation characters. At the beginning of l3, we have 15 + 2*19 + 16 characters, which gives 71 with 2 punctuation marks. In l4 we have 3*19 + 12, which is 70 with a punctuation mark. In l5: 2*12 + 2*19 + 4 (+2) = 68. L6: 4 + 3*19 + 5 (+2) = 68. L7: 7 + 2*19 + 18 (+1) = 64. L8: 11 + 2*19 + 14 (+2) = 65. L9: 2*21 + 19 + 5 = 66. L10: 5 + 3*19 + 5 (+2) = 71-->
+					</lg></lg>
+				<lg n="2" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>dorbhyām <unclear>ā</unclear>tma-bhuvo dhanuḥ saha-bhuvā kṣattreṇa lavdhātmanā</l>
+						<l>vistārī <lb n="2"/><seg met="..=.=...===.==.*"><gap reason="lost" quantity="16" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="3" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l><seg met="......===.==.=*"><gap reason="lost" quantity="15" unit="character"/></seg></l>
+						<l><supplied reason="lost">u</supplied>dayini mukharāṇāṃ bhūbhujām anvavāye|</l>
+						<!-- The punctuation character transcribed as a single daṇḍa is a short horizontal dash, probably curving slightly down. -->
+					</lg><lg type="halfverse" n="cd"><l>sakala-puruṣa-śakti-vyakta-śārṅga-pratāpo</l>
+						<l><lb n="3"/><seg met="......===.==.=*"><gap reason="lost" quantity="15" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="4" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===..=.=...===.="><gap reason="lost" quantity="16" unit="character"/></seg>karmmaṇā</l>
+						<l>yājñaṃ dh<unclear>ū</unclear>ma-vitāna-megha-nivahaḥ puṇyaṃ vitene divi<supplied reason="lost">||</supplied><g type="ornament"/></l>
+						<!-- There is floral ornamentation for the span of about 2 characters to fill out line 3 to the right margin. -->
+					</lg></lg>
+				<lg n="5" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><lb n="4"/><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=.."><gap reason="lost" quantity="10" unit="character"/></seg> laka-srastālakāgraṃ kulaiḥ||</l>
+					</lg></lg>
+				<lg n="6" met="svāgatā">
+					<lg type="halfverse" n="ab">
+						<l>tasya dikṣu <unclear>v</unclear>itatāmala-kīrtter</l>
+						<l>ātmajo nṛpatir īśvaravarmmā</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="5"/><seg met="=.=...=..=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l><seg met="=.=...=..=*"><gap reason="lost" quantity="11" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="7" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===."><gap reason="lost" quantity="4" unit="character"/></seg> <supplied reason="lost">kṛ</supplied>pānurāga-śamita-kkrū<unclear>rāga</unclear><unclear cert="low">mo</unclear><unclear>pa</unclear>ddravair</l>
+						<l>lokānanda-karair guṇair guṇavatāṃ ko nāma <lb n="6"/><seg met="==.*"><gap reason="lost" quantity="4" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="8" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===."><gap reason="lost" quantity="4" unit="character"/></seg> <supplied reason="lost">a</supplied>dhiṣṭhitaṃ kṣiti-bhujāṃ siṃhena siṃhāsanaṃ||</l>
+					</lg></lg>
+				<lg n="9" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>dhārā-mārgga-vinirgatāgni-kaṇikā <lb n="7"/><seg met="==.==.*"><gap reason="lost" quantity="7" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==."><gap reason="lost" quantity="18" unit="character"/></seg> daM||</l>
+					</lg></lg>
+				<lg n="10" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>vindhyāddreḥ prati-randhram andhra-patinā
+śaṃkā-pareṇāsitaṃ</l>
+						<l>yāto raivatak-ācalaṃ <lb n="8"/><seg met="...===.==.*"><gap reason="lost" quantity="11" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="11" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><seg met="====.==......"><gap reason="lost" quantity="13" unit="character"/></seg> sāṃ vāraṇānāṃ ghaṭāsu</l>
+						<l>vyāpteṣūtkhāta-khaḍga-dyuti-khacita-bhujeṣv andhra-senā-bhaṭeṣu|</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="9"/><seg met="====.==......==.==.=*"><gap reason="lost" quantity="21" unit="character"/></seg></l>
+						<l><seg met="====.==......==.==.=*"><gap reason="lost" quantity="21" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="12" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===.."><gap reason="lost" quantity="5" unit="character"/></seg> ra-prapāta-salilaiḥ snātaṃ śilā-gandhibhiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>prāleyāddri-bhuvaś ca śīta-payasaḥ prakṣā<lb n="10"/><supplied reason="lost">litāḥ</supplied> <seg met="=.*"><gap reason="lost" quantity="3" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<lg n="13" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg></l>
+						<l><seg met="===..=.=...===.==.*"><gap reason="lost" quantity="19" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="===.."><gap reason="lost" quantity="5" unit="character"/></seg> reṇubhir giri-sarit-pūrormmi-bhaṅgākulair</l>
+						<l>utsarppadbhir anuprage pi divaso yasyāp<unclear cert="low">u</unclear><lb break="no" n="11"/><supplied reason="lost" cert="low">r</supplied> <seg met="==.*"><gap reason="lost" quantity="4" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+					</lg></lg>
+				<ab><unclear>#* #* #i #* #* #* #i</unclear><unclear cert="low">bh</unclear>iḥ ya <unclear>#e #* #* #i #* #i #i #* #e #* #e #* #* #* #*</unclear> <unclear cert="low">d</unclear>i<unclear cert="low">bh</unclear>i<unclear>ḥ</unclear>
+					<!-- Fleet only reads ḥ ya in line 11; I add vowels and a few tentative consonants from Cunningham's eye copy. Most of the vowels are also visible in the rubbing, but they are far from certain. And of course any of the e-s could be o or ai instead (perhaps this should be marked up properly). The text is probably in verse, and there is likely to be a quarter-end after the iḥ. The vowels as read here would almost (but not exactly) allow the last 8 characters of a śārdūla line, plus one full śārdūla line. But we expect about 65-70 characters to be lost; of this the end of the previous verse accounts for 4(+1 punctuation character), the first 11 characters of the assumed śārdūla gives a total of 26, leaving us with 39-44 to account for. Assuming śārdūla lines, we'd then get 38(+1 punctuation) completely lost in between, so it is possible but far from probable that verse 14 is also a śārdūlavikrīḍita, and what we have in l11 is its very end. -->
+				</ab>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,32 @@
+{
+  "total_records": 518,
+  "by_source": {
+    "siddham_20190221": 427,
+    "dharma_tfb-maitraka-epigraphy": 88,
+    "dharma_tfa-sii-epigraphy": 3
+  },
+  "total_text_chars": 799904,
+  "chars_by_source": {
+    "siddham_20190221": 465286,
+    "dharma_tfb-maitraka-epigraphy": 333715,
+    "dharma_tfa-sii-epigraphy": 903
+  },
+  "records_with_gap_marker": 217,
+  "dharma_skipped_xml": [
+    {
+      "repo": "tfb-maitraka-epigraphy",
+      "file": "Maitraka02-Arlo.xml",
+      "reason": "XMLSyntaxError: Opening and ending tag mismatch: TEI line 4 and teiHeader, line 85, column 17 (file:/C:/Users/SAI%20SRIVATSAVA/OneDrive/Desktop/potfolideo/ancient-inscriptions/external/dharma/tfb-maitraka-epigraphy/text-archive/Maitraka02-Arlo.xml, line 85)"
+    },
+    {
+      "repo": "tfb-maitraka-epigraphy",
+      "file": "maitraka_02_ollett_2019-09-18.xml",
+      "reason": "XMLSyntaxError: Opening and ending tag mismatch: app line 112 and ab, line 126, column 14 (file:/C:/Users/SAI%20SRIVATSAVA/OneDrive/Desktop/potfolideo/ancient-inscriptions/external/dharma/tfb-maitraka-epigraphy/text-archive/maitraka_02_ollett_2019-09-18.xml, line 126)"
+    }
+  ],
+  "text_len_stats": {
+    "min": 9,
+    "max": 9661,
+    "mean": 1544.22
+  }
+}

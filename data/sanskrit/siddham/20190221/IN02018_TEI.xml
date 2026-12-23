@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Chowkitar Stone 1 Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02018</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti mānagṛhāt samyak-prajāpālana <gap reason="illegible" precision="low" quantity="13" unit="character"/>
+<lb n="2"/>bhatṭāraka-mahārāja-śrī-vasantadevaḥ kuśalī <gap reason="illegible" precision="low" quantity="6" unit="character"/> <supplied reason="undefined">brāhmaṇa</supplied>-
+<lb n="3"/>puraḥsarān grāma-kuṭumbi<supplied reason="undefined">naḥ</supplied> kuśalaṃ pṛṣṭvā <supplied reason="undefined">samājñā</supplied>payati <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="4"/>yathā mayai <gap reason="illegible" precision="low" quantity="2" unit="character"/> ñ ca <gap reason="illegible" precision="low" quantity="2" unit="character"/> #e <gap reason="illegible" precision="low" quantity="1" unit="character"/> #ī <gap reason="illegible" precision="low" quantity="10" unit="character"/> ṅga <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="5"/>rādhi-karaṇābhilekhya<unclear cert="low">kaiś</unclear> ca pañcāparādha <gap reason="illegible" precision="low" quantity="6" unit="character"/> sarvva-daṇḍa-nā
+<lb n="6" break="no"/>yaka-mahā-pratihāra-raviguptena vijñāpite<supplied reason="undefined">na</supplied> <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">ttraiva</unclear> sarvva-daṇḍa-nāyaka-
+<lb n="7"/>mahā-pratihāra-raviguptena mahārāja-mahāsāmanta-śrī-kramalīlena ca sākaṃ sa
+<lb n="8" break="no"/>mavāyya tatheti prasādaḥ kṛtas tad ittham prati yadi kaścid asmat-pādopajī<supplied reason="undefined">vy a</supplied>
+<lb n="9" break="no"/>nyo vemām ājñām utkramyābhilekhyaṃ praveśayed yo ca pañcāparādhena smaret smara
+<lb n="10" break="no"/>yed vā tān ahaṃ dṛḍhan na marṣayiṣyāmy evaṃ-viditārtthā yūyaṃ nirvṛta-viśvastāḥ
+<lb n="11"/>sukham prativasateti tato grāmīṇair api mā bhūd rāja-kośasyāpahānir iti
+<lb n="12"/>tat-pratimocanāya sve sve grāme <supplied reason="omitted">'</supplied>dhikaraṇayor ubhayoḥ kṣettraṃ dattam paści
+<lb n="13" break="no"/>moddeśe bhūmi <num value="7">7</num> piṇḍakaṃ śollādhikaraṇasya mā <num value="2">2</num> kūtherādhikaraṇasya
+<lb n="14"/>mā <num value="1">1</num> dūtakaś cāttra sarvva-daṇḍa-nāyaka-mahāpratihāra-raviguptaḥ brahmuṅi ca
+<lb n="15"/>pratihāra-bhavagupte vyavaharatīti saṃvaT <num value="454">400 50 4</num> jyaiṣṭha-śukla-diva <num value="7">7</num>
+</p>
+</div>
+</body>
+</text>
+</TEI>

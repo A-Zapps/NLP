@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">National Museum Charter of Bhuluṇḍa, Year 52</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00535</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally edited for Siddham by Csaba Kiss from record ID http://museumsofindia.gov.in/repository/record/nat_del-89-239-22217. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><supplied reason="lost">valkhāḥ parama-bhaṭṭāraka-pā</supplied>dānuddhyāto mahārāja-bhuluṇḍājñāpayati sarvvā
+					<lb n="2" break="no"/><supplied reason="lost">n evāsmat-pradhānāyuktakān vijñā</supplied>tam astu vas sa<unclear>ma</unclear>nujānīmo <supplied reason="omitted">'</supplied>sya bharadvāja-sagotra-
+					<!-- L2. Most of Bhuluṇḍa's plates have bhuluṇḍaḥ samājñāpayati above and use °āsmat-santakān āyuktakān here. IN00507 likewise has bhuluṇḍājñāpayati, but has °āsmat-pradhānāyuktakān at this point. If IN00535 should turn out not to be a plate of the year 117, then pradhāna may be a better restoration here. -->
+					<lb n="3"/><gap reason="lost" quantity="9" precision="low" unit="character"/><supplied reason="lost">na</supplied>rmmadā-dakṣiṇa-taṭe <unclear cert="low">Udū</unclear>khala-padraka-grāmasyo<unclear>tta</unclear>rāpara-
+					<lb n="4"/><supplied reason="lost">sīmāyāṃ</supplied><gap reason="lost" quantity="7" precision="low" unit="character"/>m ācandr<choice><sic>a</sic><corr>ā</corr></choice>rkka-tārakā-kālīnaṃ putrānvaya-bhojya<unclear>ṃ</unclear> brahmadeya
+					<!-- L4. The lost text probably contained kṣetram or kṣetrapadam. -->
+					<lb n="5"/><gap reason="lost" quantity="6" precision="low" unit="character"/><supplied reason="lost">bhogāyaiva</supplied>m idānīm a<unclear>syāsmā</unclear>bhiḥ kṛtānujñaḥ bhuṃja<choice><sic>ṃ</sic><corr>n</corr></choice> k<unclear>ṛ</unclear>ṣa<unclear>ṃ</unclear><supplied reason="omitted">ś</supplied> cāsmat-pakṣī
+					<lb n="6" break="no"/><supplied reason="lost">yais samanumantavya</supplied><gap reason="lost" quantity="2" precision="low" unit="character"/> <unclear cert="low">prat</unclear>īh<choice><sic>a</sic><corr>ā</corr></choice>ra<unclear>ṃ dū</unclear>taka<unclear>ṃ</unclear><supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/>varṣe <num value="52">50 2</num> <space quantity="1" unit="character"/> Āṣā<unclear>ḍha</unclear> śu <num value="12">10 2</num>
+					<!-- L4. The intent was probably something-pratīhāra-dūtakaṃ. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

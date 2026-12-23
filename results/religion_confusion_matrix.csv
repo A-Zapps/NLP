@@ -1,0 +1,5 @@
+hand_label,predicted_label,count
+Christian,Christian,5
+Christian,Unclear / not identifiable,1
+Traditional Roman,Traditional Roman,18
+Unclear / not identifiable,Unclear / not identifiable,26

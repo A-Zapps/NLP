@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large Aeneas / LED files (download separately; see README.md)
+data/aeneas_117149994_2.pkl
+data/led.json
+data/led_emb_xid117149994.pkl
+
+# Fitted model caches (rebuilt locally)
+results/cache/
+
+# Cloned external repositories (clone separately; see README.md)
+external/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / editor files
+.DS_Store
+Thumbs.db

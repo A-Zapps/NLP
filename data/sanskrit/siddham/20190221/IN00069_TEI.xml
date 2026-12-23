@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bhitari Inscription of the Time of Budhagupta, Side</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00069</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Any number of preceding lines may have been lost. -->
+					<lb n="1"/><unclear>prā</unclear>ro <gap reason="lost" extent="unknown"/>
+					<lb n="2"/>durgga <gap reason="lost" extent="unknown"/>
+					<lb n="3"/>sama <gap reason="lost" extent="unknown"/>
+					<!-- Looks more like mama to me. -->
+					<lb n="4"/>vīnara <gap reason="lost" extent="unknown"/>
+					<!-- Better, dīn(ā)ra? -->
+					<lb n="5"/>kādeśa <gap reason="lost" extent="unknown"/>
+					<!-- Or k(ā)daśa, part of ekādaśa? -->
+					<lb n="6"/><gap reason="lost" quantity="1" unit="character"/> #i <gap reason="lost" extent="unknown"/>
+					<!-- A superscript i mātrā is quite clear here. Any number of further lines may have been lost. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

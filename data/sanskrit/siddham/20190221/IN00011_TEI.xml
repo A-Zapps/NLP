@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Gadhwa Donation 2 of the Time of Candragupta II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00011</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>parama-bhāgavata-mahā<supplied reason="undefined">rājādhirāja-śrī-candragupta-rā</supplied>
+					<lb n="2"/>jya saṃvvatsare <num value="88">80 8</num> <gap reason="lost" extent="unknown"/>
+				</p>
+				<p>
+					<supplied reason="lost">asyāṃ divasa-</supplied>
+					<lb n="3"/>pūrvvāyāṃ pāṭ<choice><sic>ā</sic><corr>a</corr></choice>lipu<unclear>ttra</unclear> <gap reason="lost" extent="unknown"/> <supplied reason="lost">gṛ</supplied>
+					<!-- Bhandarkar reads the last extant syllable as t[#t]re -->
+					<lb break="no" n="4"/>hasthasya bhāryyā y<gap reason="lost" extent="unknown"/>
+					<lb n="5"/>##ātma-puṇy-opacay<supplied reason="lost">ārtthaṃ</supplied> <gap reason="lost" extent="unknown"/>
+					<lb n="6"/>sadā-sattra-sāmānya-b<supplied reason="lost">rāhmaṇa</supplied> <gap reason="lost" extent="unknown"/>
+					<lb n="7"/>dīnārāḥ daśa <num value="10">10</num> <gap reason="lost" extent="unknown"/>
+				</p>
+				<p>
+					<supplied reason="lost">yaś cainaṃ</supplied>
+					<lb n="8"/>dharmma-skandaṃ vyucchindy<unclear>ā</unclear><supplied reason="lost">t sa pañca-mahā-pātakaiḥ saṃyuktaḥ syād iti|</supplied>
+					<!-- skandaṃ corr skandhaṃ; see note to line 8. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

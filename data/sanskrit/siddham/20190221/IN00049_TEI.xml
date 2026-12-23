@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Seal Legend of Budhagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00049</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<!-- Bhandarkar does not supply the lost portions. I follow Agrawala in reconstructing them. Bhandarkar notes that there is room for two characters after ghaṭo at the end of the legible part of line 1, but Agrawala puts only tka here, and I agree that it's more likely to be just one character. Throughout the inscription, the positions of line breaks seem to be pretty arbitrary choices by editors based on how they count flyspeck characters. This should be reconsidered before publication. -->
+					<supplied reason="lost">sarvva-rājocchettuḥ pṛthivyām apratirathasya mahārāja-</supplied>śrī-gupta-prapaut<unclear>t</unclear>rasya mahārā<unclear>ja-ś</unclear>rī-ghaṭo<supplied reason="undefined">tka</supplied>
+					<lb break="no" n="2"/><supplied reason="lost">ca-pauttrasya mahārājādhirāja-śrī-candragupta-puttrasya liccha</supplied>v<supplied reason="undefined">i</supplied>-d<supplied reason="undefined">au</supplied>h<supplied reason="undefined">i</supplied>trasya mahādevyāṃ kum<unclear>ā</unclear>ra<unclear>devyām utpa</unclear><supplied reason="undefined">nna</supplied>
+					<lb break="no" n="3"/><supplied reason="lost">sya mahārājādhirāja-śrī-samudraguptasya putras tat-pari</supplied>gṛh<unclear>īto</unclear> mah<unclear>ā</unclear>d<unclear>e</unclear>vyā<unclear>ṃ</unclear> dattad<unclear>e</unclear>vyā<unclear>m utpannas svayaṃ</unclear> <!-- Here Agrawala puts svayañ cāpratirathaḥ in the next line. I can't read the photograph, but by the number of characters I judge Bhandarkar's line break to be better. -->
+					<lb n="4"/><supplied reason="lost">cāpratirathaḥ parama-bhāgavato mahārājādhirāja-</supplied><unclear>śrī-candraguptas tasya puttras tat-pādānudhyāto</unclear>
+					<lb n="5"/><supplied reason="lost">mahādevyāṃ dhruvadevyām utpanno mahārājādhirāja-</supplied><unclear>śrī-kumāraguptas tasya puttras tat-pādā</unclear>
+					<lb break="no" n="6"/><supplied reason="lost">nudhyāto mahādevyām anantadevyām utpanno ma</supplied><unclear>hārājādhirāja-śrī-pur</unclear><supplied reason="undefined">u</supplied><unclear>gu</unclear><choice><sic><unclear>tpa</unclear></sic><corr>pta</corr></choice><unclear>s tasya puttra</unclear>
+					<lb break="no" n="7"/><supplied reason="lost">s tat-pādānudhyāto mahādevyāṃ</supplied><unclear>ca</unclear><supplied reason="undefined">ndra</supplied><unclear>devyā</unclear><supplied reason="undefined">m utpannaḥ</supplied> <!-- Here Agrawala restores [#mahādevyāṃ śrī]-(?mahī)devyām utpannaḥ and notes that earlier scholars have suggested mahādevyām (apparently as the name). I follow Bhandarkar with candradevī. -->
+					<lb n="8"/><supplied reason="lost">parama-bhāgavato mahārājādhirāja-</supplied><unclear>śrī</unclear>-budhagup<unclear>taḥ</unclear>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

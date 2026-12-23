@@ -1,0 +1,51 @@
+id,region_sub,hand_label,predicted_label,correct,matched_keywords,hand_note
+124633,Venetia et Histria,Unclear / not identifiable,Unclear / not identifiable,1,,epitaph with names only; no religious marker
+176643,Cappadocia,Unclear / not identifiable,Unclear / not identifiable,1,,imperial titles; no deity named
+187773,Dalmatia,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+192953,Moesia superior,Traditional Roman,Traditional Roman,1,i o m,I O M = Iovi Optimo Maximo
+204343,Mauretania Caesariensis,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+206213,Numidia,Traditional Roman,Traditional Roman,1,d m,D M S = Dis Manibus Sacrum
+229393,Hispania citerior,Traditional Roman,Traditional Roman,1,flaminicae; flaminis,flaminica / flamen (Roman civic priesthood)
+245443,Apulia et Calabria,Traditional Roman,Traditional Roman,1,ad inferos,tomb curse invoking the infernal realm (ad inferos)
+248183,Etruria,Unclear / not identifiable,Unclear / not identifiable,1,,depositus burial term without deity or in pace formula
+267053,Roma,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+272343,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,imperial dedication; no deity named
+276023,Roma,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+278123,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,tomb / ollae legal text; no religious marker
+278873,Roma,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+280253,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,burial society legal text; no religious marker
+280913,Roma,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+286003,Transpadana,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+415073,Germania inferior,Traditional Roman,Traditional Roman,1,i o m,I O M = Iovi Optimo Maximo
+597453,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,epitaphs with names; no religious marker
+1500093,Venetia et Histria,Unclear / not identifiable,Unclear / not identifiable,1,,"garbled fragment, no identifiable marker"
+3900123,Roma,Christian,Christian,1,in pac,in pac(e) funerary formula
+5501273,Baetica,Unclear / not identifiable,Unclear / not identifiable,1,,military cursus; no religious marker
+8201693,Apulia et Calabria,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+9202123,Narbonensis,Traditional Roman,Traditional Roman,1,d m,D M = Dis Manibus
+9500193,Narbonensis,Unclear / not identifiable,Unclear / not identifiable,1,,imperial titles; no deity named
+12600563,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,fragmentary epitaph; unclear wording
+13000463,Mauretania Caesariensis,Unclear / not identifiable,Unclear / not identifiable,1,,emorie (memoriae) epitaph without deity or in pace
+13000943,Africa Proconsularis,Traditional Roman,Traditional Roman,1,sacerdos saturni; saturni,sacerdos Saturni = priest of Saturn
+13301033,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,fragmentary epitaph; no religious marker
+13801313,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,epitaph; no religious marker
+17200533,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,epitaph; no religious marker
+18200483,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,garbled fragment; no identifiable marker
+20401723,Aemilia,Christian,Christian,1,martiri,saints/martyrs Protasius and Gervasius; memoria
+21800383,Latium et Campania,Unclear / not identifiable,Unclear / not identifiable,1,,imperial titles; no deity named
+24000093,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,epitaph fragment; no religious marker
+24500463,Numidia,Traditional Roman,Traditional Roman,1,larum,larum Caes(aris?) = Lares dedication
+25001673,Africa Proconsularis,Traditional Roman,Traditional Roman,1,dis manibus,dis manibus sacr(um)
+25300273,Mauretania Caesariensis,Christian,Christian,1,eclesia; eclesiae; sancto spiritu,"cultor verbi, ecclesia sancta, salvate fratres, sancto spiritu"
+25501693,Africa Proconsularis,Traditional Roman,Traditional Roman,1,d m,D M S = Dis Manibus Sacrum
+25501773,Africa Proconsularis,Unclear / not identifiable,Unclear / not identifiable,1,,imperial arch dedication; no deity named
+30600443,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,fragmentary epitaph; no religious marker
+31800523,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,garbled fragment; no identifiable marker
+35000643,Roma,Christian,Unclear / not identifiable,0,,probably in p(ace) and Christian name Agapeni; truncated
+39000393,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,burial text with deposita; no explicit religious formula
+39800143,Britannia,Unclear / not identifiable,Unclear / not identifiable,1,,garbled fragment; no identifiable marker
+39800163,Roma,Christian,Christian,1,in p,in p(ace) abbreviated formula
+40100653,Roma,Unclear / not identifiable,Unclear / not identifiable,1,,epitaph with bene merenti fecit; no religious marker
+40300423,Roma,Christian,Christian,1,in pace,in pace formula
+73100993,Latium et Campania,Unclear / not identifiable,Unclear / not identifiable,1,,fragmentary legal text; no religious marker
+74200283,Samnium,Unclear / not identifiable,Unclear / not identifiable,1,,civic/imperial decree; no deity named

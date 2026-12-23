@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nandsa Yūpa Horizontal Inscription</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00217</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Edition based on #Altekar_1947 with corrections from #Venkataramayya_1953. Restored text is based on %IN00216, except for tiṣṭhā kṛtā at the end, which is Altekar's conjecture. -->
+					<lb n="1"/>siddhaṃ<supplied reason="omitted">|</supplied> kṛtehi <num value="282">200 80 2</num> caitra-pūrṇṇamā<choice><sic>sī</sic><corr>syā</corr></choice>m asyām p<choice><sic>u</sic><corr>ū</corr></choice>rvvāyā<supplied reason="omitted">ṃ</supplied> maha<lb break="no" n="2"/>tā sva-śakti-guṇa-guruṇā pauruṣeṇa prathama-candra-darśanam i<lb break="no" n="3"/>va mālava-gaṇa-viṣayam avatārayitvaikaṣaṣṭi-rātram ati<lb break="no" n="4"/>satram aparimita-dharmma-mātraṃ samuddhṛtya pitṛ-paitāmah<choice><sic>i</sic><corr>ī</corr></choice>ṃ dhu<lb break="no" n="5"/>ram āvṛtya suvi<unclear>pu</unclear>laṃ dyāvāpṛthivyor aṃtaram anuttamena yaśa<lb break="no" n="6"/>sā sva-karma-saṃ<unclear>pa</unclear>dayā vipul<choice><sic>a</sic><corr>ā</corr></choice><supplied reason="omitted">ṃ</supplied> samupagatām ṛddhim ātma-si<lb break="no" n="7"/>ddhi<supplied reason="omitted">ṃ</supplied> vitatya māyā<unclear>m i</unclear>va satra-bhūmau sarva-kāmaugha-dhārāṃ vasor ddhā<lb break="no" n="8"/>rām iva bbrāhmaṇāgni-vaiśvānareṣu hutvā brahmeṃdra-prajāpati-maha<lb break="no" n="9"/>rṣi-viṣṇu-sthāne<unclear>ṣu</unclear> kṛtāvakāśasya pāpa-niravakāśasya sitasa<lb break="no" n="10"/>bhāvasatha-t<choice><sic>o</sic><corr>a</corr></choice>ḍāka-kūpa-devāyatana-yajña-<unclear>dā</unclear>na-satya-prajā-vi<lb break="no" n="11"/>pula-<unclear>pālana-prasaṃ</unclear>gaiḥ purāṇa-rājarṣi-dharmma-paddhat<choice><sic>ī</sic><corr>i</corr></choice>-sata<lb break="no" n="12"/>ta-kṛta-sama<unclear>nuga</unclear>mana-niścayasya sva-guṇātiśaya-vi<lb break="no" n="13"/>starair manu-ni<unclear>rviśe</unclear>ṣam iva bhuvi manuṣya-bhāvaṃ yathārtham a<lb break="no" n="14"/>nubhavata <supplied reason="undefined">ikṣvāku</supplied>-<unclear>prathi</unclear>ta-rājarṣi-vaṃśe mālava-vaṃśe prasūta<lb break="no" n="15"/>sya jaya<unclear cert="low">tsena-naptur bhṛgu</unclear>varddhana-pautrasya jayasoma-puttrasya so<lb break="no" n="16"/>gi<unclear cert="low">no naṃdi</unclear>somasyā<unclear cert="low">ne</unclear><unclear>ka</unclear>-<unclear cert="low">śa</unclear><unclear>ta-go</unclear>-sahasra-dakṣiṇā<supplied reason="omitted">|</supplied> vṛṣa-<lb n="17"/>pramatta-<supplied reason="undefined">śṛṅga-vipra</supplied>dhṛṣṭa-citya-vṛkṣa-yūpa-saṃkaṭa-tīr<choice><sic>a</sic><corr>e</corr></choice> <supplied reason="undefined">puṣka</supplied><lb break="no" n="18"/>ra-pra<supplied reason="undefined">tilambha-bhūte sva-dharma</supplied>-setau mahātaḍāke yūpa-pra<supplied reason="lost" cert="low">tiṣṭhā kṛtā|</supplied>
+					<!-- L5. Altekar says pa of saṃpadayā is damaged. In my scan, the whole of padayā is indistinct, but the first character doesn't look like pa. This bit is lost from the parallel inscription. I find saṃpadayā doubtful, the noun saṃpadā would be non-standard for sampad. Altekar translates "prosperity produced by the richness (i.e. excellence) of his karman (i, bravery, ii, religious merit), which is dodgy. -->
+					<!-- L7. There is a concave semicircle above the anusvāra of dhārāṃ. (Altekar) This feature is discussed in #Altekar_1947:254. -->
+					<!-- L8. I follow Altekar's bbrā, but the character is not visible at all in my scanned facsimile, and this inscription tends not to double consonants (apparently never before r and usually not after r, though rddhā in l7 is correct. -->
+					<!-- L14. There is a concave semicircle above the anusvāra of both instances of vaṃśe. (Altekar) -->
+					<!-- L15. I follow Venkataramayya's reading of the names. My scan is useless. Altekar reads jayanartana; followed by a reconstructed prabhāgravarddhana (admitting that prabhāgra is "completely damaged"); in 15-16 he reads sogineta em. soginetuḥ (?śrī)somasyā° -->
+					<!-- L16. I retain Altekar's supplied daṇḍa after dakṣiṇā, but it seems unnecessary in light of the very plausible restoration of the end. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

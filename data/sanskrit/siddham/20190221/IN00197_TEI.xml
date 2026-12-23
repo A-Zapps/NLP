@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Ramtek Kevala Narasiṃha Temple Graffito 2</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00197</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab><lb n="1"/>bhara<unclear>ka</unclear>nātha</ab>
+				<!-- The characters of this inscription look more southern than Vākāṭaka inscriptions, including IN00196. The closest parallels in IndoSkript seem to be the Śālaṅkāyana inscriptions from around 400 CE. -->
+				<!-- L1. The character read as ka is strange: instead of having a U-shaped hook like the preceding ra, it just has a long descender curving to the left. Also, the right-hand arm of the ka is faint, but it's probably there. Could this be a ligature, bharakta or perhaps bharakka? There are a few faint marks next to the descender, but no recognisable graphemic stroke. Bakker_1989:469 notes that the intent may have been bharatanātha. -->
+			</div>
+		</body>
+	</text>
+</TEI>

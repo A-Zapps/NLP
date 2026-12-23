@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (18) Charter of Svāmidāsa, Year 66</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00518</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-svāmidāsaḥ samājñāpayati
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>syādhiṣṭhāna-
+						<lb n="3"/>
+vāstavyāryya-cāturvvaidyasya narmmadāpara-kūle navarāṣṭrake domphagarttāyāḥ
+						<lb n="4"/>
+apara-tate droṇadantikānakaṃ nāma grāmaṃ brahmadeyam ācandrārkka-nakṣatra-
+						<lb n="5"/>
+tārakā-kālīnam agrāhāra-nyāyenaivam idānīm asyāsmābhiḥ kṛtānujñasyaita
+						<lb break="no" n="6"/>
+d grāmaṃ brahmadeya-bhuktyā bhuñjataḥ kṛṣatas samāvāsayataś ca sarvvair evā
+						<lb break="no" n="7"/>
+smat-pakṣa tat-kulīnārakṣika-preṣaṇika-bhaṭa-cchatrādibhis samanumantavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="8"/>
+samukhaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="66">60 6</num> āṣāḍha bahula <num value="2">2</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-svāmidāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

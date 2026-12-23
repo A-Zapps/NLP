@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Ajanta Cave 4 Image Inscription</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00181</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><unclear><g type="mangala"/></unclear> dеya-dharmmо yaṃ vihāra-svāminо bhayanande<unclear cert="low">ḥ</unclear> skandavasu-putrasya māth<unclear>u</unclear>rasya kārvvaṭiy<unclear>ā</unclear>-sagоtrasya<supplied reason="omitted">|</supplied> yad atra puṇyaṃ
+					<lb n="2"/>tad bhavatu mātā-pitrоs tātāmbāyāś cāgrānva<unclear>vā</unclear>ya-su <gap reason="illegible" precision="low" quantity="5" unit="character"/> s sarvva-sa<sic>tv</sic>ānāñ cā<unclear>nu</unclear>ttara-jñā<choice><sic>ṇ</sic><corr>n</corr></choice>āvāptayе <unclear>ti</unclear><supplied reason="omitted">||</supplied>
+					<!-- L1. Sircar says there is a damaged Siddham symbol at the beginning. It may be a dextrorse spiral, like a figure 6 rotated 90° clockwise, but it is very unclear in the rubbing. -->
+					<!-- L1. Sircar reads bhayanandi-skandavasu-putrasya, understanding māthura as the name of the donor and saying he was the son of Abhayanandin and Skandavasu, the latter being his mother "although female names like Skandavasu are not often met with". He briefly considers but rejects the possibilities that the name is Abhayanandiskandavsu, or that it's Abhayanandin alias Skandavasu. He also cites an example where Nāgavasu is a female name. I find this very strange and think that even if Sircar's reading is correct, it should probably be emended. But Sircar's reading seems to be incorrect, the vowel of nd looks like e, not i. There may even be a visarga after the character, but I mark this up in my reading as very tentative since the surface is full of irregularities and there is a similar space with dots after skandavasu too. In any case, I'm quite certain the donor is Abhayanandin, son of Skandavasu, from Mathurā. -->
+					<!-- L2. The second line begins with a slight indent under ya in l1. -->
+					<!-- L2. Sircar speculates that tātāmbā may mean his father's mother, but one would expect a more standard term for that, so perhaps it means a stepmother or aunt (he actually says, one's father's stepmother or aunt). I wonder if, instead, we should emend (or even read) tātāmbayoś, taking it in conjunction with agrānvavāya: dedicating the merit to 1. my mother and father; 2. the continuing (agra) lineage of my father and mother. If we assume that the donor himself is a celibate monk, but has brothers or sisters who are not, then this seems logical, though I know of no parallel. Sircar takes agra with his supposed suhṛdām (see next note), "the prominent friends of the family". -->
+					<!-- L2. Sircar proposes to restore the lacuna as suhṛdāṃś cātmanas. I believe the ś is an oversight (though it occurs twice, in the discussion and in a footnote ad loc) and he means suhṛdāṃ. He observes that an anusvāra is visible where he wants to read dāṃ, and there is indeed a small circle visible here. The restoration is plausible but far from certain. -->
+					<!-- L2. Sircar reads t(i) at the end, emending to iti. I don't really see anything recognisable here and think this may be just a punctuation mark / endmarker, or perhaps even a badly damaged stu (for which I have seen parallels in spite of the earlier bhavatu). -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

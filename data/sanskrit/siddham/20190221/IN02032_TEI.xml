@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Dharampur Stone Inscription 1</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02032</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">svasti mānagṛhād</supplied> amala <gap reason="illegible" precision="low" quantity="16" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> <supplied reason="undefined">śrī</supplied>śivadevaḥ kuśalī <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="3"/><gap reason="illegible" precision="low" quantity="18" unit="character"/> ku <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<lb n="4"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> samājñāpayati viditam <supplied reason="undefined">bhavatu bhavatāṃ yathānena</supplied> <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="5"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> kṣiti-pati <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">la</unclear>na <gap reason="illegible" precision="low" quantity="21" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> śrī-mahāsāmantāṃśuvarmmaṇā yuṣmad-anugraha <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="8"/>kūther-vṛtty-adhikṛtānām iha samucitas tr<sic>ī</sic>-kara-māttra-sādhanā<supplied reason="undefined">yaiva praveśo</supplied>
+<!--L8. Ed.: "The reading trīkara for trikara is certain." -->
+<lb n="9"/><supplied reason="undefined">le</supplied>khya-dāna-pañcāparādha-nimittan tv apraveśa iti prasādo vaḥ <supplied reason="undefined">kṛtas tad evaṃ</supplied>-
+<!--L9. evaṃ from corrigenda -->
+<lb n="10"/>vedibhir asmac-caraṇopajīvibhir anyair vvā na kaiścid ayam prasādo <supplied reason="omitted">'</supplied><unclear>nyathā kara</unclear>
+<lb n="11" break="no"/>ṇīyo yas tv etām ājñām ullaṅghyānyathā kuryyāt kārayed vā tam aha
+<!--L11. karaṇīyo from corrigenda -->
+<lb n="12" break="no"/>n na marṣayiṣyāmi ye <supplied reason="omitted">'</supplied>pi mad-ūrddhvam bhū-bhujo bhavitāras tair api dharmma-<supplied reason="undefined">gu</supplied>
+<lb n="13" break="no"/>rubhir gguru-kṛta-prasādānuvarttibhir iyam ājñā samyak pratipālanī<supplied reason="undefined">yā</supplied>
+<lb n="14"/>dūtakaś cātra vipravarmmagomī saṃvaT <num value="518">500 10 8</num> prathamā<supplied reason="undefined">ṣā</supplied>
+<lb n="15" break="no"/>ḍha-śukla-divā dvādaśyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

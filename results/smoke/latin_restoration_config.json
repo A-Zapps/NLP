@@ -1,0 +1,15 @@
+{
+  "sample_size": 1,
+  "seed": 42,
+  "gap_sizes": [
+    1,
+    3
+  ],
+  "beam_width": 1,
+  "unk_max_len": 20,
+  "temperature": 1.0,
+  "min_len": 50,
+  "max_len": 750,
+  "split_rule": "id % 10 == 3",
+  "aeneas_call": "backend.aeneas_api.restore_fast (no saliency)"
+}

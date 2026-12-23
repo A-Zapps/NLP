@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mathura Pedestal Inscription of the Time of Skandagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00109</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- There is a dharmacakra symbol in the left margin adjacent to line 1. This is noted as deco, but if we include siddham symbols/characters in the margin as textparts, then maybe this too could be added to the edition. -->
+					<lb n="1"/>saṃvvatsara-śate paṃca<surplus>s</surplus>-tri<supplied reason="lost">ṃ</supplied>śottaratame <num value="135">100 30 5</num> puṣya-māse divase vi<supplied reason="lost">ṃ</supplied>ś<supplied reason="undefined">e</supplied> di <num value="20">20</num> <supplied reason="omitted">|</supplied> deya-dharm<supplied reason="undefined">o</supplied> yaṃ vihāra-svāminy<supplied reason="lost">ā</supplied> <lb n="2"/>devtāyā<supplied reason="omitted">ḥ||</supplied> yad atra puṇyaṃ tad bhavatu mātā-pitroḥ sarvva-sa<sic>tv</sic>ānāñ ca anuttara-jñānāptaye||
+					<!-- Fleet emends devtāyā to devatāyāḥ. I am not sure; I don't think this would have been a likely spelling mistake back then. The ligature vt is quite clear, though it could be something else as far as Fleet's rubbing shows, e.g. vg, perhaps even a misshapen ṅg or cch with the bottom left part missing. -->
+					<!-- The punctuation at the end of l2 is a double daṇḍa; the first one is hooked on the top left. -->
+				</p>
+				<lg n="1" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="3"/>saubhāgyaṃ pratir<choice><sic>u</sic><corr>ū</corr></choice>patā guṇavatī kīrttis sapatna-kṣayaḥ</l>
+						<l>śrīman<unclear>t</unclear>o vibhavā bhavā<supplied reason="omitted">ḥ</supplied> sukha-phalā nirvvāṇam aṃte śivaM</l>
+						<!-- The halanta M seems to be a full-sized subscript character, but the rubbing is not clear. -->
+					</lg><lg type="halfverse" n="cd"><l><lb n="4"/>a-sta<unclear>bdhā</unclear>ni bhavanti dāna-niratau cittaṃ niyojyaikadā</l>
+						<l>#ī <seg met="==."><gap reason="illegible" quantity="3" unit="character"/></seg> vi<choice><unclear>c</unclear><unclear>t</unclear></choice>āraṇa <seg met=".."><gap reason="illegible" quantity="2" unit="character"/></seg> dhiyāṃ <seg met="==.=="><gap reason="illegible" quantity="5" unit="character"/></seg> #iyāM
+							<!-- The final halanta M is altogether indistinct in the rubbing. --></l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mathura Buddha Image Inscription of the Time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00027</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><lb n="1"/><gap reason="lost" extent="unknown"/> śr<supplied reason="undefined">ī</supplied>-kumāraguptasya v<supplied reason="undefined">i</supplied>ja<unclear>ya</unclear>r<unclear>ā</unclear>jyasa<supplied reason="undefined">ṃ</supplied>vva<unclear>t</unclear> <num value="125">100 20 <unclear>5</unclear></num> <unclear>ā</unclear>śvayuja-māse di <num value="9">9</num>| asy<unclear>āṃ</unclear> divasa-pū<unclear>rv</unclear>v<unclear>ā</unclear>y<unclear>āṃ</unclear> māthura<unclear>s</unclear>ya <lb n="2"/><gap reason="lost" extent="unknown"/> <supplied reason="undefined" cert="low">ku</supplied>māradāsa-<unclear>bha</unclear>ṭṭa-vijñāyamānasya<supplied reason="omitted">|</supplied><space quantity="1" unit="character"/> yad a<unclear>tra</unclear> puṇyaṃ tad bhavatu mātā-pitroḥ sarvva-sa<sic>tv</sic>ānāṃ cānuttara<lb n="3"/><gap reason="lost" extent="unknown"/>
+					<!-- The date may be marked up as a numeral with a minimum value of 121 maximum 129, but it would be best to look at a good picture before doing that. -->
+					<!-- The punctuation sign after the date is barely visible in the facsimile, but appears to be of the bulging horizontal type. -->
+					<!-- The supplied punctuation after vijñāyamānasya is not visible either in CII or in Agrawala (though from CII it appears to be a restoration, not an addition). -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

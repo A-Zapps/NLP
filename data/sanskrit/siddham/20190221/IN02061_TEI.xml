@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Balambu Stone Inscription 1</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02061</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">oṃ svasti mānagṛhā</supplied> <gap reason="illegible" precision="low" quantity="7" unit="character"/> no nayanābhirāmo
+<lb n="2"/><supplied reason="undefined">licchavi</supplied>-kula-ketur bhaṭṭāraka-mahārāja-śrī-bhīmārjuna
+<lb n="3" break="no"/><supplied reason="undefined">devas ta</supplied>t-purassaraḥ kailāsa-kūṭa-bhavanād abhimata-pu
+<lb n="4" break="no"/><supplied reason="undefined">ṇya</supplied> <gap reason="illegible" precision="low" quantity="4" unit="character"/> ya <gap reason="illegible" precision="low" quantity="2" unit="character"/> lakṣmī-pariṣvaṅgo bhagavat-paśupa
+<lb n="5" break="no"/>ti-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyātaḥ śrī-ji
+<lb n="6" break="no"/>ṣṇuguptaḥ kuśalī gīnuṅ-vṛtti-bhujo dig-vāra-vṛtti-bhujaś ca ya
+<!--L6. śīnuṅ ? -->
+<lb n="7" break="no"/>thārham pratimānyānudarśayati viditam bhavatu bhavatā
+<lb n="8" break="no"/>m asmābhir jolpriṅ-grāme svādu-śuci-śītala-salilā<unclear cert="low">srā</unclear>
+<lb n="9" break="no"/><unclear cert="low">va</unclear>-janikīm pātayitvā praṇālīm asyā evānupālana-hetoḥ ginu<supplied reason="undefined">ṅ</supplied>.
+<!--L9. śīnuṅ ? -->
+<lb n="10"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> māsa <gap reason="illegible" precision="low" quantity="4" unit="character"/> ṅ kārayitvā s a <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṇḍu-deva-kula-dig-vāra-vastu-sa
+<lb n="11" break="no"/>hi<supplied reason="undefined">ta</supplied>-jolpriṅ-grāma-pāñcālikānāṃ taila-karaṃ pratimucya prasādī-kṛtaṃ
+<lb n="12"/>tāsyāś ca gīnuṅ-vṛtteḥ sīmā paścimena hnāśuṃ mārga-khātakaḥ| uttare
+<!--L12. śīnuṅ ? -->
+<lb n="13" break="no"/>ṇa tai <gap reason="illegible" precision="low" quantity="1" unit="character"/> osṭhaṇaṃ-dakṣiṇakhātakaḥ| pūrveṇa nitidul-dakṣiṇena kaṃ<unclear cert="low">śu</unclear>
+<!--L13. nividul? -->
+<lb n="14" break="no"/>śāna-khātakaḥ| tataḥ sa <gap reason="illegible" precision="low" quantity="8" unit="character"/> ka ity etat-sīma-parikṣi
+<lb n="15" break="no"/>ptāyām bhūmāv asmat-prasādopa<supplied reason="undefined">jīvibhir anyai</supplied>r vā na kaiścid atyalpāpi pī<supplied reason="undefined">ḍā</supplied>
+<lb n="16"/>karaṇīyā ye tv etām ā<supplied reason="undefined">jñām ullaṅ</supplied>ghyānyathā kuryuḥ karayeyu
+<lb n="17" break="no"/>r vā tān atyartham eva vayan na marṣa<supplied reason="undefined">yiṣyāmo bhavi</supplied>ṣyadbhir api bhūpatibhiḥ
+<lb n="18"/>pūrva-bhūpati-dharmādhikārānupālanādṛtair bhavitavyaṃ cira-kāla-sthita
+<lb n="19" break="no"/>ye cāsya dharmādhikārasya śilā-paṭṭaka-śāsanam idaṃ dattam iti svayam ājñā
+<lb n="20"/>dūtakaś cātra yuvarāja-śrī-viṣṇuguptaḥ saṃvaT <num value="50">50 5</num> āśva-yuja-śukla-pañcamyāM
+</p>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (24) Charter of Bhaṭṭāraka, Year 130</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00524</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+svasti<supplied reason="omitted">|</supplied>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-
+						<lb n="2"/>
+bhaṭṭārakaḥ kuśalī<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+aśvaśatī-pathake susahan<choice><sic>a</sic><corr>ā</corr></choice>nake
+						<lb n="3"/>
+samupagatān svān āyuktakān grāma-prativāsinaś <unclear>ca</unclear>
+						<lb n="4"/>
+bodhayaty astu vo yad atra grāme vāyuśarmma-pratyaya-
+						<lb n="5"/>
+kṣetraṃ ta<choice><sic>t</sic><corr>n</corr></choice> mayā saha kedāraiḥ vātsya-sagotrasya
+						<lb n="6"/>
+revatī-sarmmaṇaḥ sodraṅga-brahmadeyaṃ dattaṃ<supplied reason="omitted">|</supplied> yato <supplied reason="omitted">'</supplied>dya-
+						<lb n="7"/>
+divasād ārabhya kṛṣan <choice><sic>t</sic><corr>n</corr></choice>a vy<choice><sic>a</sic><corr>ā</corr></choice>sedhayitavya<supplied reason="omitted">ḥ|</supplied>
+						<!-- L7 (DB): RT want to emend to kṛṣantavyan na vyāsedhayitavyaṃ, which makes no sense to me. I would emend to kṛṣan na vyāsedhayitavyaḥ. My emendation is much gentler and makes good sense in context. -->
+					</p>
+					<p>
+savva <num value="130">100 <unclear>30</unclear></num> jye
+						<!-- L7 RT read the date as 102, but the correct date is 130. See Balogh_Kiss_2019. -->
+						<lb break="no" n="8"/>
+ṣ<unclear>ṭh</unclear>a śu <num value="1">1</num><supplied reason="omitted">||</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

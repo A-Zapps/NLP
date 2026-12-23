@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Yavatmal Final Charter Fragment of Pravarasena II, Year 26</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00187</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Since we have only one inscribed face, I do not use page numbering for this document. I number lines from 1, which corresponds to 13 in Shastri and Gupta's edition (SG). -->
+					<lb n="1"/>dara-karaṇe at<unclear>ī</unclear>tāne<unclear>ka-rāja</unclear>-da<unclear>tt</unclear><choice><sic>ā</sic><corr>a</corr></choice>-sañc<unclear>i</unclear>ntana-parip<unclear>ā</unclear>lana<supplied reason="omitted">ṃ</supplied> kṛta-pu<choice><sic>n</sic><corr>ṇ</corr></choice>yānukīrtta<supplied reason="omitted">na-parihārārtthaṃ</supplied>
+					<!-- L1. SG print the ī of atīta as clear. No trace whatsoever of i or ī is visible in the rubbing. They also show the rest of the line as clear; I mark up what I see. -->
+					<!-- L1. The omission seems to be eyeskip from na to na. -->
+					<lb n="2"/>na kīrtayāmaḥ<supplied reason="omitted">|</supplied> vyāsa-gītau cātra śl<choice><sic>au</sic><corr>o</corr></choice>kau pramāṇ<choice><sic>i</sic><corr>ī</corr></choice>-karttavyau|
+					<!-- L2. SG read karttavyo (emending to au). Not that it matters much, but I think the inscribed text is correctly au, but - since the bottom of kṛ above encroaches on this space - the right-hand mātrā of au does not go up as much as it normally would. -->
+					<!-- L2. The punctuation sign is a short single dash. -->
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattām pa<lb break="no" n="3"/>ra-dattāṃ v<surplus>v</surplus>ā</l><l>hared yo vai vasundharā<supplied reason="omitted">M</supplied>|</l>
+					</lg><lg type="halfverse" n="cd"><l>gavāṃ śata-sahasrasya</l><l>hantur hara<lb break="no" n="4"/>ti duṣ<choice><sic>ṣ</sic><corr>k</corr></choice>ṛta<supplied reason="omitted">M</supplied>|<space type="hole" quantity="2" unit="character"/></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l><l>svargge modati bhūmi-daḥ</l>
+						<!-- L4. There is something below the da of bhūmidaḥ. It looks vaguely like a subscript dha, but my photo of the rubbing is very distorted here. This should be checked in a decent facsimile. It should likewise be checked whether there is any original punctuation in addition to the visarga. -->
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="5"/>ācchettā cānumantā ca</l><l>tāny eva narake vase<supplied reason="omitted">T</supplied>||</l>
+						<!-- L5-6. Characters in the last two lines are more widely spaced, probably with an intent to fill up the plate. -->
+					</lg></lg>
+				<p>savva <num value="26">20 6</num>
+					<lb n="6"/>gi pa <num value="4">4</num> diva <num value="11">11</num><supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> senā-patau bāppadeve likhitaṃ||
+					<!-- L6. SG print an original double daṇḍa at the end. I cannot make out on my photo what the punctuation sign looks like. recheck a facsimile -->
+					<!-- L6. The abbreviations here are a bit of a mess, with the non-standard spelling of savva, the Prakrit of gi(mha) and the uncertainty of whether pa(kṣa) is actually meant to be pa(kkha) - all minor points but if we are recording things rigorously then it doesn't feel right to be lax about these. Wouldn't it be best to forget about abbreviations altogether and weed all of them out of the corpus? There are so few anyway that people using the database will know them or be able to find out easily. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Sanga Stone Inscription of Amsuvarma</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02043</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<lg n="1" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l><lb n="1"/> <seg met="=="><gap reason="lost" quantity="2" unit="character" /></seg> laṅkāra<unclear cert="low">rau</unclear>dreśvara <seg met=".."><gap reason="lost" quantity="2" unit="character" /></seg> pavana-vyasta <seg met="==.=*"><gap reason="lost" quantity="5" unit="character" /></seg> </l>
+<!--v1a. L. has k. - laṅkāra - dreśvara -->
+<l><lb n="2"/>pratyāśraṃ <seg met="=.==.."><gap reason="lost" quantity="6" unit="character" /></seg> rucira-śiro-maula-bhā <seg met="=.=*"><gap reason="lost" quantity="4" unit="character" /></seg> </l>
+<!--v1b. L. has pratya only;
+L.: raśiromaulabhā.ai. = =   -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="3"/>uccair muktāṭṭahasā <seg met="....."><gap reason="lost" quantity="5" unit="character" /></seg> da-sṛṅ-nāga-carmottarī <seg met="*"><gap reason="lost" quantity="1" unit="character" /></seg> </l>
+<!--v1c L.: muktāṅkahā -->
+<l><lb n="4"/>pāyāt tad-rūpam eṣā hima-giri-tanayā <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg> tite <seg met="=.=*"><gap reason="lost" quantity="4" unit="character" /></seg> </l>
+<!--v1d. L.: tadrūpame -  ; L.: titā -->
+</lg>
+</lg>
+<p>
+<lb n="5"/>svasti kṣiti-tala-tilaka-bhūtāt kutūhali-janatā-nimeṣa-
+<lb n="6"/>nayanāvalokyamānāt kailāsa-kūṭa-bhavanāt prajāhita-
+<lb n="7"/>samādhāna-tatparo bhagavat-paśupati-bhaṭṭāraka-pādā
+<lb n="8" break="no"/>nugṛhīto bappa-pādānudhyātaḥ śrī-mahā-sāmantāṃśuvarmā
+<lb n="9"/>kuśalī śaṅgā-grāma-nivāsinaḥ kuṭumbinaḥ pradhāna-pu
+<lb n="10" break="no"/>rassarān kuśalam ābhāṣya samājñāpayati viditam bhava
+<lb n="11" break="no"/>tu bhavatām asmābhiḥ <unclear cert="low">ḍha</unclear>hmuṃ<supplied reason="undefined">vastu</supplied> dvādaśa taila-ghaṭāḥ kūhm<unclear cert="low">u</unclear>ṃ
+<!--L11. The syllables after asmābhiḥ are doubtful. L. omits to read them ;
+L.: kūhbaṃ -->
+<lb n="12" break="no"/>cyastu ca pañca bhavatām pīḍā-karam ity avagamya yuṣmat-pī
+<!--L12. L.: vastu -->
+<lb n="13" break="no"/>ḍāpanodārtham adyāgreṇa pratimuktās tad evam avasāya
+<lb n="14"/>nātaḥ pareṇaitad vastu-tailaṅ kasyacid deyaṃ bhaviṣyadbhir api
+<lb n="15"/>bhūpatibhiḥ pūrva-rāja-kṛta-prasādānuvartibhir eva bhavi
+<lb n="16" break="no"/>tavyam iti svayam ājñā dūtakaś cātra sarva-daṇḍa-nāyako
+<lb n="17"/>rāja-putra-vikramasenaḥ saṃvaT <num value="32">30 2</num> bhadrā-pada-śukla-divā <num value="1"><unclear cert="low">1</unclear></num>
+<!--L17. bhādrapada from corrigenda -->
+<lb n="18"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">śā</unclear>lā <unclear cert="low">su</unclear>karaṇīyaṃ <gap reason="illegible" precision="low" quantity="1" unit="character"/> iha <gap reason="illegible" precision="low" quantity="1" unit="character"/> adhikaraṇa-vi<unclear cert="low">bhā</unclear>ji
+<lb n="19" break="no"/>tāni
+<!--L19.  L. reads: (18) tasya gaṇḍaś ca karaṇīyaṃ|| iha śaṅgādhikaraṇa-vigi (19) tāni||  Doubtful reading and meaning -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

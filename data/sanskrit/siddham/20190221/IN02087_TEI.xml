@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Pasupati Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02087</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<ab>
+<lb n="1"/>oṃ
+</ab>
+<lg n="1" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>try-akṣas trayy-avyayātmā tri-samaya-sadṛṣas tri-pratītas tri-lokī-</l>
+<l>trātā tretādi-hetus tri-guṇamayatayā try-ādibhir vvarṇṇito <supplied reason="omitted">'</supplied>lam|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>tri-sroto-dhauta-mūrddhā tri-pura-jid ajito nirvvibandha-tri-varggo</l>
+<l>yasyo<supplied reason="undefined">ttuṅga</supplied> <lb n="2" break="no"/>s tri-śūlas tridaśapati-nutas try <seg met="=.="><gap reason="lost" quantity="3" unit="character" /></seg>  <unclear cert="low">troṭano naḥ</unclear>||</l>
+<!--v1d. Gnoli:"In my opinion, Yogī Naraharinātha's reading (S.S., I, No. 1, p. 1), tryambakas trāyatāṃ vaḥ, cannot be upheld. Bh.I. reads °nutaḥ - - - tāpano bhūt" -->
+</lg>
+</lg>
+<lg n="2" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>rājad-rāvaṇa-mūrdha-paṅkti-śikhara-vyāsakta-cūḍāmaṇi-</l>
+<l>śreṇī-saṅgati-niścalātmakatayā laṅkām punānāḥ purīṃ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l> <seg met="=="><gap reason="lost" quantity="2" unit="character" /></seg> dvandhya-parākramā <seg met=".."><gap reason="lost" quantity="2" unit="character" /></seg> <lb n="3"/> <seg met=".===.="><gap reason="lost" quantity="6" unit="character" /></seg> saṅgatāḥ</l>
+<l>śrī-bāṇāsura-śekharāḥ paśupateḥ pādāṇavaḥ pāntu vaḥ||</l>
+</lg>
+</lg>
+<lg n="3" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>sūryād brahma-prapautrān manur atha bhagavāñ janma lebhe tato bhūd</l>
+<l>ikṣvākuś cakravarttī nṛpatir api tataḥ śrī-vikukṣir babhūva|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="4"/>jātas tasmāt kakutsthaḥ pṛthur iti vidito bhūmipaḥ sārvva-bhaumo</l>
+<!--v3c. Yogī Naraharinātha reads jāta(s tasmāt kakutsthas tribhuvana)vidito Bh.I. has jāta - - - - - - -  vidito -->
+<l>bhūto <supplied reason="omitted">'</supplied>smād viṣvagaśvaḥ prabala-nija-bala-vyāpta-viśvāntarālaḥ||</l>
+</lg>
+</lg>
+<lg n="4" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>rājāṣṭottara-viṅṣati-kṣiti-bhujas tasmād vyatītya kramāt</l>
+<l>sambhūtaḥ sagaraḥ patiḥ <seg met="."><gap reason="lost" quantity="1" unit="character" /></seg> <lb n="5"/> <seg met="..=="><gap reason="lost" quantity="4" unit="character" /></seg> sāgarāyāḥ kṣiteḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>jāto <supplied reason="omitted">'</supplied>smād asamañjaso narapatis tasmād abhūd aṅśumān</l>
+<l>sa śrīmantam ajījanan nara-varo bhūpan dilīpāhvayaṃ||</l>
+</lg>
+</lg>
+<lg n="5" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>bheje janma tato bhagīratha iti khyāto nṛpo trāntare</l>
+<!--L5. Gnoli says:"The metre would reguire a long syllable for °ti" and he treats this verse as a sragdharā. Both seems off the mark. CHECK -->
+<l>bhū-pālā <seg met="..=."><gap reason="lost" quantity="4" unit="character" /></seg> <lb n="6"/> <seg met="=.."><gap reason="lost" quantity="3" unit="character" /></seg> raghur jāto raghor apy ajaḥ|</l>
+<!--L6. Yogī Naraharinātha has bhūpālā(c ca dilīpato raghur abhūj jāto) raghor apy ajaḥ; Bh.I. gives, bhūpālā <gap reason="illegible" precision="low" quantity="9" unit="character"/> <supplied reason="undefined">jāto</supplied>, etc.  -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>śrīmat-tuṅgarathas tato daśarathaḥ putraiś ca pautrais samaṃ</l>
+<l>rājño <supplied reason="omitted">'</supplied>ṣṭāv aparān vihāya parataḥ śrīmān abhūl licchaviḥ||</l>
+</lg>
+</lg>
+<lg n="6" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>asty eva kṣiti-maṇḍalaika-tilako loka-pratīto mahā</l>
+<!--v6a. Gnoli prints maṇdalaika, typo? CHECK -->
+<l> <seg met="==="><gap reason="lost" quantity="3" unit="character" /></seg> <lb n="7"/> <seg met="..="><gap reason="lost" quantity="3" unit="character" /></seg> prabhāva-mahatām mānyaḥ surāṇām api|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>svacchaṃ licchavi-nāma bibhrad aparo vaṃśaḥ pravṛttodayaḥ</l>
+<l>śrī-maccandra-kalā-kalāpa-dhavalo gaṅgā-pravāhopamaḥ||</l>
+</lg>
+</lg>
+<lg n="7" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>tasmāl licchavitaḥ pareṇa nṛpatīn hitvā pa <lb n="8" break="no"/> <seg met="==."><gap reason="lost" quantity="3" unit="character" /></seg> raṃ</l>
+<l>śrīmān puṣpaśarākṛtiḥ kṣiti-patir jjātaḥ supuṣpas tataḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>sārdham bhūpatibhis tribhiḥ kṣiti-bhṛtāṃ tyaktvāntare viṅśatiṃ</l>
+<!--v7c. Bh.I. reads sākaṃ -->
+<l>khyātaḥ śrī-jayadeva-nāma-nṛpatiḥ prādur-babhūvāparaḥ||</l>
+</lg>
+</lg>
+<lg n="8" met="vasantatilaka">
+<lg type="halfverse" n="ab">
+<l>ekādaśa kṣiti- <lb n="9"/>patīñ ca parañ ca bhūpaṃ</l>
+<l>hitvāntare vijayino jayadeva-nāmnaḥ|</l>
+<!--v8ab. Bh.I. has ekādaśa ksiti (9) - - - - - - - - (tya)ktvāntare -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>śrīmān babhūva vṛṣadeva iti pratīto</l>
+<l>rājottamaḥ sugata-śāsana-pakṣapātī||</l>
+</lg>
+</lg>
+<lg n="9" met="upajāti">
+<lg type="halfverse" n="ab">
+<l>abhūt tataḥ śaṅkaradeva-nāmā</l>
+<l>śrīdharmmadevo <supplied reason="omitted">'</supplied>py udapādi tasmāt|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="10"/>śrī-mānadevo nṛpatis tato bhūt</l>
+<l>tato mahīdeva iti prasiddhaḥ||</l>
+</lg>
+</lg>
+<lg n="10" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>vasanta iva lokasya</l>
+<l>kāntaḥ śāntāri-vigrahaḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>āsīd vasantadevo <supplied reason="omitted">'</supplied>smād</l>
+<l>dānta-sāmanta-vanditaḥ</l>
+</lg>
+</lg>
+<lg n="11" met="vasantatilaka">
+<lg type="halfverse" n="ab">
+<l>asyāntare <supplied reason="omitted">'</supplied>py udayadeva iti kṣitīśāj</l>
+<l>jātas trayo- <lb n="11"/>daśa itaś ca narendradevaḥ|</l>
+<!--v11b.  Gnoli's reading is corroborated by Yogī Naraharinātha. Bh.I. reads jātās and <supplied reason="undefined">tata</supplied>ś for jātas and ītaś. Cf. Fleet. Corpus Inscriptionum Indicarum, III, p. 186 -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>mānonnato nata-samasta-narendra-mauli-</l>
+<l>mālā-rajo-nikara-pāṃśula-pāda-pīṭhaḥ||</l>
+</lg>
+</lg>
+<lg n="12" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>dātā sad-draviṇasya bhūri-vibhavo jetā dviṣat-saṃhateḥ</l>
+<l>karttā bāndhava-toṣaṇasya <lb n="12"/> <seg met=".."><gap reason="lost" quantity="2" unit="character" /></seg> vat pātā prajānām alaṃ|</l>
+<!--v12b. vat : Bh.I. yamavat -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>harttā saṃśrita-sādhu-vargga-vipadāṃ satyasya vaktā tato</l>
+<l>jātaḥ śrī-śivadeva ity abhimato lokasya bharttā bhuvaḥ||</l>
+</lg>
+</lg>
+<lg n="13" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>devī vāhuvalāḍhya maukhari-kulā śrī-varmma <lb n="13" break="no"/>cūḍāmaṇi-</l>
+<l>khyāti-hrepita-vairi-bhūpati-gaṇa-śrī-bhogavarmodbhavā|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>dauhitrī magadhādhipasya mahataḥ śry-āditya-senasya yā</l>
+<l>vyūḍhā śrīr iva tena sā kṣiti-bhujā śrī-vatsadevy ādarāt||</l>
+</lg>
+</lg>
+<lg n="14" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l><lb n="14"/>tasmād bhūmi-bhujo <supplied reason="omitted">'</supplied>py ajāyata jitārāter ajayyaḥ parai</l>
+<l>rājā śrī-jayadeva ity avagataḥ śrī-vatsadevy-ātmajaḥ|</l>
+<!--v14b. Bh.I. has rāja° -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>tyāgī māna-dhano viśāla-nayanaḥ saujanya-ratnākaro</l>
+<l>vidvān <seg met="=."><gap reason="lost" quantity="2" unit="character" /></seg> cirāśrayo <lb n="15"/>guṇavatāṃ pīnoru-vakṣaḥ-sthalaḥ||</l>
+<!--v14d. Bh.I.: vidvā<supplied reason="undefined">n sakta</supplied>cira° -->
+</lg>
+</lg>
+<lg n="15" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>mādyad-danti-samūha-danta-musala-kṣuṇṇāri-bhū-bhṛc-chiro</l>
+<l>gauḍoḍrādika-liṅga-kośala-pati-śrī-harṣadevātmajā|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>devī rājyamatī kulocita-guṇair yuktā prabhūtā <lb n="16"/>kulair</l>
+<l>yenoḍhā bhagadatta-rāja-kula-jā lakṣmīr iva kṣmābhujā||</l>
+</lg>
+</lg>
+<lg n="16" met="vasantatilaka">
+<lg type="halfverse" n="ab">
+<l>aṅga-śriyā parigato jita-kāma-rūpaḥ</l>
+<l>kāñcī-guṇāḍhya-vanitābhir upāsyamānaḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>kurvvan surāṣṭra-paripālana-kārya-cintām</l>
+<l>yaḥ sārvva- <lb n="17"/>bhauma-caritaṃ prakaṭī-karoti||</l>
+</lg>
+</lg>
+<lg n="17" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>rājyaṃ prājya-sukhorjjita-dvija-jana-pratyarppitājyāhuti-</l>
+<l>jyotirjjāta-śikhā-vijṛmbhana-jitāśeṣa-prajāpad-rujaṃ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>vibhrat-kaṇṭaka-varjjitan nija-bhujāvaṣṭambha-visphūrjjitaṃ</l>
+<l><lb n="18"/>śūratvāt paracakrakāma iti yo nāmnāpareṇānvitaḥ||</l>
+</lg>
+</lg>
+<lg n="18" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>sa śrīmāñ jayadevākhyo</l>
+<l>viśuddha-vṛhad-anvayaḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>labdha-pratāpaḥ samprāpta-</l>
+<l>vahu-puṇya-samuccayaḥ||</l>
+</lg>
+</lg>
+<lg n="19" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>mūrttīr aṣṭābhir aṣṭau mahayitum atulaiḥ <lb n="19"/>svair ddalair aṣṭa-mūrtteḥ</l>
+<l>pātālād utthitaṃ kiṃ kamalam abhinavaṃ padmanābhasya nābheḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>devasyāsyāsanāyopagatam iha caturvvaktra-sādṛśya-mohād</l>
+<l>vistīrṇṇaṃ viṣṭaraṃ kiṃ pravikasita-sitāmbhojam ambhojayoneḥ||</l>
+</lg>
+</lg>
+<lg n="20" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>kīrṇṇā kim bhūtir eṣā sapadi paśupater nṛtyato <supplied reason="omitted">'</supplied>tra prakāmaṃ</l>
+<l>maulīndoḥ kim mayūkhāḥ śaradam abhinavāṃ prāpya śobhām upetāḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>bhaktyā kailāsa-śailād dhima-nicaya-rucaḥ sānavaḥ kiṃ <lb n="21"/>sametā</l>
+<l>dugdhābdher āgataḥ kiṃ gala-gara-sahaja-prīti-pīyūṣa-rāśiḥ||</l>
+</lg>
+</lg>
+<ab>
+rājñaḥ||
+</ab>
+<lg n="21" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>devaṃ vanditum udyato dyutimato vidyotamāna-dyutiḥ</l>
+<l>kiṃ jyotsnādhavalā phaṇāvalir iyam śeṣasya sandṛśyate|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="22"/>antar-dūra-rasātalāśrita-gater ddeva-prabhāva-śriyā<supplied reason="omitted">ḥ</supplied></l>
+<l>kiṃ kṣīra-snapanaṃ vidhātum uditāḥ kṣīrārṇṇavasyormmayaḥ</l>
+</lg>
+</lg>
+<lg n="22" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>viṣṇoḥ pātāla-mūle phaṇipati-śayanākrānti-līlā-sukha-sthād</l>
+<l>ājñāṃ prāpyotpa <lb n="23" break="no"/>tantyās tripura-vijayino bhaktito <supplied reason="omitted">'</supplied>bhyarccanāya|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>lakṣmyāḥ saṃlakṣyate prāk-kara-tala-kalitotphulla-līlā-sarojaṃ</l>
+<l>kiṃ vetītthaṃ vitarkkāspadam atiruciraṃ mugdha-siddhāṅganānāṃ||</l>
+</lg>
+</lg>
+<lg n="23" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>nālīnālīkam etan na khalu samudito rājato <lb n="24"/>rājato <supplied reason="omitted">'</supplied>haṃ</l>
+<!--v23a. Bh.I.: nālī nālikam; Bh.I.: samuditaṃ -->
+<l>padmāpadmāsanābje katham anuharato mānavā mānavābhe|</l>
+<!--v23b. Bh.I.: padmā padmāsanābje -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>pṛthvyāṃ pṛthvyān na mādṛg bhavati hṛta-jagan-mānase mānase vā</l>
+<!--v23c. Gnoli prints hṛtajaganmānase manase vā, but that is unmetrical. CHECK -->
+<l>bhāsvān bhāsvān viśeṣaṃ janayati na hi me vāsaro vā saro vā||</l>
+</lg>
+</lg>
+<lg n="24" met="upajāti">
+<lg type="halfverse" n="ab">
+<l>itīva <lb n="25"/>cāmīkara-kesarālī</l>
+<l>sindūra-rakta-dyuti-danta-paṅktyā|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>rājīvarājīm prati jīva-loke</l>
+<l>saundarya-darppād iva saprahāsaṃ||</l>
+</lg>
+</lg>
+<lg n="25" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>eṣā bhāti kulācalaiḥ parivṛtā prāleya-saṃsarggibhir</l>
+<l>vvedī meru-śileva kāñcanamayī deva <lb n="26" break="no"/>sya viśrāmabhūḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>śubhraiḥ prānta-vikāsi-paṅkaja-dalair ity ākalayya svayaṃ</l>
+<l>raupyaṃ padmam acīkarat paśupateḥ pūjārtham atyujjvalaṃ||</l>
+</lg>
+</lg>
+<ab>
+rājñaḥ||
+</ab>
+<lg n="26" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>yaṃ stauti prakaṭa-prabhāva-mahimā brahmā caturbhir mmukhair</l>
+<l>yañ ca ślāgha <lb n="27" break="no"/>yati praṇamya caraṇe ṣaḍbhir mukhaiḥ ṣaṇmukhaḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>yan tuṣṭāva daśānano <supplied reason="omitted">'</supplied>pi daśābhir vvaktraiḥ sphurat-kandharaḥ</l>
+<!--v26c. Gnoli prints daśābhir, but that is unmetrical (and out of context); is it not daśabhir? -->
+<l>sevāṃ yasya karoti vāsukir alaṃ jihvā-sahasraiḥ stuvan||</l>
+</lg>
+</lg>
+<lg n="27" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>khyātyā yaḥ parameśvaro <supplied reason="omitted">'</supplied>pi vahate vāso <lb n="28"/>diśam maṇḍalaṃ</l>
+<l>vyāpī sūkṣmataraś ca śaṅkaratayā jñāto <supplied reason="omitted">'</supplied>pi saṃhārakaḥ|</l>
+<!--v27b. jñāto: Bh.I.: khyāto -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>eko <supplied reason="omitted">'</supplied>py aṣṭatanuḥ surāsura-gurur vvīta-trapo nṛtyati</l>
+<l>sthāṇuḥ pūjyatamo virājati guṇair evaṃ viruddhair api||</l>
+</lg>
+</lg>
+<ab>
+rājñaḥ||
+</ab>
+<lg n="28" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>tasyedaṃ pramathā <lb n="29" break="no"/>dhipasya vipulaṃ brahmābja-tulyaṃ śubhaṃ</l>
+<l>rājad-rājata-paṅkajaṃ pravitataṃ prāntaprakīrṇṇair ddalaiḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>pūjārtham pravidhāpya tat-paśupater yat prāpi puṇyam mayā</l>
+<l>bhaktyā tat pratipādya mātari punaḥ saṃprāpnuyān nirvṛtiṃ||</l>
+</lg>
+</lg>
+<ab>
+<lb n="30"/>rājñaḥ||
+</ab>
+<lg n="29" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>kiṃ śambhor upari sthitaṃ sasalilaṃ mandākinī-paṅkajaṃ</l>
+<l>svarggodbhinna-navāṃbujekṣaṇa-dhiyā samprāptam ambhoruhaṃ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>devānāṃ kim iyaṃ śubhā sukṛtināṃ ramyā vimānāvalī</l>
+<l>padmaṃ kiṃ karuṇākarasya karato <lb n="31"/>lokeśvarasyāgataṃ||</l>
+</lg>
+</lg>
+<ab>
+rājñaḥ||
+</ab>
+<lg n="30" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>srotaḥ svarggāpagāyāḥ kim idam avataral lolakallola-ramyaṃ</l>
+<l>kim brahmotpatti-padmaṃ tala-kamala-vara-prekṣaṇāyopayātaṃ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>samprāptañ candramauler amala-nija-śiraś-candra-bimbaṃ kim atrety</l>
+<l>evaṃ <lb n="32"/>yad vīkṣya śaṅkāṃ vahati bhuvi jano vismayotphullanetraḥ|</l>
+</lg>
+</lg>
+<lg n="31" met="upajāti">
+<lg type="halfverse" n="ab">
+<l>śrī-vatsadevyā nṛpater jananyā</l>
+<l>samaṃ samantāt parivāra-padmaiḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>raupyam harasyopari puṇḍarīkam</l>
+<l>tad ādaraiḥ kāritam apy udāraṃ||</l>
+</lg>
+</lg>
+<lg n="32" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>puṇyaṃ putreṇa dattaṃ śaśika-ravi-malaṃ <lb n="33"/>kārayitvābjamukhyaṃ</l>
+<l>prāptaṃ śubhraṃ śubhañ ca svayam api rajataiḥ padma-pūjāṃ vidhāya|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>sarvvaṃ śrī-vatsadevī nija-kula-dhavalāñ cittavṛttin dadhānā</l>
+<l>prādāt kalyāṇa-hetoś ciram avani-bhuje svāmine svarggatāya||</l>
+</lg>
+</lg>
+<lg n="33" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>kaḥ kuryā <lb n="34" break="no"/>t kula-jaḥ pumān nija-guṇa-ślāghām iti hrīcchayā</l>
+<!--v33a. Bh.I. reads °ślāghāmaṇir hrī° -->
+<l>rājñā sat-kavināpi no viracitaṃ kāvyaṃ sva-vaṅśāśrayaṃ|</l>
+<!--v33a. The syllable kaḥ is omitted by Bh.I. -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>ślokān pañca vihāya sādhu-racitān prājñena rājñā svayaṃ</l>
+<l>snehād bhū-bhuji vuddha-kīrttir akarot pūrvvām apūrvvām imām</l>
+</lg>
+</lg>
+<lg n="34" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l>yoga-kṣema-vidhāna-vandhura- <lb n="35"/>bhujas saṃvarddhayan vāndhavān</l>
+<l>snihyat-putra-kalatra-bhṛtya-sahito labdha-pratāpo nṛpaḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>dīrghāyur nnitarān nirāmaya-vapur nnitya-pramodānvitaḥ</l>
+<l>pṛthvīm pālayatu prakāma-vihhava-sphītānurakta-prajāṃ||</l>
+</lg>
+</lg>
+<p>
+saṃvaT <num value="159">100 50 9</num> kārttika-śukla-navamyāM
+<!--L35. Bh.I. reads 100 50 3 -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

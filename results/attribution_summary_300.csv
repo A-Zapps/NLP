@@ -1,0 +1,2 @@
+n_queries,province_top1_accuracy,province_top1_ci_low,province_top1_ci_high,province_top5_accuracy,province_top5_ci_low,province_top5_ci_high,date_mean_error_years,date_mean_error_ci_low,date_mean_error_ci_high,date_median_error_years,date_in_range_rate,date_in_range_ci_low,date_in_range_ci_high,date_mean_error_mode_years,date_mean_error_mode_ci_low,date_mean_error_mode_ci_high,date_median_error_mode_years,seed
+300,0.64,0.586667,0.693417,0.82,0.773333,0.86,14.223,10.968,17.94,0.0,0.57,0.513333,0.623333,16.063,12.342,20.481,0.0,42

@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Arang Charter of Jayarāja</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01012</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- Fleet, J. F., Corpus Inscriptionum Indicarum Vol 3:
+Inscriptions of the Early Gupta Kings and their Successors,
+The Superintendent of Government Printing, Calcutta, 1888, pp. 191-195 -->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>prasa<surplus>ṃ</surplus>nna-<unclear>tanayasyedaṃ</unclear></l>
+							<!-- seal.1. D. Balogh: Fleet and Shastri both read prasanna-hṛdayasaiva, marking only ṛda (Shastri only da) as unclear. The facsimile in Shastri is illegible (I can faintly make out prasa ... sy but nothing else). Given the parallel seals, not known to Fleet, I'm convinced the correct reading is prasanna-tanayasyedaṃ. Sircar_1959-60f:156 suggests the same. -->
+							<l>vikkramākkrā<unclear>ṃ</unclear>tta-vidviṣa<unclear>ḥ</unclear></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l>śrīmato jayarājasya</l>
+							<l>śāsa<unclear>naṃ</unclear> ripu-śāsanaṃ</l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+svasti<supplied reason="omitted">|</supplied>
+śarabha-purā<surplus>T</surplus>d
+						<!-- L1. Fleet: T of purāt is small and shallow. -->
+vikkramopanata-sāma<choice><sic>ṃ</sic><corr>n</corr></choice><surplus>t</surplus>ta-cūḍā-maṇ<unclear>i</unclear>-prabhā-prasekā<surplus>ṃ</surplus>
+						<lb n="2" break="no"/>mbu-dh<choice><sic>o</sic><corr>au</corr></choice>ta-pāda-yugalo
+ripu-vilāsinī-sīma<choice><sic>ṃ</sic><corr>n</corr></choice><surplus>t</surplus>toddharaṇa-hetu
+						<lb n="3"/>r vasu-vasudhā-go-prada<surplus>ḥ</surplus>f parama-bhāgavato
+mātā-pitṛ-pā<lb n="4" break="no"/>dānuddhyāta<surplus>ḥ</surplus>ś śrī-mahā-jayarājaḥ
+pūrvva-rāṣṭrīya-pamvāṃ-prati
+						<!-- L4. Fleet suggests pamvāyāṃ for pamvāṃ. -->
+						<lb n="5" break="no"/>vāsi-kuṭu<surplus>ṃ</surplus>mbina<surplus>ḥ</surplus>s
+samājñāpayati|
+					</p>
+					<p>
+viditam astu vo yathā
+						<pb n="2recto" break="no"/>
+						<lb n="6" break="no"/>smābhir ayaṃ grāma<surplus>|</surplus>s tridaśapati-sadana-sukha-pratiṣṭhā-karo yāva
+						<lb n="7" break="no"/>d ravi-śaśi-tārā-kiraṇa-pratihata-ghorāndhakāraṃ
+jaga<supplied reason="omitted">d a</supplied>vatiṣṭhate
+						<lb n="8" break="no"/>tāvad upabhogyas sanidhis sopanidhir a-cāṭa-bhaṭa-prāveśyas sa
+						<lb n="9" break="no"/>rvva-kara-visarjjitaḥ vāj<choice><sic>i</sic><corr>a</corr></choice>saneya-kauṇḍinya-sagotraḥ brahmadeva-
+						<lb n="10"/>svāmine|
+						<!-- L10. This seems to be a sign which seems either a visarga or another daṇḍa.
+Shastri has ||(|) -->
+mātā-pitror ātmanaś ca puṇy<choice><sic>e</sic><corr>ā</corr></choice>bhivṛ<supplied reason="omitted">d</supplied>dhaye||
+						<!-- L10. Shastri again ||(|) and many times below. -->
+udaka-pūrva<supplied reason="omitted">ṃ</supplied>
+						<pb n="2verso"/>
+						<lb n="11"/>tām<surplus>b</surplus>ra-śāsanenātis<choice><sic>ra</sic><corr>ṛ</corr></choice>ṣṭaḥ<supplied reason="omitted">||</supplied> te yūyam evam upalabhyāsyājñā-śravaṇa-
+						<lb n="12"/>v<choice><sic>ī</sic><corr>i</corr></choice>dheyā bhūtvā yathocitaṃ bhoga-bhāgam
+						<choice><sic>upanayaṃttā</sic><corr>upanayantaḥ</corr></choice>
+						<!--L12. Fleet apparently emends to upanayaṃttaḥ, probably a mistake. Shastri: upanayaṃttā(yantaḥ)-->
+sukhaṃ prativa<supplied reason="omitted">t</supplied>sya
+						<lb n="13" break="no"/>
+tha|| bhaviṣyataś ca bhūmipān anudarśayati||
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l>dānād viśiṣṭam a<lb n="14" break="no"/>nupālana-jaṃ
+purāṇ<choice><sic>e</sic><corr>ā</corr></choice>||</l>
+							<l>dharmmeṣu niścita-dhiyaf pravada<surplus>ṃ</surplus>nti dharmmaṃ||</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="15" break="no"/>tasmā<supplied reason="omitted">d</supplied> dvijāya
+su-viśuddha-kula-śrutāya||</l>
+							<l>dattā<supplied reason="omitted">ṃ</supplied>
+bhuvaṃ bhavatu vo ma<supplied reason="omitted">ti</supplied>r e
+								<pb n="3recto" break="no"/>
+								<lb n="16" break="no"/>va gopt<supplied reason="omitted">u</supplied>ṃ||</l>
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy eṣā dattir anupālayitavyā||
+vyāsa-gītāṃś cātra <lb n="17" break="no"/> ślokān udāharaṃ<surplus>t</surplus>ti||
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<!-- Garuḍapurāṇa 2.42.4-->
+							<l>agner apatyaṃ prathamaṃ suvarṇṇa<supplied reason="omitted">ṃ</supplied></l>
+							<l>bhūr vvaiṣṇavī sū
+								<lb n="18" break="no"/>ryya-sut<choice><sic>a</sic><corr>ā</corr></choice>ś ca gāvaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattās trayas tena bhavaṃ<surplus>t</surplus>ti lokā<surplus>ḥ</surplus></l>
+							<l>yax kāñcanaṃ gā<supplied reason="omitted">ṃ</supplied>
+								<lb n="19" break="no"/>ca mahī<supplied reason="omitted">ṃ</supplied>
+ca dadyā<supplied reason="omitted">t</supplied>||</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣ<choice><sic>ṭhiṃ</sic><corr>ṭi</corr></choice>-varṣa-sahasrāṇi</l>
+							<l>svargge vasati bhūmi-daḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācchettā<lb n="19"/> cānumaṃ<surplus>t</surplus>tā ca</l>
+							<l>tāny eva narake vase<supplied reason="omitted">T</supplied>||</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattā<supplied reason="omitted">ṃ</supplied> para-dattā<supplied reason="omitted">ṃ</supplied> vā</l>
+							<l>ya<pb n="3verso" break="no"/><lb n="21" break="no"/>tnād rakṣa yudhiṣṭhira||</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahī<choice><sic>t</sic><corr>ṃ</corr></choice> mahimatāṃ
+								<choice><sic>cch</sic><corr>ś</corr></choice>reṣṭha</l>
+							<l>dānāc chreyo <supplied reason="omitted">'</supplied>nupālanaṃ</l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="22"/>bahubhir vvasudhā dattā</l>
+							<l>rājabhis sagarādibhi<supplied reason="omitted">ḥ</supplied>|</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya <supplied reason="omitted">yasya</supplied> yadā bhūmis</l>
+							<l>ta<lb n="23" break="no"/>sya tasya tadā phala<surplus>ṃ</surplus>m iti</l>
+						</lg>
+					</lg>
+					<p>
+svamukhājñayā u<choice><sic>kt</sic><corr>tk</corr></choice>īrṇṇaṃ
+						<supplied reason="omitted">śāsanaṃ</supplied> aca
+						<lb n="24" break="no"/>lasiṅghena pravarddhamāna-vijaya-saṃ<surplus>v</surplus>vatsara
+						<num value="5">5</num>
+mārgaśira <num value="25">20 5</num><supplied reason="omitted">||</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

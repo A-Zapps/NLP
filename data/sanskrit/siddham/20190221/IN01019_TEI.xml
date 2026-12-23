@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mallār Grant of Jayarāja, Year 9</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01019</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>prasa<surplus>ṃ</surplus>nna-tanayasyedaṃ</l>
+							<l>vikkramotkhāta-vidviṣaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l>śrīmato jayarājasya</l>
+							<l>śāsana<supplied reason="omitted">ṃ</supplied> ripu-śāsana<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+svasti<supplied reason="omitted">|</supplied>
+						<lb n="1"/>śarabhapurā<surplus>t</surplus>d vikkramopanata-sāma<surplus>ṃ</surplus>nta-makuṭa-cūḍā-maṇi-prabhā-
+						<!--D. Balogh: Bhattacharya reads cūḍe, emending to cūḍā. The ā mātrā of ḍā is formed differently than other ā mātrās (it curves to the left), but it is also unlike e mātrās and ṭ and ḍ do sometimes take an irregular form of ā, so I'm certain this is ḍā, as expected. -->
+						<lb n="2"/>prasekāmbu-dhauta-pāda-yugalo ripu-vilāsinī-sīma<surplus>ṃ</surplus>ntoddharaṇa-hetu
+						<lb n="3" break="no"/>r vvasu-vasudhā-go-pradaf parama-bhāgavato mātā-pitṛ-pādānuddhyāta<surplus>ḥ</surplus>
+						<!--D. Balogh: Bhattacharya reads dhyā; the plate has ddhyā-->
+						<lb n="4" break="no"/>ś śrī-mahā-jayarāja<unclear>ḥ</unclear> nagarottara-paṭṭ<choice><sic>i</sic><corr>ī</corr></choice>ya-mokkeppikāyā<unclear>ṃ</unclear> prativāsi-kuṭumbi
+						<lb n="5" break="no"/>nas samājñāpayat<subst><del rend="corrected">i</del><add place="overstrike">y a</add></subst>stu vo viditaṃ| yathāsmābhir ayaṃ grāmas t<choice><sic>ṛ</sic><corr>ri</corr></choice>daśa-<choice><sic>y</sic><corr>p</corr></choice>ati-
+						<lb n="6"/>sadana-sukha-pratiṣṭhā-karo yāvad ravi-śaśi-tārā-kiraṇa-pratihata-ghorā<surplus>ṃ</surplus>ndha-
+						<pb n="2recto"/>
+						<lb n="7"/>kāraṃ jagad avatiṣṭhate tāvad upabhogyas sa-nidhis sopanidhir acāṭa-bhaṭa-prāveśya<supplied reason="omitted">ḥ</supplied>
+						<lb n="8"/>sa<supplied reason="omitted">r</supplied>vva-kara-visarjjito mātā-pittror ātmanaś ca puṇyābhivṛ<supplied reason="omitted">d</supplied>dhy-arttha<supplied reason="omitted">ṃ</supplied> haḍappagr<unclear>āha-va</unclear>
+						<!-- L8. Bhattacharya proposes to emend haḍappagrāha to hṛtapragrāha, or at least to translate it thus to Sanskrit. He also notes (Bhattacharya_1961-62b:29) that the word occurs, in the form of hadappaggāhamatya, in the Kanukollu plates of Nandivarman I, where Sircar understands it as hṛtapragrāhām-atya, an officer in charge of the seizure of stolen goods. D. Balogh: the plate actually seems to read -groha, but the interpretation is still convincing. -->
+						<lb n="9" break="no"/>tsena bahv-ṛca-bhārggava-sagotra-maheśvarasvām<choice><sic>i</sic><corr>ī</corr></choice><unclear>|</unclear> eva<supplied reason="omitted">ṃ</supplied> śabara-bhogika-
+						<!-- L9. According to Bhattacharya, all of lines 9-23 are engraved on an erasure. D. Balogh: this is hard to ascertain from the rubbing, but the background noise that seems to be caused by traces of erased writing begins at ṇyā of line 8. Also, the space in lines 10-11 implies that the extant text at the end of l11 may belong to what was originally inscribed, or else, that parts of l10-11 were deleted, written over, then deleted again. The plural endings in l11 and l13 also imply that these parts are original, since the overstruck text only has two donees. -->
+						<lb n="10"/>ba<choice><sic>vri</sic><corr>hvṛ</corr></choice>ca-bhārggava-rudrasvām<choice><sic>i</sic><corr>ī</corr></choice><space quantity="13" unit="character"/>
+						<!--D. Balogh: Bhattacharya prints bavṛ at the end of line 9. The correct reading is bavri, and it is at the beginning of l10.-->
+						<lb n="11"/><space quantity="17" unit="character"/>nām <choice><sic>i</sic><corr>a</corr></choice>tisṛṣṭako
+						<lb n="12"/>bhūtvā tām<surplus>b</surplus>ra-śāsanenāsmābhir an<choice><sic>a</sic><corr>u</corr></choice>modita<unclear>|</unclear> <surplus>s</surplus>te yūyam evam upala<pb n="2verso" break="no"/><lb n="13" break="no"/>bhyaiṣām ājñā-śravaṇa-vidheyā bhūtvā yathocitaṃ bhoga-bhāgam upanaya
+						<!-- L12. D. Balogh: Bhattacharya reads anamoditas te and comments, "The visarga-like sign after [ta] seems to belong to the original writing." I disagree; the sign is not a visarga, but a dash with a dot above and below, definitely a punctuation mark. And if it was part of the pre-correction text, then ta and ste (of the post-correction text) would have not have been separated by exactly enough space to accommodate this sign. So we have a pretty definite case of punctuation applied before the final s of anumoditas. (Compare IN01018 line 10) -->
+						<!-- L12.Bhattacharya wants to omit bhūtvā, but I (D. Balogh) think it is actually an important part of the text: having been first granted (by Vatsa), it is now endorsed by us (the king). -->
+						<!-- L12-13. Bhattacharya wants to emend ...nām to ... tābhyām (also emending svāmi in l10 to svāmī), and to emend °bhyaiṣām to °bhya tābhyām. This is of course grammatically correct, but it is not the original intent of the composer. -->
+						<lb n="14" break="no"/>ntas sukhaṃ prativatsyatha<supplied reason="omitted">|</supplied> bhaviśyataś ca bhūmipān anudarśayati<supplied reason="omitted">|</supplied>
+						<!--D. Balogh: Bhattacharya reads upanayantes, emending to upanayantas. The faint mark over nt appears to be an i, not an e, and I'm quite certain it belongs to the deleted text. -->
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l><lb n="15"/>dānād viśiṣṭam anupālanajaṃ purāṇā|</l>
+							<l>dharmmeṣu niścita-dhiyaf pravada<surplus>ṃ</surplus><lb n="16" break="no"/>nti dharmma<choice><sic><unclear>ṃ</unclear></sic><corr>M</corr></choice>|</l> <!--BD: not a surplus ṃ followed by M but an ṃ corrected to M-->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tasmā<supplied reason="omitted">d</supplied> dvijāya suviśuddha-kula-śrutāya|</l>
+							<l>dattā<supplied reason="omitted">ṃ</supplied> bhuvaṃ bha<lb n="17" break="no"/>vatu vo matir eva goptu<supplied reason="omitted">M</supplied>|</l>
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy eṣā da<supplied reason="omitted">tti</supplied>r anupālayitavyā| vyāsa-<lb n="18"/>gītā<supplied reason="omitted">ṃ</supplied>ś cātra ślokān udāharanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<l>agner apatyaṃ prathamaṃ suvarṇṇaṃ</l>
+							<l>bhūr vvai<pb n="3recto" break="no"/><lb n="19" break="no"/>ṣṇavī s<unclear>ū</unclear>ryya-sutāś ca gāvaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattās trayas tena bhava<surplus>ṃ</surplus>nti lokā<surplus>ḥ</surplus></l>
+							<l><lb n="20"/>yax kāñcanaṃ gāṃ ca mahīṃ ca dadyā<choice><sic>ḥ</sic><corr>t</corr></choice>||</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣṭi-varṣa-sahasrāṇi</l><l>svargge moda<lb n="21" break="no"/>ti bhūmidaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācchettā cānuma<choice><sic>ṃ</sic><corr>n</corr></choice>t<surplus>t</surplus>ā ca</l>
+							<l>tāny eva narake vase<supplied reason="omitted">T</supplied>||</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhi<lb n="22" break="no"/>r vvasudhā dattā</l>
+							<l>rājabhis sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya yadā bhūmi<supplied reason="omitted">s</supplied></l>
+							<l><lb n="23"/>tasya tasya tadā phala<choice><sic><unclear>ṃ</unclear></sic><corr>M</corr></choice>||</l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattāṃ para-dattāṃ vā</l>
+							<l>yatnād rakṣa yudhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="24"/>mahī<choice><sic>t</sic><corr>ṃ</corr></choice> mahimatāñ cchreṣṭha</l>
+							<l>dānāc chreyo <supplied reason="omitted">'</supplied>nupālanam iti</l>
+						</lg>
+					</lg>
+					<p>
+						<pb n="3verso"/>
+						<lb n="25"/>sva-mukhājñayā utkīrṇṇaṃ acalasiṅghena| pravarddhamāna-vijaya-
+						<lb n="26"/>saṃv<surplus>v</surplus>atsara<supplied reason="omitted">ḥ</supplied> <num value="9">9</num> jyeṣṭha-di <num value="5">5</num><g type="closer"/>
+						<!--L26. Six vertical strokes plus one horizontal at the end. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

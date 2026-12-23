@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Dhanaidaha Charter of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00023</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><supplied reason="lost" cert="low">siddhaM| catur-udadhi-salilāsvāditayaśaso mahārājādhirāja-śrī-kumāraguptasya</supplied> <supplied reason="lost">sa</supplied>mvatsara-śa<supplied reason="undefined">te</supplied> trayodaśotta
+					<!-- I adopt Sircar's conjecture for the beginning except hypothesising siddham instead of his oṃ. -->
+					<lb break="no" n="2"/><supplied reason="lost">re</supplied> <gap reason="lost" precision="low" quantity="23" unit="character"/>
+					<!-- Sircar's conjecture for the beginning of this line is saṃ 100+10+3 (after re, I guess, though he may have read re at the end of the first line - which I consider very unlikely) -->
+				</p>
+				<p>
+					<supplied reason="lost">asyā</supplied><sic>n</sic> d<unclear>i</unclear>vasa-pūrvvāyāṃ parama-daivata-para
+					<lb break="no" n="3"/><supplied reason="lost">ma-bhaṭṭāraka-</supplied><supplied reason="lost" cert="low">mahārājādhirāja-śrī-kumāragupte pṛthivīpatau</supplied> kuṭu<unclear>mbi</unclear> <gap reason="lost" precision="low" quantity="3" unit="character"/> brāhmaṇa-śivaśarmma-nāgaśarmma-maha
+					<!-- The conjectural filling-up is from Lielukhine, i.e. probably Sircar. Compare the Damodarpur plates. Bhandarkar reads ā(?) before kuṭumbi, I see nothing (not even kuṭumbi), but this could be part of an au mātrā. The broken-off gap after kuṭumbi is 2 or 3 characters in size, but I can't make out brāhmaṇa either on the facsimile, nor anything else really, except what may be śi of śivaśarmma. -->
+					<lb break="no" n="4"/><gap reason="lost" precision="low" quantity="19" unit="character"/>vakīrtti-kṣemadatta-goṣṭhaka-varggapāla-piṅgala-śuṅkuka-kāla-
+					<!-- Lielukhine (naming no source) proposes Śivakīrtti for the partially lost name and says Banerji reads kṣamavanta, presumably for kṣemadatta. -->
+					<lb n="5"/><gap reason="lost" precision="low" quantity="20" unit="character"/><unclear cert="low">pa</unclear>viṣṇu-<unclear>deva</unclear>śarmma-viṣṇubhadra-khāsaka-rāmaka-gopāla-
+					<!-- Lielukhine says Banerji reads viṣyabhadra instead of viṣṇubhadra. -->
+					<lb n="6"/><gap reason="lost" precision="low" quantity="18" unit="character"/><unclear cert="low">sasu</unclear> śrībhadra-somapāla-rāmā<unclear cert="low">dyāḥ</unclear> grāmāṣṭa-kulādhikaraṇañ ca
+					<!-- Bhandarkar reads Rām-ādyāḥ(?); no way to tell if the question mark is meant just for the visarga or for more. Lielukhine (Sircar?) has rāmādyaka, also with a question mark. -->
+					<!--Lielukhine also has °karaṇaśca at the end. -->
+					<!--And while we're at it, Bhandarkar's sa(?) su(?) may represent two alternatives rather than two successive characters? I can't make out anything on the photo. -->
+					<lb n="7"/><gap reason="lost" precision="low" quantity="15" unit="character"/>viṣṇu<unclear cert="low">nā</unclear> vijñāpitā iha khādā<unclear cert="low">ṭa</unclear>pāra-viṣaye nuvṛtta-maryyādā-sthi<unclear>ti</unclear>-
+					<!-- again, the ? after viṣṇunā may refer to more than just the nā. Lielukhine also has ṇā in brackets with a question mark, probably meaning that the original text may have ṇā. -->
+					<!-- Lielukhine says Banerji read mahākhuṣāpāra instead of khādā(?ṭa)pāra. -->
+					<lb n="8"/><gap reason="lost" precision="low" quantity="15" unit="character"/>nīvī-dharmma-kṣayeṇa labhya<unclear>te</unclear>
+					<!-- Sircar reads nīvīdharmmākṣayeṇa rather than kṣayeṇa; Bhandarkar mentions his interpretation of kṣaya in his introduction of this inscr. -->
+				</p>
+				<p>
+					<unclear>ta</unclear>d arhatha mamādyānenaiva kkrame<choice><sic>n</sic><corr>ṇ</corr></choice>a dā<unclear>tuṃ</unclear>
+					<lb n="9"/><gap reason="lost" precision="low" quantity="14" unit="character"/>samety<unclear cert="low">ā</unclear>bhihitai<unclear cert="low">ḥ</unclear> sarvvam eva <unclear cert="low">jñā</unclear>kara-prative<unclear cert="low">śi</unclear>-kuṭumbibhir avasthāpya ka
+					<!-- Sircar restores Bhandarkar's (jñā?)kara as kṣetrakara. -->
+					<lb break="no" n="10"/><gap reason="lost" precision="low" quantity="14" unit="character"/>ri <gap reason="illegible" precision="low" quantity="1" unit="character"/> kana <gap reason="illegible" precision="low" quantity="1" unit="character"/> yad ito <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear>ta</unclear>d avadhṛtam iti yatas tatheti pratipādya
+					<lb n="11"/><gap reason="lost" precision="low" quantity="11" unit="character"/> <supplied reason="lost">aṣṭaka-na</supplied>vaka-nalā<unclear>bhyā</unclear>m apaviñchya kṣetra-kulya-vāpam ekaṃ dattaṃ tataḥ āyuktaka-
+					<lb n="12"/><gap reason="lost" precision="low" quantity="14" unit="character"/><unclear cert="low">bhrā</unclear>tṛ-kaṭaka-vāstavya-chandoga-brāhmaṇa-varāhasvāmino dattaṃ taddha<unclear cert="low">va</unclear>
+					<lb break="no" n="13"/><gap reason="lost" precision="low" quantity="16" unit="character"/>bhūmyā dā<unclear>nākṣe</unclear>pe ca guṇāguṇam anucintya śarīra-k<unclear>ā</unclear>ñcanakasya ci
+					<lb break="no" n="14"/><supplied reason="lost">ra-cañcalatvaṃ</supplied> <gap reason="lost" precision="low" quantity="10" unit="character"/> #ā
+					<!-- the conjecture ra-cañcalatvaṃ is present in Sircar (probably his own?) and Agrawala, but not mentioned at all in Bhandarkar. -->
+					<!--ā after the lacuna is only found in Bhandarkar. I assume he saw a diacritical ā, not a full vowel. -->
+				</p>
+				<p>
+					<unclear>u</unclear>ktañ ca bhagavatā dvaipāyanena
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+svadattām para-dattām vā</l><l><lb n="15"/><supplied reason="lost">yo hareta vasundharām</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<supplied reason="lost">sa viṣṭhāyāṃ kṛmir bhūtvā</supplied></l><l><supplied reason="lost">pitṛ</supplied><unclear>bhiḥ</unclear> saha pacyate</l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+ṣaṣṭiṃ varṣa-sahasrā<choice><sic>n</sic><corr>ṇ</corr></choice>i</l><l>svargge modati <unclear>bhū</unclear>midaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="16"/><supplied reason="lost">ākṣeptā cānumantā ca</supplied></l><l><supplied reason="lost">tāny eva narake vaset</supplied></l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+							<unclear>pū</unclear>rvva-dattāṃ dvijātibhyo</l><l>yatnād rakṣa yudhiṣṭhira</l>
+					</lg><lg type="halfverse" n="cd"><l>
+mahīṃ <unclear>mahī</unclear><supplied reason="lost">matāñ cchreṣṭha</supplied></l><l><lb n="17"/><supplied reason="lost">dānāc chreyo nupālanam</supplied></l>
+					</lg></lg>
+				<p>
+					<gap reason="lost" precision="low" quantity="10" unit="character"/>ya<unclear>ṃ</unclear> <unclear cert="low">su</unclear>śrībhadrena utkīrṇṇaṃ sthambheśvaradāse<unclear>na</unclear> <gap reason="lost" precision="low" quantity="5" unit="character"/>
+					<!-- Sircar restores the lacuna as likhitā paṭṭikeyaṃ amātyabhadreṇa (Bhadra as the name, not preceding the other -bhadra). He also says traces of ka are visible before ya(ṃ). Bhandarkar follows Basak in reading suśrībhadreṇa. -->
+					<!--Bhandarkar corrects the other name to stambheśvara-; Sircar reports Banerji as reading sthahṇeśvara (while Lielukhine reports Basak as reading so); Agrawala reads or conjectures Sthāṇvīśvara. -->
+					<!--note that the final 5 lost characters are only there if the line extends to the edge of the plate, but there isn't really anything else expected here -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

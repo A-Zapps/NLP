@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mandsaur Fragmentary Inscription of Gauri</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00204</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- This digital edition by Dániel Balogh is based on #Sircar_1953-54b:127-132 (SI) and #SadhuRam_1957 (SR), verified against Sircar's rubbing. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<!-- The first verse may, as SI notes, have been preceded by a mangala symbol. -->
+						<l><lb n="1"/><supplied reason="lost" cert="low">jitaṃ bhaga</supplied><unclear>vatā te</unclear>na</l><l><sic>garutma</sic>-ratha-yāyinā|</l>
+						<!-- L1. The punctuation mark is a slightly curved horizontal. -->
+						<!-- L1. For garutma, the author must have assumed that the stem is garutman, not garumat. -->
+					</lg><lg type="halfverse" n="cd"><l>trailokyā<unclear>ma</unclear><unclear cert="low">la</unclear> #<unclear cert="low">i</unclear>##<unclear cert="low">e</unclear> <seg met="*"><gap reason="lost" quantity="1" unit="character"/></seg></l><l><lb n="2"/><seg met="***"><gap reason="lost" quantity="3" unit="character"/></seg><supplied reason="undefined" cert="low">cakra-</supplied>pāṇinā||</l>
+						<!-- L1. SI reads only trailokyāma; SR has trailokyāma * #i #e. -->
+						<!-- L1. The position of the line break with respect to the lost characters is uncertain here and below. -->
+						<!-- L2. SI suggests Viṣṇunā cakrapāṇinā for the lacuna. SR actually shows cakra as an unclear reading, though his intent may have been to indicate a conjecture (as below, where SR repeatedly "reads" more than SI). -->
+						<!-- L2. The end-verse punctuation mark is a double vertical without a hook. -->
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>jitvā ripu-balaṃ saṃ<choice><sic>kkh</sic><corr>khy</corr></choice>e</l><l>ramyaṃ pura<supplied reason="omitted">ṃ</supplied> daśā<supplied reason="undefined">hva</supplied><supplied reason="lost">yaṃ|</supplied></l>
+						<!-- L2. SI restores daśādikaṃ, reading di as clear; SR prints daśāhvayaṃ with hva as clear and yaṃ as unclear. #Trivedi_1956 also mentions the reading daśāhvayam, but it is not clear if he read or conjectured this. Daśāhvayaṃ seems semantically more plausible to me; both are equally feasible in the rubing so this needs autopsy or at least a better reproduction than what is available. -->
+					</lg><lg type="halfverse" n="cd"><l><lb n="3"/><supplied reason="lost" cert="low">praśāsati</supplied> <supplied reason="undefined">na</supplied>ra-<unclear>v</unclear>yāgghre</l><l>narendrādityavarddhane||</l>
+						<!-- L3. SI suggests pālayati or praśāsati for the lacuna. The former is unmetrical, but the latter is plausible. -->
+						<!-- L3. Both SI and SR print na of nara as a reading (SI as unclear), but nothing is visible in the rubbing. -->
+						<!-- L3. The compounds nṛpa-viśvavarmmā in l14 and nṛpa-bandhuvarmmā in l15 of the Silk Weaver Inscription IN00040 may be a parallel for construing narendra+ādityavardhana rather than narendrāditya as a name. -->
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>āsīn māna<supplied reason="undefined">vag</supplied>o<supplied reason="undefined">tra</supplied><seg met="*"><gap reason="lost" quantity="1" unit="character"/></seg></l><l><lb n="4"/><seg met="****."><gap reason="lost" quantity="5" unit="character"/></seg> <unclear>va</unclear>rddha<choice><sic>ṇ</sic><corr>n</corr></choice>aḥ</l>
+						<!-- L3. SI proposes to restore the end of l3 as mānavagotrasya to arrive at something resembling the family name Mānavāyani. Since o is quite clear (though not read by SI), I accept mānavagotra, but I prefer to omit the case ending from the restoration. -->
+						<!-- L4. SI says the character before va may be sya. Only traces of va are visible in the rubbing, and nothing of sya. -->
+					</lg><lg type="halfverse" n="cd"><l>rāṣṭravarddha<choice><sic>ṇ</sic><corr>n</corr></choice>a-sat-putr<sic>aḥ</sic></l><l>yaśogupto narā<unclear cert="low">dh</unclear><supplied reason="undefined">ipa</supplied><supplied reason="lost">ḥ||</supplied></l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="5"/><seg met="***"><gap reason="lost" quantity="3" unit="character"/></seg><seg met="*"><gap reason="illegible" quantity="1" unit="character"/></seg><supplied reason="undefined" cert="low">ta</supplied><unclear cert="low">nū</unclear><unclear>je</unclear>na</l><l>śrī-mahārāja-gauriṇā<unclear>||</unclear></l>
+						<!-- L5. SI proposes to restore "something like" tasyānena tanūjena. I feel tanūjena is plausible, but the rest is entirely conjectural. -->
+						<!-- L5. The punctuation mark after gauriṇā is not a simple horizontal: it starts out as a dash at midline height, but then curves down and becomes vertical, going almost as deep as the descender of ri. SI describes it as "a daṇḍa with its upper part curved towards the left" and transcribes it as a double daṇḍa, taking it as the end of stanza 4. I follow Sircar's breakdown because it matches the semantic content of the stanzas, and because the vestiges in line 11 do not seem to consitute a half-anuṣṭubh, so they are probably a prose closer. -->
+					</lg>
+				</lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab"><l>yasya mātāmahaḥ śr<unclear>ī</unclear><supplied reason="undefined">mān</supplied></l><l><lb n="6"/><seg met="***"><gap reason="lost" quantity="3" unit="character"/></seg><seg met="*"><gap reason="illegible" quantity="1" unit="character"/></seg><unclear cert="low">ḥ</unclear> <unclear>prat</unclear>āpavā<unclear>N</unclear></l>
+						<!-- L6. Before pratāpavāN, SR reads (gu)ptaḥ. SI says the name may have ended with nta. Nothing is discernible in the rubbing. -->
+						<!-- L6. I cannot make out the halanta N and see punctuation, but there is space for either or both. There is also a mark above this space that doesn't seem to be part of either l5 or l6 (unless it's mmahārāja in l5, but this is not likely from the traces). -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>hari<unclear>śū</unclear>reti vikkhyātā</l><l>jananī ca pativra<unclear>t</unclear>ā<unclear>||</unclear></l>
+						<!-- L6. SI describes the punctuation mark near the end of l6 as a slightly curved horizontal stroke. To me it looks more like the one in l5, with a strong vertical component - but the rubbing is unclear. -->
+					</lg>
+				</lg>
+				<lg n="6" met="anuṣṭubh">
+					<lg type="halfverse" n="ab"><l><seg met="**"><gap reason="illegible" quantity="2" unit="character"/></seg><lb n="7"/><seg met="**"><gap reason="lost" quantity="2" unit="character"/></seg><unclear>sa</unclear>māsādya</l><l>taptvā tapam anuttamaṃ</l>
+						<!-- L6-7. SI tentatively restores the lacuna as vaidhavyañ ca or vārdhakyañ ca. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>da<sic>tv</sic>ā dānaṃ dvije<unclear>bhya</unclear><supplied reason="undefined" cert="low">ś ca</supplied></l><l><lb n="8"/><seg met="****"><gap reason="lost" quantity="4" unit="character"/></seg><supplied reason="undefined">d</supplied>ivaṅ gatā|</l>
+						<!-- L7. SI reads dvijebhyaḥ and suggests sā for the illegible character. SR reads dvijebhyo and has no restoration. I think dvijebhyaś ca is the most likely restoration; the traces of the last character seem quite complex. -->
+						<!-- L8. The punctuation mark after gatā is a single curved horizontal. SI transcribes it as a double daṇḍa because he wants a verse end here. -->
+					</lg>
+				</lg>
+				<lg n="7" met="anuṣṭubh">
+					<lg type="halfverse" n="ab"><l>yena k<unclear>ū</unclear>pās ta<choice><sic>ṭh</sic><corr>ṭ</corr></choice>ākāni</l><l>maṇḍapāś ca mano<unclear cert="low">harāḥ</unclear><supplied reason="undefined">|</supplied></l>
+						<!-- L8. SI and SR both read taṭākāni, but their "ṭ" is a full circle in the rubbing so it must be ṭh. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="9"/><seg met="****"><gap reason="lost" quantity="4" unit="character"/></seg><seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg>vṛddhy-artthaṃ</l><l>grāmeṣu nagareṣu ca|</l>
+						<!-- L9. SI tentatively restores kāritā puṇya-vṛddhy-arthaṃ (sic; he must have intended kāritāḥ). The character before vṛ seems to have a superscript repha (though perhaps a vertical ā mātrā), so perhaps dharmma instead of puṇya; kāritāḥ is plausible. -->
+						<!-- L9. SI reads artha(ṃ), but tth is clear in the rubbing. -->
+						<!-- L9. The punctuation mark after ca is a single curved horizontal. SI transcribes it as a double daṇḍa because he wants a verse end here. -->
+					</lg>
+				</lg>
+				<lg n="8" met="anuṣṭubh">
+					<lg type="halfverse" n="ab"><l>tenedaṃ nagarābhyā<unclear>śe</unclear></l><l><lb n="10"/><seg met="****"><gap reason="lost" quantity="4" unit="character"/></seg><seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg>vṛddhaye|</l>
+						<!-- L9. SR reads °ābhyāśe where SI reads °ābhyāse. The rubbing is inconclusive, but ś is perhaps more likely. -->
+						<!-- L9-10. SI suggests the restoration mātuḥ puṇyābhivṛddhaye. -->
+						<!-- L10. The punctuation mark after vṛddhaye is again a single curved horizontal. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>khānita<sic>ṃs</sic> sar<unclear>v</unclear>v<unclear>a-sa</unclear><sic><unclear>tv</unclear></sic>ā<unclear>nāṃ</unclear></l><l>sukha-pe<unclear>yo ja</unclear>lā<supplied reason="undefined" cert="low">śa</supplied><lb n="11"/><supplied reason="lost">yaḥ||</supplied></l>
+						<!-- L10. The gender of the subject seems to shift. We begin with idaṃ in l9, which SI emends to ayaṃ. Then we get khānitaṃs, of which SI keeps khānitas. (SR actually reads khānitas, without the anusvāra. A dot is very conspicuous in the rubbing.) Finally we have peyo which, however, is unclear, and the restoration jalāśayaḥ which, while very logical, is quite uncertain. Therefore I prefer not to emend the initial neuters to masculine, and actually emend the ṃs to neuter as I feel this emendation is more in line with the nature of the mistakes ttasya/stasya IN00203:8 and 9. The masculine at the end stays, pending autopsy. -->
+						<!-- L10. SR reads sukhahetor jjalāśa(yaḥ). The suggestion is nice but unlikely on the basis of the rubbing where pe is quite clear and rjja does not seem possible. -->
+					</lg>
+				</lg>
+				<p><gap reason="lost" precision="low" quantity="3" unit="character"/> <gap reason="illegible" quantity="1" unit="character"/> p<unclear cert="low">radaṃ</unclear><gap reason="illegible" precision="low" quantity="6" unit="character"/><unclear cert="low">teva</unclear> <unclear>m</unclear>ā<unclear cert="low">t</unclear>ā-<unclear cert="low">p</unclear>i<unclear cert="low">t</unclear><supplied reason="undefined" cert="low">r</supplied><unclear>o</unclear>#?4
+					<!-- L11. In the last line, SR reads * * pra ... *e * mā *ā *i * ... ... while SI reads .. .. .. prada .. .. teva mātā-pitro. Mātāpitro is quite plausible and could be the beginning of the last quarter. However, SI's dotting implies only two akṣaras illegible between prada and teva, but this is flat impossible. Even if yaḥ or whatever the last syllable of the second quarter is extends to this line, the only way to make the beginning of line 11 into quarter c of a śloka is to assume that there was some blank space before it, or that some of the vestiges between "prada" and "teva" are space fillers. As to the vestiges themselves, 1. pa is visible in the rubbing, but nothing subscribed to it. I accept pr since SR and SI agree on it. 2. The next character has a large dot above it which is probably an anusvāra, though not read as such by either editor. (I wonder if 1-2 could be puṇyaṃ or pūrvvā instead of prada.) 3. There follow probably 4 entirely illegible characters. 5. Then perhaps something with an o mātrā. 6. Then probably something narrow and vertical such as ra or ka. 7. Then Sircar's te, of which the e is certain; ne or something else may be possible; 8. Sircar's va could be a visarga or punctuation or a space. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

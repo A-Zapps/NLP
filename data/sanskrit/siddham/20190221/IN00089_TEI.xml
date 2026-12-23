@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sohawal Charter of Śarvanātha, year 191</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00089</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/><lb n="1"/><g type="mangala"/>svasty<supplied reason="omitted">|</supplied> uccakalpā<sic>t</sic> mahārājaughadevas tasya puttras tat-pādānuddhyāto mahādev<unclear>yāṃ</unclear>
+					<!-- The maṅgala symbol seems quite complex. It includes a horizontal dash (bulging upwards) similar to that visible in other Uccakalpa plates, but also has a vertical component, resulting in a vague cross shape. The vertical may be a scratch rather than part of the symbol. -->
+					<lb n="2"/>kumāradevyām utpanno mahārāja-<space type="hole" quantity="2" unit="character"/>kumāradevas tasya puttras tat-pādā
+					<lb break="no" n="3"/>nuddhyāto mahādevyāṃ jayasvāminyā<space type="hole" quantity="2" unit="character"/>m utpanno mahārāja-jayasvāmī tasya <lb n="4"/>puttras tat-pādānuddhyāto mahādevyāṃ rāmadevyām utpanno mahārāja-vyāghra<unclear>ḥ</unclear> <lb n="5"/>tasya puttras tat-pādānuddhyāto mahādevyām ajjhitadevyām utpanno mahārāja-<lb n="6"/>jayanāthas tasya puttras tat-pādānuddhyāto mahādevyā<supplied reason="omitted">ṃ</supplied> muruṇḍadevyām utpa
+					<lb break="no" n="7"/>nno mahārāja-śarvvanāthaḥ kuśalī vaiśyavāṭake brāhmaṇādīn kuṭumbi
+					<lb break="no" n="8"/>nas sarvva-kārū<sic>n</sic>ś ca samājñāpayati<supplied reason="omitted">|</supplied></p>
+				<p>vidita<supplied reason="omitted">ṃ</supplied> vo stu yathaiṣa grāmo <lb n="9"/>mayācandrārkka-samakālikaḥ sodraṅgaḥ soparikaraḥ a-cāṭa-bhaṭa-<lb n="10"/>prāveśyaḥ halikā-kara-sametaḥ c<sic>au</sic>ra-daṇḍa-varjjitaḥ uttarāpatheya-khāthānā-<lb n="11"/>puttra-viśākhadatta-śaktibhyāṃ etat-puttra-prapauttra-tatputtrādy-anukrameṇa tāmra-
+					<!-- Halder emends to puttra-pauttra-prapauttra. I think this is unnecessary, the phrasing is identical in almost all Uccakalpa grants I've processed so far. -->
+					<lb n="12"/>śāsanenāgrahāratvenāti<choice><sic>sya</sic><corr>sṛ</corr></choice>ṣṭaḥ<supplied reason="omitted">|</supplied> ābhyām api mayānumoditakaṃ yatho<lb break="no" n="13"/><unclear>pa</unclear>ri-likhitaka-krameṇaiva sva-puṇyābhivṛddhaye sva-pratiṣṭhāpitaka-bhagavata-
+					<!-- Halder emends bhagavata to bhagavat. To me, bhagavataḥ sounds just as plausible, and there may in fact be a visarga after ta, but this is the very edge of the plate. In either case, the first svāmi in the next line seems superfluous - unless perhaps there are two deities installed by the two brothers, a bhagavata-svāmi and a kārttikeya-svāmi? -->
+					<lb n="14"/>svāmi-kārttikeya-svāmi-pādānāṃ khaṇḍa-phuṭṭa-pratisa<supplied reason="omitted">ṃ</supplied>skāra-karaṇāya <lb n="15"/>vali-caru-sattra-gandha-dhūpa-dīpa-taila-pravarttanāya cātisṛṣṭaḥ<supplied reason="omitted">|</supplied></p>
+				<p><pb n="2recto"/><lb n="16"/>te yūyam eṣāṃ samucita-bhāga-bhoga-kara-hiraṇyādi-pratyāyo<unclear>pa</unclear>naya<unclear>ṃ</unclear> kari<lb break="no" n="17"/>ṣyathājñā-śravaṇa-vidheyāś ca bhaviṣyatha<supplied reason="omitted">|</supplied><space type="hole" quantity="2" unit="character"/> ye cāsmad-va<sic>n</sic>śotpadyamānaka-rājāna<unclear>ḥ</unclear>
+					<lb n="18"/>tair iya<sic>n</sic> dattir na vilopyānumodanī<space type="hole" quantity="2" unit="character"/>yā yathā-kālañ ca pratipālanīyā<supplied reason="omitted">|</supplied><lb n="19"/>samucita-rājābhāvya-kara-pratyāyāś ca na grāhyāḥ<supplied reason="omitted">|</supplied>
+yaḥ <choice><sic>ra</sic><corr>i</corr></choice>mā<sic>n</sic> datti<sic>n</sic> lopayet saf pa<lb break="no" n="20"/>ñcabhir mahā-pātakair upapātakaiś ca saṃyuktas syād<supplied reason="omitted">|</supplied> uktañ ca mahābhārate <lb n="21"/>bhagavatā veda-vyāsena vyāsena<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattām para-dattām bā</l><l>yatnād rakṣa yudhiṣṭhi<lb break="no" n="22"/>ra</l>
+					</lg><lg type="halfverse" n="cd"><l>mahīm mahīmatāñ chreṣṭha</l><l>dānāc chreyo nupālanaṃ</l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>prāye<sic>n</sic>a hi narendrāṇāṃ</l><l>vidya<lb break="no" n="23"/>te n<choice><sic>a</sic><corr>ā</corr></choice>śubhā gatiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>pūyante te tu satataṃ</l><l>prayacchanto vasundharāṃ</l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhi<lb break="no" n="24"/>r vasudhā bhuktā</l><l>rājabhiḥ sagarādibhiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+yasya yasya yadā bhūmis</l><l>tasya tasya <lb n="25"/>t<choice><sic>ā</sic><corr>a</corr></choice>dā phalaṃ</l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ṣaṣ<sic>ṭh</sic>iṃ varṣa-sahasrāṇi</l><l>svargge modati bhūmidaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>ācchettā cānu<lb break="no" n="26"/>mantā ca</l><l>tāny eva narake vaset
+							<!-- Halder reads vasat, emending to vaset. I think the e mātrā is clear. --></l>
+					</lg></lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sarvva-sasya-samṛddhā<sic>n</sic> tu</l><l>yo hareta vasundharāṃ</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="27"/>śva-viṣṭhāyāṃ kṛmir bhūt<unclear>v</unclear>ā</l><l>pitṛbhis saha majjate</l>
+					</lg></lg>
+				<p>likhitaṃ sambatsara-<lb n="28"/>śate eka-navaty-uttare dvir-āṣāḍha-māsa-divase daśame bhogika-phālgu<lb break="no" n="29"/>dattāmātya-naptrā bhogika-varāhadinna-puttreṇa mahā-sāndhivigrahika-<lb n="30"/>manorathena<supplied reason="omitted">|</supplied> <choice><sic>dūtakar</sic><corr>dūtako</corr></choice> mahāvalādhikṛta-kṣattriya-śivaguptaḥ<supplied reason="omitted">||</supplied>
+					<pb n="3recto"/><lb n="31"/>halikā-kara-pratimocanābhilekhāyāne pi dūtakaḥ uparika-
+					<!-- The reading does indeed seem to be °abhilekhāyāne. However, while characters are very loosely spaced in the line, the akṣaras khā-ya-ne practically flow together. Very probably an original °lekhane pi was corrected to °lekhāyāpi for some reason. Compare IN00087/31.-->
+					<lb n="32"/>mātṛśivaḥ<supplied reason="omitted">|</supplied>
+				</p>
+				<p>āghāṭāḥ yatra u<space type="hole" quantity="2" unit="character"/>ttarasyāṃ diśi garttā yāvat-sanmukha<supplied reason="omitted">ḥ|</supplied>
+					<!-- Halder emends to yāvat-saṃmukhaḥ, translating "trench as far as (its) mouth". -->
+					<lb n="33"/>pūrvveṇa karddamilā nadī<supplied reason="omitted">|</supplied> dakṣiṇena garttā punaḥ punar āvarttakena yāvat-sanmukhaḥ<supplied reason="omitted">|</supplied>
+					<!-- Halder again emends to yāvat-saṃmukhaḥ. -->
+					<lb n="34"/>gavāyanagarttikā-grāma-samīpe kacchako madhya<unclear cert="low">me</unclear> garttāyāḥ dakṣiṇāmukh<unclear>o</unclear>
+					<!-- Halder translates kacchaka as "a low hill", noting that it is dongar in Central Hindi and Marathi. -->
+					<!-- The character after madhya is just a couple of dots in the facsimile. It could be a remnant of me, or it could be a visarga plus some scratches. Halder's editor notes, "why not madhye?" but this is probably based on the wrong assumption that the reading is madhya and madhyame is Halder's emendation, not a restoration of damaged text. -->
+					<lb n="35"/>daṇḍapālī-grāmasya<supplied reason="omitted">|</supplied> paścimena yāvad aparā gartteti||
+					<!-- The closing punctuation mark is a regular double daṇḍa, rather low in height. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

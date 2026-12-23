@@ -1,0 +1,4 @@
+id,record_number,period,text_length,truth_region,predicted_region_top1,top1_score,province_top1,province_top5,true_date_min,true_date_max,predicted_year,date_error_years,in_date_range,predicted_year_mode,date_error_mode_years,seed,runtime_seconds
+195493,HD000496,High Empire (97-192),119,Pannonia superior,Pannonia superior,0.936965,1,1,131,170,154.45,0.0,1,175.0,5.0,42,2.574
+407763,HD071914,Crisis & Severan (193-284),41,Pannonia superior,Germania superior,0.710591,0,0,151,300,200.217,0.0,1,175.0,0.0,42,2.609
+40700053,EDCS-40700053,Late Antiquity & later (>=285),44,Roma,Roma,0.914009,1,1,301,400,324.531,0.0,1,325.0,0.0,42,0.146

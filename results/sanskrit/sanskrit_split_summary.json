@@ -1,0 +1,112 @@
+{
+  "n_texts": 518,
+  "n_groups": 503,
+  "n_multi_text_groups": 10,
+  "texts_in_multi_groups": 25,
+  "threshold_jaccard": 0.5,
+  "seed": 42,
+  "texts_by_split": {
+    "valid": 52,
+    "train": 416,
+    "test": 50
+  },
+  "groups_by_split": {
+    "train": 403,
+    "valid": 50,
+    "test": 50
+  },
+  "groups_in_multiple_splits": [],
+  "title_links": [
+    [
+      "siddham:IN00094",
+      "siddham:IN00095"
+    ]
+  ],
+  "text_links": [
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00066.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00070.xml",
+      "jaccard": 0.5029
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00067.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml",
+      "jaccard": 0.5062
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00072.xml",
+      "jaccard": 0.5014
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml",
+      "jaccard": 0.5045
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00075.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00077.xml",
+      "jaccard": 0.5162
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml",
+      "jaccard": 0.6174
+    },
+    {
+      "a": "siddham:IN00053",
+      "b": "siddham:IN00054",
+      "jaccard": 0.6062
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml",
+      "jaccard": 0.5213
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml",
+      "jaccard": 0.5221
+    },
+    {
+      "a": "dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00004.xml",
+      "b": "dharma:tfb-maitraka-epigraphy:Maitraka_04_furui_2019_09_20",
+      "jaccard": 0.5026
+    },
+    {
+      "a": "siddham:IN02005",
+      "b": "siddham:IN02006",
+      "jaccard": 0.6842
+    },
+    {
+      "a": "siddham:IN00094",
+      "b": "siddham:IN00095",
+      "jaccard": 0.7456
+    },
+    {
+      "a": "siddham:IN00144",
+      "b": "siddham:IN00145",
+      "jaccard": 0.5113
+    },
+    {
+      "a": "siddham:IN00145",
+      "b": "siddham:IN00146",
+      "jaccard": 0.5203
+    },
+    {
+      "a": "siddham:IN00135",
+      "b": "siddham:IN00136",
+      "jaccard": 0.6791
+    },
+    {
+      "a": "siddham:IN00135",
+      "b": "siddham:IN00137",
+      "jaccard": 0.6398
+    },
+    {
+      "a": "siddham:IN00136",
+      "b": "siddham:IN00137",
+      "jaccard": 0.627
+    }
+  ]
+}

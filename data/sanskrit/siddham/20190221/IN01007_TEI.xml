@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kauvatal Charter of Sudevarāja</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01007</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- Shastri, A. M., Inscriptions of the Śarabhapurīyas, Pāṇḍuvaṁśins and Somavaṁśins,
+Part II Inscriptions, Motilal Bandarsidass, Delhi, 1995, pp. 43-45-->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>kramādhigata-rājyasya</l><l>vikramotkhāta-vidviṣaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l>śrīmat-sudevarājasya</l><l>sthiram jagati śāsana<choice><sic>ṃ</sic><corr>M</corr></choice>
+							</l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<pb n="1verso"/>
+					<p>
+						<lb n="1"/><g type="mangala"/>
+svasti<supplied reason="omitted">|</supplied>
+śrīpurād vikramopanata-sāma<surplus>ṃ</surplus>nta-makuṭa-cūḍāmaṇi-prabhā-prasekā
+						<lb n="2" break="no"/>mbu-dhauta-pāda-yugalo
+ripu-vilāsinī-sīma<surplus>ṃ</surplus>ntoddharaṇa-hetur vvasu-vasudhā-
+						<lb n="3"/>go-pradaḥ parama-bhāgavato mātā-pitṛ-pādānuddhyātaḥ śrī-mahā-durggarāja-putra-
+						<lb n="4"/>śrī-mahā-sudevarājaḥ hakirī-bhogīya-sunikāyāṃ
+						<!-- L4. hakirī-: Shastri: This phrase is engraved on an erasure. -->
+prativāsi
+						<lb n="5" break="no"/>nas samājñāpayati|
+					</p>
+					<p>
+viditam astu vo yathāsmābhir ayaṃ grāma<choice><sic>ḥ tṛ</sic><corr>s tri</corr></choice>daśa-
+						<lb n="6"/>pati-sadana-sukha-pratiṣṭhā-karo yāvad ravi-śaśi-tārā-kiraṇa-pratihata-
+						<pb n="2recto"/>
+						<lb n="7"/>ghorāndhakāraṃ jagad avatiṣṭhate tāvad upabhogyaḥ sanidhi<surplus>ḥ</surplus>s sopanidhi
+						<lb n="8" break="no"/>r a-cāṭa-bhaṭa-praveśyaḥ
+						<!-- L8. In most versions of this phrase it is prāveśya (see e.g. IN01008, IN01009, IN01011) -->
+sarvva-kara-visarjj<choice><sic>a</sic><corr>i</corr></choice>taḥ mātā-pitror ātmanaś ca
+						<lb n="9"/>puṇyābhivṛddhaye parā<choice><sic>s</sic><corr>ś</corr></choice>ara-gotrāya
+						<!-- L9. There is a great variety of this phrase in the Nala and Śarabhapurīya records: parāśara-gotrāya, pārāśara-sagotrāya, parāśara-sagotrāya. Also, Shastri says: pārāsara is engraved on an erasure. And there is an anusvāra above, later cancelled. -->
+vājasaneyine bhaṭṭa-pura
+						<lb n="10" break="no"/><supplied reason="omitted">n</supplied>dara-svāmine
+						<!-- L10. The letters dara are written on an erasure. -->
+tām<surplus>b</surplus>ra-śāsanenātisṛṣṭaḥ<supplied reason="omitted">|</supplied> te yūyam evam upa
+						<lb n="11" break="no"/>labhy<choice><sic>ā</sic><corr>a</corr></choice> ājñā-śravaṇa-vidheyā
+bhūtvā yathocitaṃ bhoga-bhāgam upanaya
+						<lb n="12" break="no"/>ntaḥ sukha<supplied reason="omitted">ṃ</supplied> prativatsyatha<supplied reason="omitted">|</supplied>
+bhavi<choice><sic>ś</sic><corr>ṣ</corr></choice>yataś ca
+						<!-- Shastri: "Lahiri: bhavi[ṣya]taśca." -->
+bhūmi-pālān anudarśayati<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<pb n="2verso"/><lb n="13"/><l>dānād viśiṣṭam anupālana-jaṃ purāṇā</l>
+							<l>dharmmeṣu niścita-dhiya<supplied reason="omitted">ḥ</supplied>
+								<lb n="14"/>pravadanti dharmma<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tasmā<supplied reason="omitted">d</supplied> dvijāya
+su-vi<choice><sic>ṣ</sic><corr>ś</corr></choice>uddha-kula-śrutāya</l>
+							<l>dattā<supplied reason="omitted">ṃ</supplied>
+								<lb n="15"/>bhuvaṃ bhavatu vo matir eva goptu<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy e<choice><sic>ś</sic><corr>ṣ</corr></choice>ā dattir anupālayi<lb n="16" break="no"/>tavyā<supplied reason="omitted">|</supplied>
+vyāsa-gītāṃś cā<surplus>s</surplus>tra ślokān udāharanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<!-- Garuḍapurāṇa 2.42.4-->
+							<l>agner apatyaṃ <lb n="17"/>prathamaṃ suvarṇṇaṃ</l>
+							<l>bhūr vvaiṣṇavī sūryya-sutāś ca gāvaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattās trayas te<lb n="18" break="no"/>na bhava<surplus>ṃ</surplus>nti lokā</l>
+							<l>ya<choice><sic>ṣ</sic><corr>x</corr></choice> kāñcan<choice><sic>ā</sic><corr>aṃ</corr></choice>
+gāñ ca mahīñ ca dadyāt</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣ<choice><sic>ṭhī</sic><corr>ṭi</corr></choice>-varṣa-
+								<pb n="3recto"/>
+								<lb n="19"/>sahasrāṇi</l>
+							<l>svargge modati bhūmi-daḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācchettā cānumantā ca</l>
+							<l>tāny eva <lb n="20"/>narake vaseT</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā dattā</l>
+							<l>rājabhiḥ sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya ya<lb n="21" break="no"/>sya yadā bhūmis</l>
+							<l>tasya tasya tadā phala<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattā<supplied reason="omitted">ṃ</supplied> para-dattā<supplied reason="omitted">ṃ</supplied> vā</l>
+							<l>yatnā<lb n="22" break="no"/>d rakṣa yudhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahī<supplied reason="omitted">ṃ</supplied> mahimatāṃ
+								<!-- v5c. Shastri emends mahimatāṃ to mahīmatāṃ -->
+śreṣṭha</l>
+							<l>dānāc chreyo <supplied reason="omitted">'</supplied>nupālana<lb n="23" break="no"/>m iti|
+							</l>
+						</lg>
+					</lg>
+					<p>
+sarvvādhikārādhikṛta-śrī-mahā-sāma<surplus>ṃ</surplus>nta indrabala-rāja<surplus>|</surplus>
+						<lb n="24" break="no"/>ś cātra dūtakaḥ<supplied reason="omitted">|</supplied>
+pravarddhamāna-vijaya-sa<choice><sic>v</sic><corr>ṃ</corr></choice>vatsara
+						<num value="7">7</num> mārg<unclear>g</unclear>a-śīrṣa di
+						<num value="10">10</num>
+						<!-- L24. The subscript g of mārgga is just a blotch in the facsimile. Shastri's edition prints māg(rga), with a half g before the parentheses. The intent was probably to show a reading of mārga, emended to mārgga. -->
+					</p>
+					<p>
+						<pb n="3verso"/>
+						<lb n="25"/>u<choice><sic>ki</sic><corr>tkī</corr></choice>rṇṇaṃ golasi<choice><sic>ṅgh</sic><corr>ṃh</corr></choice>ena||
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Deotek Inscription of Rudrasena</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00155</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>cikka<unclear>mburi</unclear> <gap reason="lost" quantity="1" unit="character"/> <unclear>sa</unclear> #<unclear>r</unclear><unclear cert="low">i</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+					<lb n="2"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear>sa</unclear>ja<unclear cert="low">tra</unclear> <gap reason="lost" quantity="1" unit="character"/> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+					<lb n="3"/><unclear>prava</unclear>rama <gap reason="lost" quantity="1" unit="character"/> <gap reason="illegible" precision="low" quantity="2" unit="character"/> <choice><unclear>ma</unclear><unclear>ba</unclear></choice><choice><unclear>s</unclear><unclear>n</unclear></choice>yāya<unclear>ṃ</unclear>
+					<lb n="4"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> va<unclear>ṃ</unclear>śa-<supplied reason="lost">jā</supplied>tasyedaṃ rudra
+					<lb break="no" n="5"/>sena-rā<unclear cert="low">jña</unclear><supplied reason="lost">ḥ</supplied> <supplied reason="undefined">sva</supplied>-dharmma-sthāna<unclear>ṃ</unclear><supplied reason="omitted">|</supplied>
+					<!-- Mirashi wants to read cikkamburi in l1 because the Mauryan inscription on the rock mentions "cikambari", taken as a place name and identified as Cikmārā nearby. Cunningham's copy has a pretty convincing mbu, but the m component is not at all clear on the rubbing; the character looks more like vū with a large box head. -->
+					<!-- The character after the channel in l1, which both Cunningham and Mirashi read as sa, is again not clear and does not resemble the se in l5. It looks more like a northern squared sa. -->
+					<!-- At the end of l1 Cunningham tentatively reads dyi and pu, partly visible in his copy, but the rubbing looks quite different. After the dubious sa, I think there is a character with a subscript r and possibly an i mātrā; after that, nothing can be made out. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Indor Charter of the Time of Skandagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00035</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+siddhaM<supplied reason="omitted">|</supplied>
+					<!-- The halanta m is a subscript letter of full size and regular shape. -->
+				</p>
+				<lg n="1" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+yaṃ viprā vidhivat prabuddha-manaso <sic>dhyānaikatānāstuvaḥ</sic>
+							<!-- The interpretation of dhyānaikatānāstuvaḥ is uncertain. Fleet had suggested correction to dhyānaikatāna-stuvaḥ, stu (in place of stut) as a verbal root. Bhandarkar seems to agree with this. However, #Fleet_1889 accepts Kielhorn's correction that "eka-tāna-stu is an impossible word" and changes his emendation to dhyānaikatānā stumaḥ, seeing the former word as a plural nominative (no final visarga in according to vārttika 8.3.36 on Pāṇini). Sircar proposes yet another solution, dhyānaikatānastavāḥ. Agrawala adds that the original may be construed as ā+stu. See also the similar construction in line 2 with cetolabhaḥ. Lielukhine further suggests (this is probably his own, not citing someone else) reading stumaḥ, taking viprāḥ in apposition to the subject implicit in the verb. --></l>
+						<l>
+yasyāntaṃ tridaśāsurā na vividur nnordhvaṃ na tirya<lb break="no" n="2"/>g-gati<unclear cert="low">m</unclear>
+							<!-- For gati(?m) I go with Agrawala (who follows Sircar?). Fleet and Bhandarkar read gatiḥ and emend to gatim. The facsimile is very unclear here, but both seem possible and neither makes much sense in my opinion; reading or emending to gatāḥ would perhaps be better. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+yaṃ loko bahu-roga-vega-vivaśaḥ saṃśritya ceto-labhaḥ</l>
+						<l>
+pāyād vaḥ sa jagat-pi<choice><sic>th</sic><corr>dh</corr></choice>āna-puṭa-bhid raśmy-ā<lb break="no" n="3"/>karo bhāskaraḥ||
+							<!-- The punctuation sign consists of two (possibly three) vertical lines joined at about 2/3 height by a horizontal dash. --></l>
+					</lg></lg>
+				<p>
+parama-bhaṭṭāraka mahārājādhirāja-śrī-skandaguptasyābhivarddhamāna-vijaya-rājya-saṃvvatsara-śate ṣa<choice><sic>c</sic><corr>ṭ</corr></choice>-catvā<lb break="no" n="4"/><supplied reason="undefined">ri</supplied><sic>n</sic>śad-uttaratame phālguna-māse tat-p<supplied reason="undefined">ā</supplied>da-parigṛhītasya viṣayapati-śarvvanāgasyāntarvvedyāṃ bhogābhivṛddhaye vartta<lb break="no" n="5"/>māne cendrāpuraka-padmā-cāturvvidya-sāmānya-brāhmaṇa-devaviṣṇur ddeva-putro haritrāta-pauttraḥ ḍuḍika-prapauttraḥ satatāgniho<lb break="no" n="6"/>tra-<choice><sic>ch</sic><corr>cch</corr></choice>andogo rāṇāya<sic>ṇ</sic>īyo varṣagaṇa-sagottra indrāpuraka-vaṇigbhyāṃ kṣattriy-ācalavarma-bhṛkuṇṭhasi<sic>ṅ</sic>hābhyām-adhiṣ<sic>ṭ</sic>ā<lb break="no" n="7"/>nasya prācyāṃ diśīndrapurādhiṣṭhāna-māḍāsyāta-lagnam eva pratiṣṭhāpitaka-bhagavate savitre dīpopayojyam ātma-yaśo-<lb n="8"/>bhivṛddhaye mūlyaṃ prayacchati<surplus>ḥ</surplus><supplied reason="omitted">|</supplied> indrapura-nivāsinyās tailika-śreṇyā jīvanta-pravarāyā ito dhiṣṭhānād apakkrama<lb break="no" n="9"/>ṇa-saṃpraveśa-yathāsthirāyā<surplus>ḥ</surplus> ājasrikaṃ grahapater dvija-mūlya-dattam anayā tu śreṇyā yad abhagna-yogaṃ <lb n="10"/>pra<surplus>t</surplus>thamārhāv<surplus>y</surplus>acchinna-saṃsthaṃ deyaṃ tailasya tulyena paladvayaṃ tu <num value="2">2</num> candrārkka-samakālīyaṃ<supplied reason="omitted">||</supplied>
+					<!-- For cendrāpuraka in l5, Fleet's original reading was candrāpuraka. Bhandarkar reads cendrāpuraka, probably first proposed by #Agrawal_1940:59. -->
+					<!-- Tulyena is to be understood as taulyena (Fleet, Bhandarkar). tu is probably an abbreviation for tulyena / tulya. -->
+				</p>
+				<lg n="2" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="11"/>
+yo vyakkramed dāyam imaṃ nibaddhaṃ
+							<!-- Bhandarkar emends vyakkramed to tikkramed. --></l>
+						<l>
+go-ghno guru-ghno dvija-ghātakaḥ saḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+taiḥ pātakai<supplied reason="undefined">ḥ</supplied> <lb n="12"/>pañcabhir anvito <choice><sic>dhar</sic><corr>dho</corr></choice></l>
+						<l>
+ggacchen naraḥ sopanipātakaiś ceti||
+							<!-- The punctuation is a double vertical line; there may be a horizontal connecting line at about 3/4 height, extending beyond the right vertical. --></l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Ajanta Cave 17 Inscription of Ravisamba</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00180</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<!-- Throughout the inscription one verse is one line. -->
+						<l><lb n="1"/><seg met=".=.==."><gap reason="illegible" quantity="6" unit="character"/></seg> <supplied reason="undefined" cert="low">bhava-</supplied><unclear cert="low">dru</unclear>mā<unclear>śa</unclear>ni<unclear>ṃ</unclear></l>
+						<!-- L1. bhavadrumāśanim is M's conjecture; he vouches that dru is certain. B and Indraji read ...mā(vaniṃ) -->
+						<l>praṇamya vidyā-traya-pāra-ga<unclear>ṃ</unclear> muniM</l>
+						<!-- L1. The halanta M is slightly reduced, at baseline. -->
+					</lg><lg type="halfverse" n="cd"><l>vihāra-dātur vyavadāta-karmmaṇo</l>
+						<l>guṇābhidhānopanayax kariṣyate||</l>
+						<!-- L1. Both B and M print original double daṇḍas at the ends of lines/verses, though B marks some of them as unclear. Where discernible in the rubbings, they are double verticals. -->
+					</lg></lg>
+				<lg n="2" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="2"/><seg met="*=.=="><gap reason="illegible" quantity="5" unit="character"/></seg><supplied reason="undefined" cert="low">jana-pā</supplied><unclear cert="low">la</unclear>ne<unclear>na</unclear></l>
+						<!-- L2. janapālanena is M's conjecture; he says la is certain. B read ...nena; Indraji had ...neśā. -->
+						<l>labdhātma-bhāvasya narādhipasya</l>
+					</lg><lg type="halfverse" n="cd"><l>dhṛtātapatrasya babhūva putras</l>
+						<l>sitātapatro dhṛtarāṣṭra-saṃjñaḥ<unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="3" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<!-- V3. M identifies the metre as aupacchandasika, but it is pure mālabhāriṇī. -->
+						<l><lb n="3"/><seg met="..==..=.="><gap reason="illegible" quantity="9" unit="character"/></seg><unclear>s</unclear>ya rājño</l>
+						<l>harisāmbo mburuhendu-kānta-vaktraḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>nṛpates-tanayo babhūva tasy<unclear>ā</unclear>py</l>
+						<l>amala-śrī<unclear>ḥ</unclear> kṣiti-pāla-śaurisāmba<unclear>ḥ||</unclear></l>
+						<!-- L3. Glide caesura at the cd boundary in v3. -->
+					</lg></lg>
+				<lg n="4" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<!-- V4. M identifies the metre as aupacchandasika, but it is pure mālabhāriṇī. -->
+						<l><lb n="4"/><seg met="..==..=.=."><gap reason="illegible" quantity="10" unit="character"/></seg> <unclear cert="low">te</unclear><unclear>na</unclear></l>
+						<!-- L4. tena is M's reading; B has ...śa, Indraji, ...neśa. -->
+						<l>pṛthu-kīrttir dyutimān upendraguptaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>samabhūd a<unclear>va</unclear><unclear cert="low">ra</unclear>s suto tha tasya</l>
+						<!-- L4. avaras is M's; I find it very plausible. Indraji read agajas, also noting avanas as a possibility. B just has ava#. -->
+						<l>kṣitipax kāca iti prakāśa-nāmā<unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="5" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<!-- V5. M identifies the metre as aupacchandasika, but it is pure mālabhāriṇī. -->
+						<l><lb n="5"/><seg met="..==..=.=.=*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><unclear cert="low">dyu</unclear><unclear>ti</unclear>-kīrtti-nyasanāya bhikṣudāsaḥ</l>
+						<!-- L5. dyuti is M's reading; Indraji and Bühler read d/ bhuvi. M says ti is clear. -->
+					</lg><lg type="halfverse" n="cd"><l>pratitho bhuvi nīladāsa-nāmā</l>
+						<l>nṛpatis tasya suto narādhipasya||</l>
+					</lg></lg>
+				<lg n="6" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<!-- V6. M identifies the metre as aupacchandasika, but it is pure mālabhāriṇī. -->
+						<l><lb n="6"/><seg met="..==..=.=.="><gap reason="illegible" quantity="11" unit="character"/></seg><unclear cert="low">raiḥ</unclear></l>
+						<l>prathitax kāca iti pradīpta-kīrttiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>nṛpater atha tasya kṛṣṇadāsaḥ</l>
+						<l>kula-vaṃśa-dyuti-varddhano babhūva||</l>
+					</lg></lg>
+				<lg n="7" met="mālabhāriṇī">
+					<lg type="halfverse" n="ab">
+						<!-- V7. M identifies the metre as aupacchandasika, but it is pure mālabhāriṇī. -->
+						<l><lb n="7"/><seg met="..=..=.=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg><unclear>s</unclear></l>
+						<l>tanayā candra-karāvadāta-veṣā</l>
+					</lg><lg type="halfverse" n="cd"><l>abhavat paripūrṇṇa-candra-vaktrā</l>
+						<l>vinayācāra-vibhūṣaṇā <unclear cert="low">su</unclear>candrā||</l>
+						<!-- L7. The reading sucandrā is B's. Indraji did not read the problematic character. M thinks it is ti, because it "does not ... appear like su and has, besides, a curve at the top". The curve is visible in Ms facsimile but there is no trace of it in Indraji's rubbing. I keep sucandrā because it seems to be a more plausible name than aticandrā. -->
+					</lg></lg>
+				<lg n="8" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<!-- V8. The extant portion is pure indravajrā, but I keep the identification as upajāti because there are many other mixed upajātis in the text. There are also some other pure indravajrās (vv16,17,19,22,23) and one pure upendravajrā (v20) later on - all are identified here as upajāti. -->
+						<l><lb n="8"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><supplied reason="undefined">a</supplied><unclear cert="low">rtthi-sthalo</unclear>d<supplied reason="omitted">d</supplied>yota-karīm avāpa</l>
+						<!-- L8. The beginning of the line is M's reading, which he prints as clear except for the supplied a. B only reads from dyota. -->
+					</lg><lg type="halfverse" n="cd"><l>tasyāñ ca tasyāmburuhāyatākṣāv</l>
+						<l>uttapta-cāmīkara-kānta-r<unclear>ū</unclear>pau<unclear>||</unclear></l>
+						<!-- L9. -->
+					</lg></lg>
+				<lg n="9" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="9"/> . . . . . . . . . . .</l>
+						<l><supplied reason="undefined">pradyu</supplied>mna-sāmba-pratimau kumārau|</l>
+						<!-- L9. Not shown by previous editors, there is clear punctuation at the end of v9b. It is a single horizontal. Previous verses do not have such marks (as far as I can see), but some do have a small space at the halfverse point. -->
+					</lg><lg type="halfverse" n="cd"><l><unclear>dharā</unclear>dhipā<unclear>kh</unclear>y<unclear>ā</unclear>ṃ pratham<unclear>o</unclear> <unclear>ba</unclear>bhāra</l>
+						<!-- L9. In v9c I follow M, whose reading seems very plausible. Bhau Daji (as cited by M) read dharādhipatye prathamāvatāraṃ; Indraji: ekādhipatya-prathamāvatāraṃ; Bühler: ekādhipatyaṃ prathamovatāraṃ, emending to ekādhipatyaṃ prathamo babhāra. It also seems possible to retain M's version of the syntax but read the first name as ekādhipa. -->
+						<l>dadhre dvitīyo <unclear>ra</unclear>visāmba-saṃjñāM<unclear>||</unclear></l>
+						<!-- L9. As M notes, the first character of ravisāmba is "somewhat peculiar" but the reading, originally Bhau Daji's, is probably correct. It looks rather like ru or U - could it be rucisāmba instead? -->
+						<!-- L9. The halanta M seems to be smaller and lower down than the one earlier on. -->
+					</lg></lg>
+				<lg n="10" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<!-- V10. I accept M's identification as vaṃśastha, but the verse (like others of this metre throughout this inscription) could also be a 12-syllable upajāti (vaṃśamālā). -->
+						<l><lb n="10"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><seg met=".=."><gap reason="illegible" quantity="3" unit="character"/></seg><unclear cert="low">nīyocchri</unclear><unclear>t</unclear>am aśmakādi<unclear>bhiḥ</unclear></l>
+						<!-- L10. nīyocchritam is M's who says the reading is "almost certain". B reads ... sam. -->
+					</lg><lg type="halfverse" n="cd"><l><unclear cert="low">kṛ</unclear><unclear>tārttha-sa</unclear><sic><unclear>tvā</unclear></sic><unclear cert="low">v</unclear> abhibhūya bhūyasā</l>
+						<!-- L10. kṛtārtha-satvāv is again M's. He prints only kṛ and va as unclear. B reads ...nu tābhyām. Indraji's rubbing clearly does show no tābhyām, but M's reading seems to make better sense and does look plausible from his own rubbing, except (as indicated by him) kṛ, which is blurred, and va, which still looks like ma. -->
+						<l>rarājatuś candra-divākarāv iva||</l>
+					</lg></lg>
+				<lg n="11" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><lb n="11"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><seg met=".=.=="><gap reason="illegible" quantity="5" unit="character"/></seg><unclear>ha nibaddha</unclear>-<unclear cert="low">mānayo</unclear><unclear>ḥ</unclear></l>
+						<!-- L11. v11b is read by M alone, who says it is almost certain. I might add that the preceding character may be ddh or sth; perhaps the former more likely because our poet likes sound repetition. It needs a long vowel, perhaps e? -->
+					</lg><lg type="halfverse" n="cd"><l>vivṛddha-sauhārdda-<unclear cert="low">yaśa</unclear>f-pratānayos</l>
+						<l>sadānukūlyena sukhaṃ vijahr<unclear>uṣ</unclear>oḥ<unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="12" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><lb n="12"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><unclear cert="low">amāna</unclear>vair apy anivāryya-śāsanaḥ</l>
+						<!-- L12. amānavair is M's, B only has vair. -->
+					</lg><lg type="halfverse" n="cd"><l>purākṛtodbhāvita-bhīma-vikramaḥ</l>
+						<l>kanīyasi prā<unclear>kh</unclear>ya<unclear>d an</unclear>i<unclear>t</unclear>yatāśani<unclear>M</unclear>||</l>
+						<!-- L12. At the end of v12 B reads prā(syata) ... tāśaniḥ. M's reading is very plausible. Though Indraji's rubbing does show a visarga very clearly, in M's rubbing the end is much less clear and there may indeed be a halanta M here. -->
+					</lg></lg>
+				<lg n="13" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><lb n="13"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg><unclear>va</unclear>-dhairyyā<unclear>d</unclear> i<unclear cert="low">va kā</unclear><unclear>ya-dh</unclear>ī-<unclear>ru</unclear>jaḥ</l>
+						<!-- L13. In v13b B only reads ... vadhairyyā ... jaḥ. M does not read the va before dhai; this character is clear in Indraji's rubbing, but not in M's. -->
+					</lg><lg type="halfverse" n="cd"><l>a<unclear>n</unclear>i<unclear>t</unclear>ya-saṃjñā-sacivas tataf paraṃ</l>
+						<!-- L13. I follow Mirashi, who argues that anitya-saṃjñā-saciva means "a companion of (i.e. one mindful of) the impermanence of existence". B reads acitya-saṃjñaḥ sacivas. Bhau Daji (cited by M) read anitya-saṃjñā-saciva; Indraji (cited by M) read aciṃtya-saṃjñā-saciva. M misquotes B as reading saṃjñā, so one or both of the other two may have read saṃjñaḥ. M further claims "ni" is undoubted and the upturned curve of ā in jñā is unmistakable. Indraji's rubbing definitely shows saṃjñāḥ, sic, unless it's saṃjñiḥ - the curve could be an i as well as an ā; in fact, it seems to go a bit too far round for it to be an ā. The visarga is clear in Indraji's rubbing, but not in M's one. I'm not sure I am convinced by M's argument: saciva does look very strange in this construction. M says previous editors' understanding is problematic because "why the minister should come in abruptly here has not been stated". We don't know how the verse begins, so the minister's entry may be less abrupt than M wants us to think. I could easily imagine a minister here. samjñā may in fact be saṃjñī, or it may be a correction from saṃjñā to saṃjñaḥ (if the inscription was plastered over and painted, then it would have been easy to hide the ā mātrā without need to erase it from the stone). The name could be acitya or anitya, but other readings also seem possible. I'm in fact tempted to read it as suvidya. -->
+						<l>vyavīvṛdhat puṇya-mahā-mahīruhaM||</l>
+						<!-- L13. B prints vyavīvig dhat, which must be a typo. -->
+					</lg></lg>
+				<lg n="14" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="14"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.==."><gap reason="illegible" quantity="6" unit="character"/></seg><unclear cert="low">nujā</unclear>ta-toṣ<unclear>āN</unclear></l>
+						<!-- L14. V14b is M's reading; B reads ...tatoṣam. The halanta character does look like M in Indraji's rubbing but could be N in M's rubbing. nujāta seems very uncertain. -->
+					</lg><lg type="halfverse" n="cd"><l>bhūyaś śruta-tyāga-dayā-pramoda-</l>
+						<l>maitrī-kṣamā-vīryya-dhiyas siṣeve||</l>
+						<!-- L14. maitrī looks like maityī, perhaps a correction. Or perhaps maitryī? -->
+					</lg></lg>
+				<lg n="15" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="15"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.==..="><gap reason="illegible" quantity="8" unit="character"/></seg> <unclear>na</unclear>rendrāN</l>
+					</lg><lg type="halfverse" n="cd"><l>praśasta-vṛttān suviśuddha-vṛtto</l>
+						<l>vṛttena sa<unclear cert="low">bh</unclear>y<unclear>ān</unclear> u<unclear>c</unclear>ito nucakre||</l>
+						<!-- L15. B reads samyakṣubhitonucakre, emending to kkṣu. M says the third character is clearly nu and the fourth is probably ci. His reading is convincing, but bhyā doesn't seem very likely. -->
+					</lg></lg>
+				<lg n="16" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="16"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.==..="><gap reason="illegible" quantity="8" unit="character"/></seg> cakāra</l>
+						<!-- L16. There may be a punctuation sign (dash) after cakāra. There is certainly a space of about 1 character. -->
+					</lg><lg type="halfverse" n="cd"><l>anyārtthikasyārtthi-janas tathaiva</l>
+						<!-- L16. B prints artthikasyā at the beginning of v16b, unmetrical and probably a typo. -->
+						<l>kīrtti<unclear>ṃ</unclear> kṛtārtthaḥ prathayām babhūva||</l>
+					</lg></lg>
+				<lg n="17" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="17"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg><unclear cert="low">yā</unclear><unclear>n bha</unclear><unclear cert="low">ya</unclear>-<unclear>v</unclear>iplutākṣāN</l>
+						<!-- L17. B reads ...sa . . bhiplutākṣān. -->
+					</lg><lg type="halfverse" n="cd"><l>amūmucad vitta-visargga-śaktyā</l>
+						<l>putrā<unclear>n</unclear> iveṣṭān karuṇābhimṛṣṭaḥ||</l>
+						<!-- L17. B reads putrādhiceṣṭān (Indraji: putrābhiceṣṭān); M's reading sounds perfect. The character is definitely dhi in Indraji's rubbing, but does look like ni in M's rubbing. -->
+					</lg></lg>
+				<lg n="18" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><lb n="18"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><seg met=".=.=="><gap reason="illegible" quantity="5" unit="character"/></seg> <unclear cert="low">pra</unclear><unclear>ṇaye</unclear>na putravaT</l>
+						<!-- L18. praṇa is M's; ṇa is more or less recognisable in his rubbing. -->
+						<!-- L18. The halanta T has a definite line above it - other halanta characters did not have such lines. -->
+					</lg><lg type="halfverse" n="cd"><l>anūcivāṃso pi hi yasya hṛd-gatāṃ</l>
+						<!-- L18. M. emends to anūcivān so. See my comment on the next quarter. -->
+						<l>vida<unclear>nṛva</unclear>dhyāśa<unclear>ya</unclear>-śuddhi-sampadaM||</l>
+						<!-- L18. B reads vidanravadhyāśaya, commenting that there must be some mistake here and that the sense "seems to be that even learned men ... had to acknowledge the minister's purity of heart". M reads vidanṛvadhyāśaya, emending to vidan-nṛvad dhy āśaya, translating (with his emendation in quarter c), "even he who had been treated affectionately like a son repeated, like a knowing human being, the excellent and pure thoughts in his heart"; by way of explanation he adds that "The verse probably refers to a domesticated parrot kept in the palace" (seriously!). I think this is a bit too much: three emendations to arrive at a forced sense. I wonder if the correct reading could be vidagdha-buddhy-āśaya. I think bu instead of va is possible on the basis of M's rubbing (though it's va in Indraji's one), and ddhy is also a possibility, or we can assume that dhy needs emendation to ddhy, as Mirashi did. My gdha is a bit of a stretch though, and my conjecture seems to want a verb (also missing from Mirashi's version). Perhaps vidur nna buddhy-āśaya? du is perhaps possible, rnna is again a bit of a stretch. But this would be sort of nice. -->
+					</lg></lg>
+				<lg n="19" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="19"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.==."><gap reason="illegible" quantity="6" unit="character"/></seg>karāṇi sadyaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>sarvvajña-bhāva-praṇidhāna-siddhi<unclear>ḥ</unclear></l>
+						<!-- L19. M: siddhiṃ. I follow Bühler. The visarga seems quite clear in Indraji's rubbing, though not quite so in Mirashi's. -->
+						<l>satyābhidhānā<unclear>bh</unclear>ibhavād apeyuḥ||</l>
+						<!-- L19. M: satyābhidhānāṃ vibhavād. (Bhau Daji: satyābhidhānāni bhavād). I follow Bühler in my reading. M believes this sentence is uttered by the parrot (see previous note), and means that "(Rich persons) ... failed to attain, because of their wealth, the siddhi rightly so called (obtainable) by devout meditation on the Omniscient (Buddha)." B does not risk a translation but thinks the general sense is that "misfortunes fled from the pious minister being overcome by his supplications addressed to Buddha." I cannot offer an improvement, but find M's one preposterous. -->
+					</lg></lg>
+				<lg n="20" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="20"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=."><gap reason="illegible" quantity="3" unit="character"/></seg> <supplied reason="undefined">sa</supplied>mbhāra-ca<unclear>yādh</unclear>iyogaḥ</l>
+						<!-- L20. B: ...ca . . yogaḥ. It does look like a visarga in Indraji's rubbing. M says Indraji had read mbāracayādhiyogaḥ, sic, with mb. I agree with M that mbh is quite clear; he thinks the word adhiyoga was probably used in the ablative but admits that the T is not legible, but he still reads °yogāt. Since there is at least one clear instance of a halanta character with a line above it, the visarga-thing could be a T. But all in all, I think it's better to keep the more likely reading. -->
+					</lg><lg type="halfverse" n="cd"><l>yaśo-ṃ<unclear>śu</unclear>bhiś candra-marīci-śubhrair</l>
+						<!-- L20. Indraji's reading was yaśombubhiś; B proposed ṃśu and M agrees. ś is plausible from Mirashi's rubbing. -->
+						<l>jjagat samagra<unclear>ṃ</unclear> samalañcakāra|| ||</l>
+						<!-- L20. B: samagra(ṃ vi)malañ. I don't know why he read so, as samalaṃ is perfectly clear in Indraji's rubbing (and plausible in M's rubbing). -->
+						<!-- L20. Not noted by other editors, the closing double daṇḍa is repeated in this line. Probably a space filler as the line ends before the margin. -->
+					</lg></lg>
+				<lg n="21" met="viyoginī">
+					<lg type="halfverse" n="ab">
+						<!-- V21. M identifies the metre as aupacchandasika, but it is pure viyoginī. -->
+						<l><lb n="21"/><seg met="..=..=.=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="..=="><gap reason="illegible" quantity="4" unit="character"/></seg><unclear>vada</unclear>nāravinda-candre</l>
+						<!-- L21. There is no discernible punctuation at the halfverse point, but there is a large space of about 2 characters. -->
+					</lg><lg type="halfverse" n="cd"><l>paripālayati kṣitīndra-candre</l>
+						<!-- L21. M notes that there is an unnecessary vertical stroke after the la of paripālayati. Not visible in Indraji's rubbing, but more or less visible in M's. -->
+						<l>hariṣeṇe hita-kāriṇi prajānāM||</l>
+					</lg></lg>
+				<lg n="22" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="22"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=."><gap reason="illegible" quantity="3" unit="character"/></seg><unclear>n a</unclear>tyadbhuta-puṇya-rāśiḥ</l>
+						<!-- L22. There is again quite a bit of space at the halfverse. -->
+					</lg><lg type="halfverse" n="cd"><l><unclear>cakre</unclear> bhuva<supplied reason="omitted">ḥ</supplied> stūpa-vihāra-bhūṣāṃ</l>
+						<!-- L22. M says there is no need to supply a visarga after bhuva, since this is permitted by the vārttika on Pāṇini 8.3.36. Probably right, but still non-standard. -->
+						<!-- L22. B does not read the anusvāra at the end of v22c, though it seems to be clear in Indraji's rubbing. He emends to bhuvaṃ ... bhūṣāṃ. -->
+						<l>dānodayaiś-cārtthi-<unclear>ja</unclear>na-pramodaM<unclear>||</unclear></l>
+						<!-- L22. There again seems to be a line or dot over the halanta M. -->
+					</lg></lg>
+				<lg n="23" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="23"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.="><gap reason="illegible" quantity="4" unit="character"/></seg>n ākula-nādavadbhiḥ</l>
+						<!-- L23. B: nā . . nā(da)vadbhiḥ. I follow M, whose reading seems accurate. He notes that Bhau Daji read the same, while Indraji had nānilanādavadbhiḥ. -->
+						<!-- L23. There is again space (about 1 char) at the halfverse point. -->
+					</lg><lg type="halfverse" n="cd"><l>ni<unclear cert="low">tyaṃ</unclear> vi<unclear>tā</unclear>nā<unclear>rtha-dhi</unclear><unclear cert="low">yā</unclear> <unclear>va</unclear>hadbhir</l>
+						<!-- L23. B: ...hadbhir. Everything else is M's reading, with my uncertainty markup. -->
+						<l>a<unclear>m</unclear>bh<unclear>o</unclear>-dha<unclear cert="low">rai</unclear>ś śrīma<unclear>t</unclear>i sahyapāde|| ||</l>
+						<!-- L23. B: a . . . . ma . sahyapāde. Everything else is M's reading, with my uncertainty markup. -->
+						<!-- L23. Not noted by other editors, the closing double daṇḍa is repeated in this line. Probably a space filler as the line ends before the margin. -->
+					</lg></lg>
+				<lg n="24" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="24"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=."><gap reason="illegible" quantity="3" unit="character"/></seg><unclear>g</unclear>āmbhīryya-guṇair upetaM</l>
+						<!-- L24. Again a definite line (short, almost a dot) over the halanta M. Likewise over the halanta T at the end of the line. -->
+					</lg><lg type="halfverse" n="cd"><l>niveśitāntar-muni-rāja-caityam</l>
+						<l>ekāśmakaṃ maṇḍapa-ratnam etaT|| |</l>
+						<!-- L24. So if anyone ever wondered how to say "monolithic" in Sanskrit, we have it here. -->
+						<!-- L24. I transcribe the punctuation as visible in Indraji's facsimile: a double vertical, then a single vertical. There is also quite a bit of space before the double vertical, and, looking at M's facsimile (which is a lot messier), there may actually be another double vertical here. Still probably a space filler, as above. -->
+					</lg></lg>
+				<lg n="25" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="25"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.=="><gap reason="illegible" quantity="5" unit="character"/></seg> vipulāṃ visṛjya|</l>
+						<!-- L25. There is very clear original punctuation at v25b, a single horizontal, quite long, and at or near headline height. -->
+					</lg><lg type="halfverse" n="cd"><l>acīkara<unclear>c cai</unclear>tya-<unclear>vimā</unclear>na-kalpam</l>
+						<!-- L25. acīkarac caityam is B's reading. M insists that the correct reading is acīkarad dityam, as "the conjunct consonant after ra is clearly dda not cca" and ditya is attested in the sense of "gift" in "some records of the period". While the ligature truly doesn't look much like ccai, the vowel mātrā is almost certainly not i. I prefer to stay with Bühler's opinion. -->
+						<!-- L25. caitya-vimāna-kalpam is my own reading of which I am far from certain. M reads caityam amāna-kalpam. Bhau Daji read caityam ihānakalpam (as cited by M, who also says Bühler read the same, which is wrong - perhaps M meant that Indraji read the same). I don't know what that means. Bühler read caityam (ahī)nakalpam (whici M also cites as being read by Bühler); his unclear markup probably means that the i mātrā is actually in the wrong place. M claims that the curve over the m (of his caityam) appears to have been cancelled, and that the following akṣara "must be read as mā. It is not hī." Now the i (not ī) mātrā over this m is quite clear in M's rubbing (though almost completely invisible in Indraji's) and I don't see any indication that it was cancelled. The next character could be ha or mā or perhaps something else, and might have an i or ī mātrā over it, placed rather to the left of where it would be expected, and perhaps struck out. I could imagine caityam ahīna-kalpam as the correct solution, but only if we assume that caityam ihānakalpam was inscribed first, and then corrected only (or mostly) by paint. Likewise, M's solution could be right, but would again need the i mātrā to be plastered/painted over, and it doesn't sound as good as B's reading. My caitya-vimāna-kalpam is a bit desperate; I'm not sure something can "resemble the vimāna of a caitya" and even if it can, we need to suppose that this something is named in the lost part of the stanza. I can also imagine reading caityam ihānukalpam, but reading hā is a stretch, and there is no trace of an u under the n. -->
+						<l>alpātmabhiḥ kalpanayāpy aśakyaM||</l>
+					</lg></lg>
+				<lg n="26" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="26"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.=="><gap reason="illegible" quantity="5" unit="character"/></seg>nayanābhirāmaM</l>
+						<!-- L26. The character before nayanā° may be śe, perhaps [#de](ś)(?e). -->
+						<!-- L26. There may be a punctuation dash at the end of v26b, tangled with the flourish that is the subscript ya of the following nya. -->
+					</lg><lg type="halfverse" n="cd"><l>nyavīviśat svādu-laghu-prasanna-</l>
+						<!-- L26. M prints sādhu instead of svādu. This is probably a typo, since he does not note that Bühler and others have a different reading here, and svādu is clear in both rubbings. -->
+						<!-- L26. M notes that Indraji's reading was prasannaṃ, but no anusvāra is visible. Nevertheless it may be better to supply one, otherwise we have not only a cpd boundary over the cd break, but also a brevis in longo, which is in my perception quite unusual at the end of an even line of an upajāti. -->
+						<l>śīta-prakāmāmbu-mahā-nidhānaM|| || ||</l>
+					</lg></lg>
+				<!-- L26. The halanta M again has a definite dash over it. -->
+				<!-- L26. At the end of this line we have three double verticals to fill up the space. The first of these looks like a single daṇḍa in Indraji's rubbing, but it is visibly double in M's rubbing. -->
+				<lg n="27" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="27"/><seg met="*=.==..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="*=.="><gap reason="illegible" quantity="4" unit="character"/></seg>n netra-mano-bhirāmāM</l>
+						<!-- L27. M prints bhirāmam, but this is probably a typo, mā is clear and expected. (Though perhaps it is not a typo - M's translation puts this cpd in a separate sentence, the rest of which is lost.) -->
+						<!-- L27. The halanta Ms both have dashes over them. -->
+					</lg><lg type="halfverse" n="cd"><l>anyā<unclear>ṃ</unclear>ga-deśe sya diśi pratīcyām</l>
+						<l>acīkarad gandha-kuṭīm udārāM|| ||</l>
+						<!-- L27. In this line we have two double verticals at the end. -->
+					</lg></lg>
+				<lg n="28" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><lb n="28"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><supplied reason="undefined">jaga</supplied><unclear>d-dhi</unclear>tāyodyata-sarvva-karmmaṇa<unclear>ḥ</unclear></l>
+						<!-- L28. B reads karmmaṇa, emending to karmaṇāṃ. But the visarga is quite certain, so M must be correct in construing this as a genitive in apposition to someone in the lost part, probably the guy who endowed the cave. -->
+					</lg><lg type="halfverse" n="cd"><l>munīndra-<unclear cert="low">v</unclear>ā<unclear cert="low">s</unclear>a-praṇidhāna-siddhaye</l>
+						<!-- L28. vāsa is my tentative reading, but I am not at all sure of it. M reads bhāva. All earlier editors had read nātha here, which M rejects, saying it is tautological and pointing at sarvvajña-bhāva-praṇidhāna-siddhi in v19 for comparison. I'm not sure tautology is grounds enough for rejection, but the second character is quite certainly not tha in M's rubbing (though it does look like tha in Indraji's). However, the first character in turn does not look like bha; it has a definite loop, so M's reading is also problematic. -->
+						<l>bhavantv abhīṣṭā bhuvi sarvva-sa<surplus><unclear>||</unclear></surplus>mpadaḥ||</l>
+						<!-- L28. Not noted by previous editors, there is something between sa and mpadaḥ; it looks like a double daṇḍa in Indraji's rubbing, but may be a bit more complex based on M's rubbing - perhaps śu or gu. It is definitely superfluous. -->
+					</lg></lg>
+				<lg n="29" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><lb n="29"/><seg met=".=.==..=.=.*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><seg met=".=.="><gap reason="illegible" quantity="4" unit="character"/></seg><unclear>sa</unclear> praṇayena maṇḍapa<unclear>ḥ</unclear></l>
+						<!-- L29. sa is read only by M, quite recognisable in his rubbing. -->
+					</lg><lg type="halfverse" n="cd"><l>karotu tāvat kuśalodayaṃ satāṃ</l>
+						<l><choice><unclear>n</unclear><unclear>v</unclear></choice>ihanti yāvad ravir aṃśubhis tamaḥ||<g type="closer"/></l>
+						<!-- L29. M reads vihanti, as did Bhau Daji. Indraji and Bühler read nihanti. M calls this a misreading. Indraji's rubbing definitely shows ni, while M's does look more like vi, but there is no way to reject ni on its basis so I keep the ambiguity. -->
+						<!-- L29. The closer sign, transliterated by B as Oṃ and completely ignored by M, looks rather like an opening maṅgala symbol, with a short dextrorse spiral at the right and a more or less horizontal tail at the left, bending slightly up (so all in all, much like a question mark mirrored and then rotated 90° clockwise). -->
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

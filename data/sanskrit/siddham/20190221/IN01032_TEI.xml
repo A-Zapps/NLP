@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kāsipura Grant of Ravivarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01032</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>svasti<supplied reason="omitted">||</supplied> jitam bhagavatā<supplied reason="omitted">|</supplied> vijayоcchriṅgyām svāmi mahāsеna-mātṛ-gaṇānuddhyātābhiṣiktānāM mānavya-sa
+					<!-- L1. The ru file starts with oṃ| svasti. -->
+					<lb n="2" break="no"/>gоtrāṇāM hāritī-putrāṇāM pratikṛta-svāddhyāya-carccā-pārāṇāM āśrita-janāmbānāM
+					<lb n="3"/>kadambānāM aśvamedhāvabhṛ<choice><sic>t</sic><corr>th</corr></choice>a-snāna-pavitrī-kṛtānvayānāM trivargga-sampannā
+					<!--L3. emend sampannā to sampannaḥ? -->
+					<lb n="4"/>śrīmrāN ravī-mahārāj<choice><sic>ā</sic><corr>aḥ</corr></choice>|| durmmāya-grāmе gṛha-vastunā sārddhaṃ ṣaṇ-ṇivarttanī||
+					<lb n="5"/>āsandi-viṣayе karañja-grāmе caturttha-varttanī| aḷavūra-grāmе caturttha-varttanī|
+					<pb n="2recto"/>
+					<lb n="6"/>ānegalli-grāmе dvi-varttanī|| sa dattavān vidhinā vaiśākha-paurṇṇamāsyāṃ pratigrahе
+					<!--L6. Ed. actually reads paurṇamāsyāṃ. -->
+					<lb n="7"/>sa-dakṣiṇaṃ sоdakam asya pāṇau dadau prayatnāt parihāra-sarvvaM|| ātrеya-sa
+					<lb n="8" break="no"/>gоtrāya vidita-kulоdgamanāya vеda-pāragāya askhalita-
+					<!--L8. Ed. actually reads vipita and not vidita. -->
+					<lb n="9"/>vṛttayе parama-nistāra-gāya triyambakasvāminе|| yaf pātā pālayitā vā
+					<!--L9. Understand tryambaka? -->
+					<!--L9. Ed. actually reads yarpātā and not yaf pātā. -->
+					<lb n="10"/>sa-puṇya-phalam avāpnоti yо <supplied reason="omitted">'</supplied>pi harttā hārayitā vā sa pañca-mahāpātaka-
+					<pb n="2verso"/>
+					<lb n="11"/>saṃy<surplus>y</surplus>uktо bhavati|| mānavе ca prоktaM||
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="12"/>bahubhir vvasudhā bhuktā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yathā bhūmi<supplied reason="omitted">s</supplied></l>
+						<!--v1c. Note yathā for yadā. -->
+						<l>tasya tasya tathā phalaM</l>
+						<!--v1d. Note tathā for tadā. -->
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="13"/>sva-dattām para-dattāṃ vā</l>
+						<l>yо harеta vasundharā<supplied reason="omitted">m</supplied></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣ<choice><sic>ṭh</sic><corr>ṭ</corr></choice>iṃ varṣa-sahasrāṇi</l>
+						<l>viṣṭhāyāṃ jāyatе k<choice><sic>ri</sic><corr>ṛ</corr></choice>mi<supplied reason="omitted">ḥ</supplied></l>
+					</lg>
+				</lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="14"/>sva<sic>n</sic> dātuṃ su-mahac chakyaṃ</l>
+						<l>duXkam anyārttha-pālanaM</l>
+						<!-- v3b. The ed. actually reads duḥkham. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>dānaṃ vā pālanaṃ vеti</l>
+						<l>dānāc chrеyо <supplied reason="omitted">'</supplied>nupālanaM</l>
+					</lg>
+				</lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="15"/>adbhir ddattaṃ t<supplied reason="omitted">r</supplied>ibhir bhuktaM</l>
+						<l>sadbhiś ca paripālanaM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>еtāni <choice><sic>c</sic><corr>n</corr></choice>a nivarttantе</l>
+						<l>pūrvva-rāja-kṛtāni ca</l>
+					</lg>
+				</lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><pb n="3recto"/><lb n="16"/>anyāyеna kṛtā bhūmi<choice><sic>ṃ</sic><corr>r</corr></choice></l>
+						<l>anyāyеna ca hāratā</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>harantyо hārayantyaś ca</l>
+						<l>hanatyā saptamaṃ kulaM</l>
+					</lg>
+				</lg>
+				<lg n="6" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="17"/>brahmasvеna viṣaṃ ghоraṃ</l>
+						<!-- v6a. The ed. proposes brahmasvan tu. -->
+						<l>na viṣair vviṣam ucyatе</l>
+						<!-- v6b. The ed. proposes visaṃ viṣam ucyate. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>viṣam еkākinaṃ hanti</l>
+						<l>brahmasvaṃ putra-pautr<choice><sic>i</sic><corr>a</corr></choice>kaṃ</l>
+					</lg>
+				</lg>
+				<lg n="7" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="18"/>brahmasvеna tu yac chidraṃ</l>
+						<l>pracchāday<choice><sic>ati</sic><corr>itu</corr></choice>m icchati</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>tac chidraṃ śatadhā bhuktvā</l>
+						<!-- v7c. The ed. probably proposes bhūtvā. -->
+						<l>vināśam adhigacchati</l>
+					</lg>
+				</lg>
+				<lg n="8" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="19"/>brahmasvaṃ praṇayat bhuktaṃ</l>
+						<l>śarīraṃ dati lakṣmaṇa</l>
+						<!--v8b. ru file proposes hyati for dati? -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>balеnākramya saumitrī</l>
+						<!--v8c. ru file proposes saumitre, Roman transl. in ed. reads saumitri -->
+						<l>dahatyā saptamaṃ kulaM</l>
+						<!--v8d. Ed. actually reads -hatyā for dahatyā -->
+					</lg>
+				</lg>
+				<p>
+					<lb n="20"/>aśani-hatam agni-dagdhaṃ cоra-haraṃ rāja-daṇḍa-parihuṣitaṃ bhavati <choice><sic>kh</sic><corr>k</corr></choice>ila-sāvaśеṣaṃ
+					<pb n="3verso"/>
+					<lb n="21"/>na ca brāhmaṇa-manyu<choice><sic>t</sic><corr>n</corr></choice>ā hataṃ|| iti rājyābhivṛddhir astu||
+					<!-- L21. The Devanāgarī version reads '||la iti rājya' -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

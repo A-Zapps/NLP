@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Devagiri Grant of Devavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01026</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<!-- CHECK if there is really a maṅgala sign, no trace of it in the ed. except for a marginal note/sign in ink. -->
+					<lb n="1"/><g type="mangala"/>
+śrī-vijaya-triparvvatе svāmi-mahāsеna-mātṛ-gaṇ<choice><sic>a</sic><corr>ā</corr></choice>nudhyātābhiṣiktasya mānavya-sagоtrasya
+					<lb n="2"/>pratikṛta-svādhyāya-carc<choice><sic>y</sic><corr>c</corr></choice>ā-pāragasya ādi-kāla-rājarṣi-biṃbānāṃ āśrita-janāmbānāṃ
+					<lb n="3"/>kadambānāṃ dharmma-mahārājasya aśvamеdha-yājinaḥ samarārjita-vipulaiśvaryyasya
+					<!-- L3. ru file has ārjjita. -->
+					<lb n="4"/>sāmanta-rāja-viśеṣa-ratnas<choice><sic>u</sic><corr>ya</corr></choice> nāgajān ākramya dāyānubhūtasya śarad-amala-
+					<!-- L4. The editor thinks this line is highly corrupt and struggles to find a solution. K.T. Telang reads sāmantarājaviśeṣaratnasunāgajinākamyadāyānubhūtasya. The ed. proposes anāgamanākramya etc. -->
+					<pb n="2recto"/>
+					<lb n="5"/>nabhasy udita-śaśi-sadṛśaikātapa-trasya dharmma-mahārājasya śrī-kṛṣṇavarmmaṇaḥ priya-
+					<lb n="6"/>tanayо dе<supplied reason="omitted">va</supplied>varmma-yuva-rājaḥ sva-puṇya-phalābhikāṃkṣayā trilоka-bhūta-hita-dеśinaḥ
+					<lb n="7"/>dharmma-pravartanasya arhataḥ bhagavataḥ caityālayasya bhagna-saṃskārārccana-mahimārtthaṃ
+					<!--L7. the ru file reads pravarttanasya -->
+					<lb n="8"/>yāpanīya-<supplied reason="omitted">sa</supplied>ṅghеbhyaḥ siddha-kеdārе rājamānеna dvādāśa nivarttanāni kṣеtraṃ dattavāN<supplied reason="omitted">||</supplied> yо <supplied reason="omitted">'</supplied>sya
+					<pb n="2verso"/>
+					<lb n="9"/>apaharttā sa pañca-mahāpātaka-sa<supplied reason="omitted">ṃ</supplied>yukt<choice><sic>ā</sic><corr>o</corr></choice><surplus>||</surplus>
+bhavati<supplied reason="omitted">|</supplied> yо <supplied reason="omitted">'</supplied>syābhirakṣitā sa puṇya-phalam aśnutе<supplied reason="omitted">||</supplied>
+					<!--L9. The ru file reads: so syābhi- -->
+					<lb n="10"/>uktaṃ ca<surplus>ṃ</surplus><supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><choice><sic>p</sic><corr>b</corr></choice>ahubhir-v<choice><sic>y</sic><corr>v</corr></choice>asudhā bhuktā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhūmiḥ</l>
+						<l>tasya tasya <lb n="11"/>ta<choice><sic>dh</sic><corr>d</corr></choice>ā phala<supplied reason="omitted">M</supplied>||</l>
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><choice><sic>ā</sic><corr>a</corr></choice>dbhir ddattaṃ tribhir bh<choice><sic>a</sic><corr>u</corr></choice>ktaṃ</l>
+						<l>sadbhiś ca paripālita<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>еtāni na nivarttantе</l>
+						<l>pūrvva-rāja-kṛtāni ca</l>
+					</lg>
+				</lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="12"/>svaṃ dātuṃ sumahac chakyaṃ</l>
+						<l>duxkha<supplied reason="omitted">m a</supplied>nyārttha-pālana<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>dānaṃ vā pālanaṃ vеti</l>
+						<l>dānāc chrеyо <supplied reason="omitted">'</supplied>nupālana<unclear>M</unclear></l>
+					</lg>
+				</lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><pb n="3recto"/><lb n="13"/>sva-dattāṃ para-dattāṃ vā</l>
+						<l>yо harеta vasundharā<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l>
+						<l>narakе pacyatе tu saḥ||</l>
+					</lg>
+				</lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="14"/>śrī-kṛṣṇa-nṛpa-putrеṇa</l>
+						<l>kadamba-kula-kеtunā</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>raṇa-priyеṇa dеvеna</l>
+						<l>dattā bhūmis triparvvatе||</l>
+					</lg>
+				</lg>
+				<lg n="6" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="15"/>dayāmṛta-sukhā-svāda-</l>
+						<l>pūta-puṇya-guṇ<choice><sic>a</sic><corr>e</corr></choice>psunā</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>dеvavarmmaikavīrеṇa</l>
+						<l>datt<choice><sic>a</sic><corr>ā</corr></choice> jaināya bhūr iya<choice><sic>ṃ</sic><corr>M</corr></choice>||</l>
+					</lg>
+				</lg>
+				<lg n="7" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="16"/>jayaty arhaṃs trilokеśaḥ</l>
+						<l>sa<supplied reason="omitted">r</supplied>vva-bhūta-hitaṃ-karaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>rāgādy-ari-harо <supplied reason="omitted">'</supplied>nantо</l>
+						<l><supplied reason="omitted">'</supplied>nanta-jñāna-dṛg īśvaraḥ||</l>
+					</lg>
+				</lg>
+			</div>
+		</body>
+	</text>
+</TEI>

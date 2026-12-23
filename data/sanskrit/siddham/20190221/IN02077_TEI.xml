@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Vatuka Bhairava Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02077</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> pra <gap reason="illegible" precision="low" quantity="5" unit="character"/> saraṅga <gap reason="illegible" precision="low" quantity="1" unit="character"/> mau <unclear cert="low">potaśi</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> ttau <gap reason="illegible" precision="low" quantity="1" unit="character"/> sa #ibha <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<!--L1-4 The first four lines are written in a metre which Gnoli was not able to identify.  -->
+<lb n="2"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> na <gap reason="illegible" precision="low" quantity="11" unit="character"/> valai <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṃ sthitaṃ yasya vaḥ pāyāt
+<lb n="3"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> raḥ <gap reason="illegible" precision="low" quantity="3" unit="character"/> saraṅga <gap reason="illegible" precision="low" quantity="2" unit="character"/> sma <gap reason="illegible" precision="low" quantity="2" unit="character"/> dūrād a <gap reason="illegible" precision="low" quantity="2" unit="character"/> rājani <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="4"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> dhi <gap reason="illegible" precision="low" quantity="6" unit="character"/> la <gap reason="illegible" precision="low" quantity="5" unit="character"/> sa <gap reason="illegible" precision="low" quantity="1" unit="character"/> bhāṃ <gap reason="illegible" precision="low" quantity="1" unit="character"/> da <gap reason="illegible" precision="low" quantity="2" unit="character"/> sthi <gap reason="illegible" precision="low" quantity="1" unit="character"/> rājya
+<lb n="5"/>bhadrādhivāsa-śila <gap reason="illegible" precision="low" quantity="3" unit="character"/> vā <gap reason="illegible" precision="low" quantity="17" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> palā <gap reason="illegible" precision="low" quantity="1" unit="character"/> ji <gap reason="illegible" precision="low" quantity="2" unit="character"/> ī <gap reason="illegible" precision="low" quantity="21" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> samyak <gap reason="illegible" precision="low" quantity="23" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> patinā <gap reason="illegible" precision="low" quantity="25" unit="character"/>
+<lb n="9"/>bhaṭṭa <gap reason="illegible" precision="low" quantity="30" unit="character"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">ve</unclear> <gap reason="illegible" precision="low" quantity="27" unit="character"/>
+<lb n="11"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="12"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="13"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="18" unit="character"/> dopa <gap reason="illegible" precision="low" quantity="1" unit="character"/> ribhi
+<lb n="15"/><gap reason="illegible" precision="low" quantity="18" unit="character"/> ttabha <unclear cert="low">tra</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="16"/><gap reason="illegible" precision="low" quantity="19" unit="character"/> smad-ūrddhvaṃ bha
+<lb n="17"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> pata <gap reason="illegible" precision="low" quantity="9" unit="character"/> evaṃ sthitam ity asma
+<lb n="18" break="no"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> drakṣā-saṃvidhānaṃ <gap reason="illegible" precision="low" quantity="6" unit="character"/> śāsanaṃ pūrva-nṛpateḥ
+<lb n="19"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> ti <gap reason="illegible" precision="low" quantity="1" unit="character"/> sma mahī-pati <gap reason="illegible" precision="low" quantity="5" unit="character"/> puṇya <gap reason="illegible" precision="low" quantity="1" unit="character"/> niṣṭhānāṃ sthairyam pra
+<lb n="20" break="no"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> da <gap reason="illegible" precision="low" quantity="6" unit="character"/> dūtakaś cātra rāja-putra-janārdanavarmā
+<lb n="21"/>saṃvaT <num value="89">80 9</num> <gap reason="illegible" precision="low" quantity="8" unit="character"/> trayodaśyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

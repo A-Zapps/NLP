@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Baigram Charter of the Time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00061</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><pb n="1recto"/><lb n="1"/>svasti<supplied reason="omitted">|</supplied> pañcanagaryyā bhaṭṭāraka-pādānuddhyātaḥ kumārāmātya-kulavṛddhir etad-viṣayādhikaraṇañ ca
+					<!-- Edition based on Basak (B), Sircar (SI) and Agrawala, revised on the basis of the photo at http://museumsofindia.gov.in/repository/record/nat_del-66-1-551, in which many details are much clearer than in the early rubbings. -->
+					<!-- L1. Agrawala prints °dhyātaḥ, a typo; B correctly has °ddhyātaḥ. -->
+					<lb n="2"/>vāyigrāmika-trivṛt<choice><sic>a</sic><corr>ā</corr></choice>-śrīgohālyoḥ brāhmaṇottarān samvyavahāri-pramukhān grāma-kuṭumbinaḥ kuśalam anu
+					<lb break="no" n="3"/>varṇya bodhayanti<supplied reason="omitted">|</supplied> <choice><sic>vijñāpayator atraiva</sic><corr>vijñāpayato 'traiva</corr></choice>-vāstavya-kuṭumbi-bhoyila-bhāskarāv<supplied reason="omitted">|</supplied> āvayoḥ pitrā śivanandi
+					<lb break="no" n="4"/>nā kāritaka-bhagavato govindasvāminaḥ deva-kulas tad asāv alpa-vṛttikaḥ<supplied reason="omitted">|</supplied> iha viṣaye samudaya-
+					<!-- Not sure about kāritaka. B and Agrawala print the ta as unclear and the ka as clear (Agrawala then emends to kāritakaḥ). Both are quite indistinct in my facsimiles, but other solutions seem equally plausible: 1. read kāritaḥ, with a scratch on the plate between the dots of the visarga; 2. read kārito, followed by a malformed character; 3. combine these two and assume first-hand correction from kāritaḥ to kārito: the indistinctness of the o mātrā of the t would then be explained by its being a later addition, and the scratch across the visarga could be a deletion mark. Note though that -svāminaḥ devakulas is not corrected later on in the same line. -->
+					<!-- B and Agrawala both correct devakulas to devakulam and all adjectives and the pronoun to neuter. This seems like over-correction to me. -->
+					<lb n="5"/>bāhyādy-astamba-khila-kṣ<choice><sic>a</sic><corr>e</corr></choice>ttr<choice><sic>a</sic><corr>ā</corr></choice>ṇām akiñcit-pratikarāṇāṃ śaśvad ācandrārkka-tāraka-bhojyānā<sic>ṃm</sic> akṣaya-nīvyā
+					<!-- L5. SI says ādyastamba means "covered with original shrub, i.e. fallow". I don't find this very convincing and I'm inclined to think astamba means not planted with grain, or perhaps without grass (for grazing), but the whole expression seems rather uncertain; in my interpretation, the ādi is a bit unexpected. -->
+					<!-- L5. B and SI both read kṣettrāṇām, but I see no trace of e and ā mātrā in the very clear photograph. -->
+					<!-- L5. The anusvāra in bhojyānāṃm may have been deleted. -->
+					<lb n="6"/>dvi-dīnārikkya-kulya-vāpa-vikkrayo nuvṛttas<supplied reason="omitted">|</supplied> tad arhathāvayos sakāśāt ṣ<choice><sic>ī</sic><corr>a</corr></choice>ḍ dīnārān aṣṭa ca rūpakān āyī
+					<!-- L6. B and SI read ṣaḍ; the plate clearly has ṣīḍ. Must be a sort of eyeskip with ḍdī. -->
+					<lb break="no" n="7"/>kṛtya bhagavato govindasvāmino deva-kule khaṇḍa-phuṭṭa-pratisaṃsk<choice><sic>a</sic><corr>ā</corr></choice>ra-karaṇāya <space type="descender" quantity="1" unit="character"/> gandha-dhūpa-dīpa-
+					<!-- L7. The word phuṭṭa seems to be a Prakritism for sphuṭita (Basak). See also the same word in IN00056 and IN00062. -->
+					<lb n="8"/>sumanasā<supplied reason="omitted">ṃ</supplied> pravarttanāya ca trivṛtāyām bhogilasya khila-kṣettra-kulya-vāpa-trayaṃ <space type="descender" quantity="1" unit="character"/> śrīgohālyā<choice><sic><unclear>ś</unclear></sic><corr>m</corr></choice> api
+					<!-- L8. The spelling of the name is bhogila here, but bhoyila in lines 3 and 14. -->
+					<!-- L8. B and SI read °gohālyāścāpi, emending to gohālyāñ cāpi. But the photo shows the character clearly: there is neither a subscript v, nor an ā mātrā here, only a śa, with the top stroke extended on the left toward the ā of lyā. This may have been meant as correction from śa to ma, transforming the top stroke into a headmark. The right descender does not seem to have been deleted or corrected. -->
+					<lb n="9"/>tala-vāṭakār<unclear>t</unclear>tha<supplied reason="omitted">m</supplied> sthala-vāstuno droṇa-vāpa<unclear>m</unclear> ekaṃ <space quantity="1" unit="character"/> bhāskarasyāpi sthala-vāstuno droṇa-vāpañ ca dātu
+					<!-- L9. The t of rttha (read as rtha by B and SI) is malformed, missing the side stroke. Still, the long stem was definitely meant to be t, and th is subscript. -->
+					<!-- L9. me is also malformed, with a body shaped much like p, but a headmark on the right vertical. -->
+					<lb break="no" n="10"/>m iti<supplied reason="omitted">||</supplied><space quantity="1" unit="character"/>
+				</p>
+				<p>yato yuṣmān bodhayāma<supplied reason="omitted">ḥ|</supplied><space quantity="1" unit="character"/> pustapāla-durgādattārkkadāsayor avadhāraṇayā avadhṛta
+					<lb break="no" n="11"/>m astīha viṣay<unclear>e</unclear> samudaya-bāhyādy-astamba-khila-kṣettrāṇā<supplied reason="omitted">ṃ</supplied> śaśvad ācandrārkka-tāraka-bhojyānāṃ dvi-dī
+					<lb break="no" n="12"/>nārikya-kulya-vāpa-vikkrayo nuvṛttaḥ<supplied reason="omitted">|</supplied> evaṃ-vidhāpratikara-khila-kṣettra-vikkraye ca na kaścid rājārttha-
+					<lb n="13"/>virodha upacaya eva bhaṭṭāraka-pādānāṃ dharmma-phala-ṣaḍ-bhāgāvāptiś ca<supplied reason="omitted">|</supplied> tad dīyatām iti etayoḥ <lb n="14"/>bhoyila-bhāskarayos sakā<supplied reason="omitted">śā</supplied>t ṣaḍ dīnārān aṣṭa ca rūpakān āyīkṛtya bhagavato govindasvāmino
+					<lb n="15"/>deva-kulasyārtthe bhoyilasya trivṛtāyāṃ <space quantity="1" unit="character"/> khila-kṣettra-kulya-vāpa-trayaṃ tala-vāṭakādy-artthaM
+					<!-- L15. The halanta M (obscured by a logo in the photo but clear in the rubbing) is a peculiar cursive form, looking like a la without a headmark. See also note to l17. -->
+					<pb n="1verso"/><lb n="16"/>śrīgohālyā<supplied reason="omitted">ṃ</supplied> sthala-vāstuno droṇa-vāpaṃ bhāskarasyāpy atr<choice><sic>ī</sic><corr>ai</corr></choice>va sthal<choice><sic>i</sic><corr>a</corr></choice>-v<choice><sic>a</sic><corr>ā</corr></choice>stuno droṇa-vāpa
+					<!-- L16. B, SI: atraiva; sthale -->
+					<!-- On the facsimile, the text °syāpyatraivasthaleva° seems to be a different hand: the lines are thinner, and the characters are more widely spaced. Note also that this bit contains two spelling mistakes. Is this ancient correction/forgery/filling up of a space left empty? It could be just a random difference in spacing and state of preservation. -->
+					<lb break="no" n="17"/>m<supplied reason="omitted">|</supplied>
+				</p>
+				<p>eva<supplied reason="omitted">ṃ</supplied> kulya-vāpa-trayaṃ sthala-droṇa-vāpa-dvayañ ca <space quantity="1" unit="character"/> akṣaya-<choice><sic>nīvyās</sic><corr>nīvyā</corr></choice> tāmra-paṭṭena dattaM<supplied reason="omitted">|</supplied> ninna
+					<!-- L17. The halanta M has the same strange form as in l15 above. -->
+					<!-- L17. B, SI note that that ninna is either a Prakritism (compare phuṭṭa in l7 above) or a spelling mistake for nimna, perhaps meaning low-lying land as opposed to sthala. -->
+					<lb n="18"/>ku <num value="3">3</num> sthala-dro <num value="2">2</num>
+				</p>
+				<p>te yūyaṃ sva-karṣaṇāvirodhi-sthāne darvvīkarmma-hastenāṣṭaka-navaka-naḷābhyā
+					<!-- Basak notes that instead of te yūyaṃ the Paharpur plate (%IN00065) has tad yūyaṃ, which he deems better. -->
+					<lb break="no" n="19"/>m apaviñcchya <space type="descender" quantity="1" unit="character"/> cira-kāla-sthāyi-tuṣāṅgār-ādinā cihnaiś cāturddiśo niyamya dāsyathākṣaya-
+					<!-- L19. Basak and Agrawala correct ādinā to ādīnāṃ, but a genitive would look strange to me; I'd expect ādibhiś and assume the single instrumental is a mistake for that. Cf. also l14 of the Nandapur plate (%IN00133), where °ādi is compounded to cihnaiś. -->
+					<lb n="20"/>nīvī-dharmme<choice><sic>n</sic><corr>ṇ</corr></choice>a ca śaśvat-kālam anupālayiṣyatha varttamāna-bhaviṣyaiś ca saṃvyavahāryy-ādibhir eta
+					<lb break="no" n="21"/>d dharmmāpekṣayānupālayitavyam iti<supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> uktañ ca bhagava<supplied reason="omitted">tā</supplied> veda-vyāsa-mahātmanā<supplied reason="omitted">|</supplied><space quantity="1" unit="character"/>
+					<!-- Basak corrects bhagava to bhagavad (in comp with vedavyāsa). I follow Agrawala (Sircar?) and emend to bhagavatā, which seems more in line with other versions of this phrase. -->
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+sva-dattāṃ para-dattāṃ <lb n="22"/>v<surplus>v</surplus>ā</l><l>yo hareta vasundharāṃ<unclear>|</unclear>
+							<!-- L22. The punctuation character (if it is one) is a curved line slanting from top left to bottom right and bulging to top right. Its top is at the bottom of the ā mātrā; its bottom is a bit above the bottom of the r's descender. There is no punctuation in the subsequent verses. Still, this doesn't seem to be a halanta M. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+sa viṣṭhāyāṃ k<sic>ri</sic>mir bhūtvā</l><l>pitṛbhis saha pacyate<space quantity="1" unit="character"/></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+ṣaṣṭiṃ varṣa-saha<lb break="no" n="23"/>srāṇi</l><l>svargge modati bhūmidaḥ<space quantity="1" unit="character"/></l>
+					</lg><lg type="halfverse" n="cd"><l>
+ākṣeptā cānumantā ca</l><l>tāny eva narake vaseT
+							<!-- L23. The halanta T is a cursive subscript character resembling a ga. --></l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+pūrvva-<lb n="24"/>dattāṃ dvijātibhy<choice><sic>ā</sic><corr>o</corr></choice></l><l>yatnād rakṣa yudhiṣṭhira<space quantity="1" unit="character"/></l>
+					</lg><lg type="halfverse" n="cd"><l>
+mahī<supplied reason="omitted">ṃ</supplied> mah<sic>i</sic>matāṃ śreṣṭha</l><l>dānāc chreyo nupāla<lb break="no" n="25"/>nam<supplied reason="omitted">||</supplied> iti
+						</l>
+					</lg></lg>
+				<p>saṃ <num value="128">100 20 8</num> māgha di <num value="19">10 9</num>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

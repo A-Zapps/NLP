@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Saṅgoḷḷi Grant of Harivarman , Year 8</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01021</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+siddhaM
+						<!-- L1.(?)"The word siddham is written in the margin opposite l. 2." -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="1verso"/><lb n="1"/>jayati dhruva-bālеndu-</l>
+							<l>jaṭā-makuṭa-maṇḍanaḥ</l>
+							<!-- v1b. The ed. seems to suggest that there is a daṇḍa after maṇḍanaḥ. I doubt it. -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>anādy-anidhanaś śaṃbhur</l>
+							<l>vvi<unclear>ś</unclear>vеṣā<unclear>ñ</unclear> jaga<unclear>tā</unclear>m <unclear>patiḥ</unclear></l>
+						</lg>
+					</lg>
+					<p>
+						<lb n="2"/>vijaya-vaijayantyāṃ svāmi-mahāsеna-mātṛ-gaṇānuddhyānābhiṣiktānā<unclear>ṃ</unclear>
+						<!-- L2. DB: check if °ddhyānā° is correct, °ddhyātā° is exepcted. -->
+						<lb n="3"/>mānavya-sagоtrāṇāṃ hāritī-putrāṇāṃ pratikṛta-svādhyāya-carccā-
+						<lb n="4"/>pārāṇāṃ śrī-nitambānāṃ kadambānāṃ anеka-janmānta<unclear>rо</unclear>-
+						<lb n="5" break="no"/>pacita-vi<unclear>pu</unclear>la-p<unclear>u</unclear>ṇya-skandha-yaśasā<unclear>ṃ</unclear> sākṣā<unclear>d iva</unclear> dharmma-
+						<pb n="2recto"/>
+						<lb n="6"/>rājaḥ sakala-di<unclear>gan</unclear>tarоditāmala-kīrttif prajā-rakṣaṇa-dīkṣitaś śruta-vinaya-
+						<lb n="7"/>pavitrita-śarīrо dvijāti-śuśrūṣā-paraf parama-māhеśvaraś śrī-harivarmmā
+						<lb n="8"/>pravarddhamāna-rājyāṣṭama-saṃvatsarе āśvayuj-āmāvāsyāyāṃ viṣupе
+						<lb n="9"/>sva-kulābhivṛddhayе atharvva-vеda-pāragеbhyaḥ sva-dharmma-karmma-niratеbhyaḥ
+						<lb n="10"/>kaimbala-sagоtrеbhyaḥ śivaśarmma-prajāpatiśarmma-dhātṛśarmma-nandiśarmma-dharmma
+						<pb n="2verso" break="no"/>
+						<lb n="11" break="no"/><unclear>śarm</unclear>mabhyaḥ kālāśa-sagоtrеbhyaḥ vaiku<choice><sic>nth</sic><corr>ṇṭh</corr></choice>aśarmma-vasuśarmma-nāgaśarmma-<supplied reason="omitted">ma</supplied>ṇḍanaśarmmabhyaḥ
+						<!-- L11. The ru file had droṇa for maṇḍana -->
+						<lb n="12"/>garga-sagоtrebhyaḥ viṣṇuśarmma-prajāpatiśarmma-pitṛśarmmabhyaḥ k<choice><sic>o</sic><corr>au</corr></choice>tsa-sagоtrеbh<unclear>ya</unclear>ḥ
+						<lb n="13"/>kumāraśarmma-tvaṣṭṛśarmma-skandaśarmma-varuṇaśarmmabhyaḥ śrāviṣ<unclear>ṭha</unclear>-sagоtrеbhyaḥ yaśaś-śarmm<unclear>ā</unclear>
+						<lb n="14" break="no"/><choice><sic>yya</sic><corr>ryya</corr></choice>-śarmma-paśupatiśarmma-mitraśarmmabhyaḥ caüliya-sagоttrāya vanaśarmma<unclear>ṇe</unclear>
+						<!-- L14. Or is there an R at the beginning of the line? -->
+						<lb n="15"/>valandata-sagоtrāya prajāpatiśarmmaṇе kāśyapa-gоtrāya kumāraśarmma<unclear>ṇе</unclear>
+						<lb n="16"/>sāṣṭādaśa-pravibhāgaṃ sa-dakṣiṇaṃ sa-pānīya<sic>n</sic> tеdāva-grāma<sic>n</sic> dattavān<supplied reason="omitted">|</supplied>
+						<pb n="3recto"/>
+						<lb n="17"/>yо <supplied reason="omitted">'</supplied>syāpa<unclear>hart</unclear>t<unclear>ā</unclear> sa pañca-mahāpātaka-saṃyuktо bhavati<supplied reason="omitted">|</supplied> rakṣi<unclear>tā ca p</unclear>uṇya-phala-
+						<lb n="18"/>bhāg bhavati<supplied reason="omitted">|</supplied> uktañ ca<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā bhuktā</l>
+							<l>rājabhis sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya ya<unclear>sya</unclear> <lb n="19"/>yadā bhumis</l>
+							<l>tasya tasya tadā phalaṃ</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattāṃ para-dattāṃ vā</l>
+							<l>yо harеta <unclear>vasu</unclear><lb n="20" break="no"/>ndharāṃ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ṣaṣṭi-varṣa-sahasrāṇi</l>
+							<l>narakе pacyatе tu saḥ</l>
+						</lg>
+					</lg>
+					<p>
+siddhir astu<supplied reason="omitted">|</supplied>
+						<lb n="21"/><unclear>namо</unclear> ha<unclear>r</unclear>i-ha<unclear>ra-hi</unclear>raṇyaga<supplied reason="omitted">r</supplied>bhеbhyaḥ<supplied reason="omitted">|</supplied> svasti praj<choice><sic>a</sic><corr>ā</corr></choice>bhyaḥ<supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

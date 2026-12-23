@@ -1,0 +1,2 @@
+n_inscriptions,predicted_unclear,predicted_unclear_rate,hand_labeled_unclear,hand_labeled_unclear_rate,independent_validation,caveat
+50,27,0.54,26,0.52,no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.

@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription 8</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02086</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<!-- The first part of the inscription is entirely broken and lost, says Gnoli.
+Should we indicate this in any way? CHECK -->
+<lb n="1"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> ṇa<unclear cert="low">d</unclear>a <gap reason="illegible" precision="low" quantity="19" unit="character"/> ma<unclear cert="low">pūrvo</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="28" unit="character"/> jya <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<!--L1-2. Bh.I. omits lines 1-2.  -->
+<lb n="3"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">strasvāntare py amuṃ</unclear> jānadbhir asmākam anyathā <gap reason="illegible" precision="low" quantity="9" unit="character"/> nir apy a <gap reason="illegible" precision="low" quantity="6" unit="character"/>
+<lb n="4"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">rūyam apala</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> dattam ā <gap reason="illegible" precision="low" quantity="1" unit="character"/> prasādavi <gap reason="illegible" precision="low" quantity="9" unit="character"/> śāsu <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L4. Bh.I. has pyamupalapanaṃ ca kumāryā prasādaṃ vi - - - - sāsa -->
+<lb n="5"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> śā <gap reason="illegible" precision="low" quantity="2" unit="character"/> yūpa-grāme <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">lima</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">āmāṃ</unclear> pratipāditas ta <gap reason="illegible" precision="low" quantity="9" unit="character"/> ākurpāsada <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<!--L5. Bh.I. has yūpagrāme yūci - - - mā pratipādita -->
+<lb n="6"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">tpor aśanastāsyāntare cāgūtavanetpattikā cātpāṭa</unclear> <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<!--L6. Bh.I. has ṅgātyoraganastasyāntare cāgūtagvanetpattikā cāghāṭā -->
+<lb n="7"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> vidham imam aparādhaṃ kṛtvā prapalāyitaḥ koṭṭa-sthānam i <gap reason="illegible" precision="low" quantity="12" unit="character"/>
+<!--L7. Bh.I.: pidha - - - maparādhaṃ; Bh.I. omits i  -->
+<lb n="8"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> nivedya yathāpūrvam anuṣṭhātavyaṃ| tilamaka-samīpe ca <gap reason="illegible" precision="low" quantity="8" unit="character"/> ka <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<!--L8. Bh.I. omits ka -->
+<lb n="9"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> rātrau divā cā #i <gap reason="illegible" precision="low" quantity="2" unit="character"/> kaiścit tat-paripanthibhir anyair vā na virodhanīyas tad-virodhaka <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<!--L9. Bh.I. has trau divā cā - - - tkaiścit -->
+<lb n="10"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> prāptir eva gṛhītvā rāja-kulam upanetavyāḥ tilamaka-sambaddhaṃ kāryañ ca yad utpadyate <supplied reason="undefined">tad antarāsa</supplied>
+<!--L10. Bh.I. has <supplied reason="undefined">dbhir evam</supplied> gṛhītvā;  Bh.I. omits °sambaddhaṃ  -->
+<lb n="11" break="no"/><supplied reason="undefined">ne</supplied>naiva vicārya nirṇetavyaṃ tilamakaś ca saptadhā vibhajya paribhoktavyo gīgval-pāñcālikair e<supplied reason="undefined">ko bhā</supplied>
+<!--L11. Bh.I. has yad utpadyate - - - - <supplied reason="undefined">te</supplied>naiva -->
+<lb n="12" break="no"/><supplied reason="undefined">gaḥ</supplied> <gap reason="illegible" precision="low" quantity="1" unit="character"/> hyajāñjā-pāñcālikair eko bhāgas tegval-pāñcālikair eko bhāgo yūgval-pāncālikais tra<supplied reason="undefined">yo bhāgā</supplied>
+<!--L12. Bh.I. reads ḍhyāsāñjā° -->
+<lb n="13"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> lla-pāñcālikais tv eko bhāga ity evam avagatārthair bhavadbhir anumantavyam etat-śāsanārādha <gap reason="illegible" precision="low" quantity="2" unit="character"/> <supplied reason="undefined">ma</supplied>
+<!--L13. Bh.I. omits lla; Bh.I. reads śāsana only -->
+<lb n="14" break="no"/>nāg api na laṅghanīyo ye tv etām asmadīyām ājñām atikramyānyathā kuryuḥ kārayeyu<supplied reason="undefined">r vā te smā</supplied>
+<lb n="15" break="no"/>bhir dṛḍham na kṣamyante| ye cāsmad-ūrdhvam avani-patayo bhavitāras tair api pūrva-rāja-sthiti-paripāla<supplied reason="undefined">na</supplied>-
+<!--L15. Bh.I. reads kārayeyu<supplied reason="undefined">r vā</supplied>| <supplied reason="undefined">smā</supplied>bhir ; Bh.I. has paripāla| <supplied reason="undefined">ne</supplied>  -->
+<lb n="16"/>vyavahita-manobhir bhāvyaṃ| tathā cāha|
+<!--L16. Bh.I. reads <supplied reason="undefined">ya</supplied>thā cāha -->
+</p>
+<lg n="1" met="vasantatilaka">
+<lg type="halfverse" n="ab">
+<l>ye prāktanāvani-bhujāṃ jagatī-hitānāṃ</l>
+<l>dharmyāṃ sthitiṃ sthiti-kṛtām a <lb n="17" break="no"/>nupālayeyur</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>lakṣmyā sametya suciran nija-bhāryayeva</l>
+<!--v1c. Bh.I. °bhāryayaiva -->
+<l>pretyāpi vāsava-samā divi te vaseyur</l>
+</lg>
+</lg>
+<p>
+iti svayam ājñā
+<!--L17. svayam ājñā : Bh.I. reads <supplied reason="undefined">śubham astu</supplied> -->
+<lb n="18"/>dūtakaś cātra yuva-rāja-śrī-vijayadevaḥ| saṃvaT <num value="145">100 40 5</num> pauṣa-śukla-divā tṛtīyasyāM||
+<!--L18. Bh.I. reads tṛtīyāyām -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Bhadgaon Stone Inscription 1</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02030</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti mānagṛhād aparimita-guṇa-samudayodbhāsita-yaśā ba
+<lb n="2" break="no"/>ppa-pādānuddhyāto licchavi-kula-ketur bhaṭṭāraka-mahārāja-śrī-śivade
+<lb n="3" break="no"/>vaḥ kuśalī mākhopṛṃsatala-draṅga-nivāsinaḥ pradhāna-purassarā
+<!--L3. B. reads mākhoṣṭaṃsatsara° -->
+<lb n="4" break="no"/>n grāma-kuṭumbinaḥ kuśala-paripraśna-pūrvvaṃ samājñāpayati vidi
+<lb n="5" break="no"/>tam bhavatu bhavatāṃ yathānena prakhyātāmala-vipula-yaśasā sva-pa
+<!--L5. B. has °vipula - - - - pa  -->
+<lb n="6" break="no"/>rākramopaśamitāmittra-pakṣa-prabhāvena śrī-mahāsāmantāṃśuvarmma
+<lb n="7" break="no"/>ṇā vijñāpitena mayaitad-gauravād yuṣmad-anukampayā ca kūther-vṛ
+<lb n="8" break="no"/>tty-adhikṛtānām attra samucitas tri-kara-mātra-sādhanāyaiva prave
+<!--L7-8. B. reads kūbervvatyadhikṛtānām -->
+<lb n="9" break="no"/>śo lekhya-dāna-pañcāparādhādy-artthan tv apraveśa iti prasādo vaḥ
+<lb n="10"/>kṛtas tad evaṃ-vedibhir asmat-pāda-prasādopajīvibhir anyair vvā na
+<lb n="11"/>kaiścid ayam anyathā karaṇīyo yas tv etām ājñāṃ vilaṅghyānyathā ku
+<!--L11. CHECK Gnoli actually prints ajñāṃ -->
+<lb n="12" break="no"/>ryyāt kārayed vā tam aham atitarān na marṣayisyāmi ye <supplied reason="omitted">'</supplied>pi mad-ū
+<lb n="13" break="no"/>rddhvam bhū-bhujo bhavitāras tair api dharmma-gurubhir gguru-kṛta-prasā
+<!--L13. B. has dharmma-gurubhir mā<supplied reason="undefined"> - - kṛ</supplied>ta -->
+<lb n="14" break="no"/>dānuvarttibhir iyam ājñā samyak pratipālanīyeti samājñāpanā
+<lb n="15"/>dūtakaś cātra bhogavarmmagomī saṃvaT <num value="517">500 10 7</num> jyaiṣṭha-śukla-divā daśamyāM<supplied reason="omitted">||</supplied>
+<!--L15. B. reads bhogavarmmā svāmī (sic) -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

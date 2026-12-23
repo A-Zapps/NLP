@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Jamb Charter of Pravarasena II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00157</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>d<sic>ri</sic>ṣṭaM<supplied reason="omitted">|</supplied> siddhaM<supplied reason="omitted">|</supplied> svast<choice><sic>a</sic><corr>i</corr></choice> nandivarddhanā<supplied reason="omitted">T|</supplied>
+agni-ṣṭomāptoryyāmokthya-ṣoḍaśy-atirātra-
+					<lb n="2"/>vājapeya-bṛhas<choice><sic>y</sic><corr>p</corr></choice>ati-sava-sādyaskra-catur-aśvamedha-yājinaḥ viṣṇuvṛddha-
+					<lb n="3"/>sagotrasya <choice><sic>samrāṭ</sic><corr>samrājo</corr></choice> vākātakānām mahārāja-śrī-pravarasenasya sūno<supplied reason="omitted">ḥ</supplied> sūno<supplied reason="omitted">ḥ</supplied>
+					<lb n="4"/>atyanta<space type="hole" quantity="2" unit="character"/>-svāmi-mahā-bhairava-bhaktasya<surplus>||</surplus> <choice><sic>asaṃ</sic><corr>aṃsa</corr></choice>-bhāra-sanniveśita-śiva-liṅgo
+					<!-- Punctuation signs transcribed as double daṇḍas are double dots (like a colon); those transcribed as single daṇḍas are single centredots. Many of the punctuation signs transliterated by Mirashi and adopted here are barely or not at all noticeable in the rubbing. -->
+					<lb break="no" n="5"/><unclear>dva</unclear>hana-śiva-suparituṣṭa-samutpādita-rāja-vaṃśānāM parākkramādhigata-bhāgī
+					<lb break="no" n="6"/>ratthy-amala-jala-mūrddhābhiṣiktānāṃ daśāśvamedh-āvabhṛtha-snātānā<unclear>ṃ</unclear> bhāraśivānāṃ
+					<pb n="2recto"/><lb n="7"/>mahārāja-śrī-bhavanāga-dauhitrasya gautam<sic>i</sic>putrasya putrasya<surplus>|</surplus> vākāṭa
+					<lb break="no" n="8"/>kānām mahārāja-śrī-rudrasenasya sūnoḥ atyanta-māheśvarasya<surplus>||</surplus>
+					<lb n="9"/>satyārjjava-kāruṇya-śauryya-vikkrama-naya-vinaya-māhātmya-dhīma<sic>tv</sic>a-
+					<lb n="10"/>pātra-ga<space type="hole" quantity="2" unit="character"/>ta-bha<unclear>k</unclear>titva-dharmma-vijayitva-mano-nairmmalyādi-guṇais samu
+					<lb break="no" n="11"/>petasya<surplus>||</surplus> varṣaśatam-abhivarddhamāna-kośa-daṇḍa-sādhana-santāna-
+					<lb n="12"/>putrapautriṇa<unclear>ḥ</unclear> yudhiṣṭhira-vṛtter vvākāṭakānām mahārāja-śrī-pṛthivī
+					<pb break="no" n="2verso"/><lb break="no" n="13"/>se<choice><sic>n</sic><corr>ṇ</corr></choice>asya sūnor-bbhagavataś cakkrapāṇef prasād<choice><sic>ā</sic><corr>o</corr></choice>pārjjita-śrī-samudayasya
+					<lb n="14"/>mahārāja-śr<choice><sic>i</sic><corr> ī</corr></choice>-rudrasenasya sūnoḥ mahārāj-ādhirāja-śrī-devagupta-
+					<lb n="15"/>sutāy<choice><sic>a</sic><corr>ā</corr></choice><supplied reason="omitted">ṃ</supplied> <space type="hole" quantity="2" unit="character"/> prabhāvat<sic>ī</sic>guptāy<choice><sic>a</sic><corr>ā</corr></choice>m utpannasya<surplus>||</surplus> śambhof prasāda-dhṛt<choice><sic>i</sic><corr>a</corr></choice>-kārtta-
+					<!-- Mirashi remarks that prabhāvatī is spelt with a long ī here, though it's i in most Vākāṭaka sources. -->
+					<lb n="16"/>yugasya<surplus>|</surplus><space type="hole" quantity="1" unit="character"/> vākāṭakānām paramamāheśvara-mahārā<supplied reason="omitted">ja</supplied>-śrī-pravarasena
+					<lb break="no" n="17"/>sya vacanā<supplied reason="omitted">t</supplied>|
+				</p>
+				<p>supratiṣṭhāh<choice><sic>a</sic><corr>ā</corr></choice>re<surplus>|</surplus> umā-nadyā apara-pārśve<surplus>|</surplus> ciṃcāpalyā-
+					<!-- Mirashi emends palyā to pallyā, which is correct but a bit overzealous. -->
+					<lb n="18"/>uttare pārśve<surplus>|</surplus> bonthika-vāṭakasya<surplus>|</surplus> pūrvve pārśve<surplus>|</surplus> maṇḍuki-grāmasya
+					<pb n="3recto"/><lb n="19"/>dakṣiṇe pārśve<surplus>|</surplus> kothuraka-<sic>nn</sic>āma-grāmaḥ kauṇḍinya-sagotra<surplus>|</surplus> taittirika-gaṇa-yāji-
+					<!-- Mirashi understands the name of the village in l19 to be kothuraka, but does not correct the double n of nāma. I keep his segmentation, but maybe the name is properly kothurakan? Or kothurakaṃ? -->
+					<lb n="20"/>kāluṭṭaka-brahmacāriṇe datt<choice><sic>ā</sic><corr>a</corr></choice>ḥ<supplied reason="omitted">|</supplied> yato smat-santakāḥ
+sarvvāddhyakṣa-niyoga-niyuktā
+					<lb n="21"/>ājñā-saṃcāri-kulaputrādhikṛtāḥ bhaṭṭāś chātrāś ca
+vi<choice><sic>ṣ</sic><corr>śr</corr></choice>uta-pūrvvayājñ<supplied reason="omitted">ayā</supplied>ājñāpayi
+					<!-- I adopt Mirashi's emendation in l21; he translates: "should be directed by the (following) command which is already well-known (to them)"- -->
+					<lb break="no" n="22"/>tavyā<supplied reason="omitted">|</supplied></p>
+				<p>vi<space type="hole" quantity="1" unit="character"/>ditam astu vaḥ yathehāsmābhir ātmano dharmmāyur-bbala-vijayaiśvaryya-vi
+					<lb break="no" n="23"/>vṛddhaye <unclear>i</unclear>hāmutra-hitārttham ātmānugrahāya vaijayike dha<supplied reason="omitted">r</supplied>mma-sthāne apūrvva-da
+					<lb break="no" n="24"/>t<supplied reason="omitted">t</supplied>yā <unclear>u</unclear>daka-pūrvvam atisṛṣṭaḥ<supplied reason="omitted">|</supplied> yathāsyopacitā<supplied reason="omitted">ṃ</supplied>
+pūrvva-rājānumatāñ cāturvvaidya-
+					<pb n="3verso"/><lb n="25"/>grāma-maryyādā<choice><sic>n</sic><corr>ṃ</corr></choice> vitarāmas<supplied reason="omitted">|</supplied> tad yathā a-kara-dāy<choice><sic>i</sic><corr>ī</corr></choice> a-bhaṭa-cch<choice><sic>a</sic><corr>ā</corr></choice>tra-prāveśya<supplied reason="omitted">ḥ</supplied> a-pā
+					<lb break="no" n="26"/>rampara-go-bal<choice><sic>a</sic><corr>i</corr></choice>vardda<supplied reason="omitted">ḥ</supplied> a-puṣpa-kṣīra-sandoha<supplied reason="omitted">ḥ</supplied> a-<choice><sic>v</sic><corr>c</corr></choice>ārāsana-carmm-āṅgāra<supplied reason="omitted">ḥ</supplied> a-la
+					<!-- In l26 Mirashi prints cārāsena in CII5, but cārāsana in Mirashi_1941-42. In CII too he translates "grass, hides as seats", so this is probably a typo in the CII edition. Compare also IN00156:17. However, there is something that may be an e mātrā attached to this sa, but it is on the left (like the additional mark of ai), not on top as an e mātrā should be. -->
+					<lb break="no" n="27"/>vaṇa-klinna-klenī-khanakaḥ sarvva-v<choice><sic>e</sic><corr>i</corr></choice>ṣṭi-sa-parihāra-parihṛtaḥ sa-nidhiḥ
+					<!-- In l27 Mirashi emends klinna to kiṇva and klenī to kreṇi. Compare IN00156:17. -->
+					<lb n="28"/>sopa<space type="hole" quantity="2" unit="character"/>nidhi<supplied reason="omitted">ḥ</supplied> sak<sic>li</sic>pt-opak<sic>li</sic>pta ācandrāditya-kāl<choice><sic>i</sic><corr>ī</corr></choice>yaḥ
+putrapautrānu<supplied reason="omitted">gā</supplied>
+					<!-- In CII (but not in Mirashi_1941-42) Mirashi prints opā instead of opa in l28. Probably a typo. His emended text has opa, but the emendation is occasioned by kli. -->
+					<!-- Mirashi supplies a visarga after opaklipta, but this is unnecessary even if the scribe would probably have written one if he hadn't forgotten to. -->
+					<lb break="no" n="29"/>mikaḥ bhuñjat<choice><sic>ā</sic><corr>o</corr></choice> na kenacid vyāghātayitavyaḥ
+sarvva-k<choice><sic>ṛ</sic><corr>ri</corr></choice>yābhis-saṃrakṣitavya<unclear>ḥ</unclear>
+					<lb n="30"/>parivarddhayitavyaś c<choice><sic>ā</sic><corr>a</corr></choice><supplied reason="omitted">|</supplied> yaś cāsmac-chāsanam agaṇayamānaḥ
+svalpām api paribādhāṃ
+					<pb n="4recto"/><lb n="31"/>kuryyāt <choice><sic>kārayita</sic><corr>kārayeta</corr></choice> vā tasya brāhmaṇair vveditasya sa-daṇḍa-nigrahaṃ kuryyāma||
+					<!-- Mirashi reads sadaṇḍaṃ in l31. I see no anusvāra and the top of the plate is a bit damaged anyway; also, we have sadaṇḍa in IN00156:20 (though both may have had an anusvāra originally), so I prefer sadaṇḍa. -->
+					<lb n="32"/>asmiṃś ca dharmmādara-karaṇe atītāneka-rāja-<choice><sic>dattāṃ </sic><corr>datta-</corr></choice>sañcintana-paripālana<supplied reason="omitted">ṃ</supplied>
+					<lb n="33"/>kṛta-puṇyānukīrttana-parihārārtthaṃ na kīrtta<unclear>yā</unclear>maḥ<supplied reason="omitted">|</supplied> vyāsa-g<choice><sic>i</sic><corr>ī</corr></choice>taś cātra ślokaf pramāṇī-
+					<lb n="34"/>karttavya<supplied reason="omitted">ḥ</supplied><space type="hole" quantity="2" unit="character"/>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattāṃ para-dattāṃ vā</l><l>hared yo vai vasundharā<supplied reason="omitted">ṃ</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l>gavāṃ śata-sahasrasya</l><l><lb n="35"/>hantur harati duṣkṛta<unclear>ṃ</unclear><unclear>||</unclear></l>
+						<!-- Mirashi prints the punctuation at the end of the verse as supplied, but there is definitely something here. -->
+					</lg></lg>
+				<p>
+saṃvatsare dvitīye <sic>a</sic>śvayuja-māsa-śukla-dvādaśyā<supplied reason="omitted">ṃ</supplied>|
+					<lb n="36"/>cakkradeva<supplied reason="omitted">ḥ</supplied> dūtakaḥ<supplied reason="omitted">|</supplied> nāgavarmmaṇā likhita<unclear>M</unclear>||<g type="closer"/>||
+				</p>
+				<!-- Mirashi emends to cakkradeva-dūtakaṃ in l36 (also noting that the punctuation mark at the end of l35 is superfluous). I think this is overcomplication/overcorrection; we have three nominal sentences here. -->
+				<!-- The closing ornament is a flower, probably of six petals. According to Mirashi it is bracketed in double daṇḍas. In the rubbing, the inscription seems to end with a single vertical daṇḍa, followed by a space of about 1 character, then the flower, then three short verticals at centreline height. -->
+			</div>
+		</body>
+	</text>
+</TEI>

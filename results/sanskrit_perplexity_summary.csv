@@ -1,0 +1,9 @@
+model,split,order,n_inscriptions,n_symbols,total_logprob,aggregate_perplexity,mean_inscription_perplexity,selected_for_restoration
+"sanskrit_char_ngram (own model, NOT Aeneas)",valid,3,48,60972,-130466.5341,8.4975,8.695,0
+"sanskrit_char_ngram (own model, NOT Aeneas)",valid,4,48,60972,-106428.8141,5.729,6.1572,0
+"sanskrit_char_ngram (own model, NOT Aeneas)",valid,5,48,60972,-92552.4653,4.5629,5.4578,0
+"sanskrit_char_ngram (own model, NOT Aeneas)",valid,6,48,60972,-92263.9786,4.5413,6.1493,1
+"sanskrit_char_ngram (own model, NOT Aeneas)",test,3,48,88160,-192729.6161,8.9007,9.0677,0
+"sanskrit_char_ngram (own model, NOT Aeneas)",test,4,48,88160,-162239.6038,6.2983,6.8454,0
+"sanskrit_char_ngram (own model, NOT Aeneas)",test,5,48,88160,-146856.8359,5.2899,6.4516,0
+"sanskrit_char_ngram (own model, NOT Aeneas)",test,6,48,88160,-150573.8179,5.5177,7.6824,0

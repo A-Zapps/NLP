@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Udayagiri Jaina Cave Inscription of the Time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00060</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>namaḥ siddhebhyaḥ<supplied reason="omitted">||</supplied>
+				</p>
+				<lg n="1" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+śrī-saṃyutānāṃ guṇa-toyadhīnāṃ
+							<!-- There's no original punctuation in the inscription, but most verse quarters, where not coinciding with a physical line end, are followed by a small space (under 1 character). --></l>
+						<l>
+gupt-ānvayānāṃ nṛpa-sattamānāṃ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="2"/>rājye kulasyābhivivarddhamāne</l>
+						<l>
+ṣaḍbhir yyute varṣa-śate tha māse</l>
+					</lg></lg>
+				<lg n="2" met="rucirā">
+					<lg type="halfverse" n="ab">
+						<l>
+su-kārttike bahula-dine tha paṃca<unclear>m</unclear>e</l>
+						<l>
+							<lb n="3"/><unclear>gu</unclear>hā-mukhe sphaṭa-vikaṭotkaṭām imāṃ
+							<!-- Fleet notes that the correct reading is sphaṭa (snake hood), not sphuṭa as read by Hultzsch. Also, Fleet translates vikaṭā as "an attendant female divinity" and notes that the image referred to is no longer in the cave, but a comparable image of Pārśva is found in the Jaina cave of Bādāmi, decorated with a snake hood and accompanied by female divinity (also snake-hooded). Garde in ARADGW_1923-24:10-11 thinks there is no female attendant; the meaning is "mighty and fierce on account of the hoods of a snake," which is what we have in the cave without hypothesising a lost image. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+jita-dviṣo jina-vara-pārśva-samjñikāṃ</l>
+						<l>
+jinākṛtiṃ śama-damavān a<lb break="no" n="4"/>cīkaraT
+							<!-- The halanta t is a small subscript letter with a horizontal line above. --></l>
+					</lg></lg>
+				<lg n="3" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+ācāryya-bhadrānvaya-bhūṣaṇasya</l>
+						<l>
+śiṣyo hy asāv āryya-kulodgatasya</l>
+					</lg><lg type="halfverse" n="cd"><l>
+ācāryya-gośa<lb break="no" n="5"/><unclear>rmma</unclear>-munes sutas tu</l>
+						<l>
+padmāvatāv aśvapater bbhaṭasya
+							<!-- Fleet observes that padmāvatāv (locative of padmāvati) is used for padmāvatyām (loc. of padmāvatī) for the sake of the metre. --></l>
+					</lg></lg>
+				<lg n="4" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+parair ajeyasya ripughna-māninas</l>
+						<l>
+sa saṅghi<lb break="no" n="6"/>lasyety abhiviśruto bhuvi</l>
+					</lg><lg type="halfverse" n="cd"><l>
+sva-saṃjñayā śaṅkara-nāma-śabdito</l>
+						<l>
+vidhāna-yuktaṃ yati-mā<lb break="no" n="7"/>rggam āsthitaḥ</l>
+					</lg></lg>
+				<lg n="5" met="upendravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+sa uttarāṇāṃ sadṛśe kurūṇāṃ</l>
+						<l>
+udag-diśā-deśa-vare prasūtaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="8"/>kṣayāya karmmāri-gaṇasya dhīmāN
+							<!-- The halanta n is a small subscript letter with a horizontal line above. --></l>
+						<l>
+yad atra puṇyaṃ tad apāsasarjja</l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

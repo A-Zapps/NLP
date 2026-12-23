@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Charchoma Temple Exterior Inscription</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00220</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally edited by Dániel Balogh from photos of the original inscription. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/><g type="mangala"/>
+						<!-- margin.1. There is a probable siddham symbol (crescent, like a closing bracket) in the margin to the left of l1. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<lg n="1" met="āryā">
+						<lg type="halfverse" n="ab">
+							<l><lb n="1"/>phalinī-kapi-malaya-samaḥ śata-puṣpā-pādi<unclear>ka</unclear>ḥ<lb n="2"/>sutanu-kā<unclear>r</unclear>yy<choice><sic>ā</sic><corr>a</corr></choice>ḥ</l>
+						</lg>
+						<!--L1. ka is squeezed in at the end of the block; ḥ is on the next block. -->
+						<!--L2. I'm tempted to read atanu instead of sutanu, since the two s-s in the inscription both have the left limb bending the other way. But atanu would mean incorrect sandhi inside the verse. -->
+						<lg type="halfverse" n="cd">
+							<l>kaṭu-hiṃgu-sitā-dhūp<supplied reason="omitted">y</supplied>o deveṣv api <lb n="3"/>durlabho vakulaḥ||</l>
+							<!--L3. The double daṇḍa is a double vertical, the first one hooked. -->
+						</lg></lg>
+					<!--V1. Williams (duplicating M. L. Sharma's transliteration, but probably adding a few errors of her own): nalinīkapi malayasamāḥ śatapuṣpāpādikāḥ sutanuḥ kāryyāḥ / kadu hiṅguṃ sito dhūpo deveshu 'pi durlabho bakulaḥ// Translation by Williams with help from Padmanabh S. Jaini: "Oh fair one, trees should be made with many flowers, like the Nalinī (lotus), the Kapi (species of Karañja), or the Malaya (sandalwood). The bitter Hiṅguṃ (Asafoetida), the bright Dhūpa-vṛiksha (a species of pine), the Bakula, rare even among the gods." What did they translate as "trees"? pādikāḥ? -->
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>jala-nāga-priyaṃgūnāṃ</l>
+							<l>bhāgā <lb n="4"/>vyādhi-rasādhik<choice><unclear>ā</unclear><unclear>a</unclear></choice>ḥ</l>
+						</lg><lg type="halfverse" n="cd">
+							<l><unclear>pra</unclear>tyag<unclear>r</unclear>o <supplied reason="omitted">'</supplied>tula-gandho <supplied reason="omitted">'</supplied>yaṃ</l>
+							<l>varṇ<unclear cert="low">ṇ</unclear>a<unclear cert="low">ko</unclear> <unclear>ja</unclear>ladātyaye||</l>
+						</lg></lg>
+					<!-- V2. Williams (M. L. Sharma): jalanāga priyaṅgunāñcha vyādhira sādhikaḥ / pratyagro tula gandhoyaṃ varaṇāḍayo jala dātyaye// -->
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription 3</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02073</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<ab>
+<lb n="1"/>oṃ svasti
+</ab>
+<lg n="1" met="vasantatilaka">
+<lg type="halfverse" n="ab">
+<l>kailāsa-kūṭa-bhavanād bhuvana-prakāśāj</l>
+<l>jyotsnāvamṛṣṭa-himavac-chi <lb n="2" break="no"/>kharāgra-dīpteḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>āsāgara-prasṛta-śubhra-yaśo-dhvajānāṃ</l>
+<l>rājñāṅ kulāmbara-śaśī bhu <lb n="3" break="no"/>vi licchavīnāM||</l>
+</lg>
+</lg>
+<lg n="2" met="śārdūlavikriḍīta">
+<lg type="halfverse" n="ab">
+<l>valgad-vīra-padātikunta-viśikha-protāśva-nāgākule</l>
+<l>śaktyānyā <lb n="4" break="no"/>spṛhaṇīyayā raṇa-mukhe saṃjñāvaśeṣān dviṣaḥ|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>kṛtvā loka-hitodyama-prabha <lb n="5" break="no"/>vayā kīrtyā diśo bhāsayann</l>
+<l>anyonyāvihatān prajāsu vidadhad dharmārthakāmān mudā||</l>
+</lg>
+</lg>
+<p>
+<lb n="6"/>bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyāto bhaṭṭāraka-
+<lb n="7"/>mahārājādhirāja-śrī-narendradevaḥ kuśalī ihatyān bhūmi-bhujo vartamānā
+<lb n="8" break="no"/>n bhaviṣyataś ca pratimānyānudarśayati viditam astu bhavatāṃ kasmiṃścid vastuny upa
+<lb n="9" break="no"/>kṛtam avetya tat-pratyupakārotkaṇṭhita-matibhir asmābhir yūpa-grāma-draṅgasya sa
+<lb n="10" break="no"/>rva-tala-sahitasya bhaṭṭa-māpcokādhikārayoḥ prā<supplied reason="undefined">bā</supplied>lyād avaśyaṃ janasya mahatī
+<lb n="11"/>pīḍety anayor evādhikārayor apraveśena prasādaḥ kṛtas tad evaṃ viditārthair e
+<lb n="12" break="no"/>tad-adhikāra-dvayādhikṛtair anyair vāsmat-pāda-pratibaddha<supplied reason="undefined">jī</supplied>vanair alpāpi bādhā na kā
+<lb n="13" break="no"/>ryā yas tv etām ājñām anādṛtyānyathā kuryāt kārayed vā tasyāvaśyam asmattas tī<sic>b</sic>rataro
+<lb n="14"/>daṇḍaḥ patiṣyaty asmad-ūrdhvam bhāvi<sic>d</sic>bhir api bhūpatibhis sukṛta-<supplied reason="undefined">kara</supplied>ṇaika-sādhanā-
+<!--L14. Gnoli: bhāvidbhir either for bhāvibhir or bhaviṣyadbhir -->
+<lb n="15"/>pūjitām pratijanma rājya-śriyam anububhūṣadbhir iha kīrtyāyur-ārogya-kalyāṇa-
+<lb n="16"/>rājya-śrī-samudayam īhamānaiḥ pretya ca śāśvatan di<choice><sic>p</sic><corr>v</corr></choice>yam icchadbhiḥ sukham anu
+<lb n="17" break="no"/>bhavituṃ dikṣu cābhitaḥ śarad-āpyānoḍu-rājāmala-kiraṇa-mālāvabhāṣyamāna-prāleya-ma
+<lb n="18" break="no"/>hī-dharottuṅga-śikharāmalaṃ yaśas tanvadbhir ācandrārkaṃ sva-pratipāditānāṃ śāsanānāṃ sthiti
+<lb n="19" break="no"/>m icchadbhiḥ pūrva-bhūpatiṣu sagauravair bhūtveyam ājñā sa<choice><sic>p</sic><corr>m</corr></choice>yak pratipālanīyā api caita
+<lb n="20" break="no"/>t pratyupakṛtan na bahumanyamānair asmābhiḥ punar apy eṣāṃ pīṭāljādhikāram pratimucya
+<lb n="21"/>prasādīkṛtam evam arthaṃ viditvaitad-adhikṛtair na kaiścid etad-gatā pīḍā kartavyā yas tu ku
+<lb n="22" break="no"/>ryāt so <supplied reason="omitted">'</supplied>smābhir na mṛṣyate tathaiva bhūpatibhir apy anumodanīyaṃ cira-sthitaye cāsya
+<lb n="23"/>prasādasya śilā-paṭṭaka-śāsanena prasādaḥ kṛta iti svayam ājñā| dūtakaś cātra
+<lb n="24"/><supplied reason="undefined">kumārā</supplied>mātya priyajīvaḥ saṃvaT <num value="69">60 9</num> pauṣa-śukla-pañcamyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

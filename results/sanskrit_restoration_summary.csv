@@ -1,0 +1,11 @@
+model,gap_type,gap_size,n,mean_cer,cer_ci_low,cer_ci_high,median_cer,mean_gap_cer,gap_cer_ci_low,gap_cer_ci_high,exact_match_rate,exact_ci_low,exact_ci_high,fill_length_abs_error_mean,fill_length_exact_rate
+"sanskrit_char_ngram (own model, NOT Aeneas)",known,1,25,0.000645,0.000109,0.001401,0.0,0.24,0.08,0.4,0.76,0.6,0.92,0.0,1.0
+"sanskrit_char_ngram (own model, NOT Aeneas)",known,3,25,0.00336,0.001001,0.006533,0.000917,0.546667,0.386667,0.706667,0.32,0.16,0.481,0.0,1.0
+"sanskrit_char_ngram (own model, NOT Aeneas)",known,5,25,0.006501,0.002378,0.011905,0.001509,0.584,0.44,0.72,0.2,0.079,0.36,0.0,1.0
+"sanskrit_char_ngram (own model, NOT Aeneas)",known,10,25,0.015164,0.00647,0.026484,0.003896,0.708,0.6079,0.796,0.04,0.0,0.12,0.0,1.0
+"sanskrit_char_ngram (own model, NOT Aeneas)",known,20,25,0.028989,0.01333,0.049336,0.007371,0.752,0.68,0.816,0.0,0.0,0.0,0.0,1.0
+"sanskrit_char_ngram (own model, NOT Aeneas)",unknown,1,25,0.000645,0.000109,0.001401,0.0,0.24,0.08,0.4,0.76,0.6,0.92,0.08,0.92
+"sanskrit_char_ngram (own model, NOT Aeneas)",unknown,3,25,0.003629,0.0013,0.006696,0.001158,0.693333,0.48,0.933333,0.28,0.12,0.44,1.28,0.32
+"sanskrit_char_ngram (own model, NOT Aeneas)",unknown,5,25,0.007449,0.003119,0.012989,0.001886,0.728,0.5438,0.912,0.2,0.079,0.36,2.52,0.24
+"sanskrit_char_ngram (own model, NOT Aeneas)",unknown,10,25,0.015179,0.007042,0.025671,0.004053,0.772,0.672,0.856,0.04,0.0,0.12,6.6,0.08
+"sanskrit_char_ngram (own model, NOT Aeneas)",unknown,20,25,0.030395,0.014967,0.050102,0.010447,0.858,0.812,0.894,0.0,0.0,0.0,16.16,0.0

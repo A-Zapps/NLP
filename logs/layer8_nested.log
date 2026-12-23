@@ -1,0 +1,44 @@
+=== Siddham <choice> child signatures ===
+  sic+corr                                 2237
+      e.g. IN00001_TEI.xml: <choice xmlns="http://www.tei-c.org/ns/1.0"><sic>au</sic><corr>o</corr></choice>dh─ün budha-guß╣çita-guß╣ç─üj├▒─ühat─ün eva kß╣¢tv─ü
+							
+  unclear+unclear                          49
+      e.g. IN00001_TEI.xml: <choice xmlns="http://www.tei-c.org/ns/1.0"><unclear>u</unclear><unclear>─ü</unclear></choice>ra
+  unclear+unclear+unclear                  4
+      e.g. IN00070_TEI.xml: <choice xmlns="http://www.tei-c.org/ns/1.0"><unclear>a</unclear><unclear>o</unclear><unclear>c</unclear></choice>l─ür─½-kß╣úettraß╣â
+
+Siddham <sic> outside <choice>: 682
+Siddham <corr> outside <choice>: 0
+
+=== DHARMA maitraka elements inside <div type='edition'> ===
+  unclear          7634
+  lb               6253
+  sic              5119
+  corr             5117
+  choice           5111
+  supplied         2811
+  gap              1311
+  g                1114
+  l                972
+  p                839
+  surplus          691
+  pb               489
+  lg               483
+  abbr             344
+  num              319
+  orig             210
+  div              174
+  space            15
+  add              14
+  reg              2
+  ab               1
+  expan            1
+  ex               1
+
+=== DHARMA maitraka <choice> child signatures ===
+  sic+corr                                 5109
+      e.g. Maitraka_04_furui_2019_09_20.xml: <choice xmlns="http://www.tei-c.org/ns/1.0"><sic>o</sic><corr>au</corr></choice>tr─ünvayabhojyaß╣ü bali
+  unclear+unclear                          2
+      e.g. EDITED_DHARMA_INSMaitraka00066.xml: <choice xmlns="http://www.tei-c.org/ns/1.0"><unclear>si</unclear><unclear>mi</unclear></choice>lasatkap
+
+=== DHARMA <app> examples ===

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Water Conduit Stone Inscription 2</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02092</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="1"/>paun <seg met="*"><gap reason="lost" quantity="1" unit="character" /></seg> ṃ bhikṣuṇī</l>
+<l><unclear cert="low">su</unclear> <seg met="*"><gap reason="lost" quantity="1" unit="character" /></seg> kyā #o sadāyā svayaṃ</l>
+<!--v1ab. CHECK This is to be revised/checked. Is it highly unmetrical or
+a different metre?
+Gnoli has: paun . - . ṃ bhikṣuṇī su - kyā . o sadāyā svayaṃ,
+the dots standing for"part of a syllable"-->
+</lg>
+<lg type="halfverse" n="cd">
+<l>dattā eṣā śilādroṇa</l>
+<l>satvānāṃ hitahetave||</l>
+</lg>
+</lg>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Water Reservoir Inscription of Amsuvarma</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02054</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>saṃvaT <num value="45">40 5</num> jyeṣṭha-śukla <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<!--l1. Gnoli has a ? after the number, understandably.  -->
+</p>
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="2"/>śry-aṃśuvarmma-prasādena</l>
+<l>pituḥ puṇya-vivṛddhaye</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="3"/>kāritā sat-praṇālīyaṃ</l>
+<l>vārttena vibhuvarmaṇā</l>
+</lg>
+</lg>
+</div>
+</body>
+</text>
+</TEI>

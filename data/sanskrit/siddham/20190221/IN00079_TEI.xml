@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Majhgawam Charter of Hastin, year 191</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00079</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab>
+						<lb n="seal.1"/>śrī<sic>r</sic>-mmahārāja-hastinaḥ
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/><!-- This is not explicitly stated anywhere I've read, but I assume that these double plates, each inscribed on one face only, use 1verso and 2 recto, with the blank side of each plate facing outward. --><lb n="1"/>namo mahādevāya|| svasty<supplied reason="omitted">|</supplied> eka-navaty-uttare bda-<space type="hole" quantity="2" unit="character"/>śate gupta-nṛpa-rājya-bhuktau śrīmati pravarddhamāna-
+						<!-- The punctuation sign is a double vertical, a regular pair of daṇḍas, unlike IN00078. -->
+						<lb n="2"/>mahā-caittra-sa<sic>mb</sic>atsare māgha-māsa-bahula-pa<space type="hole" quantity="2" unit="character"/>kṣa-tṛtīyāyām<supplied reason="omitted">|</supplied> asyā<unclear>ṃ</unclear> sa<sic>mb</sic>atsara-māsa-divasa-pūrvvā
+						<lb break="no" n="3"/>yāṃ nṛpati-parivrājaka-kulotpannena mahārāja-devāḍhya-pranaptrā mahārāja-śrī-prabhaṃjana-naptrā mahā<lb break="no" n="4"/>rāja-śrī-dāmodara-sutena go-sahasra-hasty-aśva-hiraṇyāneka-bhūmi-pradena guru-pitṛ-mātṛ-pūjā-<lb n="5"/>tatpareṇātyanta-deva-vrāhmaṇa-bhaktenāneka-samara-śata-vijayinā sva-vaṃśāmoda-kareṇa mahā<lb break="no" n="6"/>rāja-śrī-hastinā mahādevi-devasukha-vijñaptyā vālugartto nāma grāmaḥ pūrvvāghāṭa-pariccheda-ma
+						<!-- Fleet treats Mahādevideva as a name and translates "at the agreeable request of Mahâdêvidêva". But compare l8, for which Fleet translates "in order to erect the steps of a ladder leading to heaven, acceptable to Mahâdêvidêva," ignoring both the feminine and the fact that āropayati doesn't really mean "erect". It seems certain to me that we are dealing with a queen named Devasukhā here (rather than "a certain person named Mahâdêvidêva" [Fleet_1888:107]), and the composer of the charter felt that the proper forms in compound were °devi and °sukha. Finally, compare the almost identical phrasing in IN00081, l12, which Fleet himself translates as I would expect. -->
+						<lb break="no" n="7"/>ryādayā sodraṅgaḥ soparikaro <supplied reason="omitted">'</supplied>c<choice><sic>a</sic><corr>ā</corr></choice>ṭa-bhaṭa-prāveśyaḥ mātā-pittror ātmanaś ca puṇyābhivṛddhaye mahāde<lb break="no" n="8"/>vi-devasukhāṃ ca svargga-sopāna-paṅktim āropayatā aupamanyava-sagotrebhyaś chandoga-kauthuma-<lb n="9"/>sabrahmacāribhyo <choice><sic>mibhya</sic><corr>'mībhyo</corr></choice> brāhmaṇebhyaḥ<supplied reason="omitted">|</supplied> govindasvāmi| gomikasvāmi <space quantity="1" unit="character"/> devasvāmibhyaḥ putra-pau
+						<!-- The punctuation character after govindasvāmi is a single horizontal dash, as are others in this inscription transcribed as single daṇḍas. Fleet prints gomikasvāmi as in cpd to devasvāmi and emends to add govindasvāmi to the beginning of this cpd, which is of course grammatically fine, but evidently the composer treated compounds more loosely, and there is a distinct space after gomikasvāmi, which must have been intended, just like the dash after the first name, to clearly demarcate the items in the list. -->
+						<lb break="no" n="10"/>trānvayopabhogyas tāmra-śāsanenāgrahāro tisṛṣṭaḥ caura-varjjaM<supplied reason="omitted">|</supplied>
+						<!-- For cora-varjjam (also sic in l13 of IN00077) compare cora-daṇḍa-varjjam in l14 of the Khoh Plate of Jayanātha GE 177, so this means in pursuit of thieves. -->
+						<!-- The halanta m is slightly reduced in size and simplified, and has a horizontal stroke above it. -->
+					</p>
+					<p>tad asmat-kulotthair mmat-pāda-<lb n="11"/>piṇḍopajīvibhir vvā kālāntareṣv api na vyāghātaḥ karaṇīyaḥ<supplied reason="omitted">|</supplied> evam <choice><sic>ājñāpte</sic><corr>ājñapte</corr></choice> yo nyathā <lb n="22"/>kuryāt tam ahaṃ dehāntara-gato pi mahatāvaddhyānena nirddaheyam<supplied reason="omitted">|</supplied> uktaṃ ca bhagavatā parama<pb break="no" n="2recto"/><lb break="no" n="13"/><supplied reason="lost">r</supplied>ṣ<supplied reason="lost">i</supplied>ṇā veda-vyāsena vyāsena||
+						<!-- The punctuation sign is again a double vertical (as all others transcribed as double daṇḍas). -->
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>pūrvva-dattāṃ dvijātibhyo</l><l>yatnād rakṣa yudhiṣṭhira</l>
+						</lg><lg type="halfverse" n="cd"><l>mahī<supplied reason="omitted">ṃ</supplied> <lb n="14"/>mahimatāṃ śreṣṭha</l><l>dānāc chreyo nupālanaṃ|</l>
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>vahubhir vvasudhā bhuktā</l><l>rājabhiḥ sagarādibhiḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>ya<lb break="no" n="15"/>sya yasya yadā bhūmis</l><l>tasya tasya tadā phalaṃ
+								<!-- There was a dash at the end of the previous verse, but only a bit of space after this one. --></l>
+						</lg></lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>ṣaṣṭiṃ varṣa-sahasr<unclear>ā</unclear>ṇi</l><l>svargge modati bhūmidaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="16"/>ākṣeptā cānumantā ca</l><l>tāny eva narake vaseT
+								<!-- Again no punctuation, only a halanta character and a little space. -->
+								<!-- The halanta t seems to be full or almost full size, but with a line above. --></l>
+						</lg></lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>sva-dattāṃ para-dattām <sic>b</sic>ā</l><l>yo hareta vasundharāM</l>
+							<!-- The halanta m is again simplified but almost full size, with a line above. -->
+						</lg><lg type="halfverse" n="cd"><l><lb n="17"/>sa viṣṭhāyāṃ <sic>kkri</sic>mir bhūtvā</l><l>pitṛbhiḥ saha majjate
+								<!-- No punctuation, only a little space at the end of the verse. --></l>
+						</lg></lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>apānīyeṣv araṇyeṣu</l><l>śuṣka-koṭara-vāsinaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="18"/>kṛṣnāhayo bhijāyante</l><l>pūrvva-dāyaṃ haranti ye||</l>
+						</lg></lg>
+					<p>likhitañ ca vakkrāmātya-pranaptṛ-naptrā
+						<!-- Fleet notes that pranaptṛ-naptrā should be understood as naptṛ-naptrā or pranaptṛ-putreṇa, otherwise there would be a missing generation. This is correct; also compare IN00078/29. -->
+						<lb n="19"/>bhogika-naradatta-pranaptrā ravidatta-naptrā sūryadatta-puttreṇa mahā- sāndhiviggrahika-<lb n="20"/>vibhudatteneti<supplied reason="omitted">|</supplied> mahāvalādhikṛta-nāgasi<sic>ṅ</sic>ho dūtakaḥ<supplied reason="omitted">||</supplied>
+					</p>
+					<p>sambat <num value="191">100 90 1</num><lb n="21"/>māgha di <num value="3">3</num><supplied reason="omitted">||</supplied>
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sanjeli Charter of Mātṛdāsa</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00105</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally re-edited by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Unless otherwise noted, my edition follows Ramesh_1986. There are a couple of erroneous engravings in the text that R does not include in his edition - I do and do not record for each instance that Ramesh prints the corrected, not the original, text for these. -->
+					<lb n="1"/><unclear>svasti</unclear><supplied reason="omitted">|</supplied> śivabhāgapurāt parama-bhaṭṭāraka-pādānuddhyāto mah<unclear>ā</unclear>rāja-mātṛdāsas tatputra mahārāja-bhūtas tatputra mahārāja-mātṛdāsaḥ <lb n="2"/>kuśalī sarvvān eva svān āyuktakān adhikara<unclear>ṇ</unclear>aṃ ca samājñāpayaty<supplied reason="omitted">|</supplied></p>
+				<p>astu vo viditaṃ yathā mayā vadrapālyāṃ pūrvvasyāṃ diśi rājñ<choice><sic>i</sic><corr>ī</corr></choice>-<lb n="3"/>pitāmahikāyikā-pāda-kārāpitaka-deva-kula-svāmi-nārāya<choice><sic>ne</sic><corr>ṇa</corr></choice>-deva-pādānāṃ saṃgamapallikā-gr<choice><sic>a</sic><corr>ā</corr></choice>maḥ pitāmahikāyikā-pādānāṃ <lb n="4"/>puṇyāpyāyanārttham ācandrārkkārṇṇava-sthiti-kṣiti-samakāl<choice><sic>i</sic><corr>ī</corr></choice><choice><sic>ṇa</sic><corr>no</corr></choice> gandha-puṣpa-dhūpa-dīpa-taila-bali-caru-satropayojyaḥ khaṇḍa-<lb break="no" n="5"/>sphuṭita-pratisaṃskāraṇārtthaṃ cātisṛṣṭa<supplied reason="omitted">|</supplied> evam idānīm asya deva-pari<subst><del rend="corrected"><unclear>vrāja</unclear></del><add place="overstrike">cāra</add></subst>kasya deva-bhoga-bhuktyā <choice><sic>t</sic><corr>bh</corr></choice>uṃjataḥ pradiśataś ca <lb break="no" n="6"/>na kenacit pratiṣedhax kārya iti<supplied reason="omitted">|</supplied>
+					<!-- In samakāliṇa in l4, the last character was probably misrecognised as ṇa by the engraver, but ṇa and no would probably be all but indistinguishable in this script. Maybe it is in fact no; more likely, the scribe had no before him but interpreted and engraved it as ṇa. Ramesh's text gives lli for the preceding character, which must be a typo; there is no double l. (nārāyane instead of nārāyaṇa in l3 is probably another case of the same type, where the right-hand mātrā of ṇa was not noticed, so the engraver interpreted the character as ne) -->
+					<!-- Not noted by R or MT, but paricārakasya in l5 is a correction; the originally incised text was almost certainly parivrājakasya. -->
+					<!-- As in IN00104 l9, the jihvāmūlīya in l6 looks just like a ma; even the ā mātrā is attached to the jihvāmūlīya, not to the ka. -->
+				</p>
+				<p>ārakṣika rudradāsa dūtakaḥ<supplied reason="omitted">|</supplied> sa<sic>vv</sic>atsare <num value="19">10 9</num> caitra śuddha di <num value="5">5</num><supplied reason="omitted">|</supplied>
+					<!-- The visarga of dūtakaḥ is odd: the upper dot is practically above the ka, while the lower one is below the baseline. It was read as an anusvāra by MT. Perhaps the engraver first made an anusvāra, then realised that it should be a visarga and put the lower dot way down for symmetry. -->
+					<!-- The numeral 5 looks just like (and was read by MT as) nā. Bühler's tables show such a 5 in Valabhī inscriptions. -->
+				</p>
+				<p><lb n="7"/>uktaṃ ca bhagavat<choice><sic>a</sic><corr>ā</corr></choice> vyāsena
+					<!-- Line 6 ends earlier than preceding lines. -->
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l><l>svargge modati bhūmidaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>ācchettā cānumantā ca</l><l>tāny eva narake vaseT
+							<!-- Line 7 is one of the longest, and the final characters (from va narake) are small and crowded together in an attempt to fit the verse in a single line. -->
+							<!-- The halanta T is a reduced subscript form with a dot or short dash above it. --></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="8"/>bahubhir vvasudhā bhuktā</l><l>rājabhis sagarādibhiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>yasya yasya yadā bhūmis</l><l>tasya tasya tadā phalaM
+							<!-- The halanta M is practically full size, but simplified and has a short dash above it. --></l>
+					</lg></lg>
+				<p><lb n="9"/>yathaiṣa grāmas sodraṅga<supplied reason="omitted">s</supplied> soparikaras sa-bhūta-daṇḍa-vāta-pratyāyo bhūmi-<sic>ch</sic>idra-nyāyenā-cāṭa-bhaṭa-prāveśyo tisṛṣṭa iti<supplied reason="omitted">||</supplied>
+					<!-- Line 9 is the longest of all; the final characters (from veśyo) are crowded together and slightly reduced in size. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

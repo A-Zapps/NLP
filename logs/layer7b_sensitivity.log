@@ -1,0 +1,11 @@
+[sensitivity] query intervals widened by +/-50 years; 300 queries
+  k | system           | hit@k [CI]                     | precision@k [CI]              
+  1 | aeneas_embedding | 0.3533 [0.3000,0.4100] | 0.3533 [0.3000,0.4100]
+  5 | aeneas_embedding | 0.6100 [0.5533,0.6633] | 0.3493 [0.3086,0.3907]
+ 10 | aeneas_embedding | 0.7033 [0.6532,0.7533] | 0.3437 [0.3053,0.3830]
+ 20 | aeneas_embedding | 0.7833 [0.7367,0.8267] | 0.3273 [0.2900,0.3642]
+  1 | tfidf_char35     | 0.3200 [0.2667,0.3733] | 0.3200 [0.2667,0.3733]
+  5 | tfidf_char35     | 0.5367 [0.4800,0.5933] | 0.2747 [0.2373,0.3134]
+ 10 | tfidf_char35     | 0.6133 [0.5567,0.6667] | 0.2547 [0.2200,0.2913]
+ 20 | tfidf_char35     | 0.7333 [0.6833,0.7833] | 0.2443 [0.2118,0.2777]
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_sensitivity_margin50_300.csv

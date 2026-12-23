@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Thankot Stone Inscription of the time of Bhimarjunadeva</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02062</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ
+</p>
+<lg n="1" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>tarja <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg> karṇa-kaṇṭha <seg met="."><gap reason="lost" quantity="1" unit="character" /></seg> pa <seg met=".."><gap reason="lost" quantity="2" unit="character" /></seg> ha-sukhonmīlitā <seg met="=.=*"><gap reason="lost" quantity="4" unit="character" /></seg> </l>
+<l><lb n="2"/>śrī-niḥsvaṃpgopa-gūḍha-stana-kalaśa-yugasyāga <seg met="==.=*"><gap reason="lost" quantity="5" unit="character" /></seg> </l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="3"/> <seg met="===="><gap reason="lost" quantity="4" unit="character" /></seg> sthita <seg met="=.."><gap reason="lost" quantity="3" unit="character" /></seg> jaladhi-jala-kṣālitāṅgasya <unclear cert="low">śau</unclear> <seg met="*"><gap reason="lost" quantity="1" unit="character" /></seg> </l>
+<l><lb n="4"/> <seg met="=="><gap reason="lost" quantity="2" unit="character" /></seg> <unclear cert="low">tparya</unclear> <seg met=".=="><gap reason="lost" quantity="3" unit="character" /></seg> sthagita-sukha-gati śreyasāṃ jṛmbhitaṃ vaḥ</l>
+</lg>
+</lg>
+<p>
+<lb n="5"/>svasti mānagṛhāt siṅghāsanādhyāsi-kula-ketu-bhaṭṭāraka-śrī-bhīmā<supplied reason="undefined">rjju</supplied>
+<lb n="6" break="no"/>nadevas tat-puraḥsaraḥ kailāsa-kūṭa-bhavanāt somānvaya-bhūṣaṇo
+<lb n="7"/>bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto vappa-pādānudhyātaḥ śrī-
+<lb n="8"/>jiṣṇuguptadevaḥ kuśalī <gap reason="illegible" precision="low" quantity="1" unit="character"/> ñce-grāma-nivāsinaḥ kuṭum
+<lb n="9" break="no"/>bino yathā-pradhānaṅ kuśalam ābhāṣya samājñāpayati viditam bhavatu bhavatāṃ
+<lb n="10"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> jyaiṣṭha-prapitāmaha-mānaguptagomi-kārita-puṣkiriṇīm
+u
+<lb n="11" break="no"/>ddiśya grāmasyottareṇa pārvata-bhūmiś <unclear cert="low">compira</unclear>-nāmadheya-<unclear cert="low">nai</unclear>l<unclear cert="low">ya</unclear>-kara<supplied reason="undefined">ṃ</supplied>
+<lb n="12"/>pratimucya dattā tasyāś ca kālāntareṇa śāsanāntarbhāvam abhūt ta
+<lb n="13" break="no"/><supplied reason="undefined">d ave</supplied>tya prapitāmaha-kṛta-jñatayāsmābhir idam śilāpaṭṭaka-śāsa
+<lb n="14" break="no"/><supplied reason="undefined">nan</supplied> dūratara-kāla-sthitaye dattaṃ sīmā cāsya uttara-pūrveṇa pūrve
+<lb n="15" break="no"/>ṇa śikharopary adhogomi-khātakam anusṛtya paścāpānīya
+<lb n="16"/>pātaḥ pūrva-dakṣiṇena yebraṃkharo dakṣiṇena thammidul tato <supplied reason="omitted">'</supplied>nusṛtya
+<lb n="17"/>dakṣiṇenaiva surisiṃvattī dakṣiṇena nadī dakṣiṇa-paścimena śa
+<lb n="18" break="no"/>laṅkhā paścimena khātakas tato <supplied reason="omitted">'</supplied>nusṛtya pahañco tato lumbañco uttare
+<lb n="19"/>ṇa tat-parvata-śikhara-mūrdhani khātakas tato yāvat sa evottara-pūrva-
+<lb n="20"/>khātaka iti anyaś cāsmābhiḥ prayojanāntarārādhitair bhavatāṃ grāma-
+<lb n="21"/>nivāsināṃ kuṭumbinām prasāda-viśeṣo datto dakṣiṇa-koli-grā<supplied reason="undefined">me</supplied>
+<lb n="22"/>go-yuddhe go-hale go-hale yad deyam āsīt tasyārdham pratimuktaṃ siṃ <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="23"/>kare ca yena kārṣāpaṇan deyan tenāṣṭau paṇā deyā yenāṣṭau
+<lb n="24"/>paṇā deyaṃ tena paṇa-catuṣṭayaṃ mallakare ca paṇa-catuṣṭa
+<lb n="25" break="no"/>yan deyam iti yas tv etām ājñām ulla<supplied reason="omitted">ṅ</supplied>ghyāsmat-prasādopajī
+<lb n="26" break="no"/>vy anyo vā kaścid anyathā kuryāt kārayed vā tam bayan na ma
+<lb n="27" break="no"/>rṣayiṣyāmo bhaviṣyadbhir api bhūpatibhiḥ pūrva-rāja<supplied reason="undefined">kṛ</supplied>
+<lb n="28" break="no"/>tājñatayā dharmāpekṣayā cedaṃ śāsanam pratipālanī
+<!--L28. Read kṛtajñatayā -->
+<lb n="29" break="no"/>yaṃ dūtakaś cātra yuvarāja-śrī-viṣṇuguptaḥ
+<lb n="30"/>saṃvaT <num value="59">50 9</num> <gap reason="illegible" precision="low" quantity="4" unit="character"/> śukla-divā dvi<supplied reason="undefined">tīyāyāM</supplied>
+</p>
+<!-- Some readings of L:
+2 L.: ajñānākarṇakaṇṭha ..... sukhe . ī . i -_- . - -
+3 L.: °yugassāgaro - . - -
+4 L. omits sthita
+5 L.: °ṅgasya gop .
+6 L. omits tparya
+7 L.: °śrīMānadevas
+8 L.: kācanṇasta°
+9 L.: yathā . na
+10 L.: adya svaprapitāmaha°
+11 L.: °puṣkiriṇīm . śaghca°
+12 L.: āūkharaṃ nāma yācelak.
+13 L.: kālāntare śāsanan tad udamastv atta . tya
+14 L.: uttarapūrvam āpūrva<supplied reason="undefined">ṃ</supplied>
+15 L.: pañcapānīyam ataḥ
+16 L.: dharighmadul
+17 L.: °vāstārisiṃvattī. We have perhaps to read stari° or stāri°
+18 L.: ca
+19 L.: lampañco
+20 L.: tu parvata°
+21 L.: saravottara°
+22 L.: īti
+23 L.: bhavatā
+24 L.: °grā<supplied reason="undefined">m .</supplied>
+25 L.: siṃ<supplied reason="undefined">ha</supplied>°
+26 For ullaṅghyā°
+27 Read °kṛtajñatayā. L.: pūrvarājājñatayā
+28 L.: saṃvat 500 ? . . . .
+-->
+</div>
+</body>
+</text>
+</TEI>

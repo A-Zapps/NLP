@@ -1,0 +1,28 @@
+Example text (166 chars): Deab #an et Tutelae loci pro salute et incolmitate sua suorumq omnium L Maiorius Cogitatus bficiarius cosularis vot sol l l m Idibus Iulis Gentiano et Basso cosulibus
+[load] bundle ready in 3.2s
+[load] cache_info after first load: CacheInfo(hits=0, misses=1, maxsize=1, currsize=1)
+
+=== attribute() [9.3s] ===
+keys: ['input_text', 'locations', 'year_scores', 'date_saliency', 'location_saliency']
+top-5 locations: [('Germania superior', 0.8981), ('Pannonia superior', 0.0072), ('Germania inferior', 0.0068), ('Pannonia inferior', 0.0039), ('Raetia, Noricum, and Pannonia', 0.0036)]
+top-3 date bins (year=center, prob): [(215, 0.8434), (225, 0.0616), (195, 0.0578)]
+saliency lengths: 166 166
+
+=== restore() [254.3s] ===
+keys: ['input_text', 'top_prediction', 'predictions', 'prediction_saliency']
+top_prediction: deab dian et tutelae loci pro salute et incolmitate sua suorumq omnium l maiorius cogitatus bficiarius cosularis vot sol l l m idibus iulis gentiano et basso cosulibus
+  #1 score=0.38856 restored=[5, 6] text=deab dian et tutelae loci pro salute et incolmitate sua suorumq omnium l maiorius cogitatus bficiarius cosularis vot sol l l m idibus iulis gentiano et basso cosulibus
+  #2 score=0.07667 restored=[5, 6, 7, 8, 9] text=deab et dian et tutelae loci pro salute et incolmitate sua suorumq omnium l maiorius cogitatus bficiarius cosularis vot sol l l m idibus iulis gentiano et basso cosulibus
+  #3 score=0.04961 restored=[5, 6, 7, 8] text=deab silvan et tutelae loci pro salute et incolmitate sua suorumq omnium l maiorius cogitatus bficiarius cosularis vot sol l l m idibus iulis gentiano et basso cosulibus
+n_predictions: 100 n_saliency_steps: 4
+
+=== find_parallels() [0.8s] ===
+keys: ['ids', 'ids_alt', 'text', 'location_ids', 'date_min', 'date_max', 'partner_link', 'score']
+  #1 id=HD054789 score=0.9913 region=Germania superior date=(211,211) text='Deab Aufan et Tutelae loci pro salute et incolmitate sua suo'
+  #2 id=EDCS-71100087 score=0.8724 region=Germania superior date=(197,197) text='Deabus Aufanis pro salute et incolumitate sua suorumq omnium'
+  #3 id=HD024937 score=0.8452 region=Germania superior date=(230,230) text='I h d d deabus Quadruvis I O M dis deabusque omnib Sereni At'
+  #4 id=HD072700 score=0.8166 region=Germania superior date=(224,224) text='In h d d I O M diis deabusque omnibus Fortune Reduci et Geni'
+  #5 id=HD017045 score=0.8116 region=Germania superior date=(191,191) text='Dis deabusque omnibus sacrum C Sanctinius Mercator mil leg V'
+
+[load] cache_info at end: CacheInfo(hits=3, misses=1, maxsize=1, currsize=1)
+[done] attribute + restore + find_parallels ran on one loaded model (total API time 264.3s)

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sarnath Relief Inscription of the 5th Century</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00123</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="1"/>guruṃ pūrvvaṃgamaṃ kṛtvā|</l><l>mātaraṃ pitaraṃ tathā|</l>
+					</lg><lg type="halfverse" n="cd"><l>kāritā <lb n="2"/>pratimā śāstuḥ|</l><l>hariguptena bhikṣuṇā||
+							<!-- The punctuation characters are unclear in the rubbing, but seem to be horizontal dashes for | and a double vertical for ||. --></l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

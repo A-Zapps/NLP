@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Balambu Inscription of Luk-Mahadev</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02023</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<!-- Regmi XXXIX
+CHECK: Again, it is unclear what ()s and square brackets mean in Regmi.
+My conjecture is this:
+()s are supplied, square brackets are unclear -->
+<p>
+<lb n="1"/>oṃ svasti mānagṛhād vappa-pādānuddhyāto bhaṭṭāraka-ma<supplied reason="undefined">hārāja</supplied>-
+<lb n="2"/>śrī-gaṇadevaḥ kuśalī śītāṭikātale bu <gap reason="illegible" precision="low" quantity="8" unit="character"/> ṅ-grāme
+<lb n="3"/>yathā-pradhāna-brāhmaṇa-purassarān sarvvān eva <unclear cert="low">kuṭumbinaḥ</unclear>
+<lb n="4"/>kuśalam pṛṣṭvā mānayati pūrvva-rājabhir yu<unclear cert="low">ṣmākaṃ kūthera-śulyā</unclear>
+<lb n="5" break="no"/>dhikaraṇābhyāṃ na praveṣṭavyam ity anugrahaḥ <unclear cert="low">kṛtādhunā ma</unclear>
+<lb n="6" break="no"/>yā sarvya-daṇḍa-nāyaka-mahā-pratihāra-śrī-bhaumagupta-vijñā
+<lb n="7" break="no"/>pitena liṅgval-māpcokādhikaraṇābhyām pa<supplied reason="undefined">ñcāparādha-dvāreṇa ca</supplied>
+<lb n="8" break="no"/>turbhir apy adhikaraṇair nna praveṣṭavyam iti sthiti-paṭṭakeṇa prasādaḥ
+<lb n="9"/>kṛtas tad yūyam evaṃ viditvā yathaiva pūrvvam ājñā-śravaṇa-vidheyā
+<lb n="10" break="no"/>s tathaivāvalagana-parā bhūtvā nirvvṛta-viśvastāḥ sukhaṃ prativatsya<supplied reason="undefined">tha</supplied>
+<lb n="11"/>ye cāsmad-<choice><sic>b</sic><corr>v</corr></choice>aṃśyā rājāno bhavitāras tair api dharmma-gurūbhir gu<supplied reason="undefined">rū</supplied>-
+<lb n="12"/>kṛta-prasādānuvarttibhir iyam ājñā pratipālanīyeti dūtaka
+<lb n="13" break="no"/>ś cāttra bavbhruvarmmā bahmuṅ prasādaguptavārtte vyavaharatīti
+<lb n="14"/>śrāvaṇa-śukla-pratipa<surplus>ṃ</surplus>di <num value="1">1</num> saṃvaT <num value="482">400 80 2</num>
+</p>
+<!-- Gnoli's reconstruction of IN02022-25:
+<p>
+<lb n="1"/>oṃ svasti mānagṛhād bappa-pādānuddhyāto bhaṭṭāraka-ma
+<lb n="2" break="no"/>hārāja-śrī-gaṇadevaḥ kuśalī śītāṭikātale tegval-<supplied reason="undefined">grā</supplied>
+<lb n="3" break="no"/>me yathā-pradhāna-brāhmaṇa-purassarān sarvvān eva ku
+<lb n="4" break="no"/>ṭumbinaḥ kuśalam pṛṣṭvā mānayati pūrvva-rājabhir yyu
+<lb n="5" break="no"/>ṣmākaṃ kūtherśully-adhikaraṇābhyān na praveṣṭavyam ity a
+<lb n="6" break="no"/>nugrahaḥ kṛtako <supplied reason="omitted">'</supplied>dhunā mayā sarvva-daṇḍa-nāyaka-
+<lb n="7"/>mahā-pratihāra-śrī-bhaumaguptānujñāpitena liṅgval
+<lb n="8" break="no"/>māpcokādhikaraṇābhyām pañcāparādha-dvāreṇa ca
+<lb n="9" break="no"/>turbhir apy adhikaraṇair nna praveṣṭavyam iti sthiti-paṭṭa
+<lb n="10" break="no"/>keṇa prasādaḥ kṛtas tad yūyam evam viditvā yathai
+<lb n="11" break="no"/>va pūrvvam ājñā-śravaṇa-vidheyās tathaivāvalagana-pa
+<lb n="12" break="no"/>rā bhūtvā nirvṛta-viśvastāḥ sukham prativatsyatha ye cā
+<lb n="13" break="no"/>smad-vaṃśyā rājāno bhavitāras tair api dharmma-gurubhi
+NOTE :L13. bhavitāras from corrigenda
+<lb n="14" break="no"/>r guru-kṛta-prasādānuvarttibhir iyam ājñā prati
+<lb n="15" break="no"/>pālanīyeti dūtakaś cāttra vastra varmmā brahmuṃ
+NOTE L15. vastra:  reading doubtful. brahmuṃ: Cf. inscr. XIII. line 23. and XV, line 14
+<lb n="16"/>prasādaguptavārtte vyavaharatīti saṃvaT
+<lb n="17"/><num value="482">400 80 2</num> śrāvaṇa-śukla-pratipadi<supplied reason="omitted">||</supplied>
+</p>-->
+</div>
+</body>
+</text>
+</TEI>

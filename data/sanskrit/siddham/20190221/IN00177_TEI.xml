@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">India Office Charter Fragment of Devasena</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00177</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- The first halanta T in l1 is a small subscript character, unclear but apparently simplified. The second halanta T is not visible in the facsimile and printed as supplied by Randle, but Mirashi prints it as unclear and I agree that it was probably there -->
+					<lb n="1"/>svasti<supplied reason="omitted">|</supplied> vātsyagulmāT<supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> vākāṭakānām mahārāja-śrī-devasenasya vacanā<supplied reason="omitted">T</supplied><space quantity="1" unit="character"/> uttaramā<supplied reason="omitted">r</supplied>gg<choice><sic>a</sic><corr>e</corr></choice>
+					<lb n="2"/>nāṅgara-kaṭake asmat-santa<choice><sic>r</sic><corr>k</corr></choice>a-bhaṭa-bhojaka-daṇḍanāyakādyāḥ sa<supplied reason="omitted">ṃ</supplied>carantaka-kula-<choice><sic>prakā</sic><corr>putrā</corr></choice>
+					<lb n="3"/>vaktavy<choice><sic>a</sic><corr>ā</corr></choice> yathaiṣ<choice><sic>a</sic><corr>o</corr></choice> smābhi<supplied reason="omitted">r</supplied> grāmaḥ ś<choice><sic>a</sic><corr>śā</corr></choice>ṇḍilya-sagotrasya dharmmasv<choice><sic>a</sic><corr>ā</corr></choice>mina<supplied reason="omitted">ḥ</supplied> bhavasv<choice><sic>a</sic><corr>ā</corr></choice>mi<choice><sic>t</sic><corr>n</corr></choice>a<supplied reason="omitted">ḥ</supplied> yappajjassa
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

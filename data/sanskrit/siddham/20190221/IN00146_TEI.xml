@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Broken Seal Inscription of Śarvavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00146</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- The broken seal is not edited separately in any publication I am aware of; Sastri_1931-32 gives the characters lost from the beginnings of lines in footnotes to his edition of the intact seal, but does not state where the crack affects the text. -->
+					<lb n="1"/>catus-samudrātikkrānta-kīrttiḥ pratāpānu<supplied reason="lost">rā</supplied><unclear>go</unclear>panatānya-rāj<choice><sic>ā</sic><corr>o</corr></choice>
+varṇṇāśrama-vyavastḥā<lb break="no" n="2"/>pana-pravṛtta-cakkraś cakkradhara iva prajā<unclear>n</unclear><supplied reason="lost">ā</supplied>m artti-hara<supplied reason="omitted">ḥ</supplied> śr<choice><sic>i</sic><corr>ī</corr></choice>-mahārāja-harivarmmā tasya <lb n="3"/><supplied reason="lost">puttra</supplied>s <supplied reason="lost">t</supplied>at-pādānuddhy<supplied reason="undefined">ā</supplied>to jayasvāminī-bhaṭṭārikā-devyām utpannaḥ
+śrī-mahārāj-ādityava<lb break="no" n="4"/><supplied reason="lost">rmmā tasya</supplied> puttras tat-p<supplied reason="undefined">ā</supplied>dānuddhyāto harṣaguptā-<supplied reason="lost">bhaṭṭā</supplied>rikā-devyām utpannaḥ śrī-mahārā<lb break="no" n="5"/><supplied reason="lost">jeśvarava</supplied><unclear>rm</unclear>m<unclear>ā</unclear> tasya puttras tat-pādānuddhyāta
+u<unclear>pa</unclear><supplied reason="lost">g</supplied><unclear>u</unclear>ptā-bhaṭṭārikā-devyām utpanno <lb n="6"/><supplied reason="lost">mahārā</supplied>jādhirāja-śr<choice><sic>i</sic><corr>ī</corr></choice>-īśā<supplied reason="lost">na-va</supplied>rmmā tasya puttras tat-pādānuddhyāto lakṣmīva<lb break="no" n="7"/><supplied reason="lost">tī</supplied>-<unclear>bha</unclear>ṭṭārikā-mahāde<supplied reason="lost">v</supplied>y<supplied reason="lost">ā</supplied>m utpannaḥ parama-māheśvaro ma<lb break="no" n="8"/>hārājādhir<supplied reason="lost">ā</supplied><unclear>ja</unclear>-śrī-śarvvavarmmā maukhariḥ<supplied reason="omitted">||</supplied>
+					<!-- In tatpādānuddhyāta in line 4 Sastri says the ā of tpā is "obliterated". There is no trace whatsoever visible of an ā mātrā here, though the mātrā is clear in the Asirgadh seal. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

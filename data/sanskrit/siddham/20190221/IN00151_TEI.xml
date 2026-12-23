@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kannauj Maukhari Seal Matrix Inscription</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00151</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Thaplyal is certain that the seal is Avantivarman's, and argues (#Thaplyal_1975-76:182-184) convincingly for his case. Since it furnishes no particular information about Avantivarman, I prefer to keep his name out of the title of the inscription. -->
+					<!-- Restorations are based on %IN00144, %IN00145 and %IN00146. -->
+					<lb n="1"/><supplied reason="lost">catus-samudrātikkrānta-kīrttiḥ pratāpānurāg-opanat-ānya-rā</supplied><unclear>j</unclear>o
+varṇṇāśrama-vyavastḥāpana-pravṛtta-<lb n="2"/><supplied reason="lost">cakkraś cakkradhara iva prajānām artti-haraḥ śrī-mahārāja-ha</supplied>rivarmmā tasya puttras tat-pādānuddhyāto jaya<lb break="no" n="3"/><supplied reason="lost">svāminī-bhaṭṭārikā-devyām utpannaḥ śrī-mahārāj-ādityavarmmā tasya puttras ta</supplied>t-pādānuddhyāto harṣagupt<unclear>ā</unclear><lb n="4"/><supplied reason="lost">bhaṭṭārikā-devyām utpannaḥ śrī-mahārājeśvaravarmmā tasya puttras tat-pādānuddhyāta
+upaguptā*</supplied> bhaṭṭārikā-<lb n="5"/><supplied reason="lost">devyām utpanno mahārājādhirāja-śrī-īśānavarmmā</supplied><gap reason="lost" extent="unknown"/>
+					<!-- Thaplyal continues the restoration up to Avantivarman as reigning king. -->
+					<gap reason="lost" quantity="3" unit="line" precision="low"/>
+					<!-- Note that where all other Maukhari seals I've seen have °anya-rājā in l1, here the o mātrā is clear, though the rest of rājo is not. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Thākurdiyā Charter of Pravararāja</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01008</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- 1 Mirashi, V.V., 'Thakurdiya plates of
+Mahā-Pravararāja', Epigraphia Indica vol XXII, pp. 15-23
+2 Shastri, A. M. Inscriptions of the Śarabhapurīyas,
+Pāṇḍuvaṁśins and Somavaṁśins, Part II Inscriptions,
+Motilal Bandarsidass, Delhi, 1995, pp.53-55
+-->
+				<div type="textpart" subtype="seal">
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<lb n="seal.1"/>
+							<l>mānamātra-<unclear>su</unclear>ta<unclear>sye</unclear>daṃ</l>
+							<l>sva-<unclear>bhu</unclear>jopārjjita-kṣiteḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<lb n="seal.2"/>
+							<l><unclear>śrī</unclear>mat-pravararājasya</l>
+							<l> śāsana<supplied reason="omitted">ṃ</supplied> śatru-śāsana<choice><sic>ṃ</sic><corr>M</corr></choice><supplied reason="omitted">||</supplied></l>
+						</lg>
+					</lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/><g type="mangala"/>
+svasti<supplied reason="omitted">|</supplied>
+śrīpurād vikramopanata-sāma<surplus>ṃ</surplus>nta-makuṭa-cū<del>ḍh</del>ḍāmaṇi-prabhā-pra
+						<lb n="2" break="no"/>sekā<surplus>ṃ</surplus>mbu-dhauta-pāda-yugalo
+ripu-vilāsinī-sīma<surplus>ṃ</surplus>ntoddharaṇa-hetu<surplus><unclear>ḥ</unclear></surplus>
+						<lb n="3" break="no"/>r vvasu-vasudhā-go-pra<add place="below">daḥ</add>
+paramabhāgavato mā<surplus>ṃ</surplus>tā-pitṛ-pādānuddhyātaḥ
+						<lb n="4"/>śrī-mahā-pravara-rājaḥ tu<choice><unclear>ṇḍa</unclear><unclear>ḍā</unclear></choice>-rāṣṭriyāṣāḍhake prativāsinaḥ samājñā
+						<lb n="5" break="no"/>payati<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+viditam astu vo yathāsmābhir ayaṃ grāma<surplus>ḥ</surplus>s tridaśapati-sadana-
+						<lb n="6"/>sukha-pratiṣṭhā-karo yāvad ravi-śa<choice><sic>s</sic><corr>ś</corr></choice>i-tārā-kiraṇa-pratihata-ghorāndhakā
+						<pb n="2recto" break="no"/>
+						<lb n="7" break="no"/>ra<supplied reason="omitted">ṃ</supplied> jagad avatiṣṭhate
+						<!-- L7. Shastri: ṣ is without a cross-bar. -->
+tāvad upabhogyaḥ sanidhiḥ sopanidhir a-cāṭa-bhaṭa-prāve
+						<lb n="8" break="no"/>śyaḥ sarvva-kara-visarjj<choice><sic>ī</sic><corr>i</corr></choice>taḥ mātā-pitror ātmanaś ca
+pu<choice><sic>n</sic><corr>ṇ</corr></choice>yābhivṛddhaye parāśa
+						<lb n="9" break="no"/>ra-sagotrāya vājasaney<choice><sic>ī</sic><corr>i</corr></choice>ne
+bhaṭṭaka-purandara-svāmine tām<surplus>b</surplus>ra-śā
+						<lb n="10" break="no"/>sanenātis<choice><sic>ri</sic><corr>ṛ</corr></choice>ṣṭa<supplied reason="omitted">ḥ|</supplied>
+					</p>
+					<p>
+te yūyam evam upalabhya ājñā-śravaṇa-vidheyā
+						<lb n="11"/>bhūtvā yathocitaṃ bhoga-bhāgam upa<supplied reason="omitted">naya</supplied>nta<supplied reason="omitted">ḥ</supplied>
+sukhaṃ prativatsyatha<supplied reason="omitted">|</supplied>
+bhaviṣyataś ca bhū<lb n="12" break="no"/>mi-pālān
+anuda<choice><sic>rīśa</sic><corr>rśa</corr></choice>yati<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l>dānād v<choice><sic>ī</sic><corr>i</corr></choice>śiṣṭam
+								<!-- v1a. Mirashi reads viśiṣṭam. -->
+anupālana-jaṃ purāṇā</l>
+							<pb n="2verso"/>
+							<lb n="13"/><l>dharmm<unclear>e</unclear>ṣu
+niścita-dhiyaḥ pravadanti dharmma<supplied reason="omitted">M</supplied>
+								<!-- v1b. Mirashi reads dharmmaṃ. -->
+							</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tasmā<supplied reason="omitted">d</supplied> dvijāya su-viśuddha-ku<lb n="14" break="no"/>la-śrutāya</l>
+							<l>dattāṃ bhuvaṃ bhavatu vo matir eva goptu<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+					<p>
+tad bhavadbhir apy eṣā datti<lb n="15" break="no"/>r anupālayitavyā<supplied reason="omitted">|</supplied>
+vyāsa-gītāṃś ca ślokān udāharanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="2" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<!-- Garuḍapurāṇa 2.42.4-->
+							<l>agner apatyaṃ pra<lb n="16" break="no"/>thamaṃ suvarṇṇaṃ</l>
+							<l>bhūr vvaiṣṇavī sūryya-sutāś ca gāvaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattās trayas te<lb n="17" break="no"/>na bhava<surplus>ṃ</surplus>ti lokā</l>
+							<l>yaḥ kāñcanaṃ gāñ ca mahīñ ca dadyāt</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><choice><sic>ś</sic><corr>ṣ</corr></choice>aṣṭ<choice><sic>ī</sic><corr>i</corr></choice>-
+va<choice><sic>riśa</sic><corr>rṣa</corr></choice>-sa
+								<lb n="18" break="no"/>hasrāṇi</l>
+							<l>svargge modati bhūmi-daḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ācchettā cānuma<surplus>ṃ</surplus>ntā ca</l>
+							<l>tāny eva nara<pb n="3recto" break="no"/><lb n="19" break="no"/>ke vaseT</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>bahubhir vvasudhā dattā</l>
+							<l>rājabhi<supplied reason="omitted">ḥ</supplied> sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya ya<lb n="20" break="no"/>sya yadā bhūmi<supplied reason="omitted">s</supplied></l>
+							<l>tasya tasya tadā phala<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh"> <lg type="halfverse" n="ab">
+							<l>sva-dattām para-dattā<supplied reason="omitted">ṃ</supplied>
+								<choice><sic>vvāṃ</sic><corr>vā</corr></choice></l>
+							<l>yatnā<lb n="21" break="no"/>d rakṣa yudhiṣṭhira</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mahī<supplied reason="omitted">ṃ</supplied> mah<choice><sic>i</sic><corr>ī</corr></choice>matāṃ
+śreṣṭha</l>
+							<l>dānāc chreyo <supplied reason="omitted">'</supplied>nupāla
+								<lb n="22" break="no"/>nam iti</l>
+						</lg>
+					</lg>
+					<p>
+s<supplied reason="omitted">v</supplied>a-mukhājñayā pravarddhamāna-vijaya-saṃ<surplus>v</surplus>vatsara
+						<num value="3">3</num> mārgga-
+						<lb n="23"/>śīrṣa di <num value="2">2</num> u<supplied reason="omitted">t</supplied>k<choice><sic>i</sic><corr>ī</corr></choice>rṇṇaṃ golasiṅghena||
+						<!-- L23. śolasiṅhga is Mirashi's misreading, corrected to gola by the Ed. and read
+by Shastri-->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

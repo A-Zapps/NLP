@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Khoh Final Charter Fragment of Śarvanātha, year 197</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00087</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- This inscription seems to be a perfect second half for %IN00086, but I follow Fleet in editing the two as separate. Fleet admits the apparent connectedness of the text but notes (#Fleet_1888:132n3) that "the edges of [%OB00079] are rounded off more; the copper is of a totally different quality, thickness, and weight; and the characters, though of just the same period, differ very much in details of execution ... there can, on the whole, be no doubt that in [%OB00078] and [%OB00079] we have the first and second plates of two separate grants; not one entire grant." The additional dūtaka mentioned at the end of IN00087 may also be an indication that the two plates belong to disparate grants, since there is no mention of halirākara in %IN00086.. -->
+					<lb n="1"/>
+yathā-kālañ ca pratipālanīyā<supplied reason="omitted">|</supplied> samucita-rājābhāvya-kara-pratyāyāś ca<surplus>ḥ</surplus>
+					<!-- Fleet understands rāja-a-bhāvya, "taxes which by custom should not belong to the king". I'm not sure about this but haven't checked. If we take rājā as standing for rāja, then there should be a hyphen at the end of the line. -->
+					<lb n="2"/>na grāhyāḥ<supplied reason="omitted">|</supplied> ya imā<sic>n</sic> datti<sic>n</sic> lopaye<space type="hole" quantity="2" unit="character"/>t saf pañcabhir mahā-pātakair upapāta
+					<lb break="no" n="3"/>kaiś ca saṃyuktas syād<supplied reason="omitted">|</supplied> uktañ ca mahābhā<space type="hole" quantity="1" unit="character"/>rate bhagavatā veda-vyāsena vyāsena<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="4"/>sva-dattām para-dattām bā</l><l>yatnād rakṣa yudhiṣṭhira</l>
+					</lg><lg type="halfverse" n="cd"><l>mahīm mahīmatāñ chreṣṭha</l><l>dānā<lb break="no" n="5"/>c chreyo nupālana<supplied reason="omitted">ṃ</supplied> <space type="descender" quantity="2" unit="character"/></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>prāye<sic>n</sic>a hi narendrāṇāṃ</l><l>vidyate n<choice><sic>a</sic><corr>ā</corr></choice>śubhā gatiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>pūya<lb break="no" n="6"/>nt<unclear>e</unclear> te tu satataṃ</l><l>prayacchanto vasundharāṃ</l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l><l>rājabhis sagarādi<lb break="no" n="7"/>bhiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+yasya yasya yadā bhūmis</l><l>tasya tasya tadā phala<supplied reason="omitted">ṃ</supplied></l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ṣaṣṭi-va<unclear>r</unclear>ṣa-sahasrā<lb break="no" n="8"/>ṇi</l><l>svargge modati bhūmidaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>ācchettā cānumantā ca</l><l>tāny eva narake vase<supplied reason="omitted">T</supplied></l>
+					</lg></lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="9"/>sarvva-sasya-samṛddhā<sic>n</sic> tu</l><l>yo hareta vasundharāṃ</l>
+					</lg><lg type="halfverse" n="cd"><l>śva-viṣṭhāyāṃ kṛmir bhūtvā</l><l><lb n="10"/>pitṛbhis saha majjate</l>
+					</lg></lg>
+				<p>likhitaṃ sambatsara-śate sapta-navaty-uttare aśva<lb break="no" n="11"/>yuja-māsa-divase vi<sic>n</sic>śatime bhogika-phālgudattāmātya-naptrā bhogika-varāhadinna-puttreṇa mahā-sāndhiviggrahika-manorathena<supplied reason="omitted">|</supplied>
+					<!-- See comment on IN00084/21 about the name phālgudatta. -->
+					<lb n="12"/>dūtakaḥ mahāvalādhikṛta-śivaguptaḥ<supplied reason="omitted">||</supplied> hali<unclear>k</unclear>ākara-kumbha-daṇḍa-
+					<!-- Fleet reads halirākara . Sircar's glossary [apparently on the basis of this record alone] does include halirākara, "a fiscal term of uncertain implication; probably a mistake for halikā-kara, plough-tax"). The form halikākara does occur (and the reading is clear) in IN00089/10 and /31 (which Fleet was not familiar with). Here, there are two faint marks to the sides of rā in halirā, which may be remnants of the arms of an original kā so I assume that is what we had here. -->
+					<!-- As for kumbha-daṇḍa, daṇḍa looks like dāṇḍa to me. Furthermore, dā is very small and is in contact with both mbha and ṇda, as if an original kumbhā had been corrected to kumbhadā. -->
+					<lb n="13"/>pratim<choice><sic>e</sic><corr>o</corr></choice>canā<unclear>bh</unclear>ilekh<choice><sic>i</sic><corr>a</corr></choice>ne pi dūtakaḥ uparika mā<choice><sic>k</sic><corr>t</corr></choice>ṛśiva<supplied reason="omitted">ḥ</supplied>
+					<!-- Fleet reads pratimecanātilekhine. Ca and nā are completely indistinct in the facsimile. They could be anything. The i mātrā of khi is clear (though a bit different from other i mātrās nearby) but should probably be emended to lekhane, and ati should quite possibly read as abhi, resulting in abhilekhane. Since IN00089/31 has a (differently corrupt) variant on abhilekhane, I assume that to be the original/intended text here. -->
+					<!-- My original idea on seeing this additional dūtaka was that the statement was about issuing a replacement for a lost or damaged second plate, which would indicate that IN00087 is actually the second half of IN00088. However, there is also IN00089, where no such replacement seems to have taken place, but we do have a second dūtaka (the same guy) for halikākara. So in this light, the sentence seems to be evidence that IN00087 is after all from a different charter than IN00086, in spite of the seamless fit of the two. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

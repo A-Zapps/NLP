@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Thalner Charter of Hariṣeṇa</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00193</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<lb n="margin.1"/><ab>siddhaM</ab>
+					<!-- Siddham is more or less aligned vertically with l1, but it was quite certainly engraved subsequently in the space left blank for it. (e.g. si is a bit higher, squeezeed in above the i of śri below). There is also some empty space both to the left and right of siddham. Shrimali's edition (Shri) also has "oḷ" (presumably meant for oṃ) printed before l1 (where he puts siddham). I do not see a mangala symbol in the rubbing, but there may be one in the original plate. Mirashi_1982 (M) does not print this. -->
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/>
+						<lb n="1"/>svasti<supplied reason="omitted">|</supplied> vākāṭakānām ādi-dharmma-mahārā
+						<!-- L1. M emends to ādir. Shri cites A M Shastri (no specific reference) as calling the emendation unwarranted; I agree. Shastri (according to Shri) further says that if one does want to emend, one should go all the way and emend to āder ... rājasya... śakteḥ agni° -->
+						<lb break="no" n="2"/>ja-śr<choice><sic>i</sic><corr>ī</corr></choice>-vi<supplied reason="omitted">n</supplied>dhyaśakteḥ <choice><sic>syā</sic><corr>a</corr></choice>gniṣṭomāptoryyāma-vājapey<choice><sic>ā</sic><corr>a</corr></choice>-
+						<lb n="3"/>jyotiṣtoma-bārhaspatya-vacanādya-kratu-varāśva-
+						<!-- L3. M notes that vacanādya-kratu-varā° should be emended to sādyaskra-catur-a°. I believe it may be even better to emend to the usual phrase including bṛhaspati-sava, which would correspond to our bārhaspatya-vaca, and then nādya-kratu would become sādyaskra-catu. -->
+						<lb n="4"/><space type="hole" quantity="1" unit="character"/> <unclear>me</unclear>dha-yājina<supplied reason="omitted">ḥ</supplied> s<choice><sic>ā</sic><corr>a</corr></choice>mrāṬ viṣṇuvṛddha-dharmma-ma
+						<!-- L4 begins with an indent of about one character, presumably on account of the hole, which is not visible in the rubbing. -->
+						<!-- L4. The halanta T is very clear: a slightly reduced subscript character without a headmark. -->
+						<lb break="no" n="5"/>hārāja-śrī-hārītī-putrasya <space quantity="1" unit="character"/> dharmma-mahārāja-śrī-
+						<!-- L5. M prints hāriti, emending to hāritī. The reading is clearly hārītī, correctly printed in Shri. -->
+						<lb n="6"/>pravarasenasya <space quantity="1" unit="character"/> tat-putra-pautra-prapautrasya mahā
+						<lb break="no" n="7"/>rāja-śrī-sarvvasena-pautrasya <space quantity="1" unit="character"/> mahārāja-śrī-deva
+						<pb break="no" n="2recto"/>
+						<lb break="no" n="8"/><unclear>sena</unclear>-putrasya <space quantity="1" unit="character"/> vākāṭakānā<supplied reason="omitted">ṃ</supplied> mahārāja-śr<choice><sic>i</sic><corr>ī</corr></choice>-
+						<!-- L8. Shri prints vākāṭakānāmā mahā° (emending to °nāṃ mahā°). The mā is a typo. -->
+						<lb n="9"/>hariṣeṇasya vacanāT<supplied reason="omitted">|</supplied>
+						<!-- L9. The halanta T is a reduced and simplified character without a headmark. -->
+					</p>
+					<p>
+gomika-rājñānujñā
+						<!-- L9. Shri prints °ānujhā°; this is a typo. M has the correct reading, jñā. -->
+						<lb break="no" n="10"/>taṃ <space quantity="1" unit="character"/> brāhmaṇānāṃ <space quantity="1" unit="character"/> padañcala-sagotrāṇāM
+						<!-- L10. M and Shri both print brāhmaṇānā, emending to °nāṃ. I think the anusvāra is clear in the rubbing. -->
+						<!-- L10. The halanta M is reduced, simplified and headless, but not really subscript. -->
+						<lb n="11"/><space type="hole" quantity="1" unit="character"/><surplus>c</surplus>chandoga-sabrahmacāriṇāṃ yeṣā<supplied reason="omitted">ṃ</supplied> nāmāni
+						<!-- L11 begins with an indent of about one character, presumably on account of the hole, which is not visible in the rubbing. -->
+						<!-- L11. Shri prints °cāriyāṃ, a typo. -->
+						<lb n="12"/>devasvāmī gaṅgasvāmī varahasvāmī bh<surplus>bh</surplus>aṭṭāra
+						<!-- L12. Shri emends bhaṭṭāra to bhaṭṭāraka; M does not. -->
+						<lb break="no" n="13"/><unclear>svāmī</unclear> kh<unclear>udra</unclear>svāmī dharasv<choice><sic>a</sic><corr>ā</corr></choice>mīty evam-ādīnāM
+						<!-- L13. M reads khūḍasvāmī, Shri has khuḍasvāmī. I think the most likely reading is khudra, which seems plausible to me. -->
+						<!-- L13. M reads dharasvāmī; Shri correctly reads °svamī in that name. -->
+						<pb n="2verso"/>
+						<lb n="14"/>bhaṭṭikāpadraṃ jātikkheṭakāt pūrvveṇa vaṭālikā
+						<!-- L14. M reads jātī; Shri, correctly, has jāti. -->
+						<lb break="no" n="15"/>yā <space quantity="1" unit="character"/> apareṇa mayasinyā dakṣiṇa-taṭe <space quantity="1" unit="character"/> vaṃśivā
+						<!-- L15. M reads vaṃśīcā, Shri has vaṃśivā. The reading is vaṃśivā. -->
+						<lb break="no" n="16"/>ha<unclear cert="low">ṭā</unclear>yāṃ kumāradāsavāṭakaḥ <surplus>c</surplus>chavvilānakāT
+						<!-- L16. M reads °halīyāṃ as clear, Shri prints the lī as unclear. It is indeed unclear and I'm quite certain it isn't lī; ṭā is a desperate guess. dā is also possible, but d generally looks like two sides of a triangle, not three sides of a box. -->
+						<lb n="17"/><space type="hole" quantity="1" unit="character"/>pūrvveṇa bodrakānakād apareṇa ānarttapura-bhu
+						<!-- L17 begins with an indent of about one character, presumably on account of the hole, which is not visible in the rubbing. -->
+						<!-- L17. Shri prints apare/. I don't know what the slash is meant to be (there is another one earlier on, definitely superfluous); the correct reading is apareṇa. -->
+						<lb break="no" n="18"/>kt<unclear>au</unclear> kaṃsakāraka-grāme vi<supplied reason="omitted">ṃ</supplied>śati arddha-viṃśati <sic>Uchace</sic>
+						<!-- L18. M reads bhuktā, Shri reads bhukte. Both emend to bhuktau. The rubbing does look like ktā, but I give benefit of the doubt and assume there was an au (or at least o) mātrā originally. -->
+						<!-- L18. Shri prints uchace as if ce were an emendation of cha, but both cha and ce are there. Shri may have intended to print ce as unclear. Mirashi makes no note; Shri says "the meaning is unclear". The characters, however, are quite clear, though U could perhaps be ra and ce could be something else. -->
+						<lb n="19"/>ti suvarṇṇakāra-grāme arddha-vi<supplied reason="omitted">ṃ</supplied>śati <space quantity="1" unit="character"/> govacchetaṭi-
+						<!-- L19. Both M and shri print taṭī at the end; I think it's taṭi, not that it matters. -->
+						<lb n="20"/>grāme arddhaṃvi<supplied reason="omitted">ṃ</supplied>śati<supplied reason="omitted">|</supplied> eta<unclear>d da</unclear>ttaṃ<supplied reason="omitted">|</supplied> uktañ ca manunāpi<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="3recto"/>
+								<lb n="21"/>ṣaṣṭi-varṣa-sahasrāṇi</l><l>svargge modati bhūmi-daḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="22"/>ācchettā cānumantā ca</l><l>tāny eva narake vaseT||</l>
+							<!-- L22. The punctuation mark (which Shri prints as supplied, but M as original) seems to be a double short vertical. -->
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="23"/>bahubhir vvasudhā bhuktā</l><l>rājabhis sagarādibhiḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>yasya <lb n="24"/><space type="hole" quantity="1" unit="character"/>yasya yadā bhūmis</l><l>tasya tasya tadā phala<supplied reason="omitted">M</supplied></l>
+							<!-- L24. No punctuation at the end of the second verse. -->
+						</lg></lg>
+					<p>
+saṃva-
+						<!-- L24 begins with an indent of about one character, presumably on account of the hole, which is not visible in the rubbing. -->
+						<lb break="no" n="25"/><unclear>tsare</unclear> t<choice><sic>ri</sic><corr>ṛ</corr></choice>t<choice><sic>i</sic><corr>ī</corr></choice>ye varṣā-pakṣe caturtthe divase dvāda
+						<lb break="no" n="26"/><unclear>śe</unclear> nibaddhaM<supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> dūtaka<supplied reason="omitted">ḥ</supplied> s<unclear>v</unclear>āmiladevaḥ<supplied reason="omitted">|</supplied>
+						<!-- L26 is more widely spaced and has slightly larger characters than the others. -->
+						<lb n="27"/><unclear>likhita</unclear><supplied reason="omitted">ṃ</supplied> b<unclear>o</unclear>ppadevena<supplied reason="omitted">|</supplied>
+						<!-- L27 is aligned right, beginning under s(v)ā in l26. -->
+						<!-- L27. likhita is unclear; ta looks more like ti (or tā with an upward mātrā), but since both M and Shri read ta, I accept it. The name may be bappa or bāppa instead of boppa; in the rubbing I can see two antennae for o, but neither are very certain. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

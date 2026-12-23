@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Khopasi Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02037</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti mānagṛhād aparimita-guṇa-sampal-licchavi-kulānanda-karo
+<lb n="2"/><supplied reason="undefined">bha</supplied>ṭṭāraka-mahārāja-śrī-śivadevaḥ kuśalī kurppāsī-grāma-nivā
+<lb n="3" break="no"/>sinaḥ pradhāna-purassarān kuṭumbinaḥ kuśalam abhidhāya samājñā
+<lb n="4" break="no"/><supplied reason="undefined">pa</supplied>yati viditam astu vo yathānena sva-guṇa-maṇi-mayūkhāloka-
+<lb n="5"/><supplied reason="undefined">dhva</supplied>stājñāna-timireṇa bhagavad-bhavapāda-paṅkaja-praṇāmānuṣṭhā
+<lb n="6" break="no"/>na-tātparyyopāttāyati-hita-śreyasā sva-bhuja-yuga-balotkhātā
+<lb n="7" break="no"/><supplied reason="undefined">khi</supplied>la-vairi-varggeṇa śrīmahāsāmantāṃśuvarmmaṇā māṃ vijñapya mad-anu
+<lb n="8" break="no"/><supplied reason="undefined">jñā</supplied>tena satā yuṣmākam sarvvādhikaraṇāpraveśena prasādaḥ kṛtaḥ
+<lb n="9"/><supplied reason="undefined">sa</supplied>mupasthita-vicāraṇīya-kāryyeṣu sva-tala-svāminaiva yūyaṃ vicā
+<lb n="10" break="no"/>raṇīyāh sarvva-kāryyeṣu caikam eva vo dvāraṃ dvārodghāṭana-kailāsa-
+<lb n="11"/><supplied reason="undefined">kūṭa</supplied>-yātrayoś ca bhavadbhiḥ pratyekam pañcāśaj jāti-śukla-mṛttikā deyā
+<lb n="12" break="no"/><supplied reason="undefined">ś cira</supplied>-sthitaye cāsya prasādasya śilāpaṭṭakena prasādaḥ kṛtas ta
+<lb n="13" break="no"/>d evaṃ-vedibhir asmat-pāda-prasādopajīvibhir anyair vvā nāyaṃ prasādo
+<lb n="14"/><supplied reason="omitted">'</supplied>nyathā karaṇīyo yas tv etām ājñām utkramyānyathā kuryyāt kārayed vā ta
+<lb n="15" break="no"/>m ahaṃ maryyādā-bhaṅga-kāriṇam atitarān na marṣayiṣyāmi bhāvibhir a
+<lb n="16" break="no"/>pi bhūpatībhir ddharmma-gurubhir gguru-kṛta-prasādānuvarttibhir iya
+<lb n="17" break="no"/>m ājñā samyag anupālanīyeti samājñāpanā|| dūtakaś cātra
+<lb n="18"/>deśavarmmagomī saṃvaT <num value="520">500 20</num> caitra-kṛṣṇa-pakṣe tithau pañcamyāM
+<!--L18. L. caitrakṛṣṇapakṣa°  -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

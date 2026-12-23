@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Seal Inscription of Īśānavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00143</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>varṇāśrama-dharmma-vidaḥ sva<gap reason="lost" extent="unknown"/>
+					<lb n="2"/>rañjita-prakṛteḥ śrī-īśāna<unclear>varmma-nṛpate</unclear>
+					<lb break="no" n="3"/>r jjayati jagat-prītaye la<unclear>kṣmīḥ</unclear>
+					<!-- No image available. Hamid prints varṇ-āśrma, assumed typo. The sections printed as unclear may in fact be conjectural restorations. I'm not sure how far they can be trusted or if there is any indication that the inscription ended here. Since Īśānavarman's wife was apparently named Lakṣmīvatī (or at any rate, her name begun with Lakṣmī), the inscription may have continued with lakṣmīvatyām utpannaḥ, and a son or descendant may have been mentioned. That would perhaps make better sense with jayati. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

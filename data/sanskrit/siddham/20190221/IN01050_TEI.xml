@@ -1,0 +1,338 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Tāḷagunda Inscription of Śāntivarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01050</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>siddhaM<unclear>||</unclear> namaś śivāya||
+				</p>
+				<!-- L1. siddham could be treated as marginal. Gai:"between lines one and two." -->
+				<lg n="1" met="mātrāsamakaviśeṣa">
+					<!-- v1-24: mātrāsamakaviśeṣa or miśragaṇagītikā says Gai. -->
+					<lg type="halfverse" n="ab">
+						<l>jayati viśva-deva-saṃghāta-nicitaika-mūrttis sanātanaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>sthā<choice><sic>n</sic><corr>ṇ</corr></choice>ur indu-raśmi-vicchurita-dyutimaj-jaṭābhāra-maṇḍanaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="2" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>tam anu bhū-surā dvija-pravarās sāma-rg-yajur-vveda-vādinaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yat-prasādas trāyate nityaṃ bhuvana-trayaṃ pāpmano bhayāT||</l>
+					</lg>
+				</lg>
+				<lg n="3" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>anupadaṃ surendra-tulya-<unclear>va</unclear>pux-kākusthavarmmā viśāla-dhīḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>bhūpatix kadamba-senānī bṛhad-anvaya-<unclear>vyoma-candramāḥ</unclear>||</l>
+						<!--v3c. bhūpatix is in the left margin. -->
+					</lg>
+				</lg>
+				<lg n="4" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="2"/>atha babhūva dvija-kulam prāṃśu vicarad-guṇendv-aṃśu-maṇḍalaM</l>
+						<!-- v4b Gai prints guṇendvaṃvaśu. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>try-ārṣa-vartma-hāritī-putram ṛṣi-mukhya-mānavya-gotra-jaM||</l>
+					</lg>
+				</lg>
+				<lg n="5" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>vividha-yajñāvabhṛ<choice><sic>t</sic><corr>th</corr></choice>a-puṇyāmbu-niyatābhiṣekārdra-mūrddhajaM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>pravacanāvagāha-niṣnātaṃ vidhivat samiddhāgni-soma-paM||</l>
+					</lg>
+				</lg>
+				<lg n="6" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>praṇava-pūrvva-ṣaḍ-vidhāddhyeya<del>m</del>-nānardyamānāntarālayaM||</l>
+						<!-- v6ab. the del bit is from Kielhorn. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>akṛśa-cāturmmāsya-homeṣṭi-paśu-pārvvaṇa-śrāddha-pauṣṭikaM</l>
+					</lg>
+				</lg>
+				<lg n="7" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="3"/>atithi-nitya-saṃśritāvasathaṃ savana-trayāvandhyanaityakaM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>gṛha-samīpa-deśa-saṃrūḍha-vikasat-kadambaika-pādapaM||</l>
+					</lg>
+				</lg>
+				<lg n="8" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>tad-upacāravat-tadāsya taros sānāmya-sādharmyam asya taT</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>pravavṛte satīrtthya-viprāṇāṃ prācuryyatas tad-viśeṣaṇaM</l>
+					</lg>
+				</lg>
+				<lg n="9" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>evam āgate kadamba-kule śrīmān babhūva dvijottamaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>nāmato mayūraśarmmeti śruta-śīla-śaucādy-alaṃkṛtaḥ</l>
+					</lg>
+				</lg>
+				<lg n="10" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="4"/>yaḥ prayāya pallavendra-purīṃ guruṇāṃ samaṃ vīraśarmmaṇā</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>adhijigāṃsuf pravacanaṃ <surplus>n</surplus>nikhilaṃ ghaṭikāṃ viveśāśu tarkkukaḥ</l>
+					</lg>
+				</lg>
+				<lg n="11" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>tatra pallavāśva-saṃsthena kalahena tīvreṇa roṣitaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>kali-yuge 'sminn aho bata kṣatrāt paripelavā vipratā yataḥ</l>
+					</lg>
+				</lg>
+				<lg n="12" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>guru-kulāni samyag ārāddhya śāstram adhītyāpi yatnataḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>brahma-siddhir yyadi nṛpādhīnā kim ataḥ paraṃ duxkham ity ataḥ</l>
+					</lg>
+				</lg>
+				<lg n="13" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="5"/>kuśa-samid-dṛṣat-srug-ājya-caru-grahaṇādi-dakṣena pāṇinā</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>udvavarha dīpim acchastraṃ vijigīṣamāṇo vasundharāM||</l>
+					</lg>
+				</lg>
+				<lg n="14" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>yo 'ntapālān pallavendrāṇāṃ sahasā vinirjjitya saṃyuge</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>addhyuvāsax durggamām aṭacīṃ śrīparvvata-dvāra-saṃśritāM||</l>
+					</lg>
+				</lg>
+				<lg n="15" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>ādade karān bṛhad-vāṇa-pramukhād vahūn rāja-maṇḍalāT</l>
+						<!--v15ab Understand maṇḍalāN? -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>evam ebhif pallavendrāṇāṃ bhru-kuṭī samutpatti-kāraṇaiḥ||</l>
+					</lg>
+				</lg>
+				<lg n="16" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="6"/>sva-pratijñā pāraṇotthāna-laghuhbix kṛtārthaiś ca ceṣṭitaiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>bhūṣaṇair ivābabhau balavad-yātrā-samutthāpanena ca||</l>
+					</lg>
+				</lg>
+				<lg n="17" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>abhiyuyukṣayā gateṣu bhṛśaṃ kāñcī-narendreṣv arātiṣu|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>viṣamade śaprayāṇa-saṃveśa-rajanīṣv avaskanda-bhūmiṣu||</l>
+						<!--v17cd. Gai is ambiguous about the two daṇḍas. -->
+					</lg>
+				</lg>
+				<lg n="18" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>prāpya senā-sāgaraṃ teṣāṃ prāhaN balī śyenavat tadā</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>āpad-antān dhārayām āsa bhuja-khaḍga-māttra-<unclear>vyu</unclear>pāśrayaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="19" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="7"/>pallavendrā yasya śaktim imāṃ labdhvā pratāpānvayāv api</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>nāsya hāniś śreyasīty uktā yam mitram evāśu vavrire||</l>
+					</lg>
+				</lg>
+				<lg n="20" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>saṃśritas tadā mahīpālān ārādhya yuddheṣu vikramaiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>prāpa paṭṭa-bandha-saṃpūjāṃ kara-pallavaif pallavair ddhṛtāM||</l>
+					</lg>
+				</lg>
+				<lg n="21" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>bhaṅgurormmi-valgitair nṛtya-daparārṇavāmbhax kṛtāvadhiM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>preharāntām ananya-saṃcaraṇa-samaya-sthitāṃ bhūmim eva ca||</l>
+					</lg>
+				</lg>
+				<lg n="22" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l><lb n="8"/>vibudha-saṅgha-mauli-saṃmṛṣṭa-caraṇāravindaṣ ṣaḍānanaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yam abhiṣiktavān anudhyāya senā-patiṃ mātṛbhis saha||</l>
+					</lg>
+				</lg>
+				<lg n="23" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>tasya putrax kaṅgavarmmogra-samaroddhura-prāṃśu-ceṣṭitaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>praṇata-sarvva-maṇḍalotk<choice><sic>ri</sic><corr>ṛ</corr></choice>ṣṭa-sita-cāmaroddhūta-śekharaḥ</l>
+					</lg>
+				</lg>
+				<lg n="24" met="mātrāsamakaviśeṣa">
+					<lg type="halfverse" n="ab">
+						<l>ta<unclear>tsu</unclear>tax kadamba-bhūmi-vadhū-rucitaikanātho bhagīrathaḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>sagara-mukhya<unclear>s</unclear> svayaṃ kadamba-kula-pra<unclear>cchanna</unclear>-ja<unclear>nmā</unclear> janādhipaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="25" met="puṣpitāgrā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="9"/>atha nṛpa-mahitasya tasya putraḥ</l>
+						<l>prathita-yaśā raghu-pārthivaḥ pṛthu-śrīḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>pṛthur iva pṛthivīM prasahya yo 'rīN</l>
+						<l>akṛta-parākramatas sva-vaṃśa-bhojyāM||</l>
+					</lg>
+				</lg>
+				<lg n="26" met="puṣpitāgrā">
+					<lg type="halfverse" n="ab">
+						<l>pratibhaya-samareṣv arāti-śastro</l>
+						<l>llikhita-mukho 'bhimukha-dviṣāṃ praharttā</l>
+						<!--v26ab. Wierd break: śastrollikhita -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>śruti-patha-nipuṇax kaviḥ pradātā</l>
+						<l>vividha-kalā-kuśalaf prajā-priyaś ca||</l>
+					</lg>
+				</lg>
+				<lg n="27" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l><lb n="10"/>bhrātāsya cāru-vapur-abda-gabhīra-nādo</l>
+						<l>mokṣa-tri-vargga-paṭur anvaya-vatsalaś ca</l>
+						<!-- v27ab. Is gabhīra a typo in Gai? -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>bhāgīrathir nnara-patir mṛga-rāja-līlaḥ</l>
+						<l>kākustha ity avani-maṇḍala-ghuṣṭa-kīrttiḥ||</l>
+					</lg>
+				</lg>
+				<lg n="28" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>jyāyobhis saha vigraho 'rthiṣu dayā samyaK prajā-pālanaM</l>
+						<l>dīnābhyuddharaṇaṃ pradhāna-vasubhir mukhya-dvijābhyarhaṇaM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="11"/>yasyaitat-kula-bhūṣaṇasya nṛ-pateḥ prajñottaraṃ bhūṣaṇaM</l>
+						<l>taM bhūpāx khalu menire sura-sukhaṃ kākustham atrāgataM||</l>
+					</lg>
+				</lg>
+				<lg n="29" met="mandākrāntā">
+					<lg type="halfverse" n="ab">
+						<l>dharmmākkrāntā iva mṛga-gaṇā vṛkṣa-rājiṃ praviśya</l>
+						<l>chāyā-sevā mṛḍita-manaso nirvṛtiṃ prāpnuvanti</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>tadvaj jyāyo vihata-gatayo bāndhavās sānubandhāḥ</l>
+						<l>prāpuś śarmmā vyathita-manaso yasya bhūmiṃ praviśya||</l>
+					</lg>
+				</lg>
+				<lg n="30" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l><lb n="12"/>nānā-vidha-draviṇa-sārasam ucchrayeṣu</l>
+						<l>matta-dvipendra-mada-vāsita-gopureṣu</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>saṃgīta-valgu-ninadeṣu gṛheṣu yasya</l>
+						<l>lakṣmy-aṅganā dhṛtimatī suciraṃ ca reme||</l>
+					</lg>
+				</lg>
+				<lg n="31" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>guptādi-pārthiva kulāmbu-ruha-sthalāni</l>
+						<l>snehādara-praṇaya-sambhrama-kesarāṇi</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>śrīmanty aneka-nṛpa-ṣaṭpada-sevitāni</l>
+						<l>yo 'bodhayad duhitṛ-dīdhitibhir nṛpārkkaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="32" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="13"/>ya<sic>n</sic> daiva-sampannam adīna-ceṣṭaṃ</l>
+						<l>śakti-trayopetam athāsanasthaM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>śeṣair guṇaiḥ pañcabhir apy asāddhyās</l>
+						<l>sāmanta-cūḍāmaṇayaḥ praṇemuḥ||</l>
+					</lg>
+				</lg>
+				<p>
+sayiha bhagavato bhavasyādi-devasya siddhy-ālaye siddha-g<choice><sic>ā</sic><corr>a</corr></choice>ndharvva-rakṣo-gaṇais sevite vividha-niyamaho madīkṣāparair brāhmaṇai<supplied reason="omitted">ḥ</supplied> snātakai<supplied reason="omitted">ḥ</supplied> stūyamāne sadā mantra-vādaiś śubhaiḥ<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="33" met="daṇḍakapracitacaṇḍavegā">
+					<!-- v33. Or: arṇava metre acc. to Gai. -->
+					<lg type="halfverse" n="ab">
+						<l><lb n="14"/>sukṛtibhir avanīśvarair ātma-niśśreyasaṃ</l>
+						<l>prepsubhis sātakarṇyādibhiḥ śraddhayābhyarccite</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>idam uru-salilopayogāśrayaṃ bhūpati</l>
+						<l>kārayām āsa kākusthavarmmā taḍākamma<unclear>haT</unclear></l>
+					</lg>
+				</lg>
+				<lg n="34" met="vasantatilaka">
+					<!-- v34. numbered as 38 by mistake by Gai. -->
+					<lg type="halfverse" n="ab">
+						<l>tasyaurasasya tanaya<unclear>sya</unclear> viśālakīrtteḥ</l>
+						<l><unclear>pa</unclear>ṭṭa-trayārppaṇa-virā<unclear>jita</unclear>cāru-mūrtteḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>śrī-śāntivarmma-nṛpater vvara-śāsana-sthaḥ</l>
+						<l>kubjas sva-kāvyam idam aśmatale lilekha||</l>
+					</lg>
+				</lg>
+				<p>
+namo bhagavate sthāna-kundūra-vāsine mahādevāya<supplied reason="omitted">|</supplied> nandatu sarvva-samantāgato 'yam adhivāsaḥ<supplied reason="omitted">|</supplied> svasti prajābhya iti<supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

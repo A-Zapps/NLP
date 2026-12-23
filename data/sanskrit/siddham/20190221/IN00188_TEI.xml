@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Pauni Charter of Pravarasena II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00188</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<!-- The primary source for this edition is #Kolte_1969 in EI38 (K). Shrimali (Shri) differs in some points, possibly being a reprint of Kolte's edition in VSMA (1967). I only refer to Shri where that edition differs from K. -->
+					<lg n="seal.1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="seal.1"/>vākāṭaka-lalāmasya</l><l><lb n="seal.2"/>krama-prāpta-<space quantity="1" unit="character"/>n<unclear>ṛ</unclear>pa-śriyaḥ|</l>
+							<!-- L.ii. th space is at the centre of the seal, where the bolt attaching the seal to the band is clearly visible in the photograph. -->
+							<!-- L.ii. not transcribed by K, but there is a punctuation sign at the end of the line after the visarga (which is also not transcribed by K). The punctuation sign is a single (or possibly double) horizontal. -->
+						</lg><lg type="halfverse" n="cd"><l><lb n="seal.3"/>rājña<supplied reason="omitted">ḥ</supplied> pravara<unclear>s</unclear>enasya</l><l><lb n="seal.4"/>śāsanaṃ ripu-śāsana<unclear>ṃ</unclear>|</l>
+							<!-- L.iv. Again there is a clear punctuation sign, a single (possibly double) horizontal, at the end of the verse. -->
+						</lg></lg>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1verso"/><lb n="1"/>dṛṣṭa<unclear>M</unclear><supplied reason="omitted">|</supplied> pravarapurā<unclear>T</unclear><supplied reason="omitted">|</supplied> agniṣṭom<unclear>ā</unclear>ptoryyāmokthya-ṣoḍaśy-atirātra-vāja
+						<!-- L1. K reads dṛṣṭaṃ, but there seems to be no anusvāra; there may, however, be a halanta M. -->
+						<!-- L1. of the halanta T, there is only the top and left side of a boxhead around midline height. -->
+						<lb break="no" n="2"/>peya-bṛhaspati-sava-sādyaskra-catur-aśvamedha-yājina<supplied reason="omitted">ḥ</supplied> v<choice><sic>a</sic><corr>i</corr></choice>ṣṇuvṛddha-<unclear>sago</unclear>tra
+						<lb break="no" n="3"/>sya samrāṬ v<surplus>v</surplus>ākāṭakānā<unclear>ṃ</unclear> mahārāja-śrī-pravarasenasya <unclear>sūnoḥ</unclear> sūnoḥ
+						<!-- L3. The halanta Ṭ is a very small subscript character that occupies no horizontal space but comes between mrā and vvā. K reads samrāḍvākāṭakānā, but vvā is clear. In all likelihood K read vvā as ḍvā and ignored the halanta Ṭ. -->
+						<lb n="4"/>atyanta-svā<space type="hole" quantity="3" unit="character"/>mi-mahā-bhairava-bhaktasya <space quantity="1" unit="character"/> aṃsa-bhāra-sa<unclear>ṃ</unclear>niveśita-śi
+						<lb break="no" n="5"/>va-liṃgodvahana-śiva-suparituṣṭa-samutpādita-rāja-vaṃśānā<surplus>ṃ</surplus>m parākra
+						<lb break="no" n="6"/>mādhigata-bhāgīratthy-<choice><sic>ā</sic><corr>a</corr></choice>mala-jala-mūrddh<surplus>n</surplus>ābhiṣiktānā<supplied reason="omitted">ṃ</supplied> daśāśva-medhāva<supplied reason="omitted">bhṛ</supplied>tha-
+						<lb n="7"/>snātānāṃ bhāraśivānāṃ mahārāja-<space quantity="1" unit="character"/>śrī-bhavaṇāga-dauhitrasya<surplus>ḥ</surplus>
+						<!-- L7. The space is to accommondte rddhnā. -->
+						<pb n="2recto"/>
+						<lb n="8"/>gautamī-putrasya putrasya vākāṭakānā<unclear>ṃ</unclear> mahārāja-śrī-rudrasena
+						<lb break="no" n="9"/>sya s<surplus><unclear>s</unclear></surplus>ūno<unclear>ḥ</unclear> <supplied reason="undefined">A</supplied><unclear>tya</unclear>nta-māhe<unclear>śva</unclear>rasya satyārjjava-kār<choice><sic>ū</sic><corr>u</corr></choice>ṇya-śauryya-vikrama-
+						<lb n="10"/>naya-vinaya-māhātmya-dh<choice><sic>i</sic><corr>ī</corr></choice>ma<sic>tv</sic>a-pātra-gata-bhaktitva-dharmma-vijayitva-ma
+						<lb break="no" n="11"/>no-nairmmalyā<space type="hole" quantity="2" unit="character"/><space type="descender" quantity="1" unit="character"/>dibhir guṇais samupetasya <space quantity="1" unit="character"/> varṣa-śatam abhiva
+						<lb break="no" n="12"/>rddhamāna-kośa-daṇḍa-sādhana-sa<surplus>ṃ</surplus>ntāna-putra-pautriṇaḥ yudhiṣṭhira-vṛtter vvā
+						<lb break="no" n="13"/><unclear>kā</unclear>ṭakānāṃ mahārāja-śrī-pṛthiv<choice><sic>i</sic><corr>ī</corr></choice><choice><sic>s</sic><corr>ṣ</corr></choice>e<choice><sic>n</sic><corr>ṇ</corr></choice>asya sūnoḥ bhagavataś cakra
+						<lb break="no" n="14"/><unclear>pā</unclear>ṇe<unclear>ḥ</unclear> p<unclear>r</unclear>asādopā<space type="descender" quantity="1" unit="character"/>rjita<surplus>ḥ</surplus>-śr<choice><sic>i</sic><corr>ī</corr></choice>-samudaya<space type="descender" quantity="1" unit="character"/>sya vākāṭakā<unclear>n</unclear>āṃ
+						<!-- L14. j is not doubled in rjita -->
+						<pb n="2verso"/>
+						<lb n="15"/>mahārāja-śrī <unclear>ru</unclear><supplied reason="undefined">drase</supplied><unclear>nas</unclear>ya sūn<unclear>oḥ</unclear> mahārā<unclear>jā</unclear>dhirāja-śrī-devagu
+						<lb break="no" n="16"/>pta-<supplied reason="undefined">sutā</supplied>yā<unclear>ṃ</unclear> p<unclear>rabhā</unclear><supplied reason="undefined">va</supplied><unclear>t</unclear>ī<supplied reason="undefined">gu</supplied>ptāyā<unclear>m u</unclear><supplied reason="omitted">t</supplied><unclear>pa</unclear><supplied reason="undefined">nna</supplied><unclear>s</unclear>ya śambh<supplied reason="undefined">o</supplied><unclear>f p</unclear>ra<unclear>s</unclear>āda-dhṛt<choice><sic>i</sic><corr>a</corr></choice>-kā
+						<!-- L16. K prints all of l16 as clear, but the first half is actually badly damaged. I mark up what I see in the facsimile. The long ī of prabhāvatī is pretty clear even though most plates spell the name with short i. Shri (but not K) reads prabhāvatiguptām, but yā is also quite clear. The absence of a t in upannasya seems to be true. -->
+						<!-- L17. -->
+						<lb break="no" n="17"/>r<unclear>tta-y</unclear>ugasya <supplied reason="undefined">vākā</supplied>ṭakānā<unclear>m</unclear> para<unclear>ma</unclear>-m<unclear>āheś</unclear>vara-mahārāja-śrī-pra
+						<!-- L17. Like l16, this line is also quite damaged. -->
+						<!-- L17. K reads a superfluous anusvāra after vākāṭakānā, but I see no such thing. The m compounded to the p is, however, visible if not clear. -->
+						<lb n="18"/>varasena<space type="hole" quantity="2" unit="character"/>sya vacanā<supplied reason="omitted">T</supplied><unclear>|</unclear></p>
+					<!-- L18. K reads vacanāḥ, emending to vacanāt. I believe the mark is punctuation; alternatively, it could perhaps be a halanta T. -->
+					<p>
+kṛṣṇāleśāl<unclear cert="low">i</unclear><unclear>ka</unclear><unclear cert="low">ṭa</unclear><unclear>ke</unclear><unclear>|</unclear> <unclear>ai</unclear>hikāmu
+						<!-- L18. K reads kṛṣṇāleśālikaṭakeḥ, deleting the visarga. I accept his readings, which are plausible though far from certain, but prefer to take the following mark as punctuation, not a visarga. -->
+						<lb break="no" n="19"/>ṣmike dharmma-sthāne acalapu<choice><sic>k</sic><corr>r</corr></choice>e<unclear>|</unclear> bhūmi-prativa<unclear>stuṃ ba</unclear>h<unclear>v</unclear>ṛca aupa
+						<!-- L19. I agree with K that acalapuka must have been meant for acalapura. See also l30. -->
+						<!-- L19. I accept K's reading of prativastuṃ, but this is none too clear -->
+						<!-- L19. Note the initial Au. -->
+						<lb break="no" n="20"/>ma<choice><sic>ṇ</sic><corr>n</corr></choice>yava-sagotra-durggāryyāya rājakya<unclear>mā</unclear>nena bhūmer nnivartanāni
+						<lb n="21"/>pañcāś<choice><sic>ā</sic><corr>a</corr></choice>T <space quantity="1" unit="character"/> <choice><sic>dattāḥ</sic><corr>dattāni</corr></choice> saha niveśanena| yato <space type="descender" quantity="1" unit="character"/> smat-<unclear>s</unclear>antakā
+						<!-- L21. The punctuation mark, quite clear at this locus, seems to be three dots one below the other. The two upper ones are elongated horizontally, the lower one vertically; the intent may have been two dots with a dash in between. -->
+						<pb break="no" n="3recto"/>
+						<lb break="no" n="22"/><surplus>kā</surplus>s sarvvāddhyakṣa-niyoga-niyuktā ājñā-sa<surplus>ṃ</surplus>ñcāri-kulaputrādhikṛtā bha
+						<lb break="no" n="23"/>ṭā<choice><sic>c</sic><corr>ś</corr></choice> chātrāś ca vi<choice><sic>g</sic><corr>ś</corr></choice>ruta-pūrvvayājñayājñāpayitavyāḥ<supplied reason="omitted">|</supplied></p>
+					<p>viditam astu va<supplied reason="omitted">ḥ</supplied> ya
+						<lb break="no" n="24"/>th<choice><sic>ai</sic><corr>e</corr></choice>hāsmābhir ātmano dharmmāyur-bbala-vijayaiśvarya-vivṛddhaye ihāmu
+						<lb break="no" n="25"/>tra-hitārttha<space type="hole" quantity="2" unit="character"/>m ātmānugrahāya vaijayike dharmma-sthāne apūrvva-
+						<lb n="26"/>dat<supplied reason="omitted">t</supplied>yā udaka-pūrvvam atisṛṣṭaḥ<supplied reason="omitted">|</supplied> athāsyocitā<choice><sic>ṃ</sic><corr>n</corr></choice> pūrvva-rājānumatā<choice><sic>ṃ</sic><corr>n</corr></choice>
+						<lb n="27"/>cāturvv<choice><sic>e</sic><corr>ai</corr></choice>dya-grāma-maryyādā-<choice><sic>parihārārtthaṃ</sic><corr>parihārān</corr></choice> k<unclear>ī</unclear>rttayāmas<supplied reason="omitted">|</supplied> tad yathā a-kara-
+						<lb n="28"/>dāy<unclear>ī</unclear> <space quantity="1" unit="character"/> a-bhaṭa-cch<choice><sic>a</sic><corr>ā</corr></choice>tra-prāveśyaḥ a-pāraṃpara-go-balīvarddaḥ a-
+						<pb n="3verso"/>
+						<lb n="29"/><supplied reason="omitted">pu</supplied>ṣpa-kṣ<choice><sic>i</sic><corr>ī</corr></choice>ra-sa<supplied reason="omitted">ṃ</supplied>dohaḥ a-cārāsana-carmmāṅgāraḥ a-lavaṇa-kinva-k<unclear>r</unclear>e
+						<!-- L29. kre at the end of the line is not properly formed: it's kṛ instead of kr, with an e mātrā added. -->
+						<lb break="no" n="30"/>ṇi-khanakaḥ sarvva-viṣṭi-pa<unclear>r</unclear>ihā<unclear>r</unclear>a-parihṛta<unclear>ḥ</unclear> sa-nidhiḥ sopanidhi<supplied reason="undefined">ḥ</supplied>
+						<!-- L30. Note that the spelling is in fact viṣṭi, not veṣṭi. -->
+						<!-- L30. K comments that the r-s of parihāra are actually k-s. The inscription is unclear here and may be a correction, perhaps from parihṛta to parihāra. The r-s may indeed have cross strokes (compare puka in l19). Shri does not have this comment; K may have added it to his EI edition to add weight to his emendation of puka to pura above. -->
+						<lb n="31"/>sa-k<choice><sic>li</sic><corr>ḷ</corr></choice>pt-opak<choice><sic>li</sic><corr>ḷ</corr></choice>pta ācandr-āditya-kāl<unclear>ī</unclear>yaḥ putra-pautrānugām<choice><sic>i</sic><corr>ī</corr></choice>|
+						<!-- L31. K reads °ānugāmi(kaṃ), saying the last character was "engraved without the vertical daṇḍa" (Shri reads the same but lacks the comment). Adding a vertical (even a hooked one) would not turn this mark into kaṃ. It consists of a pair of dots (very short horizontals), with a longer horizontal between them. What K sees as an anusvāra is in my opinion a random dot; there is another one just like it to the left. (Actually, the two together may be a mark to call for correction). Anyway, I'm convinced the mark is punctuation. -->
+						<lb n="32"/>bhuñjat<choice><sic>ā</sic><corr>o</corr></choice> na <space type="hole" quantity="2" unit="character"/> kenaci<supplied reason="omitted">d</supplied> vyāghāta<unclear>ḥ</unclear> karttavyaḥ <space quantity="1" unit="character"/> <unclear>sa</unclear>rvva-kri<unclear>yā</unclear>bhis saṃrakṣita
+						<lb n="33"/>vya<supplied reason="omitted">ḥ</supplied> <choice><sic><unclear>m</unclear></sic><corr>p</corr></choice>ar<choice><sic>ī</sic><corr>i</corr></choice>varddhayitavyaś ca| yaś=c-āsmac-chāsanam agaṇayamāna<supplied reason="omitted">ḥ</supplied> svalpām api
+						<!-- L33. Not that it matters much, but K reads pari, though the first character does not look like pa and the second is more likely rī. The first seems to be ma, which may have been derived from a malformed fpa. Also, va may be a subsequent insertion. rīvarddha is squeezed together very much. -->
+						<!-- L33. The punctuation mark is, again clearly, a pair of dots with a dash between them. -->
+						<lb n="34"/>paribādhā<supplied reason="omitted">ṃ</supplied> kuryyā<supplied reason="omitted">t</supplied> <choice><sic>kārayita</sic><corr>kārayeta</corr></choice> vā tasya brāhmaṇair vvedita<unclear>sya sa</unclear>daṇḍaṃ nigrahaṃ
+						<!-- L34. K reads the t of kuryyāt as original, and there may indeed be a tkā ligature, but I think plain kā is more likely. -->
+						<lb n="35"/>kuryyāma<supplied reason="omitted">|</supplied> asmi<supplied reason="omitted">ṃ</supplied>ś ca dharmmāda<choice><sic>dhi</sic><corr>ra</corr></choice>karaṇ<choice><sic>a</sic><corr>e</corr></choice> at<choice><sic>i</sic><corr>ī</corr></choice>tāneka-rāja-datt<choice><sic><unclear>ā</unclear></sic><corr>a</corr></choice>-saṃcinta
+						<pb break="no" n="4recto"/>
+						<lb break="no" n="36"/>na-paripālana<supplied reason="undefined">ṃ</supplied> kṛta-puṇyānukī<supplied reason="undefined">r</supplied>ttana-parihārā<supplied reason="undefined">r</supplied>ttha<supplied reason="undefined">ṃ</supplied> na k<supplied reason="undefined">īr</supplied>ttay<unclear>ā</unclear>ma<supplied reason="omitted">ḥ|</supplied>
+						<lb n="37"/>vyāsa-gītau cātra ślokau pramāṇ<choice><sic>i</sic><corr>ī</corr></choice>-karttavy<unclear>au|</unclear></p>
+					<!-- L37. K prints an original double daṇḍa after karttavyau. I cannot make out a punctuation sign here, but I accept that there is one. -->
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><supplied reason="undefined">sva</supplied>-<unclear>da</unclear>t<unclear>t</unclear>āṃ para-dattām vā<surplus><unclear>ṃ</unclear></surplus></l><l><lb n="38"/>yo hareta vasundharāṃ</l>
+							<!-- L37. K reads paradattāvvāṃ. I'm certain the last character is mvā; there does indeed seem to be an anusvāra above it. -->
+						</lg><lg type="halfverse" n="cd"><l>gav<choice><sic>a</sic><corr>ā</corr></choice>ṃ śata-saha<supplied reason="omitted">sra</supplied>sya</l><l>hantu<unclear>r ha</unclear>rati duṣkṛtaṃ<unclear>|</unclear></l>
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="39"/>ṣaṣṭiṃ va<unclear>rṣa</unclear>-<space type="hole" quantity="2" unit="character"/>sahasrāṇi</l><l>svargge modati bhūmi-daḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>ācchettā<lb n="40"/>c ānumantā <surplus>c</surplus>ca|</l><l>tāny eva narake vased iti||</l>
+							<!-- L40. The punctuation mark after iti may be a short double vertical (at midline height), but it seems also to have horizontal components. It could even be a small box, or a box with a tail to the right. -->
+						</lg></lg>
+					<p>saṃvatsare dvātri<supplied reason="omitted">ṃ</supplied>śe
+						<lb n="41"/><num value="32">30 2</num> jyaiṣṭha-māsa-kṛṣṇa-pakṣa-tṛtīyāyāṃ senāpatau <unclear>mā</unclear>
+						<!-- L41. K reads jyeṣṭha; I think the vowel is ai. -->
+						<lb break="no" n="42"/>dhappe likhitaṃ śāsanaM||
+						<!-- L42. The halanta M is a simplified, but almost full-size character without a boxhead. -->
+						<!-- L42. The closing punctuation is similar to the one in l40, sort of boxy, but this one is more like a triangle. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

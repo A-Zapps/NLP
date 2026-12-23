@@ -1,0 +1,25 @@
+[sample] 100 held-out queries (id % 10 == 3, region_sub + valid dates, clean text 25..767)
+[progress] 10/100 top1=0.400 mean_date_err=21.5y (last 2.24s)
+[progress] 20/100 top1=0.500 mean_date_err=17.6y (last 0.13s)
+[progress] 30/100 top1=0.500 mean_date_err=12.8y (last 0.07s)
+[progress] 40/100 top1=0.500 mean_date_err=12.7y (last 0.07s)
+[progress] 50/100 top1=0.600 mean_date_err=13.9y (last 0.21s)
+[progress] 60/100 top1=0.567 mean_date_err=12.4y (last 0.13s)
+[progress] 70/100 top1=0.514 mean_date_err=19.2y (last 0.08s)
+[progress] 80/100 top1=0.575 mean_date_err=20.3y (last 0.09s)
+[progress] 90/100 top1=0.611 mean_date_err=18.5y (last 0.15s)
+[progress] 100/100 top1=0.610 mean_date_err=18.8y (last 0.06s)
+
+=== Attribution summary ===
+  n_queries: 100
+  province_top1_accuracy: 0.61
+  province_top5_accuracy: 0.78
+  date_mean_error_years: 18.754
+  date_median_error_years: 1.204
+  date_in_range_rate: 0.47
+  date_mean_error_mode_years: 19.1
+  date_median_error_mode_years: 1.0
+  seed: 42
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\attribution_eval.csv
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\attribution_summary.csv

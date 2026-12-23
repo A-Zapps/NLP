@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Lomasa Risi Cave Inscription of Anantavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00152</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/><g type="mangala"/>
+						<!-- The marginal mangala symbol is before the beginning of line 3, crammed between the arch at the top and the character kā. It is a dextrorse spiral resembling a figure 6. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<lg n="1" met="sragdharā">
+						<lg type="halfverse" n="ab">
+							<l><lb n="1"/>bhūpānā<supplied reason="omitted">ṃ</supplied> maukharīṇāṃ kulam atanu-guṇo laṃ-cakārātma-jātyā|</l>
+							<!-- The punctuation mark after 1a is a short horizontal; so are others transcribed below as a single daṇḍa. -->
+							<l>śrī-śārdūlasya yo bhūj jana-hṛdaya-haro nantavarmmā su-puttraḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="2"/>kṛṣṇasyākṛṣṇa-kīrttiḥ pravaragiri-guhā-saṃśritaṃ viṃvam etaT</l>
+							<l>mūrtt<subst><del rend="corrected">i</del><add place="overstrike">aṃ</add></subst> loke yaśa<supplied reason="omitted">ḥ</supplied> svaṃ racitam iva mudācīkarat kāṃtimat saḥ||</l>
+							<!-- The punctuation mark at the end of v1 is a double vertical, as are others transcribed as a double daṇḍa. -->
+						</lg></lg>
+					<lg n="2" met="śārdūlavikrīḍita">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="3"/>kālaḥ śattru-mahī-bhujāṃ praṇayinā<sic>ṃ I</sic>cchā-phalaḥ pādapo|</l>
+							<!-- Note the anusvāra and initial I at the caesura in 2a. -->
+							<l>dīpaḥ kṣattra-kulasya naika-samara-vyāpāra-śobhāvataḥ</l>
+						</lg><lg type="halfverse" n="cd"><l><lb n="4"/>kāntā-citta-haraḥ smara-pratisamaḥ pātā vabhūva kṣiteḥ</l>
+							<l>śrī-śārdūla iti pratiṣṭhita-yaśā<supplied reason="omitted">ḥ</supplied> sāmanta-cūḍāmaṇiḥ||</l>
+						</lg></lg>
+					<lg n="3" met="śārdūlavikrīḍita">
+						<lg type="halfverse" n="ab">
+							<l><lb n="5"/>utpakṣmānta-vilohitoru-tarala-spaṣṭeṣṭa-tārāṃ ruṣā|</l>
+							<l>śrī-śārdūla-nṛpaḥ karoti viṣamāṃ yattra sva-dṛṣṭiṃ rip<choice><sic>o</sic><corr>au</corr></choice>|</l>
+							<!-- The end of 3b seems to be the only place where we have an actual punctuation mark at a half-verse. -->
+						</lg><lg type="halfverse" n="cd"><l><lb n="6"/>tattrākarṇṇa-vikṛṣṭa-śārṅga-śaradhi-vyastaś śaro <choice><sic>t</sic><corr>n</corr></choice>tāvahaḥ</l>
+							<l>tat-puttrasya pataty ananta-sukha-dasyānantavarmma-śruteḥ||</l>
+						</lg></lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (5) Charter of Bhuluṇḍa, Year 54</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00505</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+valkh<choice><sic>a</sic><corr>ā</corr></choice>ḥ parama-bhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpayati
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya valkhā<supplied reason="omitted">yā</supplied>
+						<!-- L2. RT: evasmat. -->
+						<!-- L2. Retaining RT's emendation valkhāyām, but once we emend, perhaps sya should also be emended to syāṃ. -->
+						<lb break="no" n="3"/>
+m eva bhojikā-bhaṭṭa-bandhulā-pratiṣṭhāpitaka-bappapiśācadevasya pūrvva-bhujyamā
+						<lb break="no" n="4"/>
+nakaṃ vibhītakagarttā-grāmasyārddhaṃ devāgrāhāram a-cāṭa-bhaṭa-prāveśyam ācandrā<sic>rk</sic>a-
+						<lb n="5"/>
+tārakā-kālī<del>n</del>yaṃ devasya bali-caru-satra-dhūpa-gandha-mālyopayojyam idānī
+						<!-- L5. RT: kalī. -->
+						<lb break="no" n="6"/>
+m asmābhir anujñātam uc<choice><sic>a</sic><corr>i</corr></choice>tayā devāgrāhāra-bhuktyā pāśupata-deva-prasāda<supplied reason="omitted">kā</supplied>
+						<lb break="no" n="7"/>
+dyān<choice><sic>ya</sic><corr>ā</corr></choice>ṃ devatārttham u<choice><sic>y</sic><corr>p</corr></choice>abhuñjatāṃ kṛṣ<choice><sic>ā</sic><corr>a</corr></choice>tā<supplied reason="omitted">ṃ</supplied> ca sarvvair evāsmadīyai<supplied reason="omitted">ḥ</supplied> samanuma
+						<!-- L7 RT: evasmadīyai -->
+						<lb break="no" n="8"/>
+ntavyaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+gomika dūtakaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="54">50 4</num> vaiśākha śu <num value="3">3</num><supplied reason="omitted">|</supplied> bhagavac-chiṣ<choice><sic>ṭh</sic><corr>ṭ</corr></choice>ān adhikṛtaḥ<supplied reason="omitted">|</supplied>
+						<!-- L8. RT: dutakam; vaiśākha su; bhagavac-chiṣṭhan-adhikritaḥ, em. bhagavac-chiṣṭan-adhikritaḥ (sic). I retain what I believe was the intent of RT's emendation. They translate "[This grant is] to be administered by the good [devotees] of Bhagavat (i.e. Lord Nārāyaṇa)." They are probably right, but compare also IN00508:8. -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° couterclockweise.. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

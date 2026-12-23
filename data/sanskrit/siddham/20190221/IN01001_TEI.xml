@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Rithapur Charter of Bhavattavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01001</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!--Rithapur/ Ṛiddhapur copper plates of Bhavattavarman.
+Typed in from:
+Gupte, Y.R., 'Rithapur plates of Bhavattavarman',
+Epigraphia Indica, vol. XIX, (1927-28), pp. 100-104.
+The ID is arbitrary and might change. -->
+				<pb n="1verso"/>
+				<p>
+					<lb n="1"/>siddha<unclear>M</unclear>||
+svasti<supplied reason="omitted">|</supplied> nandivarddhanāT<supplied reason="omitted">||</supplied> maheśvara-mahāsenātisṛṣṭa-
+					<lb n="2"/>rājya-vibhavaḥ nala-nṛpa-vaṃśa-prasūtaḥ
+tri-patākā-dhvajaḥ śrī-mahārāja-
+					<lb n="3"/>bhavatta-varmmā
+kadamba-giri-grāme <subst><del rend="corrected"><unclear>p</unclear></del><add place="overstrike">b</add></subst>rāhmaṇa-purog<unclear>āN</unclear>
+					<!--b seems to be a correction from p -->
+samaha<surplus>r</surplus>ttara-
+					<!--The [general] Ed.'s FN: "The plate reads samahartta(tta)r[ā]N, N being incised below RĀ." -->
+					<lb n="4"/>kuṭumb<choice><sic>ī</sic><corr>i</corr></choice>naḥ samājñāpayati<supplied reason="omitted">|</supplied>
+				</p>
+				<p>
+yūyam asmābhiḥ bhagavataḥ prajāpat<choice><sic>i</sic><corr>e</corr></choice>ḥ
+				</p>
+				<p>
+					<lb n="5"/>prasāda-siddha-kṣetre gaṅgā-yamunayos saṃvv<choice><sic>ai</sic><corr>e</corr></choice>dye prayāga-sthitair udaka-pūrvvakaṃ
+					<pb n="2recto"/>
+					<lb n="6"/>mama cācap<choice><sic>ī</sic><corr>i</corr></choice>
+					<!-- I am not sure if I understand cācapī. FN. 5 here says, probably with reference to (pi): "Superfluous." This probably means that the ()s here mean: deleted by the editor. The [general] Ed. adds: "Or perhaps APICA is meant."-->
+					<!--BD: I'm not sure what the "superfluous" is meant to apply to, but I think it concerns the whole cācapī thing, which the editor suggests may have been meant for api ca. I think both are wrong, and we have the queen's name here. (I have no idea if the name of this guy's queen is attested anywhere - I may be completely wrong.) Both the c-s in cācapī could well be v-s (actually I think v is more likely than c), and the p could be ṣ, though p is more likely. We may or may not have ca between mama and the beginning of c. Neither combination yields a very convincing name, but perhaps mama+ca+āvuṣī is the least implausible. -->
+bhaṭṭ<choice><sic>a</sic><corr>ā</corr></choice>rikāyāś ca d<choice><sic>a</sic><corr>ā</corr></choice><surplus>ṃ</surplus>mpa<surplus>ṃ</surplus>tyasyāsmākam anugrahārttha<choice><sic>M</sic><corr>ṃ</corr></choice> parāśara-sa
+					<lb n="7" break="no"/>gotrāya mātrāḍhyāryyāya putrāṇāṃ cāsyāṣṭānā<sic>M</sic> yathā devāryyasya
+					<!--BD: Minimal correction, M to ṃ. Also, I would not correct, only flag as sic. -->
+					<lb n="8"/>deva<add place="below">da</add>ttāryyasya.
+					<!--"DA is added below the line by way of interlineation. The two horizontal lines in the margin may be noticed." = numeral 2 used for foliation-->
+kumāradattāryyasya <choice><sic>vi</sic><corr>vī</corr></choice>radattāryyasya vasuda
+					<lb n="9" break="no"/>ttāryyasya <choice><sic>go</sic><corr>gau</corr></choice>ridattāryyasya dhruvadattāryyasya durgga<choice><sic>tthā</sic><corr>dattā</corr></choice>ryyasya cety evaM
+					<!--BD: I disagree with the editor though; I think it's probably the same as in devadatta above: it isn't ttha, but tta with a da added below. But the facsimile is unclear so I'm not sure.) -->
+					<lb n="10"/>ātma-navamāya mātrāḍhyāryyāya
+da<choice><sic>ttā</sic><corr>tto</corr></choice> yata eteṣāM brāhmaṇā<supplied reason="omitted">nā</supplied><sic>M</sic> vi
+					<!-- Is the last one really "omitted"? -->
+					<!--BD: UNIMPORTANT: I disagree with the editor's correction of dattā to datto. The grammatical subject is yūyam in l4 above, not a supplied "ayaṃ grāmaḥ". -->
+					<!--BD: Funny how the editor does not correct eteṣāM to eteṣāṃ, but corrects the following M to ṃ. -->
+					<!--end of side 01 of plate 02-->
+					<pb n="2verso" break="no"/>
+					<lb n="11" break="no"/>ṣa<unclear>yo</unclear>citāḥ hira<choice><sic>ṇya</sic><corr>ṇyā</corr></choice>dayaḥ sarvva-pratyāyāḥ dātavyāḥ śuśrūṣā <choice><sic>cca</sic><corr>ca</corr></choice> kartta-
+					<lb n="12" break="no"/>vyā||
+					<!-- || here stands for a double horizontal line in the inscription.-->
+				</p>
+				<p> eṣa ca grāmaḥ ācandra-tārikayā sthityā sarvva-kara-visarjjitaḥ <choice><sic>ā</sic><corr>a</corr></choice>bha
+					<lb n="13" break="no"/>ṭa-praveśaḥ avahaḥ aśulk<choice><sic>ai</sic><corr>a</corr></choice>ḥ sarvva-vāda-par<choice><sic>ī</sic><corr>i</corr></choice>hīnaḥ ciñcāla-pa
+					<!--BD: FYI. This is very interesting, I've never seen the like. The reading aśulkaiḥ is incorrect (but since that's what the editor reads, your text is fine, except that I'd use minimal correction). It's actually aśuklaḥ, and in addition to what looks like an ai mātrā, there's also a curving line below it. I think that these curves above and below the character must have been proofreader's marks, meaning that kla should be inverted to lka. (Please leave my note in your final version.) -->
+					<lb n="14" break="no"/>lāśa-padraka-maryyādayā na <add place="below">ki</add>ñcid vaktavyaḥ<supplied reason="omitted">||</supplied> yo vā kaś <choice><sic>ci lo</sic><corr>cil lo</corr></choice>bhād rāgād vā kara-
+					<!--BD: The correction of kaści lobhād is a tricky one, and subjective. I would probably just add an l BEFORE the original l, but possibly I'd put the whole of kaści (which I would not space, like kiñcid above) within the correction, along with the whole of lobhād. Or, to vacillate further, perhaps I would correct by adding a halanta T after kaścit, assuming that the original scribe had intended that, without saṃdhi. -->
+					<lb n="15"/>pravarttanaṃ bhūmi-lo<choice><sic>pa</sic><corr>paṃ</corr></choice> <choice><sic>vvā</sic><corr>vā</corr></choice> kuryyāT sa pañcabhir mmahā-pātakais saṃyukto bha
+					<lb n="16" break="no"/>veT<supplied reason="omitted">|</supplied> asmābhiś ca sa-daśa-nivarttanikaḥ sa-halaḥ sa-vāṭakaḥ
+					<pb n="3recto"/>
+					<lb n="17"/>grāmo yaM dattaḥ yata etadarttha<sic>M</sic> na <choice><sic>ka</sic><corr>ke</corr></choice>na ciT kiñ ciT vaktavyaḥ<supplied reason="omitted">|</supplied> <choice><sic>si</sic><corr>sī</corr></choice>mā cāsya
+					<lb n="18"/>grāmasya uttareṇa parvvataḥ viṣaya<choice><sic>si</sic><corr>sī</corr></choice>māntiko karmmantakena saha mā-
+					<lb n="19" break="no"/>luka-virakaḥ madhuka-lati<add place="below">kā</add> piṇḍiraka-vṛkṣeṇa bakasāmala<choice><sic>kaM</sic><corr>kaṃ</corr></choice> trimandara
+					<lb n="20" break="no"/>ś ca virakaḥ rājya<choice><sic>si</sic><corr>sī</corr></choice>meti<supplied reason="omitted">||</supplied>
+					<!--TODO One verse in āryā metre from aikādaśetha below,
+(how to separate it?)
+but svamukhājñāyā- should be retained (original/authentic?)
+- - . - . - - - . . - - . . . . - - - 30
+. . - . - . . . - . . . . - - . - - . 26/27 -->
+					<!-- BD: This is a bit messy, but some of the mess is the editor's.
+2. He is wrong, the correct reading is ekādaśe (with full vowel e), not caikādaśe. The yā, which is above the e, may perhaps go here (as an introduction before the verse), but I think that is unlikely. All interlinear corrections so far have been BELOW, not ABOVE the place where they go. I can't find a good place for yā in the previous line, but I still think that is more likely than that it belongs in this line. Perhaps the intended reading was madhuka-latikayā, i.e. this yā goes with the kā preceding it, and that kā was meant to be ka.
+4. IMPORTANT. The verse needs full verse markup as per the input guide.
+6. For svamukhājñāyā, type and mark up the original and the correction as you would normally (correcting only the wrong ā to a). The original is unmetrical, but that is OK. ALSO, yā is an insertion below the line and needs markup. (Ah, now I see. It is what the general editor notes, saying it looks like sā. The text's editor just printed yā, forgetting to note that it's below; the journal editor noted that there's something below, but didn't notice that there is no yā in the line.)
+-->
+yā</p>
+				<!-- To decide where this yā goes! -->
+				<lg n="1" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l><choice><sic>cai</sic><corr>e</corr></choice>kādaśe tha varṣe kārttika-māsasya bahula-
+							<lb n="21"/>saptamyāM</l>
+					</lg>
+					<lg type="halfverse" n="cd"> <l>sva-mukhājñ<choice><sic>ā</sic><corr>a</corr></choice>yābhilikhi<choice><sic>taḥ</sic><corr>tā</corr></choice>
+							<!-- "YĀ is written above the line." -->
+							<!--"A letter like SĀ seems to be written below the symbol for BHI, apparently as a correction. Ed." -->
+							<!-- BD: I disagree with the editor about emending taḥ to tā: he only does that because he wants to read yā at the beginning of this verse. Reading that yā elsewhere (even if I don't know where) also makes it unnecessary to emend here.
+-->
+rahasi niyukte<choice><sic>ṇa</sic><corr>na</corr></choice> cullena|| </l>
+					</lg>
+				</lg>
+				<p>
+śrī-mahārā-
+					<lb n="22" break="no"/>jārtthapati-bhaṭṭārakeṇa ātmanaḥ mātā-pitroḥ puṇya-kīrtti-varddhana-dharmma-sthān<choice><sic>a</sic><corr>aṃ</corr></choice>
+					<!--end of side 01 of plate 03-->
+					<pb n="3verso"/>
+					<lb n="23"/><unclear>putrāṇāṃ aṣṭāṇā</unclear><unclear>m ā</unclear>candrārkka-sthiti-kā<unclear>li</unclear>ka<choice><sic>ś ca</sic><corr>m a</corr></choice><unclear>vi</unclear>cālyaṃ bhavatv iti ātma-
+					<!--"The correct reading seems to be kā[li]kama[vi] cālyaṃ bhavatv iti - Ed." -->
+					<lb n="24"/><choice><sic>na</sic><corr>nā</corr></choice> āryyaka-pāda-prasādānugṛhītena tā<choice><sic>mbra</sic><corr>mra</corr></choice>-śāsanam etaT kāritam i-
+					<lb n="25" break="no"/>ti<supplied reason="omitted">||</supplied> svasti go-brāhmaṇa-prajābhyaḥ</p>
+				<p>
+siddhir <choice><sic>astuḥ</sic><corr>astu</corr></choice>||
+					<lb n="26"/>paddo<choice><sic>pa</sic><corr>pā</corr></choice>dhyāya-putrasya putreṇa boppadeve<choice><sic>ṇa</sic><corr>na</corr></choice> kṣatam ida<supplied reason="omitted">M</supplied>
+				</p>
+				<!--Is it kṛtam ida[M*]?-->
+			</div>
+		</body>
+	</text>
+</TEI>

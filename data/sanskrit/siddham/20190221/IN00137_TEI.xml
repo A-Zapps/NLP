@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Badva Yūpa Inscription of Balasiṃha</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00137</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>kritehi <num value="295">200 90 5</num> phalguṇa-śuklasya pañce di śri-mahā-senāpate<supplied reason="omitted">ḥ</supplied> mokhare<supplied reason="omitted">ḥ</supplied> <lb n="2"/>bala-puttrasya balasiṃh<choice><sic>ā</sic><corr>a</corr></choice>sya yū<choice><sic>ṣ</sic><corr>p</corr></choice>aḥ<supplied reason="omitted">|</supplied> tri-rāttra-saṃmitasya dakṣiṇyaṃ gavāṃ saha<sic>ṣ</sic>raM<supplied reason="omitted">|</supplied><unclear><g type="closer"/></unclear>
+					<!-- Unlike IN00135 and IN00136 this inscription does not begin with siddham, and it has a halanta M (reduced subscript, possibly with a line above) at the end. Altekar does not report a closer symbol, but there does seem to be one, consisting of two concentric triangles, roughly equilateral, point up, character body size. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

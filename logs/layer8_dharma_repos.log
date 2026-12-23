@@ -1,0 +1,114 @@
+public repos: 63
+
+name                                       size license        branch     archived
+tfd-nusantara-philology                 2977523 CC-BY-4.0      master     False
+project-documentation                   1671875 CC-BY-4.0      master     False
+dharma                                   317150 None           master     False
+south-indian-inscriptions                208022 None           master     False
+tfc-khmer-epigraphy                      159508 CC-BY-4.0      master     False
+tfc-campa-epigraphy                      120883 CC-BY-4.0      master     False
+tfd-sanskrit-philology                   115881 CC-BY-4.0      master     False
+odia-mahabharata                          80417 None           master     False
+bibliography                              78692 None           master     False
+tfb-vengicalukya-epigraphy                73589 CC-BY-4.0      master     False
+digital-areal                             56541 CC-BY-4.0      main       True
+relaxng                                   56051 NOASSERTION    master     False
+tfa-pallava-epigraphy                     37586 CC-BY-4.0      master     False
+arie                                      28829 None           main       False
+tfc-nusantara-epigraphy                   22484 CC-BY-4.0      master     False
+tfb-ec-epigraphy                          17907 CC-BY-4.0      master     False
+tfa-sii-epigraphy                         17448 CC-BY-4.0      master     False
+mdt-editor                                15100 None           main       False
+tfb-bengalcharters-epigraphy              12994 CC-BY-4.0      master     False
+tfb-maitraka-epigraphy                    12732 CC-BY-4.0      master     False
+erc-dharma.github.io                      10903 None           main       False
+test                                      10675 None           master     False
+tfa-tamilnadu-epigraphy                    8351 CC-BY-4.0      master     False
+tfa-kotumpalur-epigraphy                   6510 CC-BY-4.0      master     False
+tfb-eiad-epigraphy                         6196 CC-BY-4.0      master     False
+tfb-telugu-epigraphy                       5536 CC-BY-4.0      master     False
+tfb-somavamsin-epigraphy                   5236 CC-BY-4.0      master     False
+tfb-daksinakosala-epigraphy                4554 CC-BY-4.0      master     False
+tfb-satavahana-epigraphy                   4449 CC-BY-4.0      master     False
+tfa-melappaluvur-kilappaluvur-epigraphy     4194 CC-BY-4.0      master     False
+mdt-texts                                  3708 CC-BY-4.0      main       False
+tfb-badamicalukya-epigraphy                3554 CC-BY-4.0      master     False
+tfa-cirkali-epigraphy                      3205 CC-BY-4.0      master     False
+BESTOW                                     2735 CC-BY-4.0      master     False
+tfa-cempiyan-mahadevi-epigraphy            2411 CC-BY-4.0      master     False
+tfa-pandya-epigraphy                       2368 CC-BY-4.0      master     False
+tfa-tiruvavatuturai-epigraphy              1885 CC-BY-4.0      master     False
+tfb-kalyanacalukya-epigraphy               1292 CC-BY-4.0      master     False
+tfa-uttiramerur-epigraphy                  1246 CC-BY-4.0      master     False
+tfc-pyu-epigraphy                          1163 None           master     False
+tfb-gangaeast-epigraphy                     854 CC-BY-4.0      master     False
+tfb-paramara-epigraphy                      834 None           master     False
+mdt-authorities                             777 CC-BY-4.0      main       False
+tfa-accalpuram-epigraphy                    659 CC-BY-4.0      master     False
+tfb-kanaganahalli-epigraphy                 608 None           master     False
+tfa-tamil-outside-TN-epigraphy              563 CC-BY-4.0      master     False
+varia-epigraphy                             551 None           master     False
+mdt-artefacts                               210 CC-BY-4.0      main       False
+tfb-bengalded-epigraphy                     158 CC-BY-4.0      master     False
+tfb-sailodbhava-epigraphy                   157 CC-BY-4.0      master     False
+tfa-pondicherry-epigraphy                   131 None           master     False
+tfb-tunga-epigraphy                         115 None           master     False
+tfb-bhaumakara-epigraphy                    109 CC-BY-4.0      master     False
+tfb-parivrajaka-epigraphy                   101 CC-BY-4.0      master     False
+tfb-earlywesterndeccan-epigraphy             89 None           master     False
+tfb-nandodbhava-epigraphy                    51 None           master     False
+tfb-arakan-epigraphy                         47 CC-BY-4.0      master     False
+tfb-nalodbhava-epigraphy                     41 None           master     False
+tfb-rastrakuta-epigraphy                     18 CC-BY-4.0      master     False
+mdt-surrogates                               18 CC-BY-4.0      main       False
+tfb-licchavi-epigraphy                       17 CC-BY-4.0      master     False
+tfb-visnukundin-epigraphy                    17 CC-BY-4.0      master     False
+tfa-tiruvannamalai-epigraphy                  0 None           master     False
+
+=== HEAD commits for epigraphy repos ===
+project-documentation: branch=master commit=f4496f73d391fd16e5d2b2c7486021209ce62402 date=2026-11-21T15:32:36Z license=CC-BY-4.0
+tfa-accalpuram-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-cempiyan-mahadevi-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-cirkali-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-kotumpalur-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-melappaluvur-kilappaluvur-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-pallava-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-pandya-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-pondicherry-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-sii-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-tamil-outside-TN-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-tamilnadu-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-tiruvannamalai-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-tiruvavatuturai-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfa-uttiramerur-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-arakan-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-badamicalukya-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-bengalcharters-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-bengalded-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-bhaumakara-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-daksinakosala-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-earlywesterndeccan-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-ec-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-eiad-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-gangaeast-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-kalyanacalukya-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-kanaganahalli-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-licchavi-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-maitraka-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-nalodbhava-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-nandodbhava-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-paramara-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-parivrajaka-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-rastrakuta-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-sailodbhava-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-satavahana-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-somavamsin-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-telugu-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-tunga-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-vengicalukya-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfb-visnukundin-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfc-campa-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfc-khmer-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfc-nusantara-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+tfc-pyu-epigraphy: FAILED HTTP Error 403: rate limit exceeded
+varia-epigraphy: FAILED HTTP Error 403: rate limit exceeded

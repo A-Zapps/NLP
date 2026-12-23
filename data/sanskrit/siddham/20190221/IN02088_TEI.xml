@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Thimi Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02088</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<!--The upper part of the rubbing is completely illegible, says Gnoli. Should we indicate this?-->
+<lb n="1"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> rayādipra <gap reason="illegible" precision="low" quantity="18" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> paścime ni <gap reason="illegible" precision="low" quantity="18" unit="character"/>
+<lb n="3"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="4"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> me pra <gap reason="illegible" precision="low" quantity="19" unit="character"/>
+<lb n="5"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> yam eta <gap reason="illegible" precision="low" quantity="18" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> taś ca paścimena ca tade <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> d antareṇāpi te <gap reason="illegible" precision="low" quantity="1" unit="character"/> māpra <gap reason="illegible" precision="low" quantity="13" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> khātam pallī tato yāva <gap reason="illegible" precision="low" quantity="13" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> gra <gap reason="illegible" precision="low" quantity="1" unit="character"/> ka <gap reason="illegible" precision="low" quantity="3" unit="character"/> viṣṭi-manuṣya-saṃbandhena prativarṣaṃ yat purāṇa-śata <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> bhya eva grāmīṇair dātavyam rāja-kulīya-vyavasāyibhis tu na kadācid <supplied reason="undefined">anyathā</supplied>
+<lb n="11"/><supplied reason="undefined">karta</supplied>vyaṃ ye tu kecid asmat-pāda-prasādopajīvino pare cānyathā ku<supplied reason="omitted">r</supplied>yu<supplied reason="omitted">ḥ</supplied> kārayeyu<supplied reason="undefined">r vā</supplied>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> taran na kṣamyante bhaviṣyadbhir api vasudhādhipatibhir ātmanaḥ karuṇātiśayam <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="13"/>pūrva-pārthiva-praṇīto <supplied reason="omitted">'</supplied>yaṃ dāna-dharma-setur iti tad-gauravāt samyag evānupālīyas tathā <supplied reason="undefined">coktaṃ</supplied>
+<!--L13.  L. has anupāleyas -->
+</p>
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><lb n="14"/>pūrva-dattām dvijātibhyo</l>
+<l>yatnād rakṣa yudhiṣṭira|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>mahīm mahī-bhujāṃ śreṣṭha</l>
+<l>dānāc chreyo <supplied reason="undefined">nupā</supplied> <lb n="15" break="no"/>lanaṃ||</l>
+</lg>
+</lg>
+<lg n="2" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l>
+<l>svarge modati bhūmīdaḥ</l>
+<!--v2b. What do the () do in Gnoli here? Is it a daṇḍa? CHECK -->
+</lg>
+<lg type="halfverse" n="cd">
+<l>ākṣeptā cānumantā ca</l>
+<l>tā<supplied reason="undefined">vanti</supplied> <lb n="16"/>narake vaset||</l>
+</lg>
+</lg>
+<p>
+iti svayam ājñā dūtakaś cātra rāja-putra-jayadevaḥ| saṃ<supplied reason="undefined">vaT</supplied> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="17"/>āśva-yuje kṛṣṇa-ṣaṣṭhyā<supplied reason="undefined">ṃ</supplied>
+</p>
+</div>
+</body>
+</text>
+</TEI>

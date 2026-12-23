@@ -1,0 +1,39 @@
+{
+  "model": "sanskrit_char_ngram (own model, NOT Aeneas)",
+  "is_aeneas": false,
+  "corpus": "data\\sanskrit\\sanskrit_corpus.jsonl",
+  "split_rule": "seeded 80/10/10 by group (seed 42, Layer 8)",
+  "seed": 42,
+  "orders_scored": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "selected_order": 6,
+  "active_order_fallback": 5,
+  "max_order": 6,
+  "add_k": 0.1,
+  "lam": 0.7,
+  "gap_sizes": [
+    1,
+    3,
+    5,
+    10,
+    20
+  ],
+  "gap_types": [
+    "known",
+    "unknown"
+  ],
+  "context_margin": 10,
+  "max_gap_len": 20,
+  "n_train_inscriptions": 405,
+  "n_valid_inscriptions": 48,
+  "n_test_inscriptions": 48,
+  "n_benchmark_texts": 25,
+  "n_instances": 250,
+  "bootstrap_iterations": 2000,
+  "unknown_length_stopping_rule": "pick length k in 1..max_gap_len maximising log P(generated | left context) + log P(right window | prefix + generated); true length is never passed to the model",
+  "runtime_seconds": 1.49
+}

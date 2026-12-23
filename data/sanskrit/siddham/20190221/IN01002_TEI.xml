@@ -1,0 +1,404 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Rajim Temple Construction of Vilāsatuṅga</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01002</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<!-- Mirashi, V. V., 'Rajim stone inscription of Vilāsatuṅga', Epigraphia Indica,
+vol XXVI, (1941-42), pp. 49-58.
+It was given as vol XXIV on the GoogleMap site, which must be a typo. -->
+				<lb n="1"/>
+				<p> <gap reason="illegible" extent="unknown" unit="character"/>
+					<supplied reason="omitted">|</supplied>
+				</p>
+				<!--BD: Use proper lacuna markup instead of asterisks. (Or, if you want to use the hybrid markup, ### means illegible (but not completely destroyed) text of unknown extent.) -->
+				<!--BD: Mirashi believes there may have been an invocation to Vishnu before the first verse. I find his reading of the fragments of v1 uncertain, and his identification of the metre as mandākrāntā very tentative. (A good look at the original stone may be fruitful, there are some promising traces in the rubbing.) If the first verse was sragdharā instead of mandākrāntā, then there was almost certainly nothing (or at most a mangala symbol) before it. -->
+				<lg n="1" met="mandākrāntā">
+					<lg type="halfverse" n="ab">
+						<l><seg met="====.....==.==.=="><gap reason="illegible" quantity="17" unit="character"/></seg></l>
+						<l><seg met="====.....==.=="><gap reason="illegible" quantity="14" unit="character"/></seg> caritraḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l> prāptakṣīṇānupa <seg met="...==.==.=="><gap reason="illegible" quantity="11" unit="character"/></seg></l>
+						<l><seg met="====.....==.==.=="><gap reason="illegible" quantity="17" unit="character"/></seg></l>
+					</lg>
+				</lg>
+				<lg n="2" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><seg met="====.==......==.==.=="><gap reason="illegible" quantity="21" unit="character"/></seg></l>
+						<l><seg met="==="><gap reason="illegible" quantity="3" unit="character"/></seg>
+							<lb n="2"/><seg met="=.==......==.="><gap reason="illegible" quantity="14" unit="character"/></seg><unclear>ptāri</unclear>cakra<choice><sic>ṃ</sic><corr>M</corr></choice>|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ni<unclear>rmma</unclear>thya <unclear>kṣīra-sindhuṃ</unclear>
+vyadadhad a<unclear>ma</unclear>ra<unclear>tāṃ</unclear>
+							<!-- L2. v2c Mirashi: correct form would be: vyadadhād -->
+samprahṛṣṭaḥ surāṇām</l>
+						<l>prāpta-śrīr yyaḥ sa diśyāc chriyam
+anupahatām āyur apy ūrjji<unclear>tepaN</unclear>|</l>
+						<!-- L2. v2d Mirashi would expect apy ūrjjitaṃ vaḥ -->
+					</lg>
+				</lg>
+				<lg n="3" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>ramye dhāvana-melaha-pravikasan nīlo<supplied reason="undefined">tpala</supplied>
+							<!-- L2. v3a. Mirashi: melaha(na?) -->
+							<seg met="=."><gap reason="illegible" quantity="2" unit="character"/></seg> lāṃ </l>
+						<!-- v3a. Mirashi: restore śyāmalāṃ. --><!--BD: lāṃ is actually clear at the end of 3a, so I've put it in the text. This is probably an accident in M's edition; he would not have been so bold as to restore śyāmalāṃ if he had not read this lāṃ. There are also convincing traces of śyā. -->
+						<l><seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> hṛdyānupa<unclear>māṃ</unclear>
+							<seg met=".=.."><gap reason="illegible" quantity="4" unit="character"/></seg>
+							<!-- Mirashi's hṛdyānupa[māṃ . = . .] is ambiguous. --><!--BD: Yes, this is a very annoying convention, but it is not entirely illogical. A closing bracket near the beginning of a line means everything from the beginning of the line to the bracket is unclear. An opening bracket near the end of a line means everything from the bracket to the end is unclear. I've added unclear markup to māṃ; you'll need to add supplied tags to the prosodic notation. -->
+							<!--BD: Mirashi's reading is definitely incorrect here. hṛ comes immediately after lāṃ, there is no intervening syllable. Therefore "nupa" cannot be correct, as it would be unmetrical. The traces in the rubbing look nothing like nupa. The reading of the beginning of the next line is also problematic. I suggest <l>hṛdy<unclear>ā</unclear>[# =..=.=...]<lb n="3" />rā [# ==]<unclear cert="low">tma</unclear><unclear>sau</unclear>khyocitāM</l>. But at this point I stop trying to re-edit the text. Takes too much time. -->
+							<lb n="3"/> <unclear cert="low">varāha</unclear>
+							<seg met="=."><gap reason="illegible" quantity="2" unit="character"/></seg> saukhyocitāM|</l>
+						<!-- How to interpret Mirashi's question marks in cases such as '[abc ?]' ? --><!--BD: This corresponds to <unclear cert="low">abc</unclear>. I've now added this to the "Converting CII" section of the input guide. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>protphullā<choice><sic><unclear>mvu</unclear></sic><corr>mbu</corr></choice>-ruha-sthita-dvija-va<unclear>rāṃ</unclear> <choice><sic>vi</sic><corr>bi</corr></choice>bhrac chriyaṃ sārasīṃ</l>
+						<l>santāpa-pra<choice><sic>śma</sic><corr>śama</corr></choice>-kṣamaḥ sa
+jagataḥ <unclear>śaśvat</unclear>-sukhāyāstu vaḥ||</l><!--BD: I think śma for śama is an unlikely mistake; instead, what we probably have is praśa, with a ma inserted below the line (ancient addition). -->
+						<!--BD: Original double daṇḍa at end! -->
+					</lg>
+				</lg>
+				<lg n="4" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>kas tvaṃ devi hariḥ spṛśasy apasara kroḍī-kṛtaḥ kakṣayā</l>
+						<l><seg met="==="><gap reason="illegible" quantity="3" unit="character"/></seg> nipuṇā mukha <unclear>pra</unclear>
+							<seg met=".."><gap reason="illegible" quantity="2" unit="character"/></seg><lb n="4"/><seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg>nnatiṃ sā kṣamā|</l>
+						<!--BD: There are plenty of almost-legible traces here, e.g. kā sai is almost certain at the beginning of 4b. Mirashi's readings area again problematic. This inscription would be worth re-editing. -->
+						<!--BD: Original daṇḍa here! (Check edition for original dandas passim, I'll stop commenting on them now.) -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><choice><sic>hi</sic><corr>te</corr></choice> vāgbhir nna <unclear>tu</unclear> karmmaṇā
+prakaṭitaṃ dhi<unclear cert="low">g mā</unclear>ñ ca kā <unclear>me</unclear> ratiḥ</l>
+						<!-- Mirashi hi(te?) and dhi[gmā?]--><!--BD: hi(te?) is marked up correctly, it's Mirashi's tentative correction, but we have no special markup for tentative correction. (So normally, if I think a correction is good, I mark it up as a correction; when not so plausible, I just note it in a comment.) I'm not convinced with either hi as original reading or te as correction, but I'm not re-editing the text. (I need to keep telling myself that.) Use unclear cert="low" for gmā and put a space between g and m. -->
+						<l>satyan naḥ śriyam ity apāsta-rabhasāṃ śliṣyan prabhuḥ pātu vaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="5" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>śīryyac-chailendra-śṛṅga-prapatana-rabhasā<unclear>d</unclear> udyad
+ambhodhi-vīci</l>
+						<l><unclear>vyā</unclear>saṅgā <seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> <unclear>sahe</unclear>locchalad ati
+							<seg met="..==.=="><gap reason="illegible" quantity="7" unit="character"/></seg>
+							<lb n="5"/><seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg> ghoraM|</l><!--BD: I'd put a space after °occhalad. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>uccair yyogīndra-līlā-viracita-vapuṣo vyasta-candrārkka-tāraṃ</l>
+						<l>yasyābhūd viśva-madhyāt kṣaya iva sa <choice><sic>va</sic><corr>ba</corr></choice>li-śrī-nihantā hari<unclear>r vvaḥ</unclear>||</l>
+					</lg>
+				</lg>
+				<lg n="6" met="upagīti?">
+					<lg type="halfverse" n="ab">
+						<l>jayati prathita-mahī-bhṛ<unclear>t-tu</unclear>ṅga-śiro-nihita-nijapādaḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>nityodita-pratāp<choice><sic>o</sic><corr>aḥ</corr></choice>
+							<unclear cert="low">pūrṇṇā</unclear>dityo
+							<seg met="****"><gap reason="illegible" quantity="4" unit="character"/></seg></l>
+						<!-- For **** Mirashi says: sg. like dbhavo vaṃśaḥ is needed -->
+						<!-- Mirashi says it is an Āryā. It is probably the upagīti variant. -->
+						<!--BD: Yes, unclear cert="low" for pūrṇṇā. For the asterisks, use proper lacuna markup, number of characters uncertain, approximately 4. I agree with upagīti. -->
+					</lg>
+				</lg>
+				<lg n="7" met="vasantatilaka"><!--BD: Pls spell vasantatilaka, not vasantatilakā. (See table of metres.) -->
+					<lg type="halfverse" n="ab">
+						<lb n="6"/><l><supplied reason="undefined">ā</supplied>sīd
+vilāsi-nija-rūpa-jita-smaro <supplied reason="omitted">'</supplied>pi</l>
+						<l>śāntātmanām bhuvi sadā spṛhaṇīya-vṛttaḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>khyāto nṛpo nala iti
+praṇatāri-cakra-</l>
+						<l>cūḍāmaṇi-bhramara-cum<choice><sic>v</sic><corr>b</corr></choice>ita-pāda-padmaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="8" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>tasyābhūn ni<supplied reason="undefined">ja</supplied>
+							<seg met="=.=...===.="><gap reason="illegible" quantity="11" unit="character"/></seg> bhū-bhṛto</l>
+						<l>vindhyasye<supplied reason="undefined">va</supplied> na<unclear>ga</unclear><supplied reason="undefined">sya</supplied> <lb n="7"/>
+							<seg met="=..."><gap reason="illegible" quantity="4" unit="character"/></seg><unclear cert="low">ra-dṛ</unclear>ṣṭātikāntonnateḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>pṛthvī-rāja iti kramopacayinīṃ <choice><sic>v</sic><corr>b</corr></choice>bhrac chriyaṃ
+nirmmalāṃ</l> <!--BD: There's an unnecessary </l> after </choice> --><!--BD: °bhrac chriyaṃ space, not hyphen. -->
+						<!-- The pdf looks like reading pṛthvārāja, but that is just an error. -->
+						<l>sevyaḥ sarvva-janasya pāpa-vigamād revā-pravāhopamaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="9" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l> <seg met="==="><gap reason="illegible" quantity="3" unit="character"/></seg> va jugupsitaḥ <unclear>sa</unclear>ma-<unclear cert="low">guṇaiḥ</unclear>
+							<seg met="==.==.="><gap reason="illegible" quantity="7" unit="character"/></seg> </l>
+						<l> <seg met="===..=.=.."><gap reason="illegible" quantity="10" unit="character"/></seg> va<unclear>dhai</unclear>r yotas sa yo dhi <seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg>|</l>
+						<!-- yotas is suspicious. --><!--BD: Perhaps dhairya+u something. I've had a quick look at the rubbing and can't offer anything better offhand; I agree vadhairyotassayodhi is unlikely. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<lb n="8"/><l><supplied reason="undefined">ni</supplied>ścintyāti-kali-prapāta-malinām ālokya
+loka-sthitiṃ</l>
+						<l>dhātrā sarvva-guṇaiḥ kṛtaḥ kṣiti-patir mmā <seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> <unclear>tṛ</unclear> <seg met="==."><gap reason="illegible" quantity="3" unit="character"/></seg> maḥ||</l>
+						<!-- v8d Mirashi: ending probably māndhātṛ-rājopamaḥ. -->
+					</lg>
+				</lg>
+				<lg n="10" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>tasyoccai<unclear cert="low">r llapudhe</unclear>śvara-vyati<unclear>kara-vyāptātma</unclear>-kāryo
+							<seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg></l>
+						<!-- Mirashi has a ? after rllapudhe, which is blurred in the pdf anyway, and is
+uncertain.--><!--BD: cert="low". Can't offer a better reading. vyatikara should not be hyphenated. -->
+						<l><unclear>mi</unclear>trāṇāṃ <seg met="..=.=...===.==.="><gap reason="illegible" quantity="16" unit="character"/></seg>|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><supplied reason="undefined">vi</supplied>khyāto himavān ivā <seg met=".."><gap reason="illegible" quantity="2" unit="character"/></seg>
+							<lb n="9"/> <seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg>
+daḥ putraḥ patir bhū-bhṛtāṃ</l>
+						<l>dhatte nāma virūparāja iti yo dig-vandi-vṛnda<supplied reason="undefined">stutaM</supplied>||</l>
+					</lg>
+				</lg>
+				<lg n="11" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><supplied reason="undefined">rū</supplied>peṇāpratimaḥ <unclear>śru</unclear>tena
+ca <seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg> pāṃ satyānvitas tyā
+							<seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg> </l>
+						<!-- v11a. Mirashi: context would require sg. like śrutena vimalaḥ.
+Anyway, one syllable is missing after ca [. inserted] . --><!--BD: M restores tyāgināM at the end of 11b. -->
+						<l><unclear cert="low">śauryya</unclear>syāyatana<unclear>m bhayaṃ param i</unclear>ti
+							<seg met="==.==.="><gap reason="illegible" quantity="7" unit="character"/></seg>|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l/>
+						<l><seg met="===..=.=...===.=="><gap reason="illegible" quantity="17" unit="character"/></seg> <supplied reason="undefined">gu</supplied>ṇair</l>
+						<l>yyasyoccai<unclear>r manu</unclear> <seg met="=.="><gap reason="illegible" quantity="3" unit="character"/></seg> <lb n="10"/><seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg> sakalaṃ kīrttir jjagad bhrāmyate||</l>
+					</lg>
+				</lg>
+				<lg n="12" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>śatru-ghno <supplied reason="omitted">'</supplied>ti<choice><sic>v</sic><corr>b</corr></choice>alena <seg met="=."><gap reason="illegible" quantity="2" unit="character"/></seg><supplied reason="undefined">mada</supplied>no da<unclear>rppe</unclear>ṇa kīrttyā <seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg> </l>
+						<l> <seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> ntyā-rāma-tanu<choice><sic>r vvu</sic><corr>r bbu</corr></choice>dhaḥ
+pṛthu-raṇe bhīṣmaḥ pratāpena ca|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l> <seg met="===..=.=...===.==.="><gap reason="illegible" quantity="19" unit="character"/></seg> </l>
+						<l> <seg met="===..=.=...===.="><gap reason="illegible" quantity="16" unit="character"/></seg> pyaḥ kṛtaḥ||</l>
+					</lg>
+				</lg>
+				<lg n="13" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>prati<supplied reason="undefined">pa</supplied><lb n="11" break="no"/><supplied reason="undefined">rvo</supplied>daya-bhājaḥ savitur i <seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg>
+dgamānurāga-dharaḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l> <seg met="**"><gap reason="illegible" quantity="2" unit="character"/></seg> ṇaparā
+							<seg met="********"><gap reason="illegible" quantity="8" unit="character"/></seg>||</l>
+					</lg>
+				</lg>
+				<lg n="14" met="upajāti">
+					<!-- Or possibly even upendravajrā. -->
+					<lg type="halfverse" n="ab">
+						<l>vilāsinas tuṅgata<unclear>mā</unclear> <seg met=".=="><gap reason="illegible" quantity="3" unit="character"/></seg></l>
+						<l>vilāsatuṅgaḥ <seg met="..=.=="><gap reason="illegible" quantity="6" unit="character"/></seg>|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><seg met="*=.==..=.=="><gap reason="illegible" quantity="11" unit="character"/></seg> </l>
+						<l> <seg met="*=.==..=.=="><gap reason="illegible" quantity="11" unit="character"/></seg> </l>
+					</lg>
+				</lg>
+				<lg n="15" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l> <seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg> <supplied reason="undefined">kha</supplied><unclear>ḍga</unclear>latābhighāta <seg met=".."><gap reason="illegible" quantity="2" unit="character"/></seg><lb n="12"/><seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg>
+							<unclear>śaṅkā</unclear>ri-vṛndām bhuvaṃ</l>
+						<l>paśyemān na samāsty anena
+vijayādhī<unclear cert="low">śaṃ</unclear> stu<unclear cert="low">vaṃ</unclear>te <supplied reason="omitted">'</supplied>nyataḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>pa <seg met="==..=.=...===.==.="><gap reason="illegible" quantity="18" unit="character"/></seg></l>
+						<l>manye dhīr api <seg met="=.=."><gap reason="illegible" quantity="4" unit="character"/></seg> <unclear cert="low">vasu</unclear>dhā<supplied reason="undefined">ṃ</supplied> kālena
+							<unclear>nā</unclear> <seg met="=.="><gap reason="illegible" quantity="3" unit="character"/></seg></l>
+					</lg>
+				</lg>
+				<lg n="16" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><supplied reason="undefined">ma</supplied>tvā sva-de<unclear>hānta</unclear>ritena <seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg></l>
+						<l> <seg met="==."><gap reason="illegible" quantity="3" unit="character"/></seg> <unclear>varṇṇa</unclear>ntya<unclear>mu</unclear>dhākhi<supplied reason="undefined">lāni</supplied>|</l>
+						<lg type="halfverse" n="cd">
+							<lb n="13"/><l><supplied reason="undefined">a</supplied>ntas tam uddiśya vidhāna<unclear>dṛ</unclear>ṣṭa-</l>
+							<l>dān<choice><sic>ā</sic><corr>a</corr></choice>kriyā<unclear>bhi</unclear>r nnanu sadya eva</l>
+							<!-- Metric problem: ṭṭa could be dṛ. --><!--BD: Definitely dṛ. -->
+						</lg>
+					</lg>
+					<lg n="17" met="upajāti">
+						<lg type="halfverse" n="ab">
+							<l>yatho<unclear cert="low">cca</unclear>pi <seg met="=.."><gap reason="illegible" quantity="3" unit="character"/></seg> bhūta-lo<unclear>ke</unclear></l>
+							<l>pu<unclear>nā</unclear> <seg met=".==.."><gap reason="illegible" quantity="5" unit="character"/></seg> m eva <unclear>rājñā</unclear>M|</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yugasya ya <seg met="=..=.=="><gap reason="illegible" quantity="7" unit="character"/></seg> </l>
+							<l>pūrttam pra<supplied reason="undefined">paśya</supplied>nti paraṃ smṛtijñāḥ||</l>
+						</lg>
+					</lg>
+					<lg n="18" met="upajāti">
+						<lg type="halfverse" n="ab">
+							<l> <seg met="*=.==..=."><gap reason="illegible" quantity="9" unit="character"/></seg> je<unclear>bhyaḥ</unclear></l>
+							<l>cāturya-śā<unclear cert="low">stra</unclear> <seg met="..="><gap reason="illegible" quantity="3" unit="character"/></seg> <lb n="14"/><seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg> bhāvāT</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dharmmasya mūlaṃ ca yaśā vadanti</l>
+							<l> <seg met="*=."><gap reason="illegible" quantity="3" unit="character"/></seg> <supplied reason="undefined">ta</supplied>smāt tad-upārjanīyaM||</l>
+						</lg>
+					</lg>
+					<lg n="19" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<l>matvā calaṃ jīvitam alpa-sāraṃ</l>
+							<l><choice><sic><unclear>v</unclear></sic><corr>b</corr></choice><unclear>uddhvā</unclear> kvacit kīrttanam eva kāyam|</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>kīrttiḥ sthirā yasya sa <unclear>jī</unclear>va-loke</l>
+							<l>tat puṇya-mūrttiś ci<unclear>ra-jīva</unclear> eva</l>
+						</lg>
+					</lg>
+					<lg n="20" met="sragdharā">
+						<lg type="halfverse" n="ab">
+							<l><seg met="====."><gap reason="illegible" quantity="5" unit="character"/></seg> rājñā daśa-vadana-bhujotkṣi<unclear>pta</unclear>kai<supplied reason="undefined">lāsa-</supplied>
+								<lb n="15"/><supplied reason="undefined">śṛ</supplied>ṅga</l>
+							<l>śrī-hāri <unclear>sve</unclear>na dhāmnā
+sphurad-amala-sudhā<unclear>ni</unclear>tya-na<unclear cert="low">vye</unclear>ndunedaM|</l>
+						</lg>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>devasyāśeṣa-duḥkha-prabhava-bhaya-nudaḥ kāritaṃ sthānam uccair</l>
+						<l>vviṣṇoḥ puṇyābhivṛddhyai <unclear>tri</unclear>daśa-jana-sukhātithya-bhājaḥ sutasya||</l>
+					</lg>
+				</lg>
+				<lg n="21" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>prātar-<choice><sic>vv</sic><corr>bb</corr></choice>ālārkka-rocir
+vyatikara-vilasac-cāru-vāmādharābhāṃ</l>
+						<l><choice><sic>v</sic><corr>b</corr></choice>ibhrāṇaṃ bhūmi-bhājāṃ <seg met=".."><gap reason="illegible" quantity="2" unit="character"/></seg> <lb n="16"/> <seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg>
+							<!-- v21b. Mirashi: lost akṣaras may be su-vi and śa -->
+							<unclear>da</unclear>m amalaṃ dṛśyate dṛṣṭir asyāM|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yad dūrād eva siddhair aparam ati-mahad-bhūṣaṇaṃ bhūri-dhāmnaḥ</l>
+						<l>puṇyādhāraṃ sumeroḥ śikharam iva <unclear>pa</unclear>tal-lola-gaṅgā-pravāhaM||</l>
+					</lg>
+				</lg>
+				<lg n="22" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>agre tāvad upapramāṇa-<supplied reason="undefined">kara</supplied>ṇaṃ prakhyāta <seg met="==.="><gap reason="illegible" quantity="4" unit="character"/></seg></l>
+						<l>kleśa-prāya<supplied reason="undefined">m idaṃ</supplied> vyayena mahatā sambhāra-sampā<supplied reason="undefined">danaM</supplied></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<lb n="17"/><l>tat-siddher ala<unclear cert="low">m utsu</unclear>khasya
+							<!-- utsukha? phps utsuka? --><!--BD: definitely not k in the rubbing; utsukha is very plausible, though not completely clear. I think ut + noun combinations are OK, "one whose happiness is up?" -->
+punar apy ā<unclear>bho</unclear>ga-cintā parā</l>
+						<l>loke sarvva-lalāma-kīrttana-kṛtām āyāsa evāditaḥ||</l><!--BD: probably kṛtām SPACE āyāsa, but I'm not sure of the parsing. -->
+					</lg>
+				</lg>
+				<lg n="23" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>karttur vvaraṃ pālayitā mato me</l>
+						<l>pā<unclear>lyaṃ</unclear> nirāyāsam ape <seg met=".=="><gap reason="illegible" quantity="3" unit="character"/></seg>|</l>
+						<!-- pdf is blurred, pāsyaṃ is just a guess.--><!--BD: Corrected to pālyaṃ, though my scan isn't entirely clear either. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>sarvvo tilobhā <seg met="..="><gap reason="illegible" quantity="3" unit="character"/></seg> paraṃ yat</l>
+						<l>sadarśatāṃ yāti <seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg> pi rājñā<choice><sic>ṃ</sic><corr>M</corr></choice>||</l>
+					</lg>
+				</lg>
+				<lg n="24" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>vidhvastaiḥ pa <seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg> <lb n="18"/>
+							<seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg> renna ca parāḥ pāpātmanāṃ sampadaḥ</l>
+						<l>sādhūnām api pūrvva-puṇya-vihitā dṛśyanta evojj<supplied reason="omitted">v</supplied>alāḥ|</l><!--BD: inscription: evojvalāḥ correction evojjvalāḥ. Supplying a j, not a v. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>tasmād dharmma-phala-prapañca-racitaṃ dṛṣṭvā vici<unclear>traṃ</unclear>
+							<seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg> </l>
+						<!-- ddharmma is blurred -->
+						<!-- v24c. Mirashi: restore jagat [for . = ]-->
+						<l>tat tattvaṃ puruṣeṇa yena guṇinā <seg met="==."><gap reason="illegible" quantity="3" unit="character"/></seg>
+vi<unclear>kka</unclear><supplied reason="undefined">mya</supplied>te||</l>
+						<!-- v24d. vikkamyate? kram?--><!--BD: Looks like kka in my EI scan too. Nothing discernible in the rubbing: v is possible but unclear, i is clear, the next character is completely lost; the next one could perhaps be mya, but it has a pretty clear repha above it, so more likely rmma, possibly ryya. I fail to understand why Mirashi marked up "kka" as unclear but "mya" as supplied. -->
+					</lg>
+				</lg>
+				<lg n="25" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>matvaivaṃ sva-śarīrakañ ca kṛtibhi<unclear>r vvi</unclear>dva<unclear>dbhi</unclear><supplied reason="undefined">r</supplied> a<lb n="19" break="no"/><supplied reason="undefined">py a</supplied>sthiraṃ</l>
+						<l>lelāloka <seg met=".=.="><gap reason="illegible" quantity="4" unit="character"/></seg> sukham api pratyūha-jālāvṛtaM|</l>
+						<!-- lelāstoka and jālā are blurred and are just guesses. --><!--BD: My scan is cleare: lelāloka (corrected in text). I can't interpret this; perhaps it's a typo for lolāloka? The rubbing of the inscription is illegible. jālā is correct. -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>śrutvā śakra-puras-sarā<unclear>ś ca</unclear> vibhavaiḥ puṇyātmabhiḥ sevitāḥ</l><!--BD: My EI scan reads purassarā, not sma. Corrected in text. -->
+						<l>kāryyaḥ kīrtta<supplied reason="undefined">na</supplied>-dāna-pālana-vidhau dharmmasya
+yatnaḥ <supplied reason="undefined">paraḥ</supplied></l>
+					</lg>
+				</lg>
+				<lg n="26" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l> <seg met="===."><gap reason="illegible" quantity="4" unit="character"/></seg> vikāsino matima<unclear>tāṃ</unclear> bhāsanti
+bhā<choice><sic>co</sic><corr>vā</corr></choice> <seg met=".="><gap reason="illegible" quantity="2" unit="character"/></seg> </l>
+						<lb n="20"/><l> <seg met="==="><gap reason="illegible" quantity="3" unit="character"/></seg> <unclear cert="low">yu</unclear>ta-dugdha-si<unclear cert="low">ktha</unclear>
+dhavalā <seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg> <unclear>ti</unclear> vakṣaḥ<unclear>sthale</unclear>|</l>
+						<!-- v26a and b. Mirashi the first two pādas must have started with yāvat; v26a. bhāsanti for correct bhāsante-->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yāvad gandha-vaho vi <seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> nti ca jagat tāvat prayatnād imāṅ</l> <!--BD: prayatnād imāṅ space. -->
+						<l>kīrttim pālayataḥ priyā <supplied reason="undefined">nara</supplied>-pater nyāsāsthayā sa<unclear>j-ja</unclear>nāḥ||</l><!--BD: The rubbing is unclear, but vi = nti should probably be read as vi = tti: we expect a singular verb agreeing with gandha-vaho. (vibhartti, perhaps? not an action I'd associate with the wind but who knows.) -->
+					</lg>
+				</lg>
+				<lg n="27" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bhṛtyo mittram apa<unclear>tyaṃ</unclear><seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg></l>
+						<l><supplied reason="undefined">abhū</supplied>t tasyaiva bhūpateḥ|</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>durgga-gola iti <seg met="=*"><gap reason="illegible" quantity="2" unit="character"/></seg> </l>
+						<!-- v27c. Mirashi: restore prājñaḥ-->
+						<lb n="21"/><l><seg met="****.=.*"><gap reason="illegible" quantity="8" unit="character"/></seg> </l>
+					</lg>
+				</lg>
+				<lg n="28" met="praharṣiṇī">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===...."><gap reason="illegible" quantity="7" unit="character"/></seg><unclear>to</unclear> nya-mārga-mātraṃ</l>
+						<l>vijñeyā praviracitā praśasti <seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg>|</l>
+						<!-- nya in nyamārga is blurred and uncertain -->
+						<!-- v28b. Mirashi for the last two =s: restore r eṣā -->
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>rājñe <seg met="=.."><gap reason="illegible" quantity="3" unit="character"/></seg>
+vacanā vi<unclear>jā</unclear>ta-bhāvā</l>
+						<l>sad-vṛttety ati-mahatādareṇa mānyā||</l>
+						<!-- v28d. (sa)dvṛ is blurred and is just a guess. --><!--BD: None too clear in my scan either but I agree dvṛ is almost certain. Rubbing is unclear but sadvṛ is plausible. -->
+					</lg>
+				</lg>
+				<lg n="29" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>jalaha<unclear>sti</unclear><supplied reason="undefined">su</supplied><unclear>te</unclear>neyaṃ</l>
+						<l>praśastiḥ śilpa-śāli<unclear>nā</unclear> </l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<lb n="22"/><l>utkīrṇṇā sūtra-dhāreṇa</l>
+						<l><unclear>sādhunā</unclear> durggahastinā||</l>
+					</lg>
+				</lg>
+			</div>
+		</body>
+	</text>
+</TEI>

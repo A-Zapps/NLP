@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Bungmati Stone Inscription of Amsuvarma</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02045</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti kailāsa-kūṭa-bhavanād bhagavat-paśupati-bhaṭṭāraka-pādā
+<!--L1. bhaṭṭāraka from corrigenda -->
+<lb n="2" break="no"/>nugṛhīto bappa-pādānudhyātaḥ śrī-mahā-sāmantāṃśuvarmā kuśalī
+<lb n="3"/>bugāyūmī-grā<supplied reason="undefined">ma</supplied>-nivāsopagatā<supplied reason="undefined">n</supplied> kuṭumbino yathā-pradhānaṅ kuśa
+<lb n="4" break="no"/>lam ābhāṣya <supplied reason="undefined">samā</supplied>jñāpayati viditam bhavatu bhavatāṅ kukkūṭa-sū
+<lb n="5" break="no"/>karāṇā <gap reason="illegible" precision="low" quantity="3" unit="character"/> nāṃ matsyānāñ cāvadhānena parituṣṭair asmābhi
+<lb n="6" break="no"/>r bha <gap reason="illegible" precision="low" quantity="1" unit="character"/> dhikaraṇāpraveśena vaḥ prasādaḥ <supplied reason="undefined">kṛ</supplied>to yuṣmābhir apy e
+<!--L6. Bh.I. has r bha - - - - - - - - - - prasādaḥ -->
+<lb n="7" break="no"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> yadā ca punar dharma-saṅkarāṇi
+<lb n="8"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> <supplied reason="undefined">ta</supplied>dā rāja-kulaṃ svayam pravicāra
+<lb n="9"/><gap reason="illegible" precision="low" quantity="20" unit="character"/> prasādo <supplied reason="omitted">'</supplied>smat-pra
+<lb n="10"/><gap reason="illegible" precision="low" quantity="19" unit="character"/> vilaṅghyānyathā
+<lb n="11"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> no niyatam puṣkal<unclear cert="low">ā</unclear> maryādāba
+<!--L11. Bh.I. reads puṣkalā maryādā ba  -->
+<lb n="12"/><gap reason="illegible" precision="low" quantity="12" unit="character"/> bhiḥ pūrva-rāja-kṛta-prasādā
+<lb n="13"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> dūtakaś ca mahā-sarvā
+<lb n="14"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> yaka-vikra<supplied reason="undefined">masenaḥ</supplied> saṃvaT <num value="34">30 4</num> jyeṣṭha-śukla-daśamyāM
+<!--L14. Bh.I. does not integrate -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

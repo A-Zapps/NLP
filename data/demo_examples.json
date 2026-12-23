@@ -1,0 +1,62 @@
+[
+  {
+    "id": 214883,
+    "damaged_text": "ti claudius municipii ce???ae lib favor v f sibi et iuliae pusillae coniugi suae et suis",
+    "original_text": "ti claudius municipii celeiae lib favor v f sibi et iuliae pusillae coniugi suae et suis",
+    "gap_type": "known",
+    "gap_size": 3,
+    "gap_start": 24,
+    "region_sub": "Noricum",
+    "date_min": 51,
+    "date_max": 150,
+    "seed": 42
+  },
+  {
+    "id": 253463,
+    "damaged_text": "cn cassio cn l hermae carissimo patrono et sibi cn cassiu#n l eutychus se vivo fecit.",
+    "original_text": "cn cassio cn l hermae carissimo patrono et sibi cn cassius cn l eutychus se vivo fecit.",
+    "gap_type": "unknown",
+    "gap_size": 3,
+    "gap_start": 57,
+    "region_sub": "Latium et Campania",
+    "date_min": 1,
+    "date_max": 100,
+    "seed": 42
+  },
+  {
+    "id": 277153,
+    "damaged_text": "d m. m ulpius aug lib seuthes fecit epaphrodito vernae suo k????? de se bene merito vixit anno uno mensibus quinq diebus octo.",
+    "original_text": "d m. m ulpius aug lib seuthes fecit epaphrodito vernae suo kariss de se bene merito vixit anno uno mensibus quinq diebus octo.",
+    "gap_type": "known",
+    "gap_size": 5,
+    "gap_start": 60,
+    "region_sub": "Roma",
+    "date_min": 101,
+    "date_max": 200,
+    "seed": 42
+  },
+  {
+    "id": 281703,
+    "damaged_text": "dis manibus. labienae q lib ploceni coniugi sanct#ae vix annis xxx x vi.",
+    "original_text": "dis manibus. labienae q lib ploceni coniugi sanctissimae vix annis xxx x vi.",
+    "gap_type": "unknown",
+    "gap_size": 5,
+    "gap_start": 49,
+    "region_sub": "Roma",
+    "date_min": 1,
+    "date_max": 70,
+    "seed": 42
+  },
+  {
+    "id": 590483,
+    "damaged_text": "dis manib. q vevio iusto q vevius secunddus fecit filio suo vixit ann viii mes viiii.",
+    "original_text": "dis manib. q vevio iusto q vevius secunddus fecit filio suo vixit ann viii mes viiii.",
+    "gap_type": "none",
+    "gap_size": 0,
+    "gap_start": null,
+    "region_sub": "Roma",
+    "date_min": 1,
+    "date_max": 100,
+    "seed": 42
+  }
+]

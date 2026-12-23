@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bihar Sharif Pillar Inscription 1</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00047</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<!-- Bhandarkar gives the metre as upendravajrā. Here and throughout this inscription I prefer to tag incomplete verses as upajāti, regardless of whether the extant lines are indra or upendra. Sohoni (cited by #Goyal_1980:51-52) believed the first three verses were about Samudra, Candra and Kumāragupta. Goyal disagrees with this because from svāmi-neyaḥ in l2 he concludes that the stanza is about a vassal. He believes that the inscription's author, Anantasena (l13) was the brother of KGI's wife, Anantadevī, on the strength of the Ananta in the name and the mention of svasā in l3, and that the first stanzas give the genealogy of Anantasena. -->
+						<l>
+							<lb n="1"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg> ḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+nṛ-candra indrānuja-tulya-vīryyo
+							<!-- I suppose from nṛcandra that this stanza is about Candragupta II. --></l>
+						<l>
+guṇair atulyaḥ <seg met="..=.=*"><gap reason="lost" quantity="6" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="2" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<!-- The metre is defective, as pointed out by both Bhandarkar and Agrawala, in quarter c where svāmi must be pronounced sāmi in order to restore the preceding i to a short syllable. -->
+						<l>
+							<lb n="2"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear>ta</unclear>syāpi sūnur bhuvi svāmi-neyaḥ
+							<!-- This stanza, then, would be about a son of CGII - can svāmin be an allusion to Kumāra? (attested in MW as one of his names). --></l>
+						<l>
+khyātaḥ sva-kīrttyā <seg met="..=.=*"><gap reason="lost" quantity="6" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="3" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="3"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear>sva</unclear>saiva yasyātula-vikrameṇa</l>
+						<l>
+kumāragup<unclear>t</unclear>e<unclear>na</unclear> <seg met=".=.=*"><gap reason="lost" quantity="5" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="4" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="4"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+p<unclear>i</unclear>t<sic>ṛ</sic>ṃś ca devāṃś ca hi havya-kavyaiḥ</l>
+						<l>
+sadānṛśaṃsyādi <seg met="..=.=*"><gap reason="lost" quantity="6" unit="character"/></seg>
+							<!-- Both Bhandarkar and Agrawala print sadā nṛśaṃsyādi with a space. Surely it's sadā+ānṛśaṃsya? --></l>
+					</lg></lg>
+				<lg n="5" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="5"/>
+							<seg met=".=.==..=.=.*"><gap reason="lost" quantity="12" unit="character"/></seg></l>
+						<l>
+							<seg met=".=.==..=.=.*"><gap reason="lost" quantity="12" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<supplied reason="undefined">a</supplied>cīkarad deva-niketa-maṇḍalaṃ</l>
+						<l>
+kṣitāv an-aupamya <seg met=".=.=.*"><gap reason="lost" quantity="6" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="6" met="vaṃśastha?">
+					<lg type="halfverse" n="ab">
+						<!-- I cannot figure out the metre of this verse. Bhandarkar (following Fleet) proposes gīti for this and the following stanza; Sircar says "a metre of the jāti type"; Agrawala says both. I'm unable to work out any way the extant text could be fitted to gīti (the line breakups presented by Agrawala certainly seem wrong; Bhandarkar does no bother to show line structure), and I'm quite certain the next verse is a praharṣiṇī. I would assume that this is either a vaṃśastha like the preceding stanza, or a praharṣiṇī like the next one. The pattern does not fit praharṣiṇī, but may fit vaṃśastha if some readings are changed. Need to return to this - either mark it up as prose or figure out a plausible line breakup. Upendravajrā/upajāti is also a possibility. -->
+						<l>
+							<lb n="6"/>
+							<seg met=".=.==..=.=.*"><gap reason="lost" quantity="12" unit="character"/></seg></l>
+						<l>
+							<seg met=".=.==..=.=.*"><gap reason="lost" quantity="12" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear cert="low">baṭe</unclear> kila stambha-varocchr<sic>i</sic>ya-prabhā
+							<!-- Agrawala reads a tentative ṇa instead of Bhandarkar's tentative baṭe. I can see both if I really want to, but cannot vote confidently for either. The reading baṭe fits my supposition about the metre, though if this is part of the same name that occurs later, it would be surprising to see it split at the half-verse. I think it would also be possible to read śaila or śilā instead of kila. Compare the long stem of śa in ānṛśaṃsya above. --></l>
+						<l>
+setu maṇḍa <gap reason="illegible" extent="unknown"/> <supplied reason="undefined">||</supplied>
+							<!-- Instead of setu, I could imagine site (compare the long stem of t in ānata in the next line), and then we could read prabhāsite which would then begin the final quarter, but leave the previous quarter hypometrical. --></l>
+					</lg></lg>
+				<lg n="7" met="praharṣiṇī?">
+					<lg type="halfverse" n="ab">
+						<!-- As for the previous verse, Bhandarkar (following Fleet) proposes gīti for this and the following stanza; Sircar says "a metre of the jāti type"; Agrawala says both. I'm unable to work out any way the extant text could be fitted to gīti, and I'm quite certain this is a praharṣiṇī. -->
+						<l>
+							<lb n="7"/>
+							<seg met="===....=.=.=*"><gap reason="lost" quantity="13" unit="character"/></seg></l>
+						<l>
+							<seg met="===....=.=.="><gap reason="lost" quantity="12" unit="character"/></seg> <unclear>bhi</unclear>r </l>
+					</lg><lg type="halfverse" n="cd"><l>
+vṛkṣāṇāṃ kusuma-bhar-ānat-āgra-<unclear cert="low">śuṃga</unclear>-
+							<!-- Perhaps śṛṃga is more likely than śuṃga; the ga is problematic in either case. --></l>
+						<l>
+vyālamba-stavaka <seg met=".=.=.=*"><gap reason="lost" quantity="7" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="8" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="8"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+bhadrāryyayā bhāti gṛhaṃ navābhra-</l>
+						<l>
+nirmmoka-nirmu<supplied reason="undefined">kta</supplied><seg met=".=.=*"><gap reason="lost" quantity="5" unit="character"/></seg> </l>
+					</lg></lg>
+				<lg n="9" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="9"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg> </l>
+					</lg><lg type="halfverse" n="cd"><l>
+skanda-pradhānair bhuvi mātṛbhiś ca</l>
+						<l>
+lokān <unclear>sa</unclear> <unclear cert="low">suṣya</unclear><seg met="..=.=*"><gap reason="lost" quantity="6" unit="character"/></seg>
+							<!-- For the end, Agrawala (Sircar?) reads samya[#k], ignoring the strong and curled bottom mātrā of the first character in this string. Perhaps best to read lokān sa muṃcaty, if the subscript ya belongs to the character following what others have seen as the left part of ṣa and what I see as more like ca. --></l>
+					</lg></lg>
+				<lg n="10" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="10"/>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+						<l>
+							<seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character"/></seg></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<seg met="*=."><gap reason="lost" quantity="3" unit="character"/></seg> yūpocchrayam eva cakkre</l>
+						<l>
+bhadrāryyādi <gap reason="lost" extent="unknown"/>
+							<!-- Bhandarkar and Agrawala both construe verse 10 as ending at cakkre, taking bhadrāryyādi as the first word of prose following it. This would, however, be very strange: we'd expect the extant portion to commence around the beginning of the third, not fourth quarter of an upajāti stanza, as in all lines above. Assuming I'm right, bhadrāryyādi would be unmetrical, so we'd better read bhadrāryya-di or, even more likely once we've dispensed with ādi, bhadrāryya-dī. --></l>
+					</lg></lg>
+				<p>
+					<lb n="11"/><gap reason="lost" extent="unknown"/> nd<unclear cert="low">r</unclear>aguptabaṭe a<sic>n</sic>śāni <num value="35">30 5</num> <unclear>tā</unclear>mra<unclear cert="low">kaṭākuḥ kala</unclear> <gap reason="lost" extent="unknown"/> <lb n="12"/><gap reason="lost" extent="unknown"/> pituḥ sva-mātur yyady asti hi duṣkṛtaṃ bhajatu tane <gap reason="lost" extent="unknown"/> <lb n="13"/><gap reason="lost" extent="unknown"/> k-āgrahāre anśāni <num value="3">3</num> anantasenenopa <gap reason="lost" extent="unknown"/>
+					<!-- Bhandarkar (following Fleet) conjecturally reads [#ska]ndaguptabaṭe. Majumdar notes that this is more likely ndra than nda, so perhaps indraguptabaṭa or candraguptabaṭa. Agrawala reads [#ca]ndraguptabaṭe and credits Majumdar and Jagannath. I agree that ndra is quite likely. -->
+					<!-- #Goyal_1980 proposes to read/restore yady asti hi sukṛtaṃ bhavatu tatre... on the basis of Mitra's reading "sukutaṃ" and on the assumption that talking about "the bad deeds of one's own parents is unthinkable".-->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

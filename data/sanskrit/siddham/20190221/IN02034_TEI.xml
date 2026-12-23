@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Satungal Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02034</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">oṃ svasti mānagṛhād aparimita</supplied>guṇa-samuda<supplied reason="undefined">yodbhāsitayaśā bappa</supplied>-
+<lb n="2"/><supplied reason="undefined">pādānuddhyāto li</supplied>cchavi-kula-ketur bhaṭṭāraka-mahā<supplied reason="undefined">rājaśrī</supplied>-
+<lb n="3"/><supplied reason="undefined">śivadevaḥ kuśalī</supplied> kāduṅ-grāma-nivāsinaḥ pradhāna-pu<supplied reason="undefined">rassa</supplied>
+<!--L3. Ed.: these 'integrations' are corroborated in inscr. XXIV and XXV. -->
+<lb n="4" break="no"/><supplied reason="undefined">rān grāma-kuṭumbi</supplied>naḥ kuśalam ābhāṣya samājñāpaya<supplied reason="undefined">ti vi</supplied>
+<lb n="5" break="no"/><supplied reason="undefined">ditam bhavatu bhava</supplied>tāṃ yathānena <sic>śarada</sic>-ghana-śaśāṅka-mu<supplied reason="undefined">khena</supplied>
+<lb n="6"/>śatru-saṃkhyā-pramita-bala-parākrameṇa śrī-mahāsā<supplied reason="undefined">ma</supplied>
+<lb n="7" break="no"/>ntā<supplied reason="undefined">mśuvarmma</supplied>ṇā vijñāpitena satā mayaitad-gauravād <supplied reason="undefined">yu</supplied>
+<lb n="8" break="no"/><supplied reason="undefined">ṣmad-anu</supplied>kampayā ca śilā-paṭṭaka-śāsane <supplied reason="omitted">'</supplied>bhilikhya
+<lb n="9"/>pra<supplied reason="undefined">sādo</supplied> <supplied reason="omitted">'</supplied>yaṃ vaḥ kṛto yuṣmad-grāma-nivāsinām itaḥ
+<lb n="10"/><unclear cert="low">to</unclear>ra<unclear cert="low">ṇa-su</unclear>pattrāharaṇāya sarvvatra vana-bhūmi
+<!--L10. Gnoli has italics within square brackets here... that is confusing; it is unclear and supplied at the same time? CHECK -->
+<lb n="11" break="no"/>ṅ gacchatān tad ādāyāgacchatāñ cādhvani pheraṅkoṭṭa-ni
+<lb n="12" break="no"/>vāsibhir anyaiś ca na kaiścid dātra-kaṭṭāraka-kuṭhāra-
+<lb n="13"/>kāṣṭhādyākṣepo vidhāraṇā vā kāryyā yas tv etām ā
+<lb n="14" break="no"/>jñām avigaṇayyānyathā kuryyāt kārayet vā sa ni
+<lb n="15" break="no"/><supplied reason="undefined">ya</supplied>tan nṛpājñātikrama-niyamanam avāpsyati bha
+<lb n="16" break="no"/><supplied reason="undefined">viṣya</supplied>dbhir api bhūpatibhir ddharmma-gurubhir gguru-kṛta-
+<lb n="17"/><supplied reason="undefined">prasā</supplied>dānuvarttibhir ayam prasādo <supplied reason="omitted">'</supplied>nupālanīya
+<lb n="18"/><supplied reason="undefined">iti sa</supplied>mājñāpanā dūtakaś cātra vārttaputtraguṇacandraḥ
+<lb n="19"/><supplied reason="undefined">saṃvaT</supplied> <num value="519">500 10 9</num> prathama-pauṣa-śukla-divā dvādaśyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

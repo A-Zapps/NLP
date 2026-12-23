@@ -1,0 +1,95 @@
+{
+  "frozen_at_utc": "2026-12-22T08:25:58.979209+00:00",
+  "rules_sha256": "1141d5bd38dd9f714aa47da3d4c11ac7156d37333d4173171798d1fd5824d0c7",
+  "rules": [
+    {
+      "label": "Jewish",
+      "patterns": [
+        "\\biudae[a-z]*\\b",
+        "\\biudaeis\\b",
+        "\\bsynagog[a-z]*\\b",
+        "\\bhebrae[a-z]*\\b"
+      ],
+      "rationale": "Iudaei/Jewish, synagoga, Hebraeus"
+    },
+    {
+      "label": "Mithraic",
+      "patterns": [
+        "\\bmithrae?\\b",
+        "\\bmitrae?\\b",
+        "\\bmithras\\b",
+        "\\bsoli invicto\\b",
+        "\\bdeus invictus\\b"
+      ],
+      "rationale": "Mithras / Sol Invictus / Deus Invictus"
+    },
+    {
+      "label": "Isiac",
+      "patterns": [
+        "\\bisidi\\b",
+        "\\bisis\\b",
+        "\\bserapi[ds]?\\b",
+        "\\bserapis\\b",
+        "\\bharpocrat[a-z]*\\b"
+      ],
+      "rationale": "Isis, Serapis, Harpocrates"
+    },
+    {
+      "label": "Christian",
+      "patterns": [
+        "\\bchrist[a-z]*\\b",
+        "\\biesu\\b",
+        "\\bihesu\\b",
+        "\\bjesus\\b",
+        "\\bin pace\\b",
+        "\\bin pac\\b",
+        "\\bin p\\b",
+        "\\brequiesc[a-z]*\\b",
+        "\\becclesi[a-z]*\\b",
+        "\\beclesia[a-z]*\\b",
+        "\\bspiritu sancto\\b",
+        "\\bsancto spiritu\\b",
+        "\\bmartiri[a-z]*\\b",
+        "\\bepiscop[a-z]*\\b",
+        "\\bpresbyter[a-z]*\\b"
+      ],
+      "rationale": "Christus/Christianus/Iesu, in pace, ecclesia, spiritus sanctus, martyr, episcopus/presbyter"
+    },
+    {
+      "label": "Traditional Roman",
+      "patterns": [
+        "\\bdis manib[uv]s\\b",
+        "\\bdiis manib[uv]s\\b",
+        "\\bdeis manib[uv]s\\b",
+        "\\bd m\\b",
+        "\\bi o m\\b",
+        "\\biovi[a-z]*\\b",
+        "\\biuppiter\\b",
+        "\\biupiter\\b",
+        "\\biunoni\\b",
+        "\\bminervae\\b",
+        "\\bapollini\\b",
+        "\\bdianae\\b",
+        "\\bherculi\\b",
+        "\\bmercuri[oa]?\\b",
+        "\\bveneri\\b",
+        "\\bmarti\\b",
+        "\\bcereri\\b",
+        "\\blaribus\\b",
+        "\\blarum\\b",
+        "\\bgenio\\b",
+        "\\bnumin[a-z]*\\b",
+        "\\bdeo\\b",
+        "\\bdeae\\b",
+        "\\bdeorum\\b",
+        "\\bdeabus\\b",
+        "\\bsacerdos saturni\\b",
+        "\\bsaturni\\b",
+        "\\bad inferos\\b",
+        "\\bflamin[a-z]*\\b"
+      ],
+      "rationale": "Dis Manibus / D M, I O M / Iuppiter & Roman gods, Lares, numen, priest of Saturn, ad inferos, flamen/ica"
+    }
+  ],
+  "note": "Rules frozen for Layer 7b. Do not change them after the fresh 50-inscription labels are collected; score the fresh set with scripts/score_religion_validation.py."
+}

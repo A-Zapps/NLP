@@ -1,0 +1,96 @@
+[groups] 503 groups for 518 texts; 10 multi-text groups covering 25 texts
+[title links] 1; [text links] 17
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00066.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00070.xml jaccard=0.5029
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00067.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml jaccard=0.5062
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00072.xml jaccard=0.5014
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml jaccard=0.5045
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00075.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00077.xml jaccard=0.5162
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml jaccard=0.6174
+  text link siddham:IN00053 ~ siddham:IN00054 jaccard=0.6062
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml jaccard=0.5213
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml ~ dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml jaccard=0.5221
+  text link dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00004.xml ~ dharma:tfb-maitraka-epigraphy:Maitraka_04_furui_2019_09_20 jaccard=0.5026
+  text link siddham:IN02005 ~ siddham:IN02006 jaccard=0.6842
+  text link siddham:IN00094 ~ siddham:IN00095 jaccard=0.7456
+  text link siddham:IN00144 ~ siddham:IN00145 jaccard=0.5113
+  text link siddham:IN00145 ~ siddham:IN00146 jaccard=0.5203
+  text link siddham:IN00135 ~ siddham:IN00136 jaccard=0.6791
+  text link siddham:IN00135 ~ siddham:IN00137 jaccard=0.6398
+  text link siddham:IN00136 ~ siddham:IN00137 jaccard=0.627
+
+=== 10 example groups ===
+
+Group 1 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00067.xml) size=4
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00067.xml: L. D. Institute plates of Dhruvasena II, [Valabh─½] year 319, M─ürga┼¢ira ┼¢u 13
+      text[:110]: svasta vijayaskandh─üv─ür─üc chivabh─ügapurav─üsak─üt prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übh
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00071.xml: Nogawa plates of Dhruvasena II, [Valabh─½] year 320, Bhadrapada ba. 5
+      text[:110]: svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhogasaß╣üsaktaprah─üra ┼¢atalabdhap
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00072.xml: Nogawa plates of Dhruvasena II, [Valabh─½] year 321, Caitra ba. 3
+      text[:110]: svasti vijayaskandh─üv─ür─üd vaitapall─½v─üsak─üt prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhoga 
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00073.xml: Malila plates of Dhruvasena II, [Valabh─½] year 323, ─Çß╣ú─üß╕ìha ┼¢u. 5
+      text[:110]: svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasaß╣üpannamaß╣çß╕ìal─übhogasaß╣üsaktaprah─üra┼¢atalabdhapr
+
+Group 2 (g_siddham_IN00135) size=3
+  - siddham:IN00135: Badva Y┼½pa Inscription of Balavardhana
+      text[:110]: siddhaß╣â| kritehi 200 90 5 phalguß╣ça-┼¢uklasya pa├▒ce di ┼¢ri-mah─ü-sen─üpateß╕Ñ mokhareß╕Ñ bala-puttrasya balavarddhanas
+  - siddham:IN00136: Badva Y┼½pa Inscription of Somadeva
+      text[:110]: siddhaß╣â| kritehi 200 90 5 phalguß╣ça-┼¢uklasya pa├▒ce di ┼¢ri-mah─ü-sen─üpateß╕Ñ mokhareß╕Ñ bala-puttrasya somadevasya y┼½
+  - siddham:IN00137: Badva Y┼½pa Inscription of Balasiß╣âha
+      text[:110]: kritehi 200 90 5 phalguß╣ça-┼¢uklasya pa├▒ce di ┼¢ri-mah─ü-sen─üpateß╕Ñ mokhareß╕Ñ bala-puttrasya balasiß╣âhasya y┼½paß╕Ñ| tri
+
+Group 3 (g_siddham_IN00144) size=3
+  - siddham:IN00144: Asirgadh Seal Inscription of ┼Üarvavarman
+      text[:110]: catus-samudr─ütikkr─ünta-k─½rttiß╕Ñ prat─üp─ünur─ügopanat─ünya-r─üjo varß╣çß╣ç─ü┼¢rama-vyavastß╕Ñ─ü pana-pravß╣¢tta-cakkra┼¢ cakkrad
+  - siddham:IN00145: Nalanda Intact Seal Inscription of ┼Üarvavarman
+      text[:110]: catus-samudr─ütikkr─ünta-k─½rttiß╕Ñ prat─üp─ünur─ügopanat─ünya-r─üjo varß╣çß╣ç─ü┼¢rama-vyavastß╕Ñ─ü pana-pravß╣¢tta-cakkra┼¢ cakkrad
+  - siddham:IN00146: Nalanda Broken Seal Inscription of ┼Üarvavarman
+      text[:110]: catus-samudr─ütikkr─ünta-k─½rttiß╕Ñ prat─üp─ünur─üpanat─ünya-r─üjo varß╣çß╣ç─ü┼¢rama-vyavastß╕Ñ─ü pana-pravß╣¢tta-cakkra┼¢ cakkradha
+
+Group 4 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00080.xml) size=3
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00080.xml: Peß╕ìhapadra grant of Dhruvasena III, [Valabh─½] year 333, Bh─üdrapada ba. 10
+      text[:110]: svasti vijayaskandh─üv─ür─üT ß╣¡akav─üsak─üT prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasaß╣üpannamaß╣çß╕ìal─übhogasaß╣üsakt
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00081.xml: Kapadvanj plates of Dhruvasena III, [Valabh─½] year 334, M─ügha ┼¢u. 9
+      text[:110]: svasti vijayaskandh─üv─ür─üT sirisimmiß╣çik─üv─üsak─üT prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasaß╣üpannamaß╣çß╕ìal─übho
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00083.xml: Alina plates of Kharagraha II, [Valabh─½] year 337, ─Çß╣ú─üß╕ìha ba. 5
+      text[:110]: svasti vijayaskandh─üv─ür─üT p┼½lß╣çß╕ìakav─üsak─ü prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasaß╣üpannamaß╣çß╕ìal─übhogasaß╣üs
+
+Group 5 (g_siddham_IN00053) size=2
+  - siddham:IN00053: Nalanda Seal Legend 1 of Kum─üragupta II
+      text[:110]: savva-rjocchttuf pß╣¢thivy─üm apratirathasya mah─ür─üja-┼¢r─½-gupta-prapauttrasya ma─ürja-┼¢r─½-ghaotkaau r─üj─üdhir─üja-┼¢─½
+  - siddham:IN00054: Nalanda Seal Legend 2 of Kum─üragupta II
+      text[:110]: sarvva-r─üjocchettuf pß╣¢thivy─üm apratirathasya mah─ür─üja-┼¢r─½-gupta-prapauttrasya ma─ürja-┼¢r─½-ghaotkaau r─üj─üdhir─üja
+
+Group 6 (g_siddham_IN00094) size=2
+  - siddham:IN00094: Sondhni Pillar Inscription of Ya┼¢odharman, Primary Copy
+      text[:110]: vepante yasya bh─½ma-stanita-bhaya-samudbhr─ünta-daity─ü digant─üß╕Ñ ┼¢ß╣¢ß╣àg─ügh─ütaiß╕Ñ sumeror vvghaß╣¡ita-dß╣¢ß╣úadaß╕Ñ kandar─ü 
+  - siddham:IN00095: Sondhni Pillar Inscription of Ya┼¢odharman, Secondary Copy
+      text[:110]: vepante yasya ─½ya-sarnta-aiy─ü dit─üß╕Ñ ┼¢ß╣¢ß╣àg─ügh─ütaiß╕Ñ sumerovghaß╣¡ita-dß╣¢ß╣úadaß╕Ñ kandar─ü yaß╕Ñ karoti| Ukß╣ú─üß╣çaß╣â taß╣â dadh─ün
+
+Group 7 (g_siddham_IN02005) size=2
+  - siddham:IN02005: Tilaganga Trivikrama Image of M─ünadeva Inscription
+      text[:110]: saß╣âvaT 300 80 9 vai┼¢─ükha-┼¢ukla-diva 2 m─ütuß╕Ñ ┼¢r─½-r─üjyavaty─ü hita-kß╣¢ta-manasaß╕Ñ sarvvad─ü puß╣çya-vß╣¢ddhyai r─üj─ü ┼¢r─½-
+  - siddham:IN02006: Lajampat Trivikrama Pedestal of M─ünadeva Inscription
+      text[:110]: oß╣â saß╣âvaT 300 80 9 vai┼¢─ükha ┼¢ukla diva 2 m─ütuß╕Ñ ┼¢r─½-r─üjyavaty─ü hita-kß╣¢ta-manasaß╕Ñ sarvvad─ü puß╣çya-vß╣¢ddhyai r─üj─ü ┼¢
+
+Group 8 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00004.xml) size=2
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00004.xml: ΓÇÿCambayΓÇÖ plate of Dhruvasena I, [Valabh─½] year 206, ─Ç┼¢vayuja ┼¢u. 3 (only plate 2)
+      text[:110]: rß╣çß╣çavakß╣úitisaritparvvatasthitisamakl─½naß╣ü putrapotr─ünvayabhojyaß╣ü bali caruvai┼¢vadev─üdy─ün─üß╣ü kriy─üß╣ç─üß╣ü samutsarppa
+  - dharma:tfb-maitraka-epigraphy:Maitraka_04_furui_2019_09_20: ΓÇÿCambayΓÇÖ Plate of Dhruvasena I, [Valabh─½] year 206, ─Ç┼¢vayuja ┼¢u. 3
+      text[:110]: rß╣çß╣çavakß╣úitisaritparvvatasthitisamakl─½naß╣ü putrapautr─ünvayabhojyaß╣ü bali caruvai┼¢vadev─üdy─ün─üß╣ü kriy─üß╣ç─üß╣ü samutsarpp
+
+Group 9 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00066.xml) size=2
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00066.xml: Amreli plates of Dhruvasena II, [Valabh─½] year 317, ┼Ür─üvaß╣ça ┼¢u 3
+      text[:110]: svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhogasaß╣üsaktapra ha┼¢talabdhaprat─ü
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00070.xml: Bhamodra Mohota plates of Dhruvasena II, [Valabh─½] year 320, ─Çß╣ú─üß╕ìha ┼¢u. 1
+      text[:110]: svasti vijayavalabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhogasaß╣üsaktaprara┼¢ata lab
+
+Group 10 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00075.xml) size=2
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00075.xml: Valabhipur plates of Dharasena IV, [Valabh─½] year 326, ─Çß╣ú─üß╕ìha ┼¢u. 10
+      text[:110]: svasti valabh─½taß╕Ñ prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannamaß╣çß╕ìal─übhogasaß╣üsaktaprah─üra┼¢atalabdhapr
+  - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00077.xml: Kheda plates of Dharasena IV, [Valabh─½] year 330, dvi-M─ürga┼¢ira ┼¢u. 2
+      text[:110]: svasti vijayaskandh─üv─ür─üd bharukacchav─üsak─üt prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannama ß╣çß╕ìal─übhog
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\sanskrit_group_examples.csv
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\sanskrit\sanskrit_corpus.jsonl
+[split] texts={'valid': 52, 'train': 416, 'test': 50} groups={'train': 403, 'valid': 50, 'test': 50}
+[leakage] groups in more than one split: 0

@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bilsad Stone Pillar Inscription of the time of Kumāragupta I: duplicate (south column)</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00020</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="2" break="no"/>
+svādita-yaśaso <gap reason="illegible" extent="unknown"/>
+					<lb n="3" break="no"/>
+gatāneka <gap reason="illegible" extent="unknown"/>
+					<lb n="4"/>
+					<gap reason="illegible" extent="unknown"/>
+					<!-- According to Cunningham, this line begins at puttrasya -->
+					<lb n="5"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="6"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="7"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="8"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="9"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="10"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="11"/>
+					<gap reason="illegible" extent="unknown"/>
+					<lb n="12"/>
+dhruvaśarmmaṇā <gap reason="illegible" extent="unknown"/>
+					<!-- Bhandarkar says this line begins with parṣadā. I follow Cunningham. -->
+				</p>
+				<lg n="1" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<gap reason="illegible" extent="unknown"/></l>
+						<l>
+							<lb n="13"/>
+kaubera-cchanda <gap reason="illegible" extent="unknown"/></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<gap reason="illegible" extent="unknown"/> <lb n="14"/><unclear>sat</unclear>tra <gap reason="illegible" extent="unknown"/></l>
+						<l>
+							<gap reason="illegible" extent="unknown"/></l>
+					</lg></lg>
+				<lg n="2" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+							<gap reason="illegible" extent="unknown"/> <lb n="15"/>śubhā <gap reason="illegible" extent="unknown"/></l>
+						<l>
+							<gap reason="illegible" extent="unknown"/></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="16"/>
+yenāpūrvva <gap reason="illegible" extent="unknown"/></l>
+						<l>
+							<gap reason="illegible" extent="unknown"/> sthira-varas <gap reason="illegible" extent="unknown"/></l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

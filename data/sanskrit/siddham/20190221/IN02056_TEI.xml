@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription of Jisnugupta</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02056</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>om svasti <gap reason="illegible" precision="low" quantity="19" unit="character"/> bhaṭṭāraka-mahārāja-
+<lb n="2"/>śrī-dhruvadeva-<supplied reason="undefined">puraḥsaraḥ</supplied>
+<!--L2. Cf. inscr. LII. line 5 and LIV, line 2. Bh.I. has śrīdhruvadeva<supplied reason="undefined">sya</supplied> -->
+</p>
+<lg n="1" met="upajāti">
+<lg type="halfverse" n="ab">
+<l> <seg met="*=.==..=.=*"><gap reason="lost" quantity="11" unit="character" /></seg> </l>
+<l>prajā-hitaiṣī niravadya-vṛttaḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="3"/>puṇyānvayād āgata-rājya-sampat</l>
+<l>samasta-paurāśrita-śāsano yas</l>
+<!--v1d. śāsano from corrigenda -->
+</lg>
+</lg>
+<p>
+sa kailāsa-kūṭa-bha <lb n="4" break="no"/>vanād bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyātaḥ śrī-jiṣṇuguptaḥ
+<lb n="5"/><supplied reason="undefined">ku</supplied>śalī thambū-gāṅśul-mūlavāṭikā-grāmeṣu nivāsam upagatān kuṭumbinaḥ kuśala
+<!--L5. Bh.I.: °gāṅgul° -->
+<lb n="6" break="no"/>m ābhāṣya samājñāpayati viditam astu bhavatām bhaṭṭāraka-mahārājādhirāja-śry-aṃśu
+<lb n="7" break="no"/>varma-pādair yuṣmadīya-grāmāṇām upakārāya yo <supplied reason="omitted">'</supplied>sau tilamaka ānīto <supplied reason="omitted">'</supplied>bhūt pra
+<lb n="8" break="no"/>tisaṃskārābhāvād vinaṣṭam udvīkṣya sāmanta-candravarma-vijñaptair asmābhis tasyai
+<lb n="9" break="no"/>va prasādī-kṛtas tena cāsmad-anujñātena yuṣmad-grāmāṇām evopakārāya pra
+<lb n="10" break="no"/>tisaṃskṛto <supplied reason="omitted">'</supplied>sya copakārasya pāramparyāvicchedena ciratara-kālodvahanā
+<lb n="11" break="no"/>ya yuṣmākaṃ vāṭikā api prasādī-kṛtās tad etābhyo yathā-kālam piṇḍa
+<lb n="12" break="no"/>kam upasamhṛtya bhavadbhir eva tilamaka-pratisaṃskāraḥ karaṇīya etad-grāma-
+<lb n="13"/>traya-vyatirekeṇa cānya-grāma-nivāsinān na keṣāñcin netuṃ labhyate <supplied reason="omitted">'</supplied>sya ca
+<lb n="14"/>prasādasya cira-sthitaye śilā-paṭṭaka-śāsanam idan dattam evaṃ-vedibhir na
+<lb n="15"/>kaiścid ayam prasādo <supplied reason="omitted">'</supplied>nyathā karaṇīyo yas tv etām ājñām atikramyānyathā tilama
+<lb n="16" break="no"/><supplied reason="undefined">ka</supplied>n nayet tasyāvaśyan daṇḍaḥ pātayitavyo bhaviṣyadbhir api bhūpatibhiḥ pūrva-rā
+<lb n="17" break="no"/>ja-kṛta-prasādānuvartibhir eva bhavitavyam iti api cātra vāṭikānām uddeśa<supplied reason="undefined">ḥ</supplied>
+<lb n="18"/><supplied reason="undefined">tha</supplied>m<supplied reason="undefined">bū</supplied>-grāmasya dakṣiṇoddeśe pūrveṇārāmaṃ vim mā <num value="2">2</num> tilamakasya paścima-pradeśe mā
+<!--L18. FN.:"Read; Bh.I. has rāmaviṃ  -->
+<!--L18. dakṣiṇoddeśe from corrigenda  -->
+<lb n="19" break="no"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> <supplied reason="undefined">de</supplied>va-kulaṃ pūrveṇa mā <num value="4">4</num> mūlavāṭikā-grāmasyottarataḥ aśiṅko-pradeśe mā <num value="8">8</num>
+<lb n="20"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> pradeśe mā <num value="1">1</num> gāṅśul-grāmaṃ paścimena kaḍampriṅ-pradeśe mā <num value="4">4</num> kaṅkulaṃ-pradeśe
+<!--L20. Bh.I. has gāṅgul (for gāṅśul) -->
+<lb n="21"/>mā <num value="4">4</num> svayam ājñā saṃvaT <num value="48">40 8</num> kārtika-śukla <num value="2">2</num> dūtako yuvarāja-śrī-viṣṇuguptaḥ
+</p>
+</div>
+</body>
+</text>
+</TEI>

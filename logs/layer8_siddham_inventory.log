@@ -1,0 +1,103 @@
+[files] 427 XML files in C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\sanskrit\siddham\20190221
+
+=== Element inventory inside <div type='edition'> (all files) ===
+  lb                    6409
+  unclear               5259
+  l                     4943
+  supplied              4597
+  lg                    3894
+  sic                   2919
+  gap                   2777
+  choice                2290
+  corr                  2237
+  seg                    960
+  p                      869
+  div                    652
+  space                  631
+  surplus                503
+  num                    485
+  pb                     455
+  ab                     133
+  add                    125
+  g                       91
+  del                     81
+  milestone               60
+  subst                   59
+  damage                   6
+
+=== Header fields present ===
+  title         427/427
+  idno          427/427
+  repository    427/427
+
+  dummy headers (repository == 'empty'): 427/427
+
+=== Verbatim excerpts (real markup, not assumed) ===
+
+--- IN00001_TEI.xml :: Allahabad Pra┼¢asti of Samudragupta ---
+<div xmlns="http://www.tei-c.org/ns/1.0" type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by D├íniel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<unclear cert="low">yaß╕Ñ</unclear> <unclear>kulyaiß╕Ñ svai</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> #─ütasa <gap reason="illegible" extent="unknown"/>
+					<lb n="2"/>
+					<unclear>yasya</unclear> <gap reason="illegible" extent="unknown"/>
+					<lb n="3"/>
+					<gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear>puß╣âva</unclear> <gap reason="illegible" extent="unknown"/> <unclear cert="low">tra</unclear> <gap reason="illegible" extent="unknown"/>
+					<lb n="4"/>
+					<gap reason="illegible" precision="low" quantity="1" unit="character"/>sph<choice><unclear>u</unclear><unclear>─ü</unclear></choice>ra<unclear>dvaß╣â</unclear> <gap reason="illegible" quantity="6" unit="character"/> <unclear cert="low">kß╣úaß╕Ñ sphu</unclear><unclear>ß╣¡od</unclear><unclear cert="low">dhvaß╣âs</unclear>ita <gap reason="illegible" precision="low" quantity="3" unit="character"/> <unclear>p</unclear>ra<unclear>v</unclear>i<unclear>ta</unclear>ta <gap reason="illegible" extent="unknown"/>
+					<!--I've decided to set up the "first two verses" as prose. On the basis of what Fleet and others have read of the first four lines, there is in my opinion no particular reason to think they are in verse, nor to think that they are exactly two verses. Fleet and most others since him have identified the "second verse" as sragdhar─ü, which seems impossible given the prosody and distribution of the legible fragments (in l4, we'd need 10 syllables in the 6-character lacuna [
+
+--- IN00002_TEI.xml :: Eran Stone Inscription of Samudragupta ---
+<div xmlns="http://www.tei-c.org/ns/1.0" type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by D├íniel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="vasantatilaka?">
+					<lg type="halfverse" n="ab">
+						<!-- The beginning of the text is entirely broken away. The inscription has exactly 1 p─üda per line (up to line 24, except ls 9-10 where 9 contains the first 2 syllables of the next p─üda), and the verses are numbered, so there should be 6 lost lines before the first partially preserved line. But it may be better to number just the extant lines; there may have been some prose before the first stanza. -->
+						<l>
+							<lb n="1"/>
+							<gap reason="lost" extent="unknown"/></l>
+						<l>
+							<lb n="2"/>
+							<gap reason="lost" extent="unknown"/></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="3"/>
+							<gap reason="lost" extent="unknown"/></l>
+						<l>
+							<lb n="4"/>
+							<gap reason="lost" extent="unknown"/></l>
+					</lg></lg>
+				<lg n="2" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="5"/>
+							<seg met="==.=...=..=.=*"><gap reason="lost" quantity="14" unit="character"/></seg></l>
+						<l>
+							<lb n="6"/>
+							<seg met="==.=...=..=.=*"><gap reason="lost" quantity="14" unit="character"/></seg></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="7"/>
+							<seg met="==.=...=."><gap reason="lost" quantity="9" unit="character"/></seg> suvarß╣çß╣ça-d─üne</l>
+						<l>
+							<lb n="8"/>
+							<seg met="=="><gap reason="lost" quantity="2" unit="character"/></seg> rit─ü nß╣¢patayaß╕Ñ pß╣¢thu-r─üghav─üdy─üß╕Ñ <num value="2">2</num>
+							<!--Bhandarkar reconstructs the beginning as saß╣âv─ü
+
+--- IN00003_TEI.xml :: Nalanda Grant of Samudragupta ---
+<div xmlns="http://www.tei-c.org/ns/1.0" type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by D├íniel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/><g type="mangala"/>
+						<!-- The mangala sign, which Bhandarkar transcribes as "oß╣â," is to the left of the margin and perhaps slightly above the first line. It is very unclear on my facsimile but seems to resemble a figure 8. Sircar calls it a symbol "for siddhaß╣â later pronounced as oß╣â siddhiß╕Ñ or siddhir astu". -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>svast<supplied reason="undefined">i</supplied><supplied reason="omitted">|</supplied> mah─ü-nau-hasty-a┼¢va-jaya-skandh─üv─ür─ünandapura-v─üsak─üt <unclear>sar</unclear>vvar─ü<unclear>joc</unclear>ch<unclear>e</unclear>ttu<supplied reason="omitted">f</supplied> pß╣¢thivy─üm apratirathasya catur-udadhi-sali<unclear>l</unclear>─ü<unclear>s</unclear>v─ü
+						<!-- Lielukhine reports that Sastri (1931?) read the place as n┼½purav─üsak─üt. Actually, n┼½ is possible (there is a similar n┼½ in the Kahaum inscr), but then we'd have to read the na of skandh─üv─ür─üna as a halanta n, for which there is no indication. -->
+						<!-- Bhandarkar suggets reading ┬░ucchettu as ┬░ucchett─ü, and also emends all the following genitives to nominative - I say just accept the text as it is; there's been plenty of discussion of the conflict of these genitives with the nominative in L4. -->
+						<lb break="no" n="2"/>dita-ya┼¢aso dhanada-varuß╣çendr─ünta<supplied reason="omitted">ka</supplied>-samasya kß╣¢t─ünta-para┼¢or ny─üy─ügat─üneka-go-hiraß╣çya-koß╣¡i-pradasya cirotsa<unclear>nn</unclear>─ü<lb brea
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\siddham_inventory.json
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\siddham_inventory.txt

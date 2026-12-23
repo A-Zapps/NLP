@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Changu Narayana Stone Inscription of Sivadeva I</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02040</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti mānagṛhāt praśastāneka-guṇa-gaṇādhāro licchavi-kula-ketur bhaṭṭāraka-mahā-
+<lb n="2"/>rāja-śrī-śivadevaḥ kuśalī guṅdimaka-grāma-nivāsinaḥ pradhāna-purassarān grāma-ku
+<lb n="3" break="no"/>ṭumbinaḥ kuśala-paripraśna-pūrvvaṃ samājñāpayati viditam bhavatu bhavatāṃ yathāne
+<lb n="4" break="no"/>na sva-yaśo-marīci-vistara-vyāptāśeṣa-diṅ-maṇḍalena praṇata-sāmanta-śiromaṇi-
+<lb n="5"/>mayūkha-vicchurita-caraṇāravinda-dyutinā śrī-sāmantāṃśuvarmmaṇā vijñāpitena
+<lb n="6"/>mayaitad-bahumānād yuṣmad-anukampayā cānenaiva sākaṃ samavāyya pūrvva <gap reason="illegible" precision="low" quantity="2" unit="character"/> bhṛ
+<lb n="7" break="no"/><unclear cert="low">tyaka</unclear> <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">thaśajādā</unclear>dṛtair yyathājñam anutiṣṭhadbhir yyuṣmat-pūrvvakair ārādhitair asmad-guru
+<!--L7. CHECK ja (and not jā?) in °jādā°  written above line. How to markup that?
+<add place="above">j</add>ā  ? -->
+<lb n="8" break="no"/>bhiḥ kṛta-sīma-nirṇayo yo <supplied reason="omitted">'</supplied>yaṃ sarvva-koṭṭa-maryyādopapannatvād acāṭa-bhaṭa-praveśyo
+<lb n="9"/>vasataye kṛṣi-karmmaṇe ca koṭṭo vaḥ pratipādita āsīd asyottara-pūrvvato <supplied reason="omitted">'</supplied>dhastād dakṣiṇa-
+<lb n="10"/>rāja-kula-muṇḍri-rāja-kulayor bhūmi-kṣettraiḥ parivartya prīta-manasā mayāpi pūrvva-labdhena sahaikī-kṛtya śi
+<!--L10. muṇḍri: doublful reading; perhaps puṇḍri°, puṇḍi° or muṇḍi° -->
+<lb n="11" break="no"/>lā-paṭṭaka-śāsanam idaṃ vo dattam aṅgārañ ca cakrāsarala-kāṣṭha <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">ya</unclear> prasādaś ca <unclear cert="low">yathā</unclear>
+<lb n="12"/><unclear cert="low">prāg</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/> s ta <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">śro vo</unclear>parikhabhoṅkhā <gap reason="illegible" precision="low" quantity="1" unit="character"/> vāgvatyā <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">tya</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+ṅ-grāma-<unclear cert="low">mahānu</unclear>
+<lb n="13" break="no"/><unclear cert="low">dya</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/> rana <gap reason="illegible" precision="low" quantity="1" unit="character"/> ḥ puro yuṣmad <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">saiś</unclear> ca kaiścid vikreyāś cilakañ ca kañcid apy aśeṣa
+<lb n="14" break="no"/>m avikreyaṃ yathā pratiṣiddha-vastu-dvayam ajñānādy-artthaṅ <unclear cert="low">ga</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">ddhika</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="15"/>kṛtāṅgārañ ca<unclear cert="low">la</unclear>kākṣepo <supplied reason="omitted">'</supplied>sau bhavadbhyo mucyeta sva-vanād āhṛtya <gap reason="illegible" precision="low" quantity="10" unit="character"/>
+<lb n="16"/><unclear cert="low">catvāriṃśad</unclear> adhaḥ sarala-kāṣṭhaṃ vikrīṇatāṃ vo vaskarādhikṛtair <gap reason="illegible" precision="low" quantity="10" unit="character"/>
+<lb n="17"/>smad-gottra-jā ye koṭṭād bahir anyattra nivaseyus teṣāṅ kāryya-prayojane sva-koṭṭā <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="18"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> vadvāraṅ koṭṭa-sīmā ca grāmasya paścimato dakṣiṇat<unclear cert="low">āś ce</unclear> dolā-śikharāṭavī-paryya
+<lb n="19" break="no"/>ntas tata udalmalaka-setu-śātuntīdulchilā-gṛha-khila-bhūmi-burdumbradul-nadī-saṅga <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="20"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> śa uttarato maṇi-matīm puro <supplied reason="omitted">'</supplied>nusṛtya bhāra-viaśramaṇa-sthānasya pūrvvato <gap reason="illegible" precision="low" quantity="2" unit="character"/> #i <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṣṭa
+<lb n="21"/>pānīya-srotas tato ripśiṅko-setu-vaṭasiṅproṃñ-jambū-proṅ-nipraṅ-proṅ-pro<unclear cert="low">v</unclear>āṃ <unclear cert="low">saṃ</unclear>krameṇa tata<supplied reason="undefined">ḥ</supplied>
+<lb n="22"/>parvvata-mūlan tato nadī-pūrvvato vihlaṅkhā-srotaḥ parvvatasyopari vihlaṅ-mārgga-dakṣiṇena
+<lb n="23"/>pānīya-pātas tato mārgga-śilā<surplus>ṃ</surplus>-setu-sarala-vṛkṣa-plakṣa-mūlāni yathākraman tad e
+<lb n="24" break="no"/>tat-sīma-parikṣipte <supplied reason="omitted">'</supplied>smin koṭṭe na kaiścid asmat-pāda-prasādopajīvibhir anyair vvā sūkṣmā
+<lb n="25" break="no"/>pi pīḍā kāryyā yas tv etām ājñāṃ vilaṅghyānyathā kuryyāt kārayed vā tam ahan na marṣayi
+<lb n="26" break="no"/>ṣyāmi ye <supplied reason="omitted">'</supplied>pi mad-ūrddhvam bhū-bhujo bhavitāras tair api dharmma-gurubhir gguru-kṛta-prasādā
+<lb n="27" break="no"/>nuvarttibhir iyam ājñā samyak pratipālanīyā yat-kāraṇam<supplied reason="omitted">||</supplied>
+</p>
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>bahubhir vvasudhā dattā</l>
+<l>rājabhi<lb n="28" break="no"/>s sagarādibhiḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>yasya yasya yadā bhūmis</l>
+<l>tasya tasya tadā phalam</l>
+</lg>
+</lg>
+<lg n="2" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l>
+<!--v2a. ṣaṣṭiṃ from corrigenda -->
+<l><lb n="29"/>svargge modati bhūmi-daḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>ākṣeptā cānumantā ca</l>
+<l>tāvanti narake vaset</l>
+</lg>
+</lg>
+<lg n="3" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l><supplied reason="undefined">sva-da</supplied>ttām <supplied reason="undefined">pa</supplied>ra-da<lb n="30" break="no"/>ttām vā</l>
+<l><supplied reason="undefined">y</supplied>o <supplied reason="undefined">hareta vasundharām|</supplied></l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><supplied reason="undefined">sa v</supplied>i<supplied reason="undefined">ṣṭhāyāṃ kṛmir bhūtvā</supplied></l>
+<l><supplied reason="undefined">pitṛbhiḥ saha pacyate</supplied>||</l>
+</lg>
+</lg>
+<p>
+saṃvaT
+<lb n="31"/><gap reason="illegible" precision="low" quantity="23" unit="character"/> vārtta iti
+</p>
+</div>
+</body>
+</text>
+</TEI>

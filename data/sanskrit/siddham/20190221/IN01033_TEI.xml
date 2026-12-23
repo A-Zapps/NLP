@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Devarahaḷḷi Grant of Māndhātṛrāja, Year 5</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01033</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>svasti<supplied reason="omitted">|</supplied> jitaṃ bhagavatā<supplied reason="omitted">|</supplied> vijayоcchriṅgyām svāmi-mahāsеna-mātṛ-gaṇā
+					<lb n="2" break="no"/>nudhyātābhiṣiktānāṃ mānavya-sagоtrāṇāṃ hāritī-putrāṇāṃ
+					<lb n="3"/>pratik<choice><sic>a</sic><corr>ṛ</corr></choice>ta-svādhyāya-carccā-pārāṇāṃ āśrita-janāmbānāṃ kadambā
+					<lb n="4" break="no"/>nāṃ aśvamеdhāvabhṛ<choice><sic>t</sic><corr>th</corr></choice>a-snāna-pavitrī-kṛtānvayānāṃ śrī-kumāravarmma-
+					<lb n="5"/>mahārājasya putraḥ tri-vargga-saṃpannaḥ mitra-kumudānanda-
+					<pb n="2recto"/>
+					<lb n="6"/>kara-candramāḥ sva-bhuja-parākrama-parikraya-kṛta-
+					<lb n="7"/>sa<choice><sic>kh</sic><corr>k</corr></choice>ala-rājya-rāja-śrī-juṣṭa-nilaya-pṛthu-puru-vakṣāḥ pra
+					<lb n="8" break="no"/>bhinna-kaṭa-taṭa-vigaḷita-mada-gandha-dvirada<choice><sic>ṇ</sic><corr>n</corr></choice>a-kṣuṇṇāri-vigra
+					<!-- L8. phps dviradena? -->
+					<lb n="9" break="no"/>h<choice><sic>a</sic><corr>o</corr></choice> naika-samarājirоpātta-yaśо-<supplied reason="omitted">c</supplied>chrita-patākaḥ śrīmān mā
+					<lb n="10" break="no"/>ndhātṛ-rājaḥ rājyеna varddhana-karе pañcame varṣе kaggi-grāmе
+					<pb n="2verso"/>
+					<lb n="11"/>gṛha-vastunā sārddhaṃ ṣaṇ-<choice><sic>n</sic><corr>ṇ</corr></choice>ivarttanīṃ pālagaḻanī grāmasyāñcāñ catu
+					<!-- L11. "Dravidian ḷa" in pālagaḷanī. -->
+					<lb n="12" break="no"/>ṣpat-kṣеtrañ ca dattavān vidhinā ātrеya-sagоtrāya
+					<lb n="13"/>kārttika-śukla-pakṣa-dvāda<choice><sic>s</sic><corr>ś</corr></choice>yāṃ vidita-kulоdgamanāya vеda-
+					<lb n="14"/>pāragāya askhalita-vṛttaye parama-nistāra<choice><sic>g</sic><corr>k</corr></choice>āya tryambaka
+					<lb n="15" break="no"/>svāminе<supplied reason="omitted">|</supplied> yaf pātā pālayitā vā sa puṇya-phalam avāpnоti<supplied reason="omitted">|</supplied>
+					<!-- L15. Gai actually prints yaX -->
+					<pb n="3recto"/>
+					<lb n="16"/>yо <unclear>'</unclear>pi harttā hārayitā vā sa pañca-mahāpātaka-saṃyuktо
+					<lb n="17"/>bhavati<supplied reason="omitted">|</supplied> mānavе ca prоkta<choice><sic>ṃ</sic><corr>M</corr></choice><supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattāṃ para-dattāṃ vā</l>
+						<l>yо harеta <lb n="18"/>vasundharā<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣṭiṃ var<surplus>i</surplus>ṣa-sahasrāṇi</l>
+						<l>viṣṭhāyāṃ jāyatе k<choice><sic>i</sic><corr>ṛ</corr></choice>mi<supplied reason="omitted">ḥ</supplied></l>
+						<!-- v1d. Gai actually corrects to krimiḥ -->
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahu<lb n="19" break="no"/>bhir vvasudhā bhuktā</l>
+						<l>rājabhi<supplied reason="omitted">ḥ</supplied> sagarādibhi<supplied reason="omitted">ḥ</supplied></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhūmi<supplied reason="omitted">ḥ</supplied></l>
+						<l><lb n="20"/>tasya tasya tadā phalam iti</l>
+					</lg>
+				</lg>
+				<p>
+vṛddhir astu<supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mankuwar Buddha Image Inscription of the Time of Kumāragupta I</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00029</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<g type="mangala"/> namo budhāna<supplied reason="omitted">|</supplied> bhagavato samyak-sambuddhasya sva-matāviruddhasya iyaṃ pratimā pratiṣṭhāpitā bhikṣu-buddhamitreṇa <lb n="2"/>samvaT <num value="129">100 0 9</num> mahārāja-śrī-kumāraguptasya rājye jyeṣṭha-māsa di <num value="18">10 8</num> sarvva-duḥkkha-prahā<choice><sic>n</sic><corr>ṇ</corr></choice>ārtthaM<supplied reason="omitted">||</supplied>
+					<!-- The mangala symbol at the beginning resembles a closing parenthesis with a serif at the top. -->
+					<!-- Editors read the date as 100 20 9; #Sircar_1969-70 convincingly argues for 100 0 9. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nilambur Grant of Ravivarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01042</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>sva<unclear>sti śrī-vijaya-vaijayantyāṃ svāmi-mahāsе</unclear>na-mātṛ-gaṇānudhyā<unclear>tā</unclear>
+					<!--L1. The ed. actually reads svāmi-māhāsena, typo? -->
+					<lb n="2" break="no"/>bhiṣi<unclear>ktā</unclear>nām mānavya-sagоtrāṇāṃ hāritī-putrāṇāṃ pratikṛta-svā
+					<!--L2. The ed. actually reads sagotrāṇā, typo? -->
+					<lb n="3" break="no"/>dhyāya-carccā-pārāṇām aśvamеdhāvabhṛtha-snāna-pavitrī-kṛtā
+					<lb n="4" break="no"/><unclear>na</unclear>ghānām āśrita-janāṃbānāṃ kadaṃbānāṃ śrī-ravivarmma-dharmma-mahā-
+					<pb n="2recto"/>
+					<lb n="5"/><unclear>rā</unclear>ja<surplus>ḥ</surplus> ātmanaḥ pravarddhamāna-vijaya-saṃvatsarе paṃcamе
+					<!--L5. The ed. actually reads savatsare, typo? -->
+					<lb n="6"/>kārttika-paurṇṇamāsyāṃ mogalūr-vviṣayе kiṟupāsāṇi-nāma
+					<!-- L6. Note Dravidian ṟ -->
+					<lb n="7" break="no"/>dhеya-grāmasya pūrvva-dig-vibhāgе muḻtagi-nāmadhеya-pa-
+					<!-- L7. Note Dravidian ḻ -->
+					<lb n="8" break="no"/><unclear>llī</unclear>m maḻkāvu-sahitāṃ kāśyapa-sagоtrāya yajurvvеda-<unclear>pā</unclear>
+					<!-- L8. Note Dravidian ḻ -->
+					<pb n="2verso" break="no"/>
+					<lb n="9" break="no"/><unclear>ragā</unclear>ya gоvindasvāminе sva-puṇyābhivṛddhayе sa-hi<unclear>raṇyaṃ</unclear>
+					<lb n="10"/><unclear>sa</unclear>-pānīya-pātaṃ sarvva-parihṛta-parihāraṃ saṃpra<unclear>datta</unclear>
+					<!--L10. The ed. actually reads sapradatta, typo? OR 'sa pradatta?' -->
+					<lb n="11" break="no"/><unclear>vān</unclear><supplied reason="omitted">|</supplied> tad avadhāryya yaḥ kadaṃba-kulābhyantara-gatо <supplied reason="omitted">'</supplied>nyо vā <unclear>rāga</unclear>-
+					<lb n="12"/><unclear>dvеṣa</unclear>-lоbhādibhir abhibhūtо harе<unclear>ta sa pañca-mahāpātaka</unclear>-
+					<pb n="3recto"/>
+					<lb n="13"/><unclear>saṃ</unclear>yu<unclear>ktо</unclear> bhavati<supplied reason="omitted">|</supplied> yо <supplied reason="omitted">'</supplied>bhirakṣеt sa tat-puṇya-phalabhāg bha<unclear>vati</unclear><supplied reason="omitted">|</supplied>
+					<lb n="14"/>uktañ ca||
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l>
+						<l>rājabhis sagarādibhi<unclear>ḥ</unclear></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l><lb n="15"/><unclear>ya</unclear>sya yasya yadā bhūmiḥ</l>
+						<l>tasya tasya tadā phalam iti</l>
+					</lg>
+				</lg>
+				<p>
+					<lb n="16"/><unclear>sva</unclear>sty astu gо-brāhmaṇеbhyaḥ prajā<unclear>bhyо maṅgalaṃ</unclear><supplied reason="omitted">||</supplied>
+					<!--L16. The ed. actually reads maṅgala, typo? -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

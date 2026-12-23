@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Chittorgarh Inscription Fragment 1 of the Naigamas</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00205</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- This inscription has been digitally reedited by Dániel Balogh from Sircar's rubbing in EI34. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<!-- The first stanza may have been preceded by a maṅgala symbol or even the word siddham. Estimating the margin on the basis of the second inscription and the size of characters on the basis of this one (slightly larger than the second), 13 characters are expected before na yāti; in l2 more likely 14 before vaṅśa. -->
+						<!-- L1, L2. The metre of the first two verses could be vaṃśamālā (jagatī upajāti) as well as pure vaṃśastha. -->
+						<l><lb n="1"/><seg met=".=.==..=.=.*"><gap reason="lost" quantity="12" unit="character"/></seg></l>
+						<l><unclear>na</unclear> yāti <unclear>dh</unclear>īr yyattra ma<unclear>n</unclear>o na bhāra<unclear>t</unclear>ī|</l>
+						<!-- L1. The punctuation mark is a horizontal dash. -->
+					</lg><lg type="halfverse" n="cd"><l><unclear>p</unclear>araṃ vapu<seg met="=..=.=.*"><gap reason="lost" quantity="8" unit="character"/></seg></l>
+						<l><seg met=".=.=="><gap reason="lost" quantity="5" unit="character"/></seg><lb n="2"/><seg met="..=.=.*"><gap reason="lost" quantity="7" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+						<!-- L1-2 lacuna: 12-13 chars expected at end of l1, 13 at beginning of l2. Metre wants: 1c 8 + 1d 12 + 2a 7 total 27, let's split at 13 in l1 and 14 in l2. (SI splits at 14/13). -->
+					</lg></lg>
+				<lg n="2" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l><seg met=".=.==.."><gap reason="lost" quantity="7" unit="character"/></seg>va<sic>ṅ</sic>śa-je mahīṃ</l>
+						<l>sapatna-nārī-jana-vibhra<unclear>ma</unclear><seg met=".*"><gap reason="lost" quantity="2" unit="character"/></seg><supplied reason="lost">|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met=".=.==..=."><gap reason="lost" quantity="9" unit="character"/></seg><lb n="3"/><seg met="=.*"><gap reason="lost" quantity="3" unit="character"/></seg></l>
+						<!-- L2-3 lacuna: 12 chars expected at end of l2, 12 more at beginning of l3. Metre wants: 2b 2+1 + 2c 12 + 2d 10 total 25, let's split at 12 in l2 and 13 in l3. (SI splits at 13/12). -->
+						<l><seg met=".=.==..=.="><gap reason="lost" quantity="10" unit="character"/></seg>dyate||</l>
+						<!-- L3. Sircar tentatively restores vidyate or prapadyate in 2d. -->
+						<!-- L3. The punctuation mark seems to be a short double vertical, in a low position. -->
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>babhūva vaṇijā<unclear>ṃ</unclear> śreṣṭho</l><l>viṣṇudatto vicakṣa<unclear>ṇa</unclear><supplied reason="lost">ḥ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="****.==*"><gap reason="lost" quantity="8" unit="character"/></seg></l><l><seg met="****.=.*"><gap reason="lost" quantity="8" unit="character"/></seg><supplied reason="lost">||</supplied></l>
+						<!-- L3 lacuna: 13 chars expected at end. Metre wants 19 including ḥ| at end of 3b and final punctuation at end. -->
+						<!-- L3. It is rather hard to believe that this inscription was not longer than what can be reconstructed from these verse fragments. But assuming additional characters lost at one or both edges, we would have to stipulate additional verses between the numbered ones, which does not seem probable. -->
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

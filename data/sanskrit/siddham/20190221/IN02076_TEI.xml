@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription 4</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02076</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti kailāsa-kūṭa-bhavanād <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+<lb n="2"/><supplied reason="undefined">vat-paśu</supplied>pati-bhaṭṭā<supplied reason="undefined">raka-pādā</supplied>nugṛhīto ba<supplied reason="undefined">ppa-pādā</supplied>nu<supplied reason="undefined">dhyā</supplied>
+<lb n="3" break="no"/>to <supplied reason="undefined">parama-bhaṭṭā</supplied>raka-mahārājādhirāja-śrī-narendradevaḥ kuśalī
+<!--L3.  B. omits to read lines 2-6 -->
+<lb n="4"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> i <gap reason="illegible" precision="low" quantity="14" unit="character"/>
+<lb n="5"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> ya <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> pā <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">ni</unclear> ma #i <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> <unclear cert="low">tara</unclear> <gap reason="illegible" precision="low" quantity="7" unit="character"/> tapa
+<!--L7. B. omits tara  -->
+<lb n="8"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> ndra<unclear cert="low">le</unclear> bhagavad-vajreśvara-maṇḍa
+<!--L8. B. has <unclear cert="low">le</unclear> bhag<unclear cert="low">a</unclear>va<unclear cert="low">d- vajreśvara</unclear> praṇa  -->
+<lb n="9"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> sarvādhikaraṇānām apraveśenā <gap reason="illegible" precision="low" quantity="4" unit="character"/> pra
+<!--L9. B. reads apravidhā<unclear cert="low">tavya nu</unclear>pra for apraveśenā - - - - pra -->
+<lb n="10"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">gaṇa</unclear>prasādī-kṛtam anenāsya <gap reason="illegible" precision="low" quantity="2" unit="character"/> ntu
+<lb n="11"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> nātmanaḥ śreyobhivṛddhaye dhārmika-gaṇānām atisṛṣṭam
+<!--L11. B. reads gaṇana°  -->
+<lb n="12"/>pratipāla<unclear cert="low">napra</unclear>tijñā <gap reason="illegible" precision="low" quantity="3" unit="character"/> <unclear cert="low">karma</unclear>yoga-ra <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> py antarā <gap reason="illegible" precision="low" quantity="3" unit="character"/> kālam anatikramya <unclear cert="low">pra</unclear>dhāna-
+<!--L13. B. has i - - - kālam -->
+<lb n="14"/>snapana-gandha-puṣpa-dhūpa-pradīpa-varṣa-vardhana-varṣā-kāla-
+<!--L14. B. omits snapana° -->
+<lb n="15"/><supplied reason="undefined">vā</supplied>dittra-japakādikā kāraṇa-pūjā kartavyā maṇḍalyāñ ca
+<!--L15. B. reads - - mantrajapakādiprakaraṇapūjā;  B. reads pāñcālyāñ -->
+<lb n="16"/>upalepana-sammārjana-pratisaṃskārādika<supplied reason="undefined">ṅ kṛ</supplied>tvā yady asti
+<lb n="17"/>pariśeṣan tena dravyeṇa bhagavantaṃ vajreśvaram uddiśya
+<lb n="18"/>pāśupatānām brāhmaṇānāñ ca ya<sic>r</sic>thā-sambhavam bhojanaṅ kara
+<!--L18. Mistake for yathārthasambhavam B. reads yathāsambhavam -->
+<lb n="19" break="no"/>ṇīyan tad-anyac ca kālāntareṇa yadi kadācid dānapati
+<lb n="20" break="no"/>tvena prārthayante āpatsu tat-kālam budhvā dānapatīnām
+<!--L20. B. has prārthayanta; budhvā: mistake for buddhvā-->
+<lb n="21"/>dhānyānāñ caturviṃśatir mānikā deyā ato <supplied reason="undefined">'</supplied>dhikan dānapa
+<lb n="22" break="no"/>tibhir na grāhyaṃ yadā cātra kāryam utpadyate paramāsane
+<lb n="23" break="no"/>na vicāra-māttraṅ karaṇīyan na tu dravyasyākṣepas tad eva
+<!--L23. B. reads paramasana<supplied reason="undefined">m</supplied> adhikāramāttraṅ -->
+<lb n="24" break="no"/>m avagatya sarvādhikaraṇādhikṛtair anyaīr vā na kaiścid aya
+<!--L24. B. has avagata. Read avagamya or avagatyā -->
+<lb n="25" break="no"/>m asmat-prasādo <supplied reason="omitted">'</supplied>nyathā kartavyo ye tv asmad-ājñāṃ vyatikramya vartante
+<lb n="26"/>vayan teṣān na marṣayāmo ye <supplied reason="omitted">'</supplied>py asmad-ūrddhvam bhavitāro rājā
+<lb n="27" break="no"/>nas tair api pūrva-nṛpati-kṛta-prasāda-pratipālanādṛ
+<lb n="28" break="no"/>tair nānyathā karaṇīyo svayam ājñā dūtakaś cātra bhaṭṭāra
+<lb n="29" break="no"/>ka-yuvarāja skandadevaḥ saṃvaT <num value="82">80 2</num> bhādrapada-śukla-divā
+<lb n="30"/><supplied reason="undefined">ṣa</supplied>ṣṭhyāM||
+<!--L30.  B. has °di - - m -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

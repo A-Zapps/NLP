@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Śivaḷḷi Grant of Kṛṣṇavarman II, Year 7</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01062</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>svasti<supplied reason="omitted">|</supplied> śrī-vijaya-vaijayantyāṃ svāmi-mahāsеna-mātṛ-gaṇā
+					<lb n="2" break="no"/>nudhyātābhiṣiktānāṃ mānavya-sagоtrāṇāṃ hāritī-putrāṇāṃ pratikṛ
+					<lb n="3" break="no"/>ta-svādhyāya-carccā-pāragāṇāṃ aśvamеdhāvabhṛtha-snāna-pa
+					<lb n="4" break="no"/>vitrīkṛtānvayānāṃ dharmma-pratibiṃbānāṃ sva-yaśaf-prasara-dhavalitā
+					<lb n="5" break="no"/>neka-giri-nitaṃbānāṃ āśrita-janāṃbānāṃ kadaṃbānāṃ vimala-ku
+					<pb n="2recto" break="no"/>
+					<lb n="6" break="no"/>la-nabhо-maṇḍala-talоdita-sahasra-kiraṇaḥ anеka-janmāntarо
+					<lb n="7" break="no"/>pātta-vipula-puṇya-skandhaḥ parama-bhāgavataḥ śrī-kṛ
+					<lb n="8" break="no"/>ṣṇavarmma-dharmma-mahārājaḥ ātmanaḥ pravarddhamāna-rājy<choice><sic>е</sic><corr>a</corr></choice>-vija
+					<!-- L8. Gai's correction of rājye to rājya seems unneccessary. -->
+					<lb n="9" break="no"/>ya-saṃvatsar<choice><sic>a</sic><corr>e</corr></choice> saptamе kārttika-paurṇṇamāsyāM asmai brāhm<choice><sic>ā</sic><corr>a</corr></choice>ṇāya
+					<lb n="10"/>aupamanyava-sagоtrāya ratisvāminе
+					<pb n="2verso"/>
+					<lb n="11"/>ṛgvеda-y<choice><sic>е</sic><corr>a</corr></choice>jurvеda-sāmavеda-pāragāya śruta-y<choice><sic>e</sic><corr>a</corr></choice>jña-vi
+					<lb n="12" break="no"/>dyāya ṣaṭ-karmma-niratāya yama-niyama-svādhyāya-parāya banda-
+					<lb n="13" break="no"/>nikе grāmе pūrva-dig-bhāgе māhеśvari-kṣеtra-sīmāntar<surplus>u</surplus>hita-dakṣiṇa-pā
+					<lb n="14" break="no"/>rśvе sānta-taṭākе adhо-bhāga-prasṛta-jala-pravāhini-niḍuvoḻ-nām<choice><sic>ā</sic><corr>a</corr></choice>dhe
+					<!-- L14. "Dravidan ḷ". -->
+					<lb n="15" break="no"/>ya-kṣеtraṃ kārppaṭеśvara-mānеna ṣaṇ-ṇivarttanaṃ sa-hiraṇyaṃ
+					<lb n="16"/>sоdakaṃ saṃpradattavāN<supplied reason="omitted">|</supplied> tasyaiva grāma-da
+					<pb n="3recto" break="no"/>
+					<lb n="17" break="no"/>kṣiṇa-dig-bhāge gṛha-nivеśañ ca<supplied reason="omitted">|</supplied> еtad av<choice><sic>ā</sic><corr>a</corr></choice>dhāryya yо <supplied reason="omitted">'</supplied>smat-kulābhyanta
+					<lb n="18" break="no"/>ra-gatо <supplied reason="omitted">'</supplied>nyо vā rāga-dvеṣa-lоbha-mohādibhir abhibhūtо hiṃsyāT sa pañca-mahā-
+					<lb n="19"/>pātakоpapātaka-saṃy<surplus>y</surplus>uktо bhavati<supplied reason="omitted">|</supplied> yо <supplied reason="omitted">'</supplied>bhipālayitā sa tat-puṇya-phala-
+					<lb n="20"/>bhāg bhavati<supplied reason="omitted">|</supplied> uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhū<lb n="21" break="no"/>mi<supplied reason="omitted">s</supplied></l>
+						<l>tasya tasya tadā phalaM</l>
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattāṃ para-dattāṃ <choice><sic>b</sic><corr>v</corr></choice>ā</l>
+						<l>yо harеta vasundharāṃ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣṭi-varṣa-sa<lb n="22" break="no"/>hasrāṇi</l>
+						<l>narakе pacyatе tu saḥ</l>
+					</lg>
+				</lg>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Faridpur Charter of the Time of Gopacandra, Year 18</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00130</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab>
+						<lb n="seal.1"/>vāraka-maṇḍala-viṣayādhika<lb n="seal.2"/>raṇasya
+						<!-- Pargiter does not edit the seal inscription, noting only that just a few characters are legible, but what remains is consistent with the seal of %IN00130. There are facsimiles of the seals in IA39 (next ot p208), but my scan is poor, so even for %IN00130 I cannot be sure where the line break is. I can see dhi near the end of the first line, but I cannot tell if there is a ka next to it or just some noise. In the second line only sya is discernible; raṇa can be seen with some imagination; there is probably no ka here. The legend would probably be quite legible in the hardcopy. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<!-- Illegible and supplied bits throughout this inscriptions are Pargiter's reconstructions on the basis of %IN00128 and %IN00129. If we mark up the source of restorations, these should be parallel text, not conjecture. Also, though Pargiter says he uses italics to print his restorations, some of his italics cannot in fact be restorations so they must be unclear readings. -->
+					<p>
+						<pb n="1recto"/><lb n="1"/>svasty<supplied reason="omitted">|</supplied> asyāṃ pṛthivyām apratira<supplied reason="undefined">the ya</supplied>yā<supplied reason="undefined">ty-a</supplied>mvarī<supplied reason="undefined">ṣa-sama-dhṛtau ma</supplied>hā<lb break="no" n="2"/>rājādhirāja-śrī-gopacandra-bhaṭṭāraka-rājye <supplied reason="undefined" cert="low">tat-prasāda</supplied>-la<supplied reason="undefined" cert="low">bdhāspa</supplied><lb break="no" n="3"/><supplied reason="undefined">da</supplied>sya navyāvakāśikāyāṃ mahā-prati<unclear>hāra-vyā</unclear><unclear cert="low">pāraṇḍya</unclear>-<supplied reason="undefined">dhṛ</supplied>ta-mūla-k<unclear>ṛ</unclear><lb break="no" n="4"/>yā<add place="below">mā</add>tya uparika nāga<supplied reason="undefined">devasyā</supplied>ddhyāsana-<supplied reason="undefined">kā</supplied><choice><sic>p</sic><corr>l</corr></choice>e vār<sic>u</sic>ka-ma<supplied reason="undefined">ṇḍa</supplied>la-viṣaya<lb n="5"/>vyāpārāya viniyukta vatsapāla-<unclear>svāminā</unclear> <supplied reason="undefined" cert="low">ta</supplied><unclear cert="low">sya</unclear> <unclear>vya</unclear>vahara<lb break="no" n="6"/>tā jyeṣṭha-kāyastha-nayasena-pra<supplied reason="undefined">mukham a</supplied><unclear>dhika</unclear><supplied reason="undefined">raṇa</supplied> <gap reason="illegible" quantity="2" unit="character"/> <supplied reason="undefined" cert="low">maha</supplied><lb break="no" n="7"/>ttara-viṣaya-kuṇḍa-pa <gap reason="illegible" precision="low" quantity="9" unit="character"/> ha <gap reason="illegible" quantity="3" unit="character"/> gho<lb break="no" n="8"/>ṣacandrānācāra-rā<unclear cert="low">jya</unclear> <gap reason="illegible" precision="low" quantity="7" unit="character"/> la <gap reason="illegible" quantity="2" unit="character"/> va<unclear cert="low">ha</unclear> <gap reason="illegible" quantity="1" unit="character"/> maha<lb break="no" n="9"/>ttarā<supplied reason="omitted">ḥ</supplied> pradhāna-vyāp<supplied reason="undefined" cert="low">āriṇaḥ</supplied> <gap reason="illegible" quantity="2" unit="character"/> <unclear cert="low">ya</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/> ra <gap reason="illegible" quantity="3" unit="character"/> mana<lb break="no" n="10"/>sā yathārha<supplied reason="undefined">ṃ vijñāptāḥ</supplied><supplied reason="omitted">|</supplied></p>
+					<!-- No mangala symbol is reported at the beginning of this inscription. The scanned facsimile is useless. -->
+					<!-- In l3-4 Pargiter reads ku at the end of l3, but thinks the reading is in fact kṛ, and he believes the intended word was kriyāmātya. Sircar keeps ku and conjectures kumārāmātya.. -->
+					<!-- For vyāpāraṇḍya in l3, Pargiter offers the interpretation "one who manages trade" while Sircar believes the reading may be vāpāra-kāraṇḍya, for -kāraṇḍīya, "in charge of boxes [of documents]". See also note to %IN00129/5. -->
+					<!-- In l5-6 Pargiter prints (svāmi)nā .. ṣṭha (vya)vaharatā and says the ṣṭha may perhaps be sya and the reading should probably be tasya; he then corrects to vyavaharato. I adopt his conjecture, but Sircar goes down a different path, reading (svāmī) then supplying [+| yato], and reading sya as asya and also correcting to vyavaharato. Pargiter's edition shows the nā of svāminā as clear, while Sircar ignores it altogether. Nothing is visible in my scan. -->
+					<!-- In l6-7 Partiger notes that the last two characters should be maha, but "so much as appears on the plate hardly agrees therewith". Still, ttara in l7 practically requires maha. Sircar emends viṣaya to vinaya, apparently taking vinayakuṇḍa as a name. -->
+					<p><supplied reason="undefined">I</supplied><unclear>ccheyaṃ</unclear> bhava<supplied reason="undefined">tāṃ pras</supplied><unclear>ādād</unclear> <gap reason="illegible" quantity="2" unit="character"/> <unclear cert="low">mahā-ko</unclear><lb break="no" n="11"/>ṭṭika-<supplied reason="undefined">nā</supplied>ma <gap reason="illegible" precision="low" quantity="10" unit="character"/> <unclear cert="low">pa</unclear> <gap reason="illegible" quantity="2" unit="character"/> <unclear cert="low">tta</unclear> <supplied reason="undefined">bhava</supplied><unclear cert="low">dbhyo</unclear> kṣettra-kulya-<lb n="12"/>vāpaikaṃ yathā<supplied reason="undefined">rghe</supplied>no<supplied reason="undefined">pakkrī</supplied>ya mā<supplied reason="undefined">tā-pi</supplied>ttro<unclear>r ā</unclear><supplied reason="undefined">tmanaś ca</supplied> puṇyābhivṛddhaye <unclear>gu</unclear><lb break="no" n="13"/>ṇavanta-k<supplied reason="undefined">ā</supplied>ṇ<supplied reason="undefined">v</supplied>a-<supplied reason="undefined">vāji</supplied>sin<supplied reason="undefined">e</supplied>ya-<unclear>lau</unclear><supplied reason="undefined">hittya</supplied>-<unclear>bha</unclear>ṭṭa-go<supplied reason="undefined">mi</supplied>datta-svāmi<supplied reason="omitted">ne</supplied> pra<lb break="no" n="14"/><supplied reason="undefined">ti</supplied>pā<supplied reason="undefined">dituṃ</supplied><supplied reason="omitted">|</supplied> ta<supplied reason="undefined">d a</supplied>rha<unclear>tha</unclear> <supplied reason="undefined">bha</supplied>radvāj<unclear>a</unclear>-sagottr<supplied reason="undefined" cert="low">ā</supplied> <supplied reason="undefined">bha</supplied>vanto smatto mūlyam ādā<lb break="no" n="15"/>ya <gap reason="illegible" quantity="4" unit="character"/> <choice><unclear>dh</unclear><unclear>p</unclear></choice>ainamasa <gap reason="illegible" quantity="2" unit="character"/> ṅkt*m*t*<supplied reason="omitted">|</supplied>
+					</p>
+					<!-- In l14, Pargiter prints [#bha]radvājā sagottra (sic, my [#] reflecting his italics) and notes that we should read sagotrā, which is supposed to agree with bhavanto. Sircar reads (bhā)radvāja-sagottr(ebhyo), showing only unclear but not supplied readings; note also his bhāradvāja as opposed to Pargiter's bharadvājā. I feel Sircar's interpretation makes much more sense (the petitioner's gotra doesn't seem to relevant, but it's still more relevant than that of the officials; also, why would all the officials belong to the same gotra?). However, Pargiter had the plate, while Sircar only had Pargiter's printed rubbing, so I don't think bhyo is there in the original. But perhaps the reading sagottrā as (probably) proposed by Pargiter, may have been meant for an ablative? -->
+					<!-- For ṅkt*m*t* in l15, Pargiter suggests [#aṃśam a]ṅkitum iti. Sircar notes this suggestion and adds his own, [#prasāda]ṅ kartum iti. -->
+					<p><unclear>yata etad-a</unclear><supplied reason="undefined">bhya</supplied><unclear>rthanam adhikkṛ</unclear><pb break="no" n="1verso"/><lb break="no" n="16"/><supplied reason="undefined">ty</supplied>āgamyamānā prāk-pravṛ<supplied reason="undefined">tti</supplied>-maryyādā catu<supplied reason="undefined">rddīnā</supplied><unclear>ri</unclear><supplied reason="undefined">kkya-kulya</supplied>-vā<add place="inline">p<supplied reason="undefined">e</supplied></add>na <unclear>kṣettrā</unclear><lb break="no" n="17"/>ṇi vikkrīyamānānīti pustapāla-<unclear>na</unclear>ya<unclear cert="low">bhū</unclear>tis tras<unclear cert="low">tha</unclear>lāvadhāraṇa<lb break="no" n="18"/>yāvadhṛtya viṣayādhikaraṇenādhikaraṇaka-<unclear>j</unclear><unclear cert="low">ñ</unclear><unclear>a</unclear>na-kula-vārān prakalpya pra<lb break="no" n="19"/>tīta-dharmma-śīla-śivacandra-hastāṣṭaka-navaka-nalenāpaviñchya vatsapāla-<lb n="20"/>svāmi<supplied reason="omitted">ne</supplied> kṣettra-kulya-vāpaikam vikkrītaṃ anenāpi kkrītvā bhaṭṭa-gomidatta-svāmi<lb break="no" n="21"/>ne puttra-pauttra-krameṇa vidhinā pratipāditaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<!-- In l17 Pargiter emends to nayabhūtes and offers tri-sthala for the next bit. He prints tha as supplied from parallel (italics), but this is clearly not the case. On the facsimile, s is visible; what remains of the subscript letter may be th or a number of other things. I could also imagine ṣṭa. Sircar hazards nayabhūtes to sthūlāvadhāraṇayā or nayabhūti-susthalāvadhāraṇayā. (But stra is very clear and unambiguous in the rubbing.) -->
+					<!-- In l18 Pargiter reads jvana and notes that it could also be śuna, but was probably intended for jana. Sircar reads jñana (sic) and emends to °adhikaraṇika-janān. He also notes that Majumdar (1935-36:156n8) reads this locus as -adhikaraṇaka-jñāN, "those who are acquanted with administrative affairs". -->
+					<p>sīmā-liṅgāni cāttra<lb n="22"/>pūrvvasyāṃ dhruvilāty-agrahāra sīmā| dakṣiṇasyāṃ karaṅka<supplied reason="omitted">|</supplied> <lb n="23"/>paścimasyāṃ śīlakuṇḍa-grāma sīmā<supplied reason="omitted">|</supplied> uttarasyāṃ karaṅka sī<lb break="no" n="24"/>mā<supplied reason="omitted">|</supplied> <space quantity="4" unit="character"/>
+						<!-- The executive section is followed by some space, after which the verse begins. -->
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+sva-dattāṃ para-dattām vā</l><l>yo hareta vasundharāṃ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="25"/>śva-viṣṭhāyā<supplied reason="omitted">ṃ</supplied> kṛmir bhūtvā</l><l>pitṛbhi<supplied reason="omitted">ḥ</supplied> saha pacyate
+								<!-- The second half of the verse begins about 3 characters further right than the first half; in the space to the left of the second half there is the date, which I've put into a separate div. --></l>
+						</lg></lg>
+				</div>
+				<div type="textpart" subtype="footer">
+					<ab>
+						<lb n="footer.1"/>samvaT <num value="19">10 <unclear>9</unclear></num><supplied reason="omitted">|</supplied>
+						<!-- The halanta T is unclear but seems to consist of a slightly reduced ta plus a virāma sign below it. -->
+						<!-- The date is at the beginning of line 25, but obviously to be understood as a separate block. There is a space of about 2 characters between the end of the date and the beginning of the second half of the verse. -->
+						<!-- Pargiter reads the date as 19. Basak follows Pargiter, while Sircar reads it as 18. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Varanasi Stone Pillar Inscription of the Time of Budhagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00043</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+sa<unclear>mva</unclear> <num value="159">100 50 9</num> mārgga di <num value="28"><unclear>20</unclear> 8</num> mahārājādhirāja-<lb n="2"/>budha<unclear>gu</unclear><choice><sic>tpa</sic><corr>pta</corr></choice>-rājye pārvvarika-vāstavya-māra-<lb break="no" n="3"/><unclear cert="low">viṣa</unclear>-<choice><sic>duhitā</sic><corr>duhitrā</corr></choice> <unclear cert="low">sābhāṭi</unclear>-duhi<supplied reason="omitted">trā</supplied> ca dāmasvā<lb break="no" n="4"/>mi<unclear>nyā</unclear> śilā-stambha<supplied reason="omitted">ḥ</supplied> sthā<unclear>p</unclear>itaḥ<supplied reason="omitted">||</supplied>
+					<!-- Banerji_1945 read the year as 157. I have no opinion. However, I'm very unsure about the day, which looks nothing like 20 8 to me. I think it's more likely to be a single-digit number (probably 4) followed by a daṇḍa. This from the facsimile in Agrawala IGE - the actual inscription may look more like 20 8. The name does indeed look like Budha*tpa; Agrawala thinks it was engraved as tpa and then corrected to pta. -->
+					<!-- Perhaps mark up the numeral with a list of possible values. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

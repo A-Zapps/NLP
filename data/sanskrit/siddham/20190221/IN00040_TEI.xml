@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mandsaur Stone Inscription of the Silk Weavers</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00040</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- This inscription is digitally edited by Dániel Balogh from photographs of the original stone (taken at Gwalior Museum in January 2017). Alternative opinions are cited from Fleet in CII3 (F), Bühler_1890 (Bü), Bhandarkar in CII3rev (Bh) and Sircar in SI. Restorations, unless otherwise noted, were originally proposed by Fleet. Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Unless otherwise noted, punctuation signs transcribed as a single daṇḍa are short horizontal dashes; those transcribed as a double daṇḍa are double verticals. -->
+					<lb n="1"/>
+					<supplied reason="lost">sid</supplied>dh<supplied reason="lost">a</supplied>m<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+y<supplied reason="lost">o bh</supplied>ṛ<unclear>ty-art</unclear>tham upāsyate sura-gaṇ<unclear>ais</unclear> sid<unclear>dhaiś ca</unclear> siddhy-artthibhir
+							<!-- L1. For my restoration bhṛtyartham, F and SI read vṛtyartham, emending to vṛttyartham. Bh reads dhṛtyartham. All of them show the first consonant as an unclear reading, not as a restoration. #Basham_1983 translates "that they may live", probably based on vṛtty. In the rubbing and the stone, only the ṛ mātrā and a vertical stem are visible; I see no trace of a character body, but the bottom part of the body should be extant if it was v or dh. Hence my restoration bh, which I see as slightly more likely than the other alternatives. --></l>
+						<l>
+ddhyānaikāgra-parair vvidheya-viṣayair mmokṣ-ārtthibhir yyogibhiḥ|
+							<!-- L1. The punctuation sign at the half-verse is a very short horizontal dash between (and extending slightly to the right of) the dots of the visarga. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+bhaktyā tīvra-tapodhanaiś ca munibhiś śāpa-prasāda-kṣamair</l>
+						<l>
+hetur yyo jagatax kṣayābhyudayayof pāyāt sa vo bhāskaraḥ|
+						</l>
+					</lg></lg>
+				<lg n="2" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>
+ta<sic>tv</sic>a-jñāna-vido <supplied reason="omitted">'</supplied>pi yasya na vidur brahmarṣa<lb break="no" n="2"/>yo <supplied reason="omitted">'</supplied>bhyudyatāx</l>
+						<l>
+kṛtsnaṃ yaś ca gabhastibhiḥ pravisṛtaif puṣ<unclear>ṇ</unclear>āti loka-trayaM
+							<!-- L2. Note regular visarga before pra, but upadhmānīya before puṣṇāti. -->
+							<!-- L2. lo is the cursive looped form. -->
+							<!-- L2. No separate punctuation sign after the halanta M, which is a small subscript form, probably with a line above. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+gandharvvāmara-siddha-kinnara-narais saṃstūyate <supplied reason="omitted">'</supplied>bhyutthito</l>
+						<l>
+bhaktebhyaś ca dadāti yo <supplied reason="omitted">'</supplied>bhila<unclear>ṣ</unclear>itaṃ tasmai savitre namaḥ|</l>
+					</lg></lg>
+				<lg n="3" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+yaf pratyaham prativibhāty udayācalendra-</l>
+						<l>
+vistīrṇṇa-tuṅga-śikhara-skhalitāṃśu-jālaḥ</l>
+						<!-- L2. No punctuation sign at v3b, but perhaps the visarga (as opposed to jihvāmūlīya) serves as a yati marker. This, however, does not seem to be the case v2b above, where upadhmānīya is used at the caesura. -->
+					</lg><lg type="halfverse" n="cd"><l>
+kṣībāṃga<unclear>n</unclear><supplied reason="undefined">ā</supplied>-<lb n="3"/><unclear>ja</unclear>na-kapo<unclear>la</unclear>-talābhitāmraf</l>
+						<l>
+pāyā<unclear>t sa vas s</unclear>u-k<supplied reason="undefined">i</supplied>raṇābha<unclear>raṇo</unclear> vivasvā<unclear>N</unclear>
+							<!--L3. The halanta N's shape is obscured by damage. -->
+						</l>
+					</lg></lg>
+				<lg n="4" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+kusuma-bhar<unclear>ā</unclear>nata-taruvara-devakula-sabhā-vihāra-ramaṇīyāT
+							<!-- L3. The halanta t is a small subscript form with a line above. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+lāṭa-viṣayān nag<unclear>ā</unclear>vṛta-śailāj jagati prathita-śilpāḥ<unclear>||</unclear></l>
+						<!-- L3. The punctuation sign transcribed as a double daṇḍa after śilpāḥ is a single vertical, but given the pattern of punctuation in the inscription, it was probably intended to be a double. -->
+						<!-- L3. Note the use of naga here, as in lavalī. -->
+					</lg></lg>
+				<lg n="5" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+te deśa-pārtthiva-guṇāpahṛtāḥ prakāśam</l>
+						<l>
+addhvādi-jāny aviral<unclear>ā</unclear>ny asukhā<lb break="no" n="4"/>ny apāsya<unclear>|</unclear>
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+jātādarā daśapuraṃ prathamaṃ manobhir</l>
+						<l>
+anv āgatās sa-suta-bandhu-janās sametya||
+							<!-- L4. Fleet and Bhandarkar construe anvāgatāḥ, understanding that they came first with their minds, then followed bodily. I believe this is forced, since the only verb would be anvāgatāḥ. I prefer to understand prathamam and anu as paired adverbs, and see just āgatāḥ as the verb. --></l>
+					</lg></lg>
+				<lg n="6" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+mattebha-gaṇḍa-taṭa-vicyuta-dāna-bindu-</l>
+						<l>
+siktopalācala-sahasra-vibhūṣaṇāyāḥ
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+puṣpāvanamra-taru-ṣaṇḍa-vataṃsakāyā
+							<!-- L4. ṣaṇḍa initially read by Fleet as maṇḍa. RG Bhandarkar (Bhandarkar_RG_1889:95) and Durgaprasad corrected to khaṇḍa. #Bühler_1890 was first to point out that the actual text is ṣaṇḍa (#Agrawal_1940:60 also says so, perhaps independently of Bühler). Bhandarkar concurs, so do I. --></l>
+						<l>
+bhūmef pura<sic>n</sic> tilaka-bhūtam idaṃ krameṇa||
+							<!-- L4. Fleet and Bühler read paran for puran. Bhandarkar is certain it's puran; so am I. -->
+						</l>
+					</lg></lg>
+				<lg n="7" met="upendravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+taṭottha-vṛkṣa-cyuta-<lb n="5"/>naika-puṣpa-</l>
+						<!-- L4. Note the use of naika as in naga-naika. -->
+						<l>
+vicitra-tīrānta-jalāni bhānti<unclear>|</unclear>
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+praphulla-padmābharaṇāni yatra</l>
+						<l>
+sarāṃsi kāraṇḍava-saṃkulāni||
+						</l>
+					</lg></lg>
+				<lg n="8" met="upendravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+vilola-vīcī-calitāravinda-</l>
+						<l>patad-rajaḥ-piñjaritaiś ca hamsaiḥ
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+sva-kesarodāra-bharāvabhugnaiḥ</l>
+						<l>
+kvacit sarāṃsy amburuhaiś ca bhānti|
+						</l>
+					</lg></lg>
+				<lg n="9" met="upendravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+sva-puṣpa-bhārāvanatair nnagendrair</l>
+						<!-- L5. naga again. -->
+						<l>
+mmada-<lb n="6"/>pragalbhāli-kula-svanaiś ca|
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+Ajasra-gābhiś ca purāṅganābhir</l>
+						<l>
+vvanāni yasmin samalaṃkṛtāni||
+						</l>
+					</lg></lg>
+				<lg n="10" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+calat-patākāny abalā-sanāthāny</l>
+						<!--L6. Note abalā-sanāthāni as a parallel for rāmā-sanātha. There is also pramadā-sanātha in l17 of the Risthal inscription. -->
+						<l>
+atyarttha-śuklāny adhikonnatāni|
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+taḍil-latā-citra-sitābbhra-kūṭa-</l>
+						<l>
+tulyopamānāni gṛhāṇi yatra||
+						</l>
+					</lg></lg>
+				<lg n="11" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+k<choice><sic>au</sic><corr>ai</corr></choice>lāsa-tuṅga-śikhara-pratimāni cānyāny</l>
+						<l>
+ābhānti dīrggha-valabhī<lb break="no" n="7"/>ni sa-vedikāni|
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+gāndharvva-śabda-mukharā<choice><sic>n</sic><corr>ṇ</corr></choice>i niviṣṭa-citra-</l>
+						<!-- L7. Note gāndharvva as a parallel for gāndharve (as against dhānurvaidye) below. -->
+						<l>
+karmmāṇi lola-kadalī-vana-śobhitāni||
+						</l>
+					</lg></lg>
+				<lg n="12" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+prā<unclear>s</unclear>āda-mālābhir alaṃkṛtāni</l>
+						<!-- L7. F and SI read prāsāda, while Bh reads prāṣāda, emending to s. In the rubbing, the character looks like s, but in the stone it does indeed resemble ṣ very much. I give the engraver the benefit of doubt. -->
+						<l>
+dharāṃ vidāryyeva samutthitāni|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vimāna-mālā-sadṛśāni yattra</l>
+						<l>
+gṛhāṇi pū<unclear>rṇṇe</unclear>ndu-karāmalāni||</l>
+					</lg></lg>
+				<lg n="13" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+yad bhāty abhiramya-sari<supplied reason="omitted">d</supplied>-dvayena capalormmiṇā samupagūḍhaṃ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="8"/>rahasi kuca-śālinībhyāṃ prīti-ratibhyāṃ smarāṅgam iva||</l>
+					</lg></lg>
+				<lg n="14" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+satya-kṣamā-dama-śama-vrata-śauca-dhairyya-</l>
+						<l>
+svā<unclear>ddhyā</unclear>ya-vṛtta-vinaya-sthiti-buddhy-upetaiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vidyā-tapo-nidhibhir asmayitaiś ca viprair</l>
+						<l>
+yyad bhrājate graha-gaṇaix kham iva pradīptaiḥ||</l>
+					</lg></lg>
+				<lg n="15" met="drutavilambita">
+					<lg type="halfverse" n="ab">
+						<l>
+Atha sametya nirantara-saṅgatair</l>
+						<l>
+ahar-ahaḥ pravijṛmbhita-<lb n="9"/>sauhṛdāḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>
+nṛpatibhis sutavat pratim<choice><sic>a</sic><corr>ā</corr></choice>nitāḥ</l>
+						<l>
+pramuditā nyavasanta sukhaṃ pure||</l>
+					</lg></lg>
+				<lg n="16" met="hariṇī">
+					<lg type="halfverse" n="ab">
+						<l>
+śravaṇa-<unclear>su</unclear>bhag<unclear>e</unclear> gāndharvve <supplied reason="omitted">'</supplied>nye dṛḍhaṃ pariniṣṭhitāḥ
+							<!-- L9. Initially read by Fleet as śravaṇa-subhagaṃ dhānurvvaidyaṃ; correct reading first pointed out by RG Bhandarkar. --></l>
+						<l>
+sucarita-śatāsaṅgāx keci<unclear>d v</unclear>icittra-kathāvidaḥ<unclear>|</unclear>
+							<!-- L9. Obscured caesura at hariṇī1. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vinaya-nibhṛtās samyag dharmma-prasaṅga-parāya<unclear>ṇā</unclear>f</l>
+						<l>
+priyam aparuṣaṃ patthyaṃ cānye kṣamā bahu bhāṣitu<sic>ṃ</sic>||
+						</l>
+					</lg></lg>
+				<lg n="17" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="10"/>kecit sva-karmmaṇy adhikās tathānyair</l>
+						<l>
+vvijñāyate jyotiṣam ātmavadbhiḥ
+							<!--L10. SI reads jyotimam and emends to jyotiṣam. The character does look rather like m, but its body is not triangular like m's and was definitely meant to be ṣ. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+Adyāpi cānye samara-pragalbhāx</l>
+						<l>
+kurvvanty arīṇām ahitaṃ prasahya||</l>
+					</lg></lg>
+				<lg n="18" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+prājñā manojña-va<unclear>puṣ</unclear>aḥ prathitoru-vaṃśā
+							<!-- L10. For vapuṣaḥ, Fleet reads vadhavaḥ. RG Bhandarkar proposed vapuṣaḥ or vibhavāḥ as an emendation. Durgaprasad actually read vapuṣaḥ. Bhandarkar says the text is certainly vadhuṣaḥ, and emends to vapuṣaḥ. Agrawal_1986:57 claims to have "verified the reading from the original stone" and says "The reading is certainly manojña-vapuṣaḥ". The characters are damaged, so anyone who calls a reading certain is subjective. The subscript u is practically clear so vibhavāḥ is out, and the top of the character is wide and seems to have two separate points, so dh is also probably out and p is as certain (in my own subjective opinion) as one can be. --></l>
+						<l>
+vaṃśānurūpa-caritābharaṇās tathānye|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+satya-vratāḥ praṇayinām upakāra-dakṣā</l>
+						<l>
+visrambha-<lb n="11"/><supplied reason="lost">pūrvva</supplied>m apare dṛḍha-sauhṛdāś ca||</l>
+					</lg></lg>
+				<lg n="19" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+vijita-viṣaya-saṅgair ddharmma-śīlais tathānyair</l>
+						<l>
+m<supplied reason="undefined">ṛ</supplied>dubhir adhika-sa<sic>tv</sic>ai<unclear>r l</unclear>l<unclear>o</unclear>kayātrā-paraiś ca<unclear cert="low">|</unclear>
+							<!-- L11. Fleet had read lokayātrāmaraiś, accepted by Bühler and SI. Durgaprasad corrected to loka-yātrā-paraiś; according to Bhandarkar, the impressions give the reading loka-yātr-āparaiś. Frankly, I don't see how this could look any different in the inscription from what Durgaprasad said; in any case, lokayātrā-para makes sense, while lokayātrā-apara does not, to me. At any rate, the problematic character is definitely p in the stone. -->
+							<!--L11. There may be original punctuation at the end of 19b, but only a space is visible. Editors do not print a daṇḍa here. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+sva-kula-tilaka-bhūtair mukta-rāgair udārair</l>
+						<!-- L11. Note rm, not rmm in mṛdubhir and mukta. -->
+						<l>
+adhikam abhivibhāti śreṇir evaṃ-prakāraiḥ||
+						</l>
+					</lg></lg>
+				<lg n="20" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+tāruṇya-kānty-upacito <supplied reason="omitted">'</supplied>pi suvarṇṇa-hāra-</l>
+						<l>
+tāṃbūla-puṣpa-vidhinā sama<lb break="no" n="12"/><supplied reason="lost">lamkṛ</supplied>to <supplied reason="omitted">'</supplied>pi<unclear cert="low">|</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>
+nārī-janaḥ śriyam upaiti na tāvad agryāṃ
+							<!-- L12. Fleet reads priyam and emends agryāṃ to aśryāṃ. Correct reading first pointed out by Bühler_1890 (also, perhaps independently, by #Agrawal_1940:60). Basham translates "go to meet her lover" and says the verse is about an abhisārikā, so he was not aware of or rejected the correction. gryā is clear; śri is not quite clear but certain. -->
+						</l>
+						<l>
+yāvan na paṭṭamaya-vastra-y<unclear>u</unclear>gāni dhatte||</l>
+					</lg></lg>
+				<lg n="21" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+spa<unclear>r</unclear>śa<unclear cert="low">vatā</unclear> va<unclear>rṇṇ-ān</unclear>tara-vibhāga-cittreṇa netra-su<unclear>bha</unclear>gena
+							<!-- L12. Instead of sparśavatā, #Agrawal_1940:60 proposes to read sparśāj jāta, which seems unmetrical to me. He says Fleet's va is a conjunct, and the lower letter is probably j; of the rest he is not certain. Sircar agrees it is unmetrical but notes that sparśajāta would be OK. This, however, would go against Agrawal's claim that the third character is a ligature. In the rubbing, the third character does indeed seem to have a subscript component which may well be j. It could also be d or y or something else. The upper part of the character is indistinct due to damage. In my photos, the apparent subscript component also seems to be nothing more than shallow damage, so I retain sparśavatā. The word is attested in the MBh and Kumārasambhava as meaning "pleasant to the touch".  --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear>yai</unclear>s sakalam idaṃ kṣiti-talam alaṃkṛtaṃ paṭṭa-vastreṇa||
+						</l>
+					</lg></lg>
+				<lg n="22" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+vidyādharī-rucira-pallava-karṇṇapūra-</l>
+						<l>
+vāteritāsthirataraṃ pravicintya <lb n="13"/><supplied reason="lost">lo</supplied>kaṃ<unclear cert="low">|</unclear>
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+mānuṣyam arttha-nicayāṃś ca tathā viśālā<unclear>n</unclear>
+							<!-- L13. Note viśālān teṣāṃ, without standard sandhi but with a nte ligature. Bhandarkar observes that both Fleet and Bühler print viśālāṃs teṣām as original, not as an emendation. The reading is quite certain. --></l>
+						<l>
+							<unclear>t</unclear>eṣāṃ śubhe <unclear>ma</unclear>tir abhūd acal<unclear cert="low">e ca</unclear> <unclear>ta</unclear>s<unclear cert="low">miN</unclear>||
+							<!-- L13. Fleet: viśālāṃs teṣāṃ śubhā matir abhūd acalā tatas tu. Bühler: śubhe. Bhandarkar: viśālān teṣāṃ śubhe matir abhūd acalā tatas taiḥ. SI: viśālāṃ(ste)ṣāṃ śubhā (ma)ti(r abhūd a)calā tatas tu. Sircar connects the end of this stanza to kāritaṃ in v29, saying "The intervening verses are by way of a parenthesis." Bhandarkar's taiḥ still requires (even more strongly) that we continue the sentence in v29, but seems to be more likely on the basis of the stone. (His translation seems to imply he took taiḥ as the logical subject of pravicintya, but I don't think that is possible.) -->
+							<!-- L13. In my opinion, viśālān teṣāṃ is very likely. The end of the stanza is unclear both in the rubbing and unfortunately also in my photographs. I am quite certain there is a halanta consonant at the end, not a visarga. My own reading is also awkward, since tasmin (meant to go with śubhe) doesn't really serve any function in the sentence, but less awkward than tatas tu or tatas taiḥ. Aside from acale ca, acalaiva or acaleva may also be possible, and so may tasmāt instead of tasmin. tasmāt may give a better sentence (having thought, they therefore...), but I think i is more likely than ā. Le seems to be formed in two different ways in the inscription. In l22, kāle has an e mātrā attached to the bottom left corner of the body. But more commonly, e.g. kāle in l18, it is basically a cross-stroke in the stem of l, probably intended so that the long curl of the stem is cut off by the cross stroke, and an e mātrā looking like the curl is attached to the top of that. In this particular locus, neither of these solutions is clearly visible, but either may be possible and both are in my opinion more likely than an ā. What looks like a downward slanting (thus not really a-like) stroke from the top right corner in the rubbing does not, in the photos, seem to be a carved line. In l11, lai seems to use neither of these strokes; instead, it seems to consist of a regular long-tailed l, with two little slanted mātrās on top of the curve. --></l>
+					</lg></lg>
+				<lg n="23" met="vaṃśastha">
+					<lg type="halfverse" n="ab">
+						<l>
+catus-<unclear>s</unclear>a<unclear>mud</unclear>r-<unclear>ā</unclear><unclear cert="low">ṃbu</unclear>-vilola-me<unclear>kha</unclear>l<unclear>āṃ</unclear>
+							<!-- L13. F reads samudrānta, Bü and SI follow. Bhandarkar avers that samudrāmbu is more likely. The problematic character doesn't look like a conjunct to me, but the top part may well be b (compare bṛhat a little later on), and there may well be an anusvāra before it, so I opt to read samudrāṃbu. This may have been what Bhandarkar intended, though he spells m, not anusvāra, both in his edition and in his footnote. (He also prints anukampana in l14 where the stone clearly has anukaṃpana, and kṣatānām at the end of l15 where the stone has ṃ.) -->
+						</l>
+						<l>
+sumer<unclear>u</unclear>-kailāsa-bṛhat-pa<unclear>yo</unclear>dharā<unclear>M</unclear></l>
+						<!-- L13. The e of me is attached at the bottom left part of the body. -->
+					</lg><lg type="halfverse" n="cd"><l>
+vanānta-vānta-sphuṭa-puṣpa-hāsinīṃ</l>
+						<l>
+kumāragupte p<sic>ri</sic>thivīṃ praśāsati||
+							<!-- L13. Instead of pri in prithivīṃ, the character may be p with both ṛ and i attached. -->
+						</l>
+					</lg></lg>
+				<lg n="24" met="upendravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+samāna-dhīś śukra-bṛhaspatibhyāṃ</l>
+						<l>
+lalāma-bhūto bhuvi <lb n="14"/>pārtthivānāṃ<unclear>|</unclear>
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+raṇeṣu yaḥ pārttha-samāna-<unclear>ka</unclear>rmmā</l>
+						<l>
+babhūva goptā nṛpa-viśvavarmmā<unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="25" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+dīn-ānukaṃpana-paraḥ kṛpaṇ-ārtta-vargga-
+						</l>
+						<l>
+sāntva-prado <supplied reason="omitted">'</supplied>dhika-dayālur anātha-nāthaḥ<unclear cert="low">|</unclear>
+							<!-- L14. Fleet read sandhā; RG Bhandarkar first corrected to sāntva. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+kalpa-drumaḥ praṇayinām abhayaṃ-pradaś ca
+						</l>
+						<l>
+bhītasya yo janapadasya ca bandhur āsī<unclear>T||</unclear></l>
+					</lg></lg>
+				<lg n="26" met="indravajrā">
+					<lg type="halfverse" n="ab">
+						<l>
+tasyātmajaḥ sthairyya-nayopapanno</l>
+						<l>
+bandhu-priyo <lb n="15"/>bandhur iva prajānāṃ<unclear>|</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>
+baṃdhv-artti-harttā nṛpa-bandhuvarmmā</l>
+						<l>
+dvi<unclear>ḍ-dṛ</unclear>pta-pa<unclear>kṣa-kṣa</unclear>paṇaika-dakṣaḥ|</l>
+					</lg></lg>
+				<lg n="27" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+kānt<unclear>o y</unclear>u<unclear>vā</unclear> raṇa-paṭur vvinayānvitaś ca</l>
+						<!-- L15. kānto yuvā is shown as clear by all previous editors, but nto looks more like nte, yu like pu and vā like vo or ṇa; there is also some additional funniness near the bottom of r. Since kānto yuvā fits the context admirably, I retain the reading. -->
+						<l>
+rājāpi sann upasṛto na madaiḥ smayādyai<unclear>ḥ|</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>
+śṛngāra-mūrttir abhibhāty analaṃkṛto <supplied reason="omitted">'</supplied>pi</l>
+						<l>
+rūpeṇa yax kusumacāpa Iva dvitīyaḥ||</l>
+					</lg></lg>
+				<lg n="28" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>
+vaidhavya-tīvra-vyasana-kṣatānāṃ
+						</l>
+						<l>
+							<lb n="16"/>sm<sic>ri</sic>tvā yam adyāpy ari-sundarīṇāṃ<unclear>|</unclear>
+							<!-- L16. Again, instead of smri the "correct" reading may be sm with both ṛ and i. -->
+							<!-- L16. SI believes a halanta M was inscribed and then deleted after sundarīṇāṃ. I prefer to see this bit as a punctuation dash and some damage below it, but a halanta M (and no separate punctuation sign) is also possible. In this case the anusvāra over ṇā may be just damage. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+bhayād bhavaty āyata-locanānāṃ</l>
+						<l>
+ghana-stanāyāsa-karaḥ prakampaḥ||</l>
+					</lg></lg>
+				<lg n="29" met="mandākrāntā">
+					<lg type="halfverse" n="ab">
+						<l>
+tasminn eva kṣitipati-v<sic>ri</sic>ṣe baṃdhuvarmmaṇy <unclear>u</unclear>dāre</l>
+						<l>
+samya<unclear>k-s</unclear>phītaṃ daśapuram idaṃ pālayaty unnatāṃse|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+śilpāvāpt<unclear>ai</unclear>r ddhana-samudayaiḥ paṭṭa-vā<unclear>yair u</unclear>dāraṃ</l>
+						<l>
+							<unclear>ś</unclear>re<unclear>ṇ</unclear>ībhūtair bbhavanam atulaṃ kāritaṃ <lb n="17"/>dīpta-raśmeḥ||</l>
+					</lg></lg>
+				<lg n="30" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+vistīrṇṇa-tuṅga-śikharaṃ śikhari-prakāśam</l>
+						<l>
+abhyudgatendv-amala-raśmi-kalāpa-gauraṃ<unclear cert="low">|</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>
+yad bhāti paścima-purasya niviṣṭa-kānta-</l>
+						<l>
+cūḍāmaṇi-pratisaman nayanābhirāmaṃ||</l>
+						<!-- L17. Basham says paścimapura, "City of the West" is Daśapura itself. Bhandarkar translates "the western ward (of the town)." -->
+					</lg></lg>
+				<lg n="31" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+rāmā-sanātha-<unclear>bha</unclear>van<unclear>o</unclear>dara-bhāskarāṃśu-
+							<!-- L17. For bhavane dara, Fleet's reading was (ra)cane dara, translated "which unites men with (their) lovely mistresses; which is agreeable with the warmth of the fire of the rays of the sun (shining) in the glens."  Sircar and Agrawala keep this reading. R. G. Bhandarkar suggested bhavane dara instead, translating "in which there are lovely women in the houses ... which is agreeable with the moderated heat of the fire of the rays of the Sun." Bühler adpots this (p24, Zur Zeit, wo die Häuser voll schöner Frauen sind, die angenehm ist ob der schwachen Sonnenstrahlen und der Wärme des Feuers, also noting that dara is synonymous with komala here). Kielhorn (1890:252) in turn suggested bhavanodara, saying that "heat of the fire of the Sun" would be redundant and dara would not be used by a poet to describe sunbeams. His conjecture is endorsed by Jagannath Agrawal and (D. R.) Bhandarkar, who also notes that gamanādara is also a possible reading (not that it makes much sense). On the basis of my photos of the stone, I deem racane impossible; bhavane and bhavano seem equally possible depending on whether the stroke to the right of the n is part of the vowel mark or a result of damage. Contra Kielhorn (ibid.) I believe that dara-bhāskarāṃśu would be semantically acceptable if interpreted to mean that the sun's rays are mild (ergo pleasant). Vahni-pratāpa in this reading would be attached to the preceding members of the compound as a dvandva, meaning not the fire of the sun's rays but that heat, when one needs it, comes from fires. However, the parallel Ṛtusaṃhāra passage cited by Kielhorn (5.1-2) speaks of mandirodara and, separately, of bhānumato gabhastayaḥ. For this reason I am convinced that Kielhorn is right after all, and Vatsabhaṭṭi's verse had bhavanodara and bhāskarāṃśu.-->
+						</l>
+						<l>
+vahni-pratāpa-subhage jala-līna-mīne|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+candrāṃśu-harmya-tala-<lb n="18"/>candana-tālavṛnta-</l>
+						<l>
+hāropabho<unclear>g</unclear>a-rahite hima-dagdha-padme||
+							<!-- L18. F and SI read hāropabhodha, Bh reads hāropabhoba. Both, of course, emend to °bhoga, which was clearly intended. In the rubbing, the bottom is connected and the character looks like a neat rectangle, which resembles dh much more than it resembles b. In my photos of the stone the bottom stroke does not seem to be an engraved line, rather a pointlike bit of damage between the feet of g, so I give the engraver the benefit of doubt. -->
+						</l>
+					</lg></lg>
+				<lg n="32" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+roddhra-priyaṃgu-taru-kunda-latā-vikośa-</l>
+						<l>
+puṣpā<unclear>sa</unclear>va-pra<unclear>m</unclear>u<unclear>di</unclear>tāli-k<unclear>u</unclear>l<unclear>ā</unclear>bhirāme|
+							<!-- L18. F, SI read kalā°. PD conjecturally corrects to kulā°, which Bü feels is confirmed by the facsimile. Bh, however, rejects the correction believing it is based on a fault in Fleet's plate (however, he retains Fleet's translation "swarms of bees"). Indeed, while ku is quite clear in the rubbing, the possible vowel mark is indistinct in my photos. The readings are both permitted by the evidence and both make sense in the context. I prefer to read kulā° on the one hand because joyous swarms of bees has been mentioned once before in the inscription (mada-pragalbhāli-kula, l6-7), and on the other hand because kala is primarily an adjective meaning "soft" applicable to sound (though it may also be a substantive meaning "soft sound"). --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+kāle tuṣāra-kaṇa-karkkaśa-śīta-vāta-</l>
+						<l>
+vega-pranṛtta-lavalī-naga-naika-śākhe||
+							<!-- L18. F reads nagaṇaika, translating "nagaṇā-bushes" and identifying this as Cardiospermum Halicacabum. SI keeps the reading nagaṇaika. Bühler (p24) translates "den Zweige der Lavalî und des Nagana" (n, not ṇ) but his edition (p95) has nagaṇa. Bhandarkar says the reading is clearly naganaika (analysed as nagan-aika). He translates "solitary branches of myriads of the lavalī creepers" and notes (330n2) that the interpretation "myriads" had been suggested by Shembavnekar in JIH, vol. X. p. 146 and Jagannath JIH, Vol. XVIII, pp. 118-119 (untraced, not in bibliography). From this it appears that he understands na-gaṇa as "myriad", interpreting ekaśākhe as "solitary branches." I don't quite see how this myriad thing works out (haven't checked Shembavanekar or Jagannath). Funny, am I the only one to understand naga+naika? Agrawal_1986a:77-78 has an entire (brief) article dedicated to explaining "nagaṇā" in this inscription. The paper is said to be reprinted from JIH 18 (is Agrawal the same as the above Jagannath?). He says it is indeed Cardiospermum halicacabum, as identified by Fleet; also known as heart pea and in Skt by various names including īngudī (sic). This is from the lexicon called ratnamālā, cited in HH Wilson's Skt dictionary. --></l>
+					</lg></lg>
+				<lg n="33" met="āryā">
+					<lg type="halfverse" n="ab">
+						<!-- L18. SI says v33 is defective as it has yatibhaṅgadoṣa. It is a mukhavipulā, with no caesura after the third foot of the first half, but this is not a problem. Note also the use of the word vipula near that expected caesura - this may be an intentional wink. Sircar's problem may be what Bühler (1890:11) also points out, that there is a compound across the halfverse boundary. Also, there is no caesura before the 5th foot of the second half, though this foot comprises four light syllables, so a caesura may be required by convention before it. But I think this convention is not binding, and if Sircar is not aware of vipulā āryās (see v29), then he is probably not aware of the convention either. -->
+						<l>
+smara-vaśaga-taruṇa-jana-vallabhāṅganā-vipula-kānta-pīnoru-|</l>
+						<!-- L18. Note the clear punctuation sign at the end even though there is a compound extending over the half-verse boundary. -->
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="19"/>stana-jaghana-ghanāliṅgana-nirbhartsita-tuhina-hima-pāte||</l>
+					</lg></lg>
+				<lg n="34" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+mālavānāṃ gaṇa-sthityā</l><l>yāt<unclear>e</unclear> śata-catuṣṭaye|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+tri-navaty-adhike <supplied reason="omitted">'</supplied>bdānām</l><l><sic>ri</sic>tau sevya-ghana-stane||
+							<!-- L19. Fleet read svane at the end. Durgaprasad conjectured stane, Bühler confirmed on the basis of impressions. Bhandarkar agrees. The rubbing looks like sva, but sta is clear in the stone. -->
+						</l>
+					</lg></lg>
+				<lg n="35" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+sahasya-māsa-śuklasya</l><l>praśaste <supplied reason="omitted">'</supplied>hni trayodaśe</l>
+					</lg><lg type="halfverse" n="cd"><l>
+maṅgalācāra-vidhinā</l><l>prāsādo yaṃ niveśitaḥ||</l>
+					</lg></lg>
+				<lg n="36" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+bahunā samatītena</l><l><lb n="20"/>kālenānyaiś ca pārtthivaiḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vyaśīryyataika-deśo <supplied reason="omitted">'</supplied>sya</l><l>bhavanasya tato <supplied reason="omitted">'</supplied>dhunā||</l>
+					</lg></lg>
+				<lg n="37" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+sva-yaśo-<unclear>v</unclear><sic><unclear>r</unclear>i</sic>ddhaye sa<unclear cert="low">rvva-</unclear></l><l><unclear cert="low">dikṣ</unclear><unclear>ūd</unclear>āram udārayā|</l>
+						<!-- F (and everyone else) reads sarvvam atyudāram. But their ma is unlikely and the bottom part of the next character is not tyu but almost definitely ū. -->
+					</lg><lg type="halfverse" n="cd"><l>
+saṃskāritam idaṃ bhūyaḥ</l><l><unclear>śre</unclear>ṇyā bhānumato gṛhaṃ||</l>
+						<!-- L20. Note standard gṛ, not gri in gṛhaṃ; also in spṛśann. -->
+					</lg></lg>
+				<lg n="38" met="āryā">
+					<!-- L20. V38 has a slurred caesura in the second half, which is the first one I notice in āryā. Sircar does not flag it as a doṣa. -->
+					<lg type="halfverse" n="ab">
+						<l>
+Atyunnatam avadātaṃ nabha<supplied reason="omitted">ḥ</supplied> <sic>spṛśann</sic> iva manoharaiś śikharaiḥ<unclear>|</unclear>
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+śaśi-bhānvor abhyudayeṣv amala-mayūkh-āyatana-<lb n="21"/><unclear>bhū</unclear>taṃ||</l>
+						<!-- L20. nvo in bhānvor has the right-hand vowel mark attached to the body, not the head. -->
+					</lg></lg>
+				<lg n="39" met="āryā">
+					<lg type="halfverse" n="ab">
+						<!-- L21. SI again says v39 has yatibhaṅgadoṣa. This time the stanza is a jaghanavipulā (tapa:sya), not faulty. -->
+						<l>
+vatsara-śateṣu paṃcasu viṃśaty-adhikeṣu navasu cābdeṣu|
+							<!-- L21. The word viṃśaty is recorded as "viśaṃty" and emended to viṃśaty by all previous editors (Bhandarkar erroneously prints viśamty) except Bühler. However, it is actually clearly meant to be viṃśaty, only the engraver didn't want to put the anusvāra over the i of vi (which would have been way too high), so it's been pushed ahead above the śa. It is very near the left edge of that character, not at the right. Compare siṃduvāra a little further on in this line and prithivīṃ in line 13: for all we know, this may be a completely regular execution for this engraver. I say this is a feature, not a bug. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+yāteṣv abhiramya-tapasya-māsa-śukla-dvitīyāyāṃ||</l>
+						<!-- L21. Interesting how ubiquitous final anusvāras have become: I think the earlier part of the inscription only had halanta m-s. It may be worth checking this. Is it an attempt to fit into the space? Or a change of hand? Or just random? The use of anusvāra instead of nasal conjunct also seems to predominate in these parts, but not earlier on. (e.g. siṃduvāra, madayaṃtikā in v40). -->
+					</lg></lg>
+				<lg n="40" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>
+spaṣṭair aśoka-taru-ketaka-siṃduvāra-</l>
+						<l>
+lolātimuktaka-latā-madayaṃtikānāṃ|
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+puṣpodgamair abhinavair adhigamya nūnam</l>
+						<!-- L21. Note how mai in nūnam aikyaṃ has a vowel mātrā at top left and one at bottom left attached to the body. -->
+						<l>
+aikyaṃ vijṛṃbhita-śare hara-pūta-dehe||
+							<!-- L21. Fleet suggests correcting pūta to dhūta, which (as Bhandarkar notes and I agree), "is altogether unnecessary." (Though dhūta can mean destroyed, so the word would be apt. Yet pūta is, I think, a good lectio difficilior.) -->
+						</l>
+					</lg></lg>
+				<lg n="41" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="22"/>madhu-pāna-mudita-madhukara-kulopagīta-naga-naika-pṛthu-śākhe<unclear>|</unclear>
+							<!-- L22. Bhandarkar again wants to correct to nagaṇ-aika, Agrawala likewise. Bhandarkar translates "solitary large branches of the Nagana," whatever that may be. I vote for naga as tree/plant, compare line 18. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+kāle nava-kusumodgama-daṃtura-kāṃta-pracura-roddhre||</l>
+					</lg></lg>
+				<lg n="42" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>
+śaśineva nabho vimalaṃ kaus<unclear>tu</unclear>bha-maṇineva śārṅgiṇo vakṣaḥ|
+							<!-- L22. The punctuation dash at v42b is after, not between, the visarga dots. It's quite clear even though Bhandarkar does not print it at all. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>
+bhavana-vareṇa tathedaṃ puram akhilam alaṃkṛtam udāraṃ||</l>
+					</lg></lg>
+				<lg n="43" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>
+Amalina-śaśi-<lb n="23"/>le<unclear>khā</unclear>-da<unclear>ṃ</unclear>turaṃ piṅgalānāṃ</l>
+						<l>
+parivahati samūhaṃ yāvad īśo jaṭānāṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+vikaṭa-kamala-mālām aṃsa-saktāṃ ca śārṅgī</l>
+						<l>
+bhavanam idam udāraṃ śāśvata<sic>n</sic> tāvad astu||</l>
+					</lg></lg>
+				<lg n="44" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+sreṇy-ādeśena bhaktyā ca</l><l>kāritaṃ bhavanaṃ raveḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>
+pūrvvā ceyaṃ prayatnena</l><l>racitā vatsabhaṭṭinā||
+						</l>
+					</lg></lg>
+				<p>
+					<lb n="24"/>svasti kartṛ-lekhaka-vācaka-śrotṛbhyaḥ|| siddhir astu||
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

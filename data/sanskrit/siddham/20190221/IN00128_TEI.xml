@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Faridpur Charter of Dharmaditya, Year 3</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00128</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab>
+						<lb n="seal.1"/> <unclear>vāraka-maṇḍala-viṣayādhika</unclear><lb break="no" n="seal.2"/><unclear>raṇasya</unclear>
+						<!-- Pargiter does not edit the seal inscription, noting only that just a few characters are legible, but what remains is consistent with the seal of %IN00130. There are facsimiles of the seals in IA39 (next ot p208), but my scan is poor, so even for %IN00130 I cannot be sure where the line break is. I can see dhi near the end of the first line, but I cannot tell if there is a ka next to it or just some noise. In the second line only sya is discernible; raṇa can be seen with some imagination; there is probably no ka here. (Compare the Dvādaśāditya plate, IN00134, where ka is very clearly in the second line) -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<pb n="1recto"/><lb n="1"/><g type="mangala"/> svasty<supplied reason="omitted">|</supplied> asyāṃ pṛthivyām apratirathe yayāty-amvariṣa-sama-dhṛtau ma<lb break="no" n="2"/>hārājādhirāja-śrī-dharmmāditya-rājye tat-prasāda-labdhāspade mahārāja-sthā<lb break="no" n="3"/>ṇudattasyāddhyāsana-kāle<surplus>s</surplus> tad-viniyuktaka-vāraka-maṇḍale viṣayapati-ja<lb break="no" n="4"/>jāvasyāyogo dhikaraṇaṃ viṣaya-mahattareṭita-kulacandra-garuḍa-vṛhacca<lb break="no" n="5"/>ṭṭālukānācāra-bhāśaitya-śubhadeva-ghoṣacandrānimittra-guṇacandra-kālasa<lb break="no" n="6"/>kha-kulasvāmi-durllabha-satyacandrārjjuna-bappa-kuṇḍalipta-purogā<supplied reason="omitted">ḥ</supplied> prakṛtayaś ca <lb n="7"/>sādhanika-vātabhogena <sic>vijñāptāḥ</sic><supplied reason="omitted">|</supplied></p>
+					<!-- The opening mangala symbol is indiscernible in my digital copy of the facsimile in IA39; it may be in or before the line. Pargiter transcribes it as oṃ, Sircar as siddham. -->
+					<!-- For bhāśaitya in l5, Pargiter notes that the reading is sic (and speculates on the meaning on #Pargiter_1910:197n54); alternatively, perhaps it could be bhāśvaitya; there seems to be something below the ś. -->
+					<!-- For a/ānimittra in l6, Pargiter suggests the emendation anamitra - this seems overzealous and overconfident. -->
+					<!-- For kālasakha in l6-7, Sircar tentatively suggests the emendation kālasukha - what's wrong with kālasakha? -->
+					<!-- For arjjuna-bappa in l7, Pargiter believes this to be one name (meaning father of Arjuna), while Sircar emphatically says these are two names. -->
+					<p>icchāmy ahaṃ bhavatā<sic>n</sic> sakāśā<supplied reason="omitted">t</supplied> kṣettra-khaṇḍam upa<lb break="no" n="8"/>krīya brāhmaṇasya pratipādayituṃ<supplied reason="omitted">|</supplied> tad arhatha matto mūlyaṃ gṛhītvā viṣaye vibha<lb break="no" n="9"/>jya dātum iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>yataḥ etad-abhyarthanam adhikṛty<choice><sic>a</sic><corr>ā</corr></choice>smābhir <choice><sic>akātye</sic><corr>aikātmye</corr></choice> bhūtvā pustapāla-vi<supplied reason="undefined" cert="low">na</supplied><lb break="no" n="10"/>yasenāvadhāraṇay<sic>ā a</sic>vadhṛtam astīha viṣaye prāk-samudra-maryyādā caturddai<lb break="no" n="11"/>nārikya-kulya-vāpena kṣettrāṇi vikrīyamānakāni tathā vāpa-kṣettra-khaṇḍala-<lb n="12"/>kṛta-kalanā-dṛṣṭi-māttra-pravandhena tāmra-paṭṭa-<sic>dhammaṇā</sic> vikrayamānakā<supplied reason="omitted">|</supplied> tac ca <lb n="13"/>parama-bhaṭṭāraka-pādānām a<unclear>ṃ</unclear>ttra dharmma-ṣaḍ-bhāga-lābhaḥ<supplied reason="omitted">|</supplied>
+						<!-- For the problematic bit in l9, Pargiter reads adhikṛtyasmābhir akātyer and emends to adhikṛtyāsmābhir ekātmye. Sircar reads adhikṛtyasmābhir akātye and emends to adhikṛtyāsmābhir aikātmye. My facsimile is poor; I see no superscript r. -->
+						<!-- For the last character in l9, Sircar suggets ja in addition to Pargiter's suggestion na. -->
+						<!-- For samudra in l10, compare the Dvādaśāditya plate (IN00134:14) which has prāk-pravṛttā maryyādā, much more sensible. A good facsimile of this plate should be checked for this. -->
+						<!-- In l11, Pargiter prints tathā-vāpa. Sircar notes that vāpakṣetra means cultivated field as opposed to aprahata or khila. I believe āvāpa-kṣetra would also be possible. I certainly disagree with Pargiter's hyphen. -->
+						<!-- For khaṇḍala-kṛta, also compare IN00134:15, which clearly has khaṇḍam akṛta, which makes sense except for a grammatical problem. This should also be checked in a facsimile. -->
+						<!-- In l12 Pargiter emends dṛṣṭi to dṛṣṭa; Sircar reads dṛsṭi and emends to dṛṣṭi. -->
+						<!-- In l12 Pargiter emends to vikrayamānikā; Sircar emends to vikrīyamāṇakāḥ (also emending to ṇ in the same word in l11). -->
+						<!-- In l13 Pargiter reads aṃttra, emending to attra; Sircar just reads attra, noting Pargiter's reading. The rubbing is unclear; there does seem to be a dot above ma.. -->
+					</p>
+					<p>tad etāṃ pravṛttim adhigamya nyāsā<lb break="no" n="14"/>dho sva-puṇya-kīrtti-saṃsthāpana-kṛtābhilāṣasya yathā saṃkalpābhi<supplied reason="omitted">s</supplied> tathā k<sic>ṛ</sic>ya<supplied reason="undefined" cert="low">yādhṛ</supplied><lb break="no" n="15"/>tya sādhanika-vātabhogena dvādaśa-dīnārān <sic>ā</sic>grato datvā śivacandra-ha<unclear cert="low">stenāṣṭa</unclear><pb break="no" n="1verso"/><lb break="no" n="16"/>ka-navaka-nalenām apaviñchya vātabhoga-sakāśe smābhi<supplied reason="omitted">r</supplied> dhruvilāṭyāṃ kṣettra-<unclear>kulya</unclear>-<lb n="17"/>vāpa-ttrayaṃ tāṃmrapaṭṭa-<space type="descender" quantity="1" unit="character"/><space quantity="3" unit="character"/>dhammaṇā vikkrīta<supplied reason="omitted">ṃ|</supplied> anen<choice><sic>a</sic><corr>ā</corr></choice>pi vātabhogena <lb n="18"/>candra-tārārkka-sthiti-kāla-saṃbhogyaṃ y<choice><sic>a</sic><corr>ā</corr></choice>vat parattrānugraha-kāṃkṣiṇā bharadvāja-sago<lb break="no" n="19"/>ttra-vājasaneya-ṣa<choice><sic>l</sic><corr>ḍ</corr></choice>-aṅgādhyāyinasya candrasvāminasya mātā-pittror anugrahā<lb break="no" n="20"/>ya <surplus>m</surplus>udaka-pūrvveṇa pratipāditam iti<supplied reason="omitted">|</supplied>
+						<!-- In l13-14 Pargiter reads nyāsādho and tentatively emends to nyāsādheḥ. Sircar reads nyāsādhā (this is more likely from the facsimile) and tentatively suggests nyāsanaḥ or nyāsanāt as the intended word. But compare IN00134:16, adhigamyāsya sādho[+ḥ] - this is obviously what was intended here. -->
+						<!-- In l14-15, Pargiter suggests the emended reading kriyayādhṛtya, noting that the last two letters are illegible. Sircar shows yādhṛ as merely unclear and prefers to emend to yathā saṃkalpitaṃ tathā kriyatām ity avadhṛte, which seems rather heavy-handed. Again, compare IN00134:17 where there is a much more sensible text. -->
+						<!-- In l15 Sircar reads vatabhogana, emending to vātabhogena. The facsimile is unclear; I believe Pargiter that the vowels are actually there. -->
+						<!-- At the end of l15, the last three letters are illegible except for an e mātrā according to Pargiter, whose restoration I accept (along with Sircar who prints it as merely unclear). -->
+						<!-- For nalenām in l16, Pargiter guesses that a letter has been omitted and tentatively restores nalenāṃśam. Sircar, who already has the benefit of parallel texts, suggests nalenāpaviñchya or possibly nalābhyām apaviñchya. In fact the m may be a hiatus filler: compare mudaka in l20 and possibly *manya in l21 - this would give us nalenā (correct to a) + m + apa. -->
+						<!-- In l16 Sircar prints the superscirpt r supplied by Pargiter as if it were there in the plate. There is no trace of it on the rubbing, but then, the i mātrā of the vollowing vi is also invisible there. -->
+						<!-- Neither Pargiter, nor Sircar note the large space in l17, which may be the result of some deleted text. The space begins where ñchya in l16 hangs down considerably to this line, but extends for about 3 times the width of this character. -->
+						<!-- In l18-19 Pargiter reads sāgottra, emending to sagottra. Sircar just reads sagottra, noting Pargiter's reading. No ā mātrā is visible in the rubbing. -->
+					</p>
+					<p>tad upari-likhitakāgāma-sāmanta-rājabhi<supplied reason="omitted">ḥ</supplied> sama<lb break="no" n="21"/>dhigata-śāstrabhi<supplied reason="omitted">r</supplied> bhūmi-dānānupālana-kṣepānumodaneṣu samya-dattāny api dānāni <lb n="22"/>rājabhir anai pratipādanīyān<choice><sic>i</sic><corr>ī</corr></choice>ti pratyavagamya bhūmi-dānaṃ sutarām eva pratipālanī<lb break="no" n="23"/>yam iti<supplied reason="omitted">|</supplied>
+						<!-- In l19 Pargiter suggests likhitakāgama. Sircar would prefer likhitakam āgāmi. I agree with āgāmi, but I'm not sure about Sircar's other emendation. He wants -likhitakam to qualify bhūmidānam in l22, which seems logical. Nonetheless, my intuition is that the text is not so logical; instead, uparilikhitaka may mean "the above [region]" and be in compound to the governors; or it may be an unnecessary piece of technical jargon, copied from a template where governors were mentioned earlier on. -->
+						<!-- For l19-20, Sircar emends to rājaiḥ ... śāstrair; I keep Pargiter's partial emendations. -->
+						<!-- In l21, Pargiter emends samya to samyag; Sircar accepts his emendation. But see next note on anai. -->
+						<!-- For anai in l22, Pargiter emends to anaiḥ and notes that this seems to be an irregular plural instrumental form of idam. Sircar, however, emends to anyaiḥ, which seems much better. In fact, I would go further, and emend samya in the previous line to *manya, which would stand for anya (compare the use of m as a hiatus filler in l20, mudaka, and probably in l16, mapaviñchya). This may be a bit wild, but to me it seems consistent with the logic of this inscription, and "samyag dattāny api" just makes no sense, while "anya-dattāny api" would fit the context perfectly. -->
+					</p>
+					<p>sīmā-liṅgāni cāttra pūrvveṇa himasena-pāṭak<choice><sic>e</sic><corr>o</corr></choice> dakṣiṇe<choice><sic>ṇ</sic><corr>n</corr></choice>a ttri-gha<sic>ṭ</sic>ikā <lb n="24"/>apara-tāmrapaṭṭaś ca paścime<choice><sic>ṇ</sic><corr>n</corr></choice>a ttri-gha<sic>ṭṭ</sic>ikāyā śīla-kuṇḍaś ca uttareṇa <choice><unclear>n</unclear><unclear>bh</unclear></choice>āvātā-<lb break="no" n="25"/>kṣeṇī himasena-pāṭakaś ca<supplied reason="omitted">|</supplied>
+						<!-- In l24-25, Pargiter notes that the first character of nāvātā may also be bhā. He wants to read nā probably because he (and Hoernle) want to interpret nau+ātā+kṣeṇī as a shipbuilding yard (because ātā means doorframe [but not a ship's frame!] and kṣayaṇa means harbour [but not a shipyard, and not kṣeṇī]), see #Pargiter_1910:198n67. I find the interpretation forced, especially given the difficulty of reading nā. Sircar adopts Pargiter's reading and interpretation, but notes that nāvātā and kṣeṇī may be geographical names - this (or a single longer name) is what I think most likely. -->
+					</p>
+					<p>bhavati cāttra ś<supplied reason="omitted">l</supplied>okaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+sva-dattāṃ para-dattām vā</l><l>yo ha<lb break="no" n="26"/>reta vasundharāṃ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+śva-viṣṭhāyā<supplied reason="omitted">ṃ</supplied> kṛmir bhūtvā</l><l>pacyate pitṛbh<choice><sic>a</sic><corr>i</corr></choice>s saha||
+								<!-- The punctuation at the end of the verse is a double horizontal. There are also small spaces after every quarter except a. --></l>
+						</lg></lg>
+					<p><lb n="27"/> samvaT <num value="3">3</num> vaiśā di <num value="5">5</num>
+						<!-- The last line is separated from the main text by a vertical skip of about one line, and its beginning is inset from the margin by about 5 characters. -->
+						<!-- The halanta T is a special form resembling a modern Deganagari ३. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

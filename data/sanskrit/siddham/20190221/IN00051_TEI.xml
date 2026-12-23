@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nalanda Seal Legend 1 of Narasiṃhagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00051</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Bhandarkar does not supply the lost portions. I follow Agrawala in reconstructing them. -->
+					<lb n="1"/>
+					<supplied reason="lost">sarvva-rājocchettuḥ pṛthi</supplied><unclear>vyā</unclear>m a<unclear>pra</unclear>t<unclear>i</unclear>rathasya mah<unclear>ā</unclear>r<unclear>ā</unclear>ja-śr<supplied reason="undefined">ī</supplied>-gupta-p<unclear>r</unclear>ap<supplied reason="undefined">au</supplied>ttras<unclear>ya</unclear> mah<unclear>ā</unclear>r<unclear>ā</unclear>ja-śr<supplied reason="undefined">ī</supplied>-ghaṭ<supplied reason="undefined">o</supplied>tkaca-pau<lb break="no" n="2"/><supplied reason="lost">ttrasya mahārājādhirā</supplied>ja-śrī-can<unclear>dra</unclear>gupta-puttrasya <unclear>li</unclear>cchavi-dauhittras<unclear>ya mahāde</unclear>vyāṅ kum<supplied reason="undefined">ā</supplied>radevyām utpanna<lb break="no" n="3"/><supplied reason="lost">sya mahārājādhirā</supplied>ja-śrī-sam<unclear>u</unclear>d<supplied reason="undefined">ra</supplied>g<unclear>u</unclear>p<unclear>ta</unclear>sya p<supplied reason="undefined">u</supplied>ttras <unclear>ta</unclear>t-par<unclear>i</unclear>g<unclear>ṛ</unclear>h<unclear>ī</unclear>t<unclear>o</unclear> mah<unclear>ā</unclear>d<unclear>e</unclear>vyā<sic>n</sic> dattad<supplied reason="undefined">e</supplied>vyām utpanna<lb break="no" n="4"/><supplied reason="lost">s svayaṃ cāpratiratha</supplied><unclear>ḥ</unclear> parama-bhāgavat<unclear>o</unclear> mahārāj<unclear>ā</unclear>dhirāja-śrī-can<unclear>d</unclear>raguptas tasya puttras tat-p<supplied reason="undefined">ā</supplied>d<supplied reason="undefined">ā</supplied>nu<lb break="no" n="5"/><supplied reason="lost">dhyāto mahādevyāṃ</supplied> dhr<unclear>uva</unclear>dev<unclear>y</unclear>ām <unclear>u</unclear>t<unclear>pa</unclear>nno mahār<unclear>ā</unclear>j<unclear>ā</unclear>dh<unclear>i</unclear>rāja-śr<unclear>ī</unclear>-kumāra-guptas tasya puttras tat-pā<lb break="no" n="6"/><supplied reason="lost">dānudhyāto mahā</supplied><unclear>de</unclear>vyām anantad<unclear>e</unclear>vy<unclear>ā</unclear>m <unclear>u</unclear>tpa<unclear>nno</unclear> mah<unclear>ā</unclear>r<unclear>ā</unclear>j<unclear>ā</unclear>dh<unclear>i</unclear>rāja-śrī-puruguptas tasya pu<lb break="no" n="7"/><supplied reason="lost">ttras tat-pādānudhyāto</supplied> mah<supplied reason="undefined">ā</supplied>dev<unclear>y</unclear>āṃ śrī-can<unclear>dra</unclear>d<unclear>e</unclear>v<unclear>y</unclear>ām utpannaḥ<supplied reason="undefined">ḥ</supplied> parama-bhāga<lb break="no" n="8"/><supplied reason="lost">vato mahārājādhi</supplied><unclear>rā</unclear>ja-śr<supplied reason="undefined">ī</supplied>-narasi<sic>ṅ</sic>hagupta<supplied reason="undefined">ḥ</supplied><supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

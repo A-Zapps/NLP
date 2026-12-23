@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Khoh Deleted Charter of Śarvanātha</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00085</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- Readings shown here are those given in Fleet_1888:126. Restoration from IN00084 with some standardisation; the positions of line breaks are uncertain throughout the text but cannot be very far off. -->
+					<lb n="1"/><supplied reason="undefined">svasty uccakalpān mahārājaughadevas tasya puttras tat-pādānuddhyāto mahādevyāṃ</supplied>
+					<lb n="2"/><supplied reason="undefined">kumāradevyām utpanno mahārāja-kumāradevas tasya puttras tat-pādānu</supplied>
+					<lb n="3"/><supplied reason="undefined">ddhyāto mahādevyāṃ jayasvāminyām utpanno mahārāja-jayasvāmī tasya</supplied>
+					<lb n="4"/><supplied reason="undefined">puttras tat-pādānuddhyāto mahādevyāṃ</supplied> rāmadev<supplied reason="undefined">yām utpanno mahārāja-vyāghras tasya</supplied>
+					<lb n="5"/><supplied reason="undefined">puttras tat-pādānuddhyāto mahādevyā</supplied>m ajjhitadev<supplied reason="undefined">yām utpanno mahārāja-</supplied>
+					<lb n="6"/>jayanāthas <supplied reason="undefined">tasya puttras tat-pādānuddhyāto mahādevyāṃ muruṇḍadevyām utpanno mahārāja-</supplied>
+					<lb n="7"/>śarvvanāthaḥ kuśalī brāhmaṇādīn kuṭumbina<supplied reason="undefined">s sarvva-kārūṃś ca samājñāpayati</supplied><supplied reason="omitted">|</supplied></p>
+				<p>
+					<lb n="8"/><gap reason="illegible" extent="unknown"/>
+					<lb n="9"/><gap reason="illegible" extent="unknown"/>
+					<lb n="10"/><gap reason="illegible" extent="unknown"/>
+					<lb n="11"/><gap reason="illegible" extent="unknown"/>
+					<lb n="12"/><gap reason="illegible" extent="unknown"/>
+					<lb n="13"/><gap reason="illegible" extent="unknown"/>
+					<lb n="14"/><gap reason="illegible" extent="unknown"/>
+					<lb n="15"/><gap reason="illegible" extent="unknown"/>
+					<lb n="16"/><gap reason="illegible" extent="unknown"/>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

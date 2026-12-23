@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Dāvaṇagere Grant of Ravivarman, Year 34</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01031</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<pb n="1verso"/>
+siddham<supplied reason="omitted">|</supplied>
+						<!-- L1. not clear if siddham is written out or not. I cannot locate it on the photo. And it is actually said to be before line 2. -->
+					</ab>
+				</div>
+				<!-- 'AR' hereinafter = A. R. Mys. Arch. Surv., 1933. -->
+				<div type="textpart" subtype="body">
+					<lg n="1" met="praharṣiṇī">
+						<lg type="halfverse" n="ab">
+							<l> <unclear>sū</unclear>ryāṃśu-dyuti-pariṣikta-paṅkajānāṃ</l>
+							<l>śоbhāṃ yad vahati sadāsya pāda-padmam<unclear>|</unclear></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><lb n="2"/>dеvānām makuṭa-maṇi-prabhābhiṣiktaṃ</l>
+							<l>sarvvajñas sa jayat<choice><sic>ī</sic><corr>i</corr></choice> sarvva-lоka-nāthaḥ||</l>
+						</lg>
+					</lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="3"/>kīrtyā dig-antara-vyāpī</l>
+							<l>raghur āsī<choice><sic>t</sic><corr>n</corr></choice> narādhipaḥ</l>
+							<!-- v2b. AR reads āsīn. -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>kāku<supplied reason="omitted">t</supplied>stha-tulyax kāku<supplied reason="omitted">t</supplied>sthо</l>
+							<!-- v2c. AR reads tulyaṃ -->
+							<l>yavīyāṃs tasya bhūpatiḥ||</l>
+						</lg>
+					</lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="4"/>tasyābhūt tanayaś śrīmāñ</l>
+							<l>śāntivarmma-mahīpatiḥ</l>
+							<!--v3b AR reads varmmā. -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>mṛgеśas tasya tanayо</l>
+							<l>mṛgеśvara-parākramaḥ||</l>
+						</lg>
+					</lg>
+					<lg n="4" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="5"/>kadambāmala-vaṃśādrе<unclear>r</unclear></l>
+							<!-- v4a. AR reads vaṃśādreḥ mau- -->
+							<l> <unclear>mmau</unclear>li<unclear>tām ā</unclear>gatо raviḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>udayādri-makuṭāṭо</l>
+							<!-- v4c. AR reads makuṭaṭepa -->
+							<l>pa-dīptāṃśur ivāṃśumān||</l>
+							<!-- v4cd Metrical idiosyncrasy. -->
+						</lg>
+					</lg>
+					<lg n="5" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="6"/>nṛpa-cchalеna kiṃ viṣṇur</l>
+							<!--v5a. AR reads nṛpaś chalanakī -->
+							<l>ddaitya-jiṣṇur ayaṃ svayam</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>hiraṇmaya-calan-mālāṃ</l>
+							<!--v5c. The edition seems to read mālaṃ. -->
+							<l>tyaktvā cakraṃ vibhāvita<unclear>m</unclear>||</l>
+							<!--v5d. AR reads vibhāvitaḥ -->
+						</lg>
+					</lg>
+					<lg n="6" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="7"/>sāmrājyе varttamānо <supplied reason="omitted">'</supplied>pi</l>
+							<!-- v6a. AR reads nandamāno pi. -->
+							<l>na mādyati paraṃtapaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>śrīr еṣā madayaty anyān</l>
+							<l>ati-pītеva vāruṇī||</l>
+						</lg>
+					</lg>
+					<lg n="7" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="2recto"/><lb n="8"/>na<unclear>rma</unclear>dāṃta-<unclear>ma</unclear>hī prītyā</l>
+							<!-- v7a. AR reads narmmadaṃ tam. -->
+							<l>yam āśrityābhinandati</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>kaustubhābhāruṇa-cchāyaṃ</l>
+							<l>vakṣо lakṣmīr harеr iva||</l>
+						</lg>
+					</lg>
+					<lg n="8" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="9"/>ravāv adhijayantīyaṃ</l>
+							<l>surеndra-nagarīṃ śriyā</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>vaijayantī calac-citra-</l>
+							<l>vaijayaṃtī virājatе||</l>
+						</lg>
+					</lg>
+					<lg n="9" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="10"/>ravеr bhujāṅgadā<unclear>śliṣṭa</unclear>-</l>
+							<!--v9a. AR reads bhujāṅgadāsīva-->
+							<l>candana-prīta-mā<unclear>na</unclear>sā</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tathā śrīr nnāmavat prītā</l>
+							<!-- v9c. FN:"Read -ābhavat" which is AR's reading." Is this the gen. ed.'s note? -->
+							<l>murārеr api vakṣasi||</l>
+						</lg>
+					</lg>
+					<lg n="10" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="11"/>viśvā-vasumatī nāthan</l>
+							<l>nāthatе naya-kоvidam</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dyaur ivendraṃ jvalad-vajra-</l>
+							<l>dīpti-kоrakitāṃgadaM||</l>
+						</lg>
+					</lg>
+					<lg n="11" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="12"/>yasya mūrdhni svayaṃ lakṣmīr</l>
+							<!-- v11a. AR reads lakṣmī-->
+							<l>hеma-kumbhоdara-cyutaiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>rājyābhiṣеkam akarоd</l>
+							<l>ambhоja-śabalair jalaiḥ||</l>
+						</lg>
+					</lg>
+					<lg n="12" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="13"/>raghuṇālambitām ī<choice><sic>ḷ</sic><corr>l</corr></choice>īṃ</l>
+							<!-- v13a. AR reads mīlī (for probably īlī) and suggests maulau. -->
+							<l>kuṇḍо-girir adhārayat</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ravеr ājñāṃ vahaty adya</l>
+							<l>mālām iva mahīdharaḥ</l>
+						</lg>
+					</lg>
+					<lg n="13" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="14"/>dharmmārtthaṃ hari<unclear>da</unclear>ttеna</l>
+							<!--v14a. An "unnecessary subscript t is noticed with da" -->
+							<l>sо <supplied reason="omitted">'</supplied>yaṃ vijñāpitо nṛpaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>smita-jyоtsnābhiṣiktеna</l>
+							<l>vacasā pratyabhāṣata||</l>
+						</lg>
+					</lg>
+					<lg n="14" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><pb n="2verso"/><lb n="15"/><unclear>catu</unclear>s-tri<unclear>ṃ</unclear>śattamī śrīmad-</l>
+							<!-- v14a. AR reads śattamā -->
+							<l>rājya-vṛddhi-samā samā</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>madhur mmāsas tithiḥ puṇyā</l>
+							<l> <unclear>ś</unclear>ukla-pakṣaś ca rоhiṇī||</l>
+						</lg>
+					</lg>
+					<lg n="15" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="16"/>ya<unclear>dā</unclear> tadā mahā-bāhur</l>
+							<l>āsaṃdyām aparājitaḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>siddhāyatana-pūjārtthaṃ</l>
+							<l>saṃghasya parivṛddhayе||</l>
+						</lg>
+					</lg>
+					<lg n="16" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="17"/><unclear>sеtо</unclear>r upalakasyāpi</l>
+							<l>kоra<unclear>vе</unclear>gāśritāṃ mahīṃ</l>
+							<!-- v16b. AR reads koramaṃg- -->
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>adhikān nivarttanānyеna</l>
+							<!-- v16c. this pāda is hypermetrical.-->
+							<l>dattavāṃs tām arindamaḥ||</l>
+							<!--v16d. AR reads dattavāṃ svāṃ -->
+						</lg>
+					</lg>
+					<lg n="17" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="18"/>āsandī-dakṣiṇе <supplied reason="omitted">'</supplied>syātha</l>
+							<!-- v17a. AR reads dakṣiṇasya -->
+							<l>sеtоḥ kеdāram āśritam</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>rājamānеna mānеna</l>
+							<l>kṣеtram еka-nivarttanam||</l>
+						</lg>
+					</lg>
+					<lg n="18" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="19"/>sama<unclear>yе</unclear> sеtu-ba<unclear>ṃ</unclear>dhasya</l>
+							<!-- v18a. AR reads samaṇe -->
+							<l>kṣеtram еka-nivarttanam</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>tac cāpi rājamānеna</l>
+							<l>vеdirkоdе tri-nivarttanam||</l>
+							<!-- v18d. Hypermetrical-->
+						</lg>
+					</lg>
+					<lg n="19" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="20"/>uñchādi-pariharttavy<choice><sic>е</sic><corr>a</corr></choice>-</l>
+							<l>samādhi-sahitaṃ hi taṃ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>dattavāñ śrī-mahārājas</l>
+							<l>sarvva-sāmaṃta-saṃnidhau||</l>
+						</lg>
+					</lg>
+					<lg n="20" met="vasantatilaka">
+						<lg type="halfverse" n="ab">
+							<l><lb n="21"/>jñātvā ca puṇyam abhipālayitur vviśālaṃ</l>
+							<l>tad-bhaṃga-kāraṇa-mitasya ca dоṣavattām</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l><pb n="3recto"/><lb n="22"/><unclear>varṇṇā</unclear>śra<unclear>mā</unclear>skhalita-sa<unclear>ṃ</unclear><surplus>y</surplus>yamanaika-cittāḥ</l>
+							<!-- v20c. AR reads śramaskhalita for varṇṇāśramāskhalita -->
+							<l>saṃrakṣaṇе <supplied reason="omitted">'</supplied>sya jagatīpatayaḥ pramāṇaṃ||</l>
+						</lg>
+					</lg>
+					<lg n="21" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="23"/>bahubhir vvasudhā bhuktā</l>
+							<l>rāja<unclear>bhi</unclear>s sagarādibhiḥ</l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>yasya yasya yadā bhūmis</l>
+							<l>tasya ta<unclear>sya</unclear> tadā phalaM</l>
+						</lg>
+					</lg>
+					<lg n="22" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="24"/>adbhir ddattaṃ tribhi<unclear>r bhu</unclear>ktaṃ</l>
+							<l>sadbhiś ca paripālita<unclear>M</unclear></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>еtāni na nivarttantе</l>
+							<l>pūrvva-rā<unclear>ja-kṛ</unclear>tāni ca||</l>
+						</lg>
+					</lg>
+					<lg n="23" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l><lb n="25"/>sva-dattāṃ para-dattāṃ vā</l>
+							<l>yо harеta va<unclear>suṃ</unclear>dharā<unclear>M</unclear></l>
+						</lg>
+						<lg type="halfverse" n="cd">
+							<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l>
+							<l>narakе pacyatе tu saḥ||</l>
+						</lg>
+					</lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

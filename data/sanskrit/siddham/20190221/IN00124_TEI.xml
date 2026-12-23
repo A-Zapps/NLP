@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bodhgaya Image Inscription of the 6th Century</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00124</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/><g type="mangala"/>
+						<!-- The maṅgala symbol is unclear in the rubbing. Fleet transcribes it as oṃ. It is outside the margin at the height of line 1. -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>deya-dharmmo yaṃ śākya-bhikṣvos tiṣyāmratīrtha-vāsika-dharmmagupta-daṃṣṭrasenayor<supplied reason="omitted">|</supplied> yyad attra puṇya<supplied reason="undefined">ṃ</supplied> tad bhavatu mātā-pi<supplied reason="undefined">ta</supplied>rāv ācāryyopādhyāyau pūrvvaṅgama<unclear>ṃ</unclear> kṛtvā
+						<!-- In line 1, I accept Fleet's reading. In the facsimile, hardly anything is discernible after mātā; the traces look like mātā(pa)(?ravacaca#ya)(pa)(?#yasata)(pūrvva)#?2#. This is close enough to Fleet's reading that I guess he must be right. -->
+						<lb n="2"/>sarvva-sa<sic>tv</sic>ānām anuttara-jñānāvāptaye stu||
+						<!-- The final punctuation is indiscernible in the rubbing. Fleet transcribes it as a double daṇḍa. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

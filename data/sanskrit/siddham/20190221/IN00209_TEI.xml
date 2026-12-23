@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Aphsad Inscription of Ādityasena</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00209</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<ab><lb n="1"/><g type="mangala"/></ab>
+				<!-- Previous editions referred to: Mitra_1866 (M), Fleet_1888 (F), Thaplyal_1985 (Th). Thaplyal seems to copy Fleet all or most of the time and will only be referred to if his reading differs from Fleet's. Mitra's readings will only be referred to if they are different from and not inferior to Fleet's. -->
+				<!-- I don't have any decent image of this inscription when I'm doing the markup. Many things will need to be rechecked and supplied after getting BM photos and/or Fleet's rubbing. I'll use $ signs to show these. -->
+				<!-- L1. $mangala symbol -->
+				<lg n="1" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>āsīd danti-sahasra-gāḍha-kaṭako vidyādharādhyāsitaḥ</l>
+						<l>sad-vaṃśaḥ sthira unnato girir iva śrī-kṛṣṇagupto nṛpaḥ|</l>
+						<!-- L1. $Punctuation signs transcribed as a single daṇḍa -->
+					</lg><lg type="halfverse" n="cd"><l>dṛptārāti-madāndha-vāraṇa-ghaṭā-kumbha-sthalīḥ kṣundatā</l>
+						<l>yasyāsaṃkhya-ripu-pratāpa-jayinā doṣṇā mṛgendrāyitaṃ||</l>
+					</lg></lg>
+				<lg n="2" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>sakalaḥ kalaṅka-rahitaḥ <lb n="2"/>kṣata-timiras toyadheḥ śaśāṅka iva|</l>
+						<!-- L2. Fleet prints timira-toyadheḥ, which is unmetrical. M's timiras is metrically correct and makes better sense. -->
+					</lg><lg type="halfverse" n="cd"><l>tasmād udapādi suto devaḥ śrī-harṣagupta iti||</l>
+					</lg></lg>
+				<lg n="3" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>yo yogyā-kāla-helāvanata-dṛḍha-dhanur-bhīma-<sic>v</sic>āṇaugha-pātī</l>
+						<!-- L2. Fleet translates "(his) firm bow that was bent with ease at the befitting proper time", but yogyā (f) exercise, gymnastics, drill. He is probably also wrong about the bit with Lakṣmī, but this needs consideration, and the reading seems doubtful too. [There seem to be plenty more problems with Fleet's translation and I'm not checking it systematically.] -->
+						<l>mūrt<unclear>t</unclear>aiḥ sva-svāmi-lakṣmī-vasati-vimukhitair īkṣitaḥ sāsrupātaṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>ghorāṇām ā<lb break="no" n="3"/>havānāṃ likhitam iva jayaṃ ślāghyam āvirddadhāno</l>
+						<!-- L3. F prints āhavānaṃ, a typo as pointed out by Th. -->
+						<l>vakṣasy uddāma-śastra-vraṇa-kaṭhina-kiṇa-granthi-lekhā-cchalena||</l>
+						<!-- L3. Note the intertextual allusion to %IN00001:18 and %IN00094:2. -->
+					</lg></lg>
+				<lg n="4" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>śrī-jīvitagupto bhūt kṣitīśa-cūḍāmaṇiḥ sutas tasya|</l>
+					</lg><lg type="halfverse" n="cd"><l>yo dṛpta-vairi-nārī-mukha-nalina-vanaika-<choice><sic>śeśe</sic><corr>śiśi</corr></choice>ra-karaḥ||</l>
+						<!-- L3. M reads vairī, emending to vairi. -->
+					</lg></lg>
+				<lg n="5" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><lb n="4"/>muktāmukta-payaḥ-pravāha-śiśirāsūttuṅga-tālīvana-</l>
+						<!-- L4. For F's muktāmukta (which he translates "flowing and ebbing currents of water"), M reads muktāgarbha, which may be superior, with garbha in the sense of "hiding". -->
+						<l>bhrāmyad-danti-karāvalūna-kadalī-kāṇḍāsu velāsv api |</l>
+					</lg><lg type="halfverse" n="cd"><l>ścyotat-sphāra-tuṣāra-nirjhara-payaḥ-śīte pi śaile sthitān</l>
+						<l>yasyoccair dviṣato mumoca <lb n="5"/>na mahā-ghoraḥ pratāpa-jvaraḥ||</l>
+					</lg></lg>
+				<lg n="6" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>yasyātimānuṣaṃ karmma dṛśyate vismayāj janaughena|</l>
+					</lg><lg type="halfverse" n="cd"><l>adyāpi kośa-varddhana-taṭāt p<unclear>l</unclear>utaṃ pavana-jasyeva||</l>
+						<!-- L5. F and M agree on the reading of l6, but I can't make sense of the bit around kośa-varddhana. M translates "This superhuman act of his-the leap from the shore of the sea where dwells all wealth, to the top of the Himalaya,-in chase of his enemies..." Fleet, staying closer to the text, translates "...like the leap of (the monkey Hanumat) the son of the Wind from the side of (the mountain) Kośavardhana." He adds (Fleet_1888:205n3) that he only knows of one reference to a mountain called Kośavardhana, in l17 of the Shergadh (Kota) Buddhist inscription (IA 14 p46), where it seems to denote the hill on which Shergadh fort now stands. "This may, or may not, be one of the mountains from which Hanumat took one of his flights through the air." -->
+					</lg></lg>
+				<lg n="7" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>prakhyāta-śaktim ājiṣu puraḥ-saraṃ śrī-kumā<lb break="no" n="6"/>raguptam iti|</l>
+					</lg><lg type="halfverse" n="cd"><l>ajanayad ekaṃ sa nṛpo hara iva śikhi-vāhanaṃ tanayaṃ||</l>
+					</lg></lg>
+				<lg n="8" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>utsarppad-vāta-helā-calita-kadalikā-vīci-mālā-vitānaḥ</l>
+						<l>prodyad-dhūlī-jalaugha-bhramita-guru-mahā-matta-<lb n="7"/>mātaṃga-śailaḥ|</l>
+						<!-- L7. For F's mātaṃga, M reads (or prints) mātaṅga. $check -->
+					</lg><lg type="halfverse" n="cd"><l>bhīmaḥ śrīśānavarmma-kṣitipati-śaśinaḥ sainya-dugdhoda-sindhur</l>
+						<!-- L7. For śrīśānavarmma, Fleet says, "The lower part of the ī, and all except the extreme end of the r, either were left unfinished or have been broken away. But enough remains to shew clearly what the akṣara really is." $this is not really intelligible to me; what's present and what's not? -->
+						<l>llakṣmī-saṃprāpti-hetuḥ sapadi vimathito mandarī-bhūya yena||</l>
+						<!-- L7. For F's saṃprāpti, M reads (or prints) samprāpti. $check -->
+					</lg></lg>
+				<lg n="9" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<!-- L7. v9 is a vipulā śloka. -->
+						<l>śaurya-satya-vrata-dharo</l><l>yaḥ prayāga-gato dha<lb break="no" n="8"/>ne</l>
+						<!-- L7-8. Th emends dhane to dhanī. Fleet finds no problem with dhane, translating "Cherishing heroism and adherence to the truth, (even) in (the possession of) wealth." He takes the rest of the verse to mean that Kumāragupta was cremated at Prayāga, but not necessarily that he went alive to his pyre. M also keeps dhane and translates "was engaged in the performance of ceremonies for the relief of the needy" which implies that he understood it as adhane [he does not print an avagraha, which he does elsewhere; but neither does he print a space before dhane] and that he did not take Prayāga as a place name. He adds that the bit about fire may be a reference to a pañca-tapa penance. -->
+					</lg><lg type="halfverse" n="cd"><l>ambhasīva karīṣāgnau</l><l>magnaḥ sa puṣpa-pūjitaḥ||</l>
+						<!-- L8. For F's sa puṣpa (which Th adopts), M reads sat-puṣpa. Given that F translates "honourably decorated with flowers," the lack of the t may be a typo in Fleet. $check -->
+					</lg></lg>
+				<lg n="10" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>śrī-dāmodaragupto bhūt</l><l>tanayas tasya bhūpateḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>yena dāmodareṇeva</l><l>daityā iva hatā dviṣaḥ||</l>
+					</lg></lg>
+				<lg n="11" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>yo maukhareḥ samitiṣūddha<lb break="no" n="9"/>ta-hūṇa-sainyā</l>
+						<l>valgad-ghaṭā vighaṭayann uru-vāraṇānāṃ|</l>
+					</lg><lg type="halfverse" n="cd"><l>saṃmūrcchitaḥ sura-vadh<choice><sic>u</sic><corr>ū</corr></choice>r varaya<choice><sic>ṃ</sic><corr>n</corr></choice> mam eti</l>
+						<!-- L9. F: saṃmū; M: sammū. $check -->
+						<l>tat-pāṇ<unclear>i</unclear>paṅkaja-sukha-sparśād vi<sic>v</sic>uddhaḥ||</l>
+						<!-- L9. As F and M both note, sparśād is unmetrical; we need two short syllables instead of one long. I'm sure it was meant to be pronounced spariśād. -->
+					</lg></lg>
+				<lg n="12" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>guṇavad-<supplied reason="omitted">d</supplied>vija-kanyānā<unclear>ṃ</unclear> nān-ālaṃkāra-yauvana<lb break="no" n="10"/>vatīnāṃ|</l>
+						<!-- L9. F prints guṇavadvija, adding an editorial second d; M reads ddvi as original. $check -->
+						<!-- L9. F prints the anusvāra of kanyānāṃ as supplied, M as original. I settle for an unclear one. $ -->
+						<!-- L9. F: °ālaṃkāra; M: ṅkā $ -->
+					</lg><lg type="halfverse" n="cd"><l>pariṇāyitavān sa nṛpaḥ śataṃ nisṛṣṭ-āgrahārāṇāṃ||</l>
+						<!-- L10. F prints pariṇāyitavan, probably a typo, as noted by Th. -->
+						<!-- L10. M reads bhūpaḥ (unmetrical) instead of nṛpaḥ. -->
+					</lg></lg>
+				<lg n="13" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ś<unclear>rī</unclear>-mahāsenagupto bhūt</l><l>tasmād vīrāgraṇī<unclear>ḥ</unclear> sutaḥ|</l>
+						<!-- L10. M reads dhīrāgraṇīḥ. -->
+					</lg><lg type="halfverse" n="cd"><l>sarvva-vīra-samājeṣu</l><l>lebhe yo dhuri vīratā<unclear>ṃ</unclear>||</l>
+					</lg></lg>
+				<lg n="14" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>śr<unclear>ī</unclear>mat-susthitavarmma-yuddha-vijaya-<lb n="11"/>ślāghā-padāṅkaṃ muhur</l>
+						<l>yasyādyāpi vi<sic>v</sic>uddha-kunda-kumuda-kṣu<unclear>ṇṇ</unclear>-āccha-hāra<seg met="."><gap reason="illegible" quantity="1" unit="character"/></seg>ta<unclear>ṃ</unclear>|</l>
+						<!-- L11. M reads kṣiptendudāmāyitam for the end of 14b. (He consistently prints halanta M-s for Fleet's final anusvāras.) -->
+					</lg><lg type="halfverse" n="cd"><l>lohityasya taṭ<unclear>e</unclear>ṣu ś<unclear>ī</unclear>tala-tal<unclear>e</unclear>ṣūtph<unclear>u</unclear>l<unclear>l</unclear>a-nāgadr<unclear>u</unclear>ma-</l>
+						<!-- L11. M: lauhityasya. Cf. sojanya in l12. -->
+						<!-- L11. M: °ṣūtphulla-netrodgamaiś chāyā° -->
+						<l>cchāyā-supta-vi<sic>v</sic>uddha-s<unclear>i</unclear>ddha-m<unclear>i</unclear>thun<unclear>ai</unclear>ḥ sph<unclear>ī</unclear>taṃ yaśo gīyate||</l>
+					</lg></lg>
+				<lg n="15" met="āryā">
+					<lg type="halfverse" n="ab">
+						<l>vasudevā<lb break="no" n="12"/>d iva tasmāc chrī-s<unclear>e</unclear>vana-<unclear cert="low">śo</unclear>bh<unclear>o</unclear>dita-caraṇa-yugaḥ|</l>
+						<!-- L12. M: tasmāc chūrais sarvvata uccair-datta-caraṇa-yugaḥ. -->
+					</lg><lg type="halfverse" n="cd"><l>śrī-mādhava-gupto bhūn mādhava iva vikramaika-rasa<unclear>ḥ</unclear>||</l>
+					</lg></lg>
+				<lg n="16" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===."><gap reason="illegible" quantity="4" unit="character"/></seg><unclear>#a</unclear>nusm<unclear>ṛ</unclear>to dhuri raṇ<unclear>e</unclear> ślāghāvatām agraṇ<unclear>ī</unclear>ḥ</l>
+						<!-- L12. M: dhatte sadbhir anusmṛtāṃ. -->
+						<l>s<choice><sic>o</sic><corr>au</corr></choice>janyasya nidhānam artha-ni<choice><sic>dha</sic><corr>ca</corr></choice><lb break="no" n="13"/>ya-tyāg-o<supplied reason="omitted">d</supplied>dhurāṇāṃ dhara<unclear>ḥ</unclear>|</l>
+						<!-- L12. M reads sau as original. Compare lohitya in l11. -->
+						<!-- L12. I retain F's emendation of nidhaya to nicaya, but much of the verse is problematic. -->
+						<!-- L12. M: nidhāna-sarva-nicaya-tyāge dhurāṇāṃ dhuraM -->
+						<!-- L13. I likewise retain F's tyāgoddhurāṇāṃ. He also emends dharaḥ to varaḥ. -->
+					</lg><lg type="halfverse" n="cd"><l>lakṣm<unclear>ī</unclear>-sa<unclear>tya-sa</unclear>rasvatī-kulagṛha<unclear>ṃ</unclear> dharmasya setur dṛḍhaḥ</l>
+						<!-- L13. M: lakṣmī-satva-sarasvatīṃ. -->
+						<l><unclear cert="low">pūjyo</unclear> nās<unclear>t</unclear>i sa bh<unclear>ū</unclear>tal<unclear>e</unclear> <seg met="...===."><gap reason="illegible" quantity="7" unit="character"/></seg>l<seg met="="><gap reason="illegible" quantity="1" unit="character"/></seg> sad-guṇ<unclear>aiḥ</unclear>||</l>
+						<!-- L13. For pūjyo, Th notes that pū could be pra, and jyo is very doubtful. M also reads pūjyo. -->
+						<!-- L13. M. bhūtale guṇa-gaṇair agresaraḥ sad-guṇaḥ. -->
+					</lg></lg>
+				<lg n="17" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>cakra<unclear>ṃ</unclear> pāṇi-talena so py udavahat tasyāpi śārṅga<unclear>ṃ</unclear> dhanu<lb break="no" n="14"/>r</l>
+						<!-- L13. M reads vajraḥ instead of cakraṃ. Unlikely; a series of comparisons to Viṣṇu makes sense. -->
+						<l>nāśāyāsuhṛdā<unclear>ṃ</unclear> sukhāya suhṛdām tasyāpy asir nandakaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>prāpte vidviṣatāṃ vadhe pratihat<unclear>aṃ</unclear> tenāp<unclear>i</unclear> <seg met="==.*"><gap reason="illegible" quantity="4" unit="character"/></seg></l>
+						<!-- L14. F reads (or prints) pratihat= tenāpa; pratihat(aṃ) tenāp(i) is from Th. -->
+						<!-- L14. M reads nothing after vidviṣatāṃ and before what corresponds to F's ḍharima. -->
+						<l><seg met="==..=.="><gap reason="illegible" quantity="7" unit="character"/></seg><unclear cert="low">ḍharima</unclear><seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg>nyāḥ praṇemur jjanāḥ||</l>
+						<!-- L14. M: harimaṃsā dhanyāḥ praṇemur. aṃ is unmetrical, but reading hari may be a good idea. -->
+					</lg></lg>
+				<lg n="18" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>ājau mayā vinihatā va<lb break="no" n="15"/>lino dviṣan<unclear>taḥ</unclear></l>
+						<l>kṛtya<unclear>ṃ</unclear> na m<supplied reason="undefined">e</supplied> sty aparam ity avadhārya vīraḥ<unclear>|</unclear></l>
+					</lg><lg type="halfverse" n="cd"><l>śrī-harṣadeva-nija-sa<unclear>ṃ</unclear>gama-vāñchayā <unclear cert="low">ca</unclear></l>
+						<!-- L15. M: nijasāttamasā pramāde. -->
+						<l><seg met="==.=...=..=.=*"><gap reason="illegible" quantity="14" unit="character"/></seg><unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="19" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>ś<unclear>r</unclear>īmān <sic>v</sic>abhūva dalitāri-karīndra-kumbha-</l>
+						<!-- L15. M: śrīmān varendra. -->
+						<l>muktā-rajaḥ-<lb n="16"/>paṭala-pāṃsula-maṇḍalāgraḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>ādityasena iti tat-tanayaḥ kṣitīśa-</l>
+						<l>cūḍāmaṇ<unclear>i</unclear>r dda<seg met="..=..=.=*"><gap reason="illegible" quantity="9" unit="character"/></seg><unclear>||</unclear></l>
+						<!-- L16. M: cūḍāmaṇir ya udayādi... -->
+					</lg></lg>
+				<lg n="20" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l><seg met="===..=."><gap reason="illegible" quantity="7" unit="character"/></seg> m āgatam ari-dhvaṃsottham āptaṃ yaśaḥ</l>
+						<!-- L16. Th cites R. B. Pandey as reading dhvaṃso 'samāptaṃ. -->
+						<l>ślāghyaṃ <lb n="17"/>sarvva-dhanuṣmatāṃ pura iti ślāgh<unclear>ā</unclear>ṃ parāṃ <sic>v</sic>ibhratī|</l>
+					</lg><lg type="halfverse" n="cd"><l>āśīrvvāda-paraṃparā <unclear cert="low">ci</unclear>ra-sa<unclear cert="low">kṛ</unclear>d<seg met="==.==.*"><gap reason="illegible" quantity="7" unit="character"/></seg></l>
+						<l><seg met="==.==.*"><gap reason="illegible" quantity="7" unit="character"/></seg> yāmāsa<unclear cert="low">ma</unclear>||</l>
+						<!-- L17. M: māyā samaḥ. -->
+					</lg></lg>
+				<lg n="21" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>ājau sveda-cchalena dhva<lb break="no" n="18"/>ja-paṭa-śikhayā mārjjato dāna-paṅkaṃ</l>
+						<l>khaḍgaṃ kṣuṇṇena muktā-śakala-sikatil<unclear cert="low">īkṛtya</unclear><seg met="==.=*"><gap reason="illegible" quantity="5" unit="character"/></seg></l>
+						<!-- L18. M: śakalasi kalitaṃ nyasya. -->
+					</lg><lg type="halfverse" n="cd"><l><seg met="====.==......="><gap reason="illegible" quantity="14" unit="character"/></seg> mat<unclear>t</unclear>a-māta<unclear>ṃ</unclear>ga-ghātaṃ</l>
+						<l>tad-gandhākṛṣṭa-sarppad-<sic>va</sic><lb break="no" n="19"/>hala-parimala-bhrā<choice><sic>t</sic><corr>n</corr></choice>ta-mattāli-jālaṃ||</l>
+					</lg></lg>
+				<lg n="22" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>ā<sic>v</sic>addha-bhīma-vikaṭa-bhrukuṭī-kaṭhora-</l>
+						<!-- L19. M: bhauma ... kaṭosiṃ -->
+						<l>sa<unclear>ṃ</unclear>g<unclear>r</unclear>āma<seg met="=...=..=.=*"><gap reason="illegible" quantity="11" unit="character"/></seg>|</l>
+					</lg><lg type="halfverse" n="cd"><l><seg met="==.=.."><gap reason="illegible" quantity="6" unit="character"/></seg>va-vallabha-bhṛtya-vargga-</l>
+						<l>goṣṭhīṣu peśa<lb break="no" n="20"/>latayā parihāsa-śīlaḥ||</l>
+					</lg></lg>
+				<lg n="23" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>satya-bhattṛ-vratā yasya</l><l>mukhopadh<unclear>ā</unclear>na-tāpasī|</l>
+						<!-- L20. M: mukhopavanatopamā -->
+					</lg><lg type="halfverse" n="cd"><l>par<unclear>i</unclear>hās<seg met="*.==*"><gap reason="illegible" quantity="5" unit="character"/></seg></l><l><seg met="****.=.*"><gap reason="illegible" quantity="8" unit="character"/></seg><supplied reason="undefined">||</supplied></l>
+						<!-- L20. M: parihāsāya pa ... -->
+					</lg></lg>
+				<lg n="24" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><seg met="====.="><gap reason="illegible" quantity="6" unit="character"/></seg>jñaḥ sakala-ripu-<sic>v</sic>ala-dhvaṃsa-hetur ggarī<lb break="no" n="21"/>yān</l>
+						<!-- L20. M: ...bhijñaḥ -->
+						<!-- L20. Th: hettur em. hetur. -->
+						<l>nistriṃśotkhāta-ghāta-śrama-janita-jaḍo py ūrjjita-sva-pratāpaḥ|</l>
+						<!-- L21. M: jato for jaḍo. -->
+					</lg><lg type="halfverse" n="cd"><l>yuddhe matt-ebha-kumbha-stha<unclear>la</unclear><seg met="....==.==.=*"><gap reason="illegible" quantity="12" unit="character"/></seg></l>
+						<l><seg met="=="><gap reason="illegible" quantity="2" unit="character"/></seg> śv<unclear>e</unclear>tātapattra-sthagita-vasumatī-maṇḍalo lo<lb break="no" n="22"/>ka-pālaḥ||</l>
+						<!-- L21. M: ...putras tasyāmita-vasumatī -->
+					</lg></lg>
+				<lg n="25" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>ājau matta-gajendra-kumbha-dalana-sphīta-sphurad-dor-yugo</l>
+						<l>dhvastā<unclear cert="low">neka</unclear>-ripu-prabhāva-v<seg met="..==="><gap reason="illegible" quantity="5" unit="character"/></seg> yaśo-maṇḍalaḥ|</l>
+						<!-- L22. M reads vilasat khyātāṃ (sic) for the lacuna. -->
+					</lg><lg type="halfverse" n="cd"><l>nyastāśeśa-narendra-mauli-caraṇa-sphāra-pratāpāna<lb break="no" n="23"/>lo</l>
+						<l>lakṣmīvān samarābhimāna-vimala-prakhyāta-kīrttir nṛpaḥ||</l>
+					</lg></lg>
+				<lg n="26" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>yen eyaṃ śarad-indu-<sic>v</sic>im<sic>v</sic>a-dhavalā prakhyāta-bhūmaṇḍalā</l>
+						<l>lakṣmī-saṃgama-kāṃkṣayā su-mahatī kīrttiś ciraṃ kopitā|</l>
+					</lg><lg type="halfverse" n="cd"><l>yātā sā<lb break="no" n="24"/>gara-pāram adbhutatamā sāpatnya-vairād aho</l>
+						<!-- L24. F: āho (unmetrical). Th: aho. -->
+						<l>ten edaṃ bhavanottamaṃ kṣiti-bhujā viṣṇoḥ kṛte kāritaṃ||</l>
+					</lg></lg>
+				<lg n="27" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>taj-jananyā mahādevyā</l><l>śrīmatyā kārito maṭhaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>dhārmikebhyaḥ svayaṃ dattaḥ</l><l>sura-lo<lb break="no" n="25"/>ka-gṛhopamaḥ||</l>
+					</lg></lg>
+				<lg n="28" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>śaṃkhendu-sphaṭika-prabhā-pratisama-sphāra-sphurac-chīkaraṃ</l>
+						<!-- L25. M: pratima for sphaṭika. -->
+						<l>nakra-krānti-calat-taraṅga-vilasat-pakṣi-pranṛtyat-timi|</l>
+						<!-- L25. M: prakṣipta-nṛtyat -->
+					</lg><lg type="halfverse" n="cd"><l>rājñyā khānitam adbhutaṃ su-tapasā pepīyamānaṃ <lb n="26"/>janais</l>
+						<!-- L26-28. As F notes, l26 (and subsequent lines) must have begun with a substantial indent. Nothing is lost at the beginning of l26, where ja is below ndu, so the indent is about 8 characters (or 9 according to Fleet). 9 characters are completely lost at the beginning of l27 and 2 more are damaged, which means that l27 began at the regular margin, not with an indent. L28 again began with an indent and quite a large one; Fleet's estimate of 16 characters seems correct. There's also a rather strong line that separates the end of v28 from everything further on, extending above l26 from this point and back from this point below l26. I'm not sure what this is, $autopsy, but it certainly isn't natural. Can it be that the inscription originally ended after v28? l26 may have been indented with the intent of centring this line (though that would need a much bigger indent). The raised border may have been there right after this bit, and removed later to add vv29-30. It's even possible that there was a different, shorter colophon after v28, which was chiselled off to engrave v29. (This theory works without assuming that the raised border was originally wider. The original inscription would have ended in the present l26, with some space left blank. The blank space was later utilised for 2 additional lines; the last line is crammed into very little vertical space.) -->
+						<l>tasyaiva priya-bhāryayā narapateḥ śrī-koṇadevyā saraḥ||</l>
+					</lg></lg>
+				<lg n="29" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>yāvac candra-kalā harasya śirasi śrīḥ śārṅgino vakṣasi</l>
+						<l><sic>v</sic>rahmāsye ca sarasvatī kṛta-<lb n="27"/><seg met=".===.==.*"><gap reason="lost" quantity="9" unit="character"/></seg>|</l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">bh</supplied><unclear>o</unclear><supplied reason="lost">g</supplied><unclear>e</unclear> bhūr bhujagādhipasya ca taḍid yāvad ghanasyodare</l>
+						<l>tāvat kīrttim ihātanoti dhavalām ādityaseno nṛpaḥ||</l>
+					</lg></lg>
+				<lg n="27" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sūkṣmaśivena gauḍena</l><l>praśastir vvikaṭākṣarā||</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="28"/><seg met="***"><gap reason="lost" quantity="3" unit="character"/></seg><unclear cert="low">mā</unclear>mitā samyag</l><l>dhārmmikeṇa sudhīmatā||</l>
+						<!-- L28. M reads the beginning of l28 as nyastā guṇamitā. In the present state of the stone, there is only a hook (that may be the top right of mā or ṇa) before mitā. Did Mitra conjecture this, or does the early rubbing have more text here? -->
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,8 @@
+label,n_hand,n_predicted,correct,accuracy_or_recall,precision,independent_validation,caveat
+overall,50,50,49,0.98,,no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.
+Traditional Roman,18,18,18,1.0,1.0,no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.
+Christian,6,5,5,0.8333,1.0,no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.
+Jewish,0,0,0,NA (0 hand labels),NA (0 predicted),no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.
+Mithraic,0,0,0,NA (0 hand labels),NA (0 predicted),no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.
+Isiac,0,0,0,NA (0 hand labels),NA (0 predicted),no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.
+Unclear / not identifiable,26,27,26,1.0,0.963,no,AI-labeled and rules were written after viewing these 50 texts; accuracy 49/50 is optimistic and not independent.

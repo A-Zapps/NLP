@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bhopal Museum Charter of Rudradāsa (II), Year 117</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00537</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Digitally edited for Siddham by Csaba Kiss and Dániel Balogh, from photographs of the original plate. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>valkhāḥ <space quantity="1" unit="character"/> parama-bhaṭṭāraka-pādānuddhyāto mahārāja-rudradāsaḥ <space quantity="1" unit="character"/> kuśalī <space quantity="2" unit="character"/> yakṣadāsavaṭa-pa
+					<lb n="2" break="no"/>drake samupāgatān sarvvān evāsmat-santakāyuktakā<surplus>ṃ</surplus>n samājñāpayati <space quantity="1" unit="character"/> Astu vas <unclear>su</unclear>vidita<supplied reason="omitted">ṃ</supplied>
+					<lb n="3"/>yad atra grāme ci<unclear>tp</unclear>iṭa-pratyaya-kṣetraṃ tan mayā sva-puṇyābhivṛddhaye <supplied reason="omitted">'</supplied>sya kāśyapa-sagotrasya vāji
+					<lb n="4" break="no"/>saneyine <space quantity="1" unit="character"/> brāhmaṇa-guhilasyāgrahārātvenākiñcit-pragrāhya-putra-pautrānvaya-bhojyaM
+					<lb n="5"/>brahmadeyam atisṛṣṭa<unclear>M</unclear> <space quantity="1" unit="character"/> yato <supplied reason="omitted">'</supplied>dya-divasād ārabhyaiṣa brāhmaṇa-guhila<supplied reason="omitted">ḥ</supplied> sva-kṣetraṃ kṛṣa-
+					<lb n="6"/><unclear>n</unclear> sa<choice><sic>ṣ</sic><corr>m</corr></choice>upabhuñja<supplied reason="omitted">ṃ</supplied>ś ca na kenacit kiñcid vaktavya Iti<supplied reason="omitted">|</supplied> d<unclear>ū</unclear>taka<supplied reason="omitted">ḥ</supplied> kumārāmātya-rudradāsa<unclear>ḥ</unclear><supplied reason="omitted">|</supplied> <space quantity="1" unit="character"/> saṃ <num value="117">100 10 7</num>
+					<lb n="7"/> <unclear cert="low">vaiśā</unclear> śu di <num value="5">5</num>
+					<!-- L7. The last line is very short and aligned to the right margin. -->
+					<!-- There is no marginal "signature" in this plate, but the flattened first inscription did have one. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Vidisha Inscription of Rāmagupta on the Image of Puspadanta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00006</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>bhagavato rhataḥ puṣpadantasya pratimeyaṃ kāritā ma
+					<!-- Bhandarkar: the formation of the final ma is rather peculiar in as much as the head is curved into a downward stroke. In fact, it's quite evidently mā, and we've had māhārājādhirāja elsewhere too. -->
+					<lb break="no" n="2"/>hārājādhirāja-śrī-rāmaguptena upadeśāt pāṇipātrika-
+					<!-- Bhandarkar: śrī is slightly damaged. -->
+					<lb n="3"/>candrakṣama<unclear>ṇācā</unclear>ryya-<unclear>kṣamaṇa</unclear>-śramaṇa-praśi<unclear>ṣya</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+					<!-- The reading is candrakṣamācāryya in A. Bhandarkar: of (ṣya) at the end, only a portion of ṣa is preserved. -->
+					<lb n="4"/><gap reason="illegible" extent="unknown"/><unclear>ti</unclear>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

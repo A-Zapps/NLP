@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Damodarpur Charter of Xgupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00056</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab>
+						<lb n="seal.1"/>koṭivarṣādhiṣṭhānādhi<unclear>karaṇa</unclear>sya<supplied reason="omitted">||</supplied>
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<!-- Conjectures for the name lost at the end of line A.1 include: Bhānugupta (#Basak_1919-20:142n1); Kumāragupta (Rao Bahadur H. Krishna Sastri in editorial note in #Dikshit_1923-24:193n1; #Sircar_1965:347n5 says Basak had suggested Budhagupta (but unless Basak made this suggestion somewhere other than #Basak_1919-20, Sircar is wrong about this). Sircar (ibid.) himself notes that Upagupta is also a possibility. #Agrawala_1983:123n6 mentions Viṣṇugupta along with the above possibilities; #Bhandarkar_1981:361 argues for Viṣṇugupta, with which #Goyal_1993:324-328 concurs. -->
+						<pb n="1recto"/><lb n="1"/>
+sa<unclear>mva</unclear> <num value="224">200 20 4</num> bhādra di <num value="5">5</num> parama-daivata-parama-bhaṭṭāraka-ma<unclear>hā</unclear>rājādhirāja-śrī-<supplied reason="undefined" cert="low">viṣṇu</supplied><lb break="no" n="2"/>gupte pṛthivīpatau tat-pāda-parigṛhīte puṇḍravarddhana-bhuktāv upari<unclear>ka-mahārāja</unclear>sya<lb n="3"/>rājaputtra-deva-bhaṭṭārakasya hasty-aśva-jana-bhogenānuvahamā<unclear>na</unclear>ke ko<unclear>ṭiva</unclear>rṣṣa-viṣa<unclear>ye</unclear> ca ta<lb break="no" n="4"/>n-<choice><sic>niyuktakeha</sic><corr>niyuktaka iha</corr></choice> viṣayapati-svayambh<choice><unclear>u</unclear><unclear>ū</unclear></choice>deve adhiṣṭhānādhikaraṇa<supplied reason="undefined" cert="low">m</supplied> āryyya-<unclear>na</unclear>gara-<unclear>śreṣṭhi</unclear>-<sic><unclear>ri</unclear></sic><unclear>bhu</unclear>pāla<lb n="5"/>sārttha-vāha-sthāṇudatta-prathama-kulika-matidatta-prathama-kāyastha-skandapāla-puroge <unclear>sa</unclear>ṃvya<unclear>vaha</unclear>rati<supplied reason="omitted">|</supplied>
+						<!-- Agrawala has a "restored" [#mahā-] at the end of line A.2. This is not found either in Basak or in Bhandarkar and Agrawala does not cite any evidence for this. I can't tell from the facsimiles if there may have been any further characters; I stick with Bhandarkar. -->
+						<!-- The correction of niyuktakeha in A.4 is doubtful. Agrawala notes that Basak had suggested °yuktake iha but this is "unnecessary." See also line A.3 of IN00046. -->
+						<!-- In A.4 Bhandarkar reads svayambhū. Agrawala reads svayambhu and notes that Basak had suggested correcting to svayambhū. Given the condition of the plate, I'm noting this as an ambiguous reading. -->
+						<!-- The m supplied after adhikaraṇa in A.4 is probably an editorial addition, not a guess at an illegible character. Compare line A.3 of IN00046. Leaving it as conjecturally read rather than as added for the time being. -->
+					</p>
+					<p>
+						<lb n="6"/>āyo<unclear>dhya</unclear>ka-kula-puttrak<sic>a-a</sic>mṛtadevena vijñāpitam<supplied reason="omitted">|</supplied> iha viṣaye samudaya-bāhyāprahata-khila-<unclear>kṣe</unclear>ttrā<lb break="no" n="7"/>ṇāṃ tri-dīnārika-kulya-vāpa-vikrayo nuvṛttaḥ<supplied reason="omitted">|</supplied> tad arhatha matto dīnārān upasaṃgṛhya man-mātuḥ <unclear>pu</unclear>ṇyā<lb break="no" n="8"/>bhivṛddhaye atrāraṇye bhagavataḥ śvetavarāha-svāmino deva-kule khaṇḍa-phuṭṭa-prati<unclear>saṃ</unclear>skā<unclear>ra-ka</unclear><lb break="no" n="9"/>raṇāya bali-caru-sa<sic>tr</sic>a-pravarttana-gavya-dhūpa-puṣpa-prāpaṇa-madhuparkka-dīpādy-upa<unclear>yo</unclear>gā<unclear>ya</unclear> ca<lb n="10"/>apradā-dharmmeṇa tāmrapaṭṭīkṛtya kṣetra-stoka<sic>n</sic> dātum iti<supplied reason="omitted">|</supplied>
+						<!-- For phuṭṭa see also IN00061 and IN00062. -->
+						<!-- In A.7 Bhandarkar prints tridīnārika; Agrawala prints tridīnārikya and emends to traidīnārikya. Need to check this on a good facsimile or the original. -->
+					</p>
+					<p>
+yataḥ prathama-pustapāla-nara<unclear>na</unclear>ndi-<lb n="11"/>gopadatta-<unclear>bhaṭa</unclear>nandinām-avadhāraṇayā yuktatayā dha<unclear>rmmādhi</unclear>kāra-<unclear>bu</unclear>ddhyā vijṇāpita<supplied reason="undefined">ṃ</supplied> <unclear>no</unclear> kāry<unclear>o</unclear><lb n="12"/>viṣaya-patinā kaścid virodhaḥ keva<unclear>laṃ</unclear> śrī-parama-bhaṭṭāraka-pādānā<supplied reason="undefined">ṃ</supplied> dharmma-<unclear>pha</unclear><supplied reason="undefined">la-ṣa</supplied><lb break="no" n="13"/>ḍ-bhā<supplied reason="undefined">gā</supplied>vāp<unclear>t</unclear>i<supplied reason="undefined">ḥ</supplied><supplied reason="omitted">|</supplied>
+						<!-- In A.11 Agrawala puts square brackets around the second ta of yuktatayā. Bhandarkar does not show this as unclear, so Agrawala may have intended the brackets as a deletion mark. -->
+						<!-- In A.11-12, I follow Bhandarkar. Agrawala (after Sircar?) has nā[#ttra*] [#vi*]<lb />ṣaya-patinā[#ṃ]. -->
+						<!-- Line A.13 is engraved below the end of line A.12 -->
+						<!-- In A.12-13, I again follow Bhandarkar. Agrawala (after Sircar?) has pādena dharmmapa(ra)<lb />(tāvāpti)[#ḥ]. -->
+					</p>
+					<p>
+						<pb n="1verso"/><lb n="14"/>ity anenāvadhāraṇā-krameṇa etasmād amṛtadevāt pañcadaśa dīnārān upasaṃgṛhya etan-mātu<supplied reason="undefined">ḥ</supplied> <lb n="15"/>anugraheṇa svacchandapāṭake <unclear>rddha</unclear>ṭī-prāveśya-lavaṅgasikāyāñ ca vāstubhis saha kulya-vāpa-dvayaṃ <lb n="16"/>sāṭuvanāśramake pi vāstunā saha kulya-vāpa ekaḥ paraspatikāyāṃ pañca-kulya-vāpakasyotta<unclear>re</unclear>ṇa <lb n="17"/>jamvū-na<supplied reason="undefined">dyā</supplied>ḥ pūrvveṇa kulya-vāpa ekaḥ pūraṇavṛndikaharau pāṭaka-pūrvveṇa kulya-vāpa ekaḥ<supplied reason="omitted">|</supplied> ity evaṃ khila-kṣettra<lb break="no" n="18"/>sya vāstunā saha pañca kulya-vāpāḥ apradā-dharmmeṇa bhaga<supplied reason="undefined">va</supplied>te śvetavarāha-svāmine śaśvat-kāla-bhogyā dattāḥ<supplied reason="omitted">|</supplied> <lb n="19"/>tad uttara-kālaṃ saṃvyavahāribhiḥ devabhaktyānumantavyāḥ<supplied reason="omitted">|</supplied> api ca bhūmi-<unclear>dā</unclear>na-saṃvaddhāḥ ślokā bhavanti<supplied reason="omitted">|</supplied>
+						<!-- In B.6 Bhandarkar prints saṃvadhāḥ and corrects to sambaddhāḥ. Agrawala prints samvaddhāḥ and corrects to sambaddhāḥ. The original may have anusvāra or m, and ddh or plain dh - need to check. -->
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="20"/>
+sva-dattāṃ para-dattām vā</l><l>yo hareta vasundharāṃ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+sa viṣṭhāyāṃ k<sic>ri</sic>mir <sic>bhbh</sic>ūtvā</l><l>pitṛbhis saha pacyate
+								<!-- In B.7 Bhandarkar has krimir bbhūtvā; Agrawala has bhbhūtvā and explicitly corrects to rbbh (not to standard rbh), also noting that Sircar's reading is rbhbhutvā. --></l>
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+vahubhir vvasudhā dattā</l><l><lb n="21"/>rājabhis sagarādibhiḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+yasya yasya yadā bhūmis</l><l>tasya tasya tadā phalaṃ</l>
+						</lg></lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+ṣaṣ<sic>ṭh</sic>iṃ varṣa-sahasrāṇi</l><l>svargge modati bhūmidaḥ <unclear>|*</unclear>
+								<!-- In B.8 I follow Bhandarkar in reading ṣaṣṭhi (which Bhandarkar corrects to ṣaṣṭi); Agrawala just prints ṣaṣṭi. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="22"/>ākṣeptā cānumantā ca</l><l>tāny eva narake vased iti</l>
+						</lg></lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

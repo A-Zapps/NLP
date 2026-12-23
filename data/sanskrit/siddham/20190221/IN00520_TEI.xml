@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (20) Charter of Rudradāsa, Year 68</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00520</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+						<g type="mangala"/><supplied reason="omitted">|</supplied>
+valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja rudradāsaḥ samājñāpa
+						<!-- L1 RT: transcribes mangala as om. -->
+						<lb break="no" n="2"/>
+yati sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanu
+						<lb break="no" n="3"/>
+jānīmo <supplied reason="omitted">'</supplied>sya vatsa-sagotra-varadeva-brāhmaṇasya brahmadatta-pratyayaṃ
+						<lb n="4"/>
+sallakīpṛṣṭhaka-grāmaṃ kulāgrāhāra-kkrameṇa brahmadeyaṃ śāśvata
+						<lb break="no" n="5"/>
+m ācandrā<sic>rk</sic>a-tārakā-kālīnaṃ putra-pautrānvaya-bhojyaṃ bhogāy<choice><sic>eṃ</sic><corr>ai</corr></choice>va
+						<lb break="no" n="6"/>
+m idānīm asyāsmābhiḥ kṛtānujñasy<choice><sic>a</sic><corr>o</corr></choice>citayā brahmadeyikā-bhuktyā
+						<lb n="7"/>
+bhuñjataḥ samāvāsayataś ca sarvvair evāsmat-pakṣa-tat-kulyādibhiḥ sama
+						<lb break="no" n="8"/>
+numantavyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+rudradāsa dūtakaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="68">60 8</num> āṣāḍha śudha <num value="2">2</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-rudradāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

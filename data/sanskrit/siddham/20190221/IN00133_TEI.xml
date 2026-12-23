@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Nandapur Charter of GE 169</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00133</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><pb n="1recto"/><lb n="1"/>svasty<supplied reason="omitted">|</supplied> amvilagrāmāgrahārāt saviśvāsam adhikaraṇ<choice><sic>ā</sic><corr>a</corr></choice>m jaṅgoyikā-grāme brāhmaṇottarān saṃvyavahā<lb break="no" n="2"/> ry-ādi-kuṭumvinaḥ kuśalam anuvarṇṇya <choice><sic>bodhayanti</sic><corr>bodhayati</corr></choice> <choice><sic>likhanti</sic><corr>likhati</corr></choice> ca<supplied reason="omitted">|</supplied>
+				</p>
+				<p>
+vijnāpayati naḥ viṣaya-pati-chattramahaḥ <lb n="3"/> icchāmy ahaṃ sva-puṇyābhivṛddhaye nanda-vaitheya-khaṭāpurāṇāgrahārika-cchāndoga-kāśya-pasagottra-brāhmaṇ<unclear>ā</unclear>-<lb break="no" n="4"/><gap reason="illegible" precision="low" quantity="2" unit="character"/>-svāmine pañca-mahā-yajña-pravarttanāya khila-kṣettra-kulya-vāpa-catuṣṭayaṃ krītvātisraṣṭuM<supplied reason="omitted">|</supplied> <lb n="5"/> yuṣmad-viṣaye ca samudaya-vāhyādy-astamva-khila-kṣettrāṇāṃ śaśvad-ācandrārka-tāraka-bhojyā<supplied reason="omitted">nā</supplied>
+					<lb break="no" n="6"/>m akṣaya-nīvyāḥ dvi-dīnārikya-kulya-vāpa-vikkrayo nuvṛttas<supplied reason="omitted">|</supplied> tad arhatha matto ṣṭau dīnārān upa<lb break="no" n="7"/>saṃgṛhya jaṅgoyikā-grāme khila-kṣettra-kulya-vāpa-catuṣṭayam akṣaya-nīvyās tāmra-paṭṭena dātum iti<supplied reason="omitted">|</supplied>
+					<!-- The ā mātrā at the end of l3 is far from clear. If it's ṇā, then we expect brāhmaṇāya, so the name of the donee is probably just one akṣara plus svāmin. Perhaps more probably, we have just brāhmaṇa, and then a two-syllable name. -->
+					<!-- The halanta M at the end of l4 seems to be a special form; it isn't very clear but perhaps a regular-sized ma with the right vertical extended at the top (bending right pretty high up) and bottom (bending left a little below the baseline). -->
+				</p>
+				<p>
+					<lb n="8"/> yataḥ pustapāla-pradyotasi<sic>ṅ</sic>ha-bandhudāsayor a<add place="below">va</add>dhāraṇayāvadhṛtam astīha viṣaye samudaya-<lb n="9"/> vāhyādy-astamva-khilakṣettrāṇām akiñcit-pratikarāṇāṃ dvi-dīnārikya-kulya-vāpa-vikkrayo nuvṛttaḥ<supplied reason="omitted">|</supplied> <lb n="10"/> evam-vidhotpratikara-khila-kṣettra-vikraye ca na kaścid rājārttha-virodhaḥ<supplied reason="omitted">|</supplied> dīyamāne tu parama-bhaṭṭāraka-<lb n="11"/> pādānāṃ dharmma-ṣaḍ-bhāgāvāptis<supplied reason="omitted">|</supplied> tad dīyatām ity etasmād viṣaya-pati-chattramahād aṣṭau dīnārān upa<lb break="no" n="12"/> saṃgṛhya jaṅgoyikā-grāme gorakṣita-tāmra-paṭṭa-dakṣiṇena gopāli-bhogāyā paścimena khila-<lb n="13"/> kṣettra-kulya-vāpa-catuṣṭayaṃ dattaM<supplied reason="omitted">|</supplied> ku <num value="4">4</num><supplied reason="omitted">|</supplied>
+					<!-- The addition of the va in l8 seems to be indicated by a kākapāda above and to the right of ra, with the va inscribed below and to the right of ra. -->
+					<!-- Sircar says ādyastamba (l9) means "covered with original shrubs". I don't find this very convincing and I'm inclined to think astamba means not planted with grain, or perhaps without grass (for grazing), but the whole expression seems rather uncertain; in my interpretation, the ādi is a bit unexpected. -->
+					<!-- The halanta M is even less clear than the one above. -->
+				</p>
+				<p>
+te yūyam evaṃ viditvā kuṭumvināṃ karṣaṇāvirodhi-sthāne <lb n="14"/> darvvī-karmma-hastenāṣṭaka-navaka-nalābhyām apaviñchya cira-kāla-sthāyi-tuṣāṅgārādi-cihnaiś catur-ddi-<lb break="no" n="15"/> ṅ-niyamita-saṃmānaṃ kṛtvā dāsyatha da<sic>tv</sic>ā cākṣaya-nīvī-dharmmeṇa śaśvat-kālam anupālayiṣyatha<supplied reason="omitted">|</supplied> <pb n="1verso"/><lb n="16"/> varttamāna-bhaviṣyaiś ca saṃvyavahāribhir etad dharmmāpekṣayānupālayitavyam iti<supplied reason="omitted">|</supplied> uktañ ca bhaga<lb break="no" n="17"/><unclear>vatā vyā</unclear>se<unclear>na</unclear><supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattāṃ para-dattāṃ vā</l><l>yo hareta vasundharāṃ</l>
+					</lg><lg type="halfverse" n="cd"><l>sa viṣṭhāyāṃ kṛmir bhūtvā</l><l>pitṛbhiḥ saha <lb n="18"/>pacyate</l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><unclear>ṣaṣṭiṃ</unclear> varṣa-sahasrāṇi</l><l>svarge modati bhūmidaḥ<space quantity="1" unit="character"/></l>
+						<!-- There is a space of about one character after bhūmidaḥ, but there is hardly any space after vasundharāṃ in the previous line. -->
+					</lg><lg type="halfverse" n="cd"><l>ākṣeptā cānumantā ca</l><l>tāny eva na<lb break="no" n="19"/>rake vaseT</l>
+						<!-- The halanta T again seems to be a special form, looking like ta, but with the top bending left and down to the baseline. -->
+					</lg></lg>
+				<p>
+					<space quantity="1" unit="character"/> saṃ <space quantity="1" unit="character"/> <num value="169">100 60 9</num> <space quantity="1" unit="character"/> vai śu di <num value="7">7</num>
+					<!-- Sircar reads the day as 8. It isn't very clear, but 7 seems more likely to me. Also, Sircar does not print a note saying Maumdar read differently, so this could be a typo in Sircar's book. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

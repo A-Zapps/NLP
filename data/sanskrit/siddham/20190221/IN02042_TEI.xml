@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Harigaon Stone Inscription of Amsuvarma 2</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02042</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti kailāsa-kuṭa-bhavanād <gap reason="illegible" precision="low" quantity="12" unit="character"/>
+<!--L1. CHECK  kuṭa sic in ed.  -->
+<lb n="2"/>no bhagavat-paśupati-bhaṭṭāraka-<supplied reason="undefined">pādānugṛhīto bappa-pādānudhyā</supplied>
+<lb n="3" break="no"/>taḥ śrī-mahā-sāmantāṃśuvarmā ku<supplied reason="undefined">śalī</supplied> <gap reason="illegible" precision="low" quantity="9" unit="character"/>
+<lb n="4"/>gṛhi-kṣetrikādi-kuṭumbino ya<supplied reason="undefined">thārham pratimā</supplied>nyānu<supplied reason="undefined">darśayati vi</supplied>
+<!--L4. L. proposes in a note: ya(thāpradhānān ābhā)ṣyā(nudiśati vi)ditam. Cf. inscr. LV, line 7; LXI, line 9; LXII, line 7 -->
+<lb n="5" break="no"/>ditam bhavatu bhavatāṅ gṛha-kṣetrādi-śrāvaṇikādānan <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<!--L5. L. reads °dānani . . .  -->
+<lb n="6" break="no"/>bhir ayam maryādā-bandhaḥ kṛta etena bhavadbhir vyavahartavyaṃ yatra <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="7" break="no"/>taḥ paśupateḥ pu <num value="7">7</num> pa <num value="2">2</num> dolāśikharasvāminaḥ pu <num value="7">7</num> pa <num value="2">2</num> <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="8"/>guṃ-vihārasya pu <num value="7">7</num> pa <num value="2">2</num> śrīmānavihārasya pu <num value="7">7</num> pa <num value="2">2</num> śrī-r<supplied reason="undefined">āja</supplied>
+<!--L8. L.: śrīra  -->
+<lb n="9" break="no"/>vihārasya pu <num value="7">7</num> pa <num value="2">2</num> kharjūrikā-vihārasya pu <num value="7">7</num> pa <num value="2">2</num> ma<supplied reason="undefined">dhya</supplied>
+<!--L9. L. has kharjurikā°  -->
+<lb n="10" break="no"/>ma-vihārasya pu <num value="7">7</num> pa <num value="2">2</num> sāmānya-vihārāṇāṃ pu <num value="3">3</num> pa <num value="1">1</num> rāmeśva
+<!--L10. L.: ma . mavihārasya -->
+<lb n="11" break="no"/>rasya pu <num value="3">3</num> pa <num value="1">1</num> haṃsagṛhadevasya pu <num value="3">3</num> pa <num value="1">1</num> māneśvarasya pu <num value="3">3</num>
+<lb n="12"/>pa <num value="1">1</num> sāmbapurasya pu <num value="3">3</num> pa <num value="1">1</num> vāgvatīpāradevasya pu <num value="3">3</num> pa <num value="1">1</num> dhārā
+<lb n="13" break="no"/>māneśvarasya pu <num value="3">3</num> pa <num value="1">1</num> parvateśvaradevasya pu <num value="3">3</num> pa <num value="1">1</num> narasiṃha
+<lb n="14" break="no"/>devasya pu <num value="3">3</num> pa <num value="1">1</num> kailāseśvarasya <num value="3">3</num> pa <num value="1">1</num> bhumbhukkikā-jala-śa
+<!--L14. L. reads bhūm°  -->
+<lb n="15" break="no"/>yanasya pu <num value="3">3</num> pa <num value="1">1</num> tad-anya-deva-kulānām pu <num value="2">2</num> pa <num value="2">2</num> śrī-bhaṭṭāraka-
+<lb n="16"/>pādānām pu <num value="7">7</num> pa <num value="2">2</num> sapelā-pāñcālyāḥ pu <num value="7">7</num> pa <num value="2">2</num> sāmānya-
+<lb n="17"/>pāñcālyāḥ pu <num value="3">3</num> pa <num value="1">1</num> rāja-kula-vastunā niyukta-<supplied reason="undefined">ma</supplied>nuṣyasya
+<!--L17. L.: rājakulavastunāniyukta°  -->
+<lb n="18"/>pu <num value="2">2</num> pa <num value="2">2</num> gauṣṭhikāṇāṃ pu <num value="2">2</num> pa <num value="2">2</num> kṛta-prasādasya pu <num value="1">1</num> brāhmaṇ<supplied reason="undefined">ānāṃ</supplied>
+<!--L18. gauṣṭhikāṇām : For gauṣṭhikānām, which is the reading of L. -->
+<lb n="19"/>pu <num value="1">1</num> sāmānya-manuṣyāṇām pu <num value="4">4</num> <gap reason="illegible" precision="low" quantity="1" unit="character"/> #i <gap reason="illegible" precision="low" quantity="3" unit="character"/> yaṃ vyavahāra-p <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="20"/>na cāyam maryādā-bandhaḥ kaiści <gap reason="illegible" precision="low" quantity="1" unit="character"/> s <gap reason="illegible" precision="low" quantity="4" unit="character"/> yo yataḥ
+</p>
+<lg n="1" met="vaṃśastha">
+<lg type="halfverse" n="ab">
+<l><lb n="21"/>prajā-hitārthodyata-śuddha-cetas<supplied reason="undefined">ā</supplied> </l>
+<l><supplied reason="undefined">ṃśuvarmaṇā śrī</supplied>-kalahābhimāninā</l>
+<!--v1b. linebreak is rather odd in this way  -->
+</lg>
+<lg type="halfverse" n="cd">
+<l><lb n="22"/>katham prajā me sukhitā bhaved i<supplied reason="undefined">ti</supplied> </l>
+<l><supplied reason="undefined">pri</supplied>yā vyavastheyam akāri dhīmatā</l>
+</lg>
+</lg>
+<p>
+<lb n="23"/>saṃvaT <num value="32">30 2</num> āṣāḍha-śukla-trayodośyāM||
+<!--L23. dośyām sic in ed.  -->
+</p>
+</div>
+</body>
+</text>
+</TEI>

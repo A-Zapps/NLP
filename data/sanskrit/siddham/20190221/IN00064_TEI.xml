@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Mandsaur Inscription of Dattabhaṭa</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00064</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- This inscription is digitally edited by Dániel Balogh from photographs of the original stone (taken at Gwalior Museum in January 2017). Some alternative opinions are cited from the edition of Garde_1947-48 (G), Sircar's SI and Agrawala's Imperial Gupta Epigraphs (A). Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>siddhaM<supplied reason="omitted">|</supplied>
+					<!-- L1. The invocation siddham is inline and not followed by space or punctuation, but ends in a halanta m, small subscript with a line above (as other halanta m-s are in the rest of the inscription). -->
+				</p>
+				<lg n="1" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>ye<unclear>n</unclear>edam udbhava-nirodha-paraṃparāyāṃ</l>
+						<l>magnaṃ jagad vividha-duxkha-nirantarāyāM</l>
+					</lg><lg type="halfverse" n="cd"><l>tittrāsunā tripadi<choice><sic>r</sic><corr>k</corr></choice>o niradeśi dharmmas
+							<!-- L1. I adopt SI's emendation to tripadiko. Garde only observes that "tripadira" is "an unfamiliar" word in Sanskrit and suggests for comparison chaddhātura in Majjhimanikāya, sūtra 140 (could not trace this). Sircar opines that dharma is tripadika because it rests on the Buddha, Dharma and Saṅgha. Would the dharma rest on dharma? --></l>
+						<l>tasmai namo <supplied reason="omitted">'</supplied>stu sugatā<unclear>ya gatāya</unclear> śāntiM</l>
+					</lg></lg>
+				<lg n="2" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l><lb n="2"/>guptānvaya-vyomani candrakalpaḥ</l>
+						<l>śrī-candragupta-prathitābhidhānaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>āsīn nṛpo loka-vilocanānāṃ</l>
+						<!-- L2. lo is the cursive form with a loop at top and an extension to right. -->
+						<l>navoditaś candra ivāpaharttā
+							<!-- L2. Half and full-verse ends up to now had no punctuation, but ended either in a visarga or a halanta consonant. V2d is the first without either, but it does have a short space after it. -->
+						</l>
+					</lg></lg>
+				<lg n="3" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>bhuvaḥ patī<unclear>nāṃ bhu</unclear>vi <unclear>bhū</unclear>patitvam</l>
+						<l>ācchidya <lb n="3"/>dhī-vikkrama-sādhanena
+							<!-- L3. Not even a space, no end-mark at all after v3b. --></l>
+					</lg><lg type="halfverse" n="cd"><l>nādyāpi mokṣaṃ samupaiti yena
+							<!-- L3, v3. Compare l4 of the Mehrauli pillar, IN00015. --></l>
+						<l>sva-vaṃśya-pāśair avapāśitā bhūḥ</l>
+					</lg></lg>
+				<lg n="4" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>govindavat khyāta-guṇa-prabhāvo</l>
+						<l>govindaguptorjji<supplied reason="omitted">ta</supplied>-nā<unclear>ma-dhe</unclear>yaM</l>
+					</lg><lg type="halfverse" n="cd"><l>vasundhareśa<lb break="no" n="4"/>s tanayaṃ prajajñe
+							<!-- Note the middle perfect where one would expect a causative in periphrastic perfect; compare l7. Sircar also notes this is not quite correct. -->
+						</l>
+						<l>sa dity-adit<unclear>y</unclear>os tanayais sarūpaM</l>
+					</lg></lg>
+				<lg n="5" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>yasmin nṛpair astam-ita-pratāpaiś</l>
+						<l>śirobhir āliṅgita-pāda-padme|
+							<!-- L5. This is the first actual punctuation sign. It is a plain horizontal dash, and so are the later ones transcribed with a single daṇḍa.--></l>
+					</lg><lg type="halfverse" n="cd"><l>vicāra-dolā<unclear>ṃ</unclear> vibudhādhipo <supplied reason="omitted">'</supplied>pi</l>
+						<l>śaṅkā-parītaḥ <lb n="5"/>samupāruroha</l>
+					</lg></lg>
+				<lg n="6" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>sen<unclear>ā</unclear>patis tasya babhūva nāmnā</l>
+						<l>vāyv-ādinā rakṣita-paścimena</l>
+					</lg><lg type="halfverse" n="cd"><l>yasyāri-se<unclear>nā</unclear>s samupetya senāṃ</l>
+						<l>na kasyacil locana-mārggam īyuḥ</l>
+					</lg></lg>
+				<lg n="7" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>śaucānu<lb break="no" n="6"/>rāga-vya<surplus>ṃ</surplus>vasāya-medhā-
+						</l>
+						<l>dākṣya-kṣamādiṅ guṇa-rāśim ekaḥ
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>yaśaś ca yaś candra-marīci-gauraṃ</l>
+						<l>dadhāra dhārādhara-dhīra-ghoṣaḥ
+						</l>
+					</lg></lg>
+				<lg n="8" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>Udīcya-bhūbhṛt-kula-candrikāyāṃ</l>
+						<l>sa rā<unclear>ja</unclear>putryā<unclear>ṃ</unclear> <lb n="7"/>janayāṃ babhūva<unclear>|</unclear>
+							<!-- L7. G and SI read jaṃnayāṃ, emending to janayāṃ. The dot appears to be a fault of the rubbing; no anusvāra is visible on the stone. -->
+							<!-- L7. Note the causative in periphrastic perfect; compare l4. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>nāmnātmajaṃ dattabhaṭaṃ guṇānāṃ</l>
+						<l>kīrtteś ca yo <supplied reason="omitted">'</supplied>bhūn nilayaḥ pi<unclear>te</unclear>va<unclear>|</unclear>
+						</l>
+					</lg></lg>
+				<lg n="9" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>dāne dhaneśaṃ dhiyi vāci ceśaṃ
+							<!-- Both Garde and Agrawala interpret vāci ... īśam to mean vāgīśam. Garde (p15n8) also notes that this formation is correct according to Pāṇini II.3.39. SI seems to disagree, saying it "has been taken to mean 'the lord of speech, i.e. Bṛihaspati in talent', although the meaning actually is 'Īśa (Śiva) in talent and speech'". I tend to agree with Garde, because I don't think Śiva is a very apt comparison here. -->
+						</l>
+						<l>ratau smaraṃ saṃyati pāśa-pāṇiM</l>
+					</lg><lg type="halfverse" n="cd"><l>yam artthi-<lb n="8"/>vidvat-pramadāri-varggās</l>
+						<l>sambhāvayāṃ cakkrur anekadhaikaM</l>
+					</lg></lg>
+				<lg n="10" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>guptānvayāri-druma-dhūmaketuḥ</l>
+						<l>prabhākaro bhūmipatir yyam enaM</l>
+					</lg><lg type="halfverse" n="cd"><l>sveṣām balānāṃ baladeva-vīryyaṃ</l>
+						<l>guṇā<lb break="no" n="9"/>nurāgād adhipaṃ cakāra|
+							<!-- L9. G and SI (and A) print an original double daṇḍa after v10. The punctuation mark is a dash; there may be a second dash below it, but it is more likely to be damage, and since there is a double vertical punctuation mark at the end of the text, I don't thik a double horizontal is likely. -->
+						</l>
+					</lg></lg>
+				<lg n="11" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>cikīrṣuṇā pratyupakāra-leśaṃ</l>
+						<l>tenaiṣa pitroḥ śubha-yoga-siddhyai|</l>
+					</lg><lg type="halfverse" n="cd"><l>stūpa-prapārāma-varair upetaḥ</l>
+						<l>kūpo <supplied reason="omitted">'</supplied>rṇṇavāgādha-jalo <unclear>n</unclear>yakhāni|
+							<!-- L9. Garde reads vyakhāni as clear; SI prints vya as unclear. I think nyakhāni is slightly more likely and more appropriate. -->
+						</l>
+					</lg></lg>
+				<lg n="12" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>yasmi<lb break="no" n="10"/>n suhṛt-saṅgama-śītalañ ca</l>
+						<l>mano munīnām iva nirmmalaṃ ca|</l>
+						<!-- L10. Note the different orthography of śītalañ ca and nirmmalaṃ ca. -->
+					</lg><lg type="halfverse" n="cd"><l>vaco gurūṇām iva cāmbu patthyaṃ</l>
+						<l>pepīyamānaḥ sukham eti lokaḥ|
+							<!-- L10. At the end of v12 a clear punctuation sign follows the visarga, so in this case at least the visarga neither replaces punctuation nor combines with it. -->
+						</l>
+					</lg></lg>
+				<lg n="13" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>śaran-niśā-nātha-karāmalāyā
+							<!-- L10. Garde and SI both (also Agrawala) read a visarga at the end of this line. The faint dots in the rubbing are no different from any number of random specks. In the original stone, part of lā and everything after it is now obscured by tile adhesive. -->
+						</l>
+						<l><lb n="11"/>vikkhyāpake mālava-va<sic>ṅ</sic>śa-kīrtteḥ|
+							<!-- L11. Punctuation dash again follows visarga of kīrtteḥ. -->
+						</l>
+					</lg><lg type="halfverse" n="cd"><l>śarad-gaṇe pañcaśate vyatīte</l>
+						<l>tri-ghātitāṣṭābhyadhike kkrameṇa|
+						</l>
+					</lg></lg>
+				<lg n="14" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>bhṛṅgāṅga-bhārālasa-bāla-padme</l>
+						<l>kāle prapanne ramaṇīya-sāle|</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="12"/>gatāsu deśāntarita-priyāsu</l>
+						<l>priyāsu kāma-jvalanāhutitvaM</l>
+					</lg></lg>
+				<lg n="15" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>nātyuṣṇa-śītānila-kampiteṣu</l>
+						<l>pravṛtta-mattānyabhṛta-sva<choice><sic>t</sic><corr>n</corr></choice>eṣu|</l>
+					</lg><lg type="halfverse" n="cd"><l>priyādharoṣṭhāruṇa-pallaveṣu</l>
+						<l><lb n="13"/>navāṃ va<unclear>ha</unclear>tsūpavaneṣu kānti<unclear>M</unclear>
+							<!-- L13. At the end of v15 Sircar prints an original double daṇḍa, while Garde prints neither original nor supplied punctuation. There is only a subscript halanta M with line above. -->
+						</l>
+					</lg></lg>
+				<lg n="16" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>yo dhātu-mātre hata-dhātu-doṣaḥ</l>
+						<l>sarvva-kriyā-siddhim uvāca tasya|</l>
+					</lg><lg type="halfverse" n="cd"><l>kundendu-śubhro <supplied reason="omitted">'</supplied>bbhra-vighṛṣṭa-yaṣṭir</l>
+						<l>ayaṃ kṛto dhātu-dharaḥ sa-kūpaḥ|</l>
+						<!-- L13. SI reads dhātu-varaḥ and comments that it really means the relics of the Buddha, but here refers to a stūpa built on such relics, normally called dhātu-garbha. Garde, correctly, reads dhātu-dharaḥ, which eliminates the need for Sircar's explanation by paronomasia. dhara is clear in the stone. -->
+					</lg></lg>
+				<lg n="17" met="pṛthvī">
+					<lg type="halfverse" n="ab">
+						<!-- L13. Slurred caesurae in v17a and c, but the caesura is clearly observed and strong in the other two quarters. -->
+						<l><lb n="14"/>Aneka-sarid-aṅganāṅga-paribhoga-nityotsavo</l>
+						<l>mahārṇṇava Ivāmbu<choice><sic>t</sic><corr>n</corr></choice>o nicaya Eṣa mā bhū<supplied reason="omitted">t</supplied> kṣayī|</l>
+					</lg><lg type="halfverse" n="cd"><l>surāsura-naroragendra-mahito <supplied reason="omitted">'</supplied>py ayaṃ dhātu-dhṛk</l>
+						<l>paraitu sama-<lb n="15"/>kālatām amara-bhūdharārkkendubhiḥ|</l>
+						<!-- L15. Most of this line is smeared with tile adhesive at present. -->
+					</lg></lg>
+				<lg n="18" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>stūpa-kūpa-prapārāmā</l><l>ye caite parikīrttitāḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>loko<choice><sic>n</sic><corr>t</corr></choice>tara-vihārasya</l><l>sīmni te <supplied reason="omitted">'</supplied>bhyantarīkṛtā<supplied reason="omitted">ḥ</supplied>||
+							<!-- The punctuation mark transcribed as a double daṇḍa is a double vertical. -->
+						</l>
+					</lg></lg>
+				<p>
+ravilasya kṛtiḥ|
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

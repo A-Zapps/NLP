@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Indore Charter (1) of Bhuluṇḍa, Year 38 and 47</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00528</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+svasti<supplied reason="omitted">|</supplied> valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpayat<choice><sic>ī</sic><corr>i</corr></choice> sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+v<choice><sic>ī</sic><corr>i</corr></choice>jñātam a<surplus>ḥ</surplus>
+						<lb break="no" n="2"/>
+stu vaḥ samanujānāmy eṣāṃ vātsya-sagotrāryya-dharoddhṛtakāgrāhāre kāśyapa-sagotrāśvadeva-vātsyāgn<choice><sic>ī</sic><corr>i</corr></choice>śarmma-bharadvāja-
+						<!-- L2 RT analyse āryya-Dharoddhṛtaka and note that Gai analyses Āryyadhara+Uddhṛtaka. -->
+						<lb n="3"/>
+skanda-kautsya-tuṇḍīka-kauśika-dāsila-vāsulaśarmma-kauśika-durakka-gārgga-mahāśarmma-purogānāṃ brāhma
+						<lb break="no" n="4"/>
+ṇānāṃ narmmadāyāḥ para-kūle dāsilakapallī-rāṣṭre īśvarasenānakasya pūrvvataḥ karjūrikāyāḥ uttarataḥ
+						<lb n="5"/>
+rohyavāhaketi vij<choice><sic>y</sic><corr>ñ</corr></choice>āyamānakaṃ kṛṣṭāvasannakaṃ grāma-dhānam ācandrārkka-tārakā-kālīnam anvaya-bhojyam uda
+						<!-- L5 Note of RT: Gai reads grāma-dānam. -->
+						<lb break="no" n="6"/>
+kātisarggeṇānujānīmaḥ<supplied reason="omitted">|</supplied> evam idānīm eṣāṃ brāhmaṇānām asmābhiḥ kṛtānuj<supplied reason="omitted">ñ</supplied>ānām etad grāmam uc<choice><sic>ī</sic><corr>i</corr></choice>
+						<lb break="no" n="7"/>
+						<unclear>te</unclear>na brahmadeyena kkrameṇa bhuñjatāṃ samāvāsayatāṃś ca sarvvair evāsmat-pakṣa-tat-kulīnārakṣika-preṣa
+						<lb break="no" n="8"/>
+						<unclear>ṇika-bhaṭa-cchatr</unclear>ājñā-vinirggataka-<surplus>t</surplus>prasādhaka-karaṇīyādibh<choice><sic>ī</sic><corr>i</corr></choice>r apy anumantavyam it<choice><sic>ī</sic><corr>i</corr></choice><supplied reason="omitted">|</supplied> <choice><sic>pratiṣedhavye</sic><corr>pratiṣedho</corr></choice> na k<choice><sic>a</sic><corr>ā</corr></choice>ryyaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+						<lb n="9"/>
+samukhaṃ<supplied reason="omitted">|</supplied>
+						<!-- L9 Note of RT: Gai reads sva-mukhā[jñā*]. -->
+					</p>
+					<p>
+varṣe <num value="38">30 8</num> vaiśākha śu <num value="13">10 3</num><supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+brāhmaṇa-parṣada-vaijñāpyād anu<choice><sic>c</sic><corr>v</corr></choice>arṇṇitaṃ tāmrapaṭṭe ca sanniveśitaṃ
+						<lb n="10"/>
+sva-mukha-sand<choice><sic>o</sic><corr>e</corr></choice>śād <choice><sic>a</sic><corr>e</corr></choice>va varṣe <num value="47">40 7</num> māgha ba di <num value="3">3</num><supplied reason="omitted">|</supplied>
+						<!-- L9 Note of RT: Gai reads 77. -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

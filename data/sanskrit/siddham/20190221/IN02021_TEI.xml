@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Lagan Tole Base of Image of Avalokitesvara Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02021</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ sva<supplied reason="undefined">sti</supplied> <gap reason="illegible" precision="low" quantity="26" unit="character"/> <supplied reason="undefined">rāma</supplied>devasya sāgraṃ varṣa-śataṃ samājñā<supplied reason="undefined">payati</supplied>
+<lb n="2"/>sarvva-satva-hita-sukhārtthāya bhagavata āryyālokiteśvaranātha-pratiṣṭhāpitaḥ deya-dharmmo <supplied reason="omitted">'</supplied>yaṃ paramopāsaka-maṇiguptasya
+<lb n="3"/>bhāryayā mahendramatyā saha yad attra puṇya tad bhatu mātā-pitṛ-pūrvvaṅgamaṃ kṛtvā sarvva-satvānā sarvvākāra-varopeta-
+<!--L3. bhāryayā from corrigenda -->
+<lb n="4"/><supplied reason="undefined">tathāgata-sa</supplied>rvva-jña-jñānāvaptaye
+</p>
+</div>
+</body>
+</text>
+</TEI>

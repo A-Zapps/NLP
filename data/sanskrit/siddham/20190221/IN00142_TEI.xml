@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Haraha Inscription of Sūryavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00142</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<!-- Before the beginning of the first verse, Sircar's version has a maṅgala symbol (transcribed as ૧ଁ). There is certainly no such symbol in line 1, but there is something in the left margin between lines 1 and 2; on the rubbing it looks like a punctuation dash (curving down). This may be what Sircar took to be a mangala symbol and he may have been right about it - for the time being I am not including it in the edition. Thaplyal actually prints "siddham", noting that it is "expressed by a symbol" at the beginning of the first line. -->
+						<l><lb n="1"/>lokāviṣkṛti-saṃkṣaya-sthiti-kṛtāṃ yaḥ kāraṇaṃ vedhasāM</l>
+						<!-- The halanta M is a small subscript character with line above. -->
+						<l>dhvasta-dhvānta-cayāḥ parāstarajaso dhyāyanti yaṃ yoginaḥ|</l>
+						<!-- The punctuation character transcribed as a single daṇḍa is a short horizontal dash, curving down at the right. In l1 it seems to occupy no horizontal space, being very close to both the visarga and to the following ya, while the subscript ya of the sya after that comes all the way back to the visarga. -->
+					</lg><lg type="halfverse" n="cd"><l>yasyārddha-sthita-yoṣito pi hṛdaye nāsthāyi ceto-bhuvā</l>
+						<l>bhūtātmā tripurāntakaḥ sa <lb n="2"/>jayati śreyaḥ-prasūtir bhuvaḥ||</l>
+						<!-- The punctuation character transcribed as a double daṇḍa is a double daṇḍa. -->
+					</lg></lg>
+				<lg n="2" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>āśoṇāṃ phaṇinaḥ phaṇopala-rucā sai<sic>ṅgh</sic>īṃ vasānaṃ tvacaṃ</l>
+						<l>śubhrāṃ locana-janmanā kapiśayad bhāsā kapālāvalīM</l>
+						<!-- The halanta consonant with its upper line seems to double as punctuation in l2. -->
+					</lg><lg type="halfverse" n="cd"><l>tanvīṃ dhvānta-nudaṃ mṛgākṛti-bhṛto vibhrat kalāṃ maulinā</l>
+						<l>diśyād andha<lb break="no" n="3"/>ka-vidviṣaḥ sphurad-ahi stheyaḥ padaṃ vo vapuḥ||</l>
+					</lg></lg>
+				<lg n="3" met="unidentified02">
+					<lg type="halfverse" n="ab">
+						<!-- Sastri classifies the metre of this verse as "gāthā", which Sircar and Thaplyal follow. I know gāthā only as an alternative name for āryā, which this verse isn't. Both halves contain 31 morae, and the only regularity I could find is that they seem to be divided into pādas of 16 and 15 morae, with the first 9 morae of each pāda apparently entirely free, followed by a cadence of . - . . - in the odd pādas and . - . - in the even pādas. There seems to be no caesura between the free and the regulated parts (at least, not in pāda c). The scansion is . . . - - - . - . . - : - - . - - . - . - | - . - - . . . - . . - : . . - . - - . - . - || -->
+						<l>suta-śataṃ lebhe nṛpo śvapatir</l>
+						<l>vvaivasvatād yad guṇoditaM</l>
+						<!-- Though Sastri and Sircar both print an original daṇḍa after guṇoditaM, there is in fact none; the line above the halanta consonant again doubles as punctuation. -->
+					</lg><lg type="halfverse" n="cd">
+						<l>tat-prasūtā durita-vṛtti-rudho</l>
+						<l>mukharāḥ kṣitīśāḥ kṣatārayaḥ||</l>
+					</lg></lg>
+				<lg n="4" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>teṣv āpe harivarmmaṇāvani-bhujā bhūtir bhu<lb break="no" n="4"/>vo bhūtaye|</l>
+						<!-- At the end of l3, Sastri (and, following him, Sircar and Thaplyal) reads ādau ... °bhujo, in between emending to °varmmaṇo [+']vani. The reading I adopt here was suggested by Agrawal_1986a:37. On the rubbing, āpe is clear and so is ṇā; jā is also quite clear, there is only a small dot above it that must have been taken as the additional mātrā of o by earlier editors. Agrawala's reading is also more sensible in my opinion, in addition to being much more likely from the rubbing. -->
+						<l>ruddhāśeśa-digantarāla-yaśasā rugṇāri-sampat-tviṣā|</l>
+					</lg><lg type="halfverse" n="cd"><l>saṅgrāme hutabhuk-prabhā-kapiśitaṃ vaktraṃ samīkṣyāribhir</l>
+						<l>yo bhīt<choice><sic>e</sic><corr>ai</corr></choice>ḥ praṇatas tataś ca bhuvane jvālāmukhākhyāṃ gataḥ||</l>
+						<!-- The ry ligature in l4 consists of regular r plus subscript ya. -->
+					</lg></lg>
+				<lg n="5" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<l>loka-sthitīnāṃ sthitaye sthi<lb break="no" n="5"/>tasya</l>
+						<l>manor ivācāra-viveka mārgge<add place="below">|</add></l>
+						<!-- The punctuation sign at the half-verse in v5 (l5) is added after rgge, below ja. -->
+					</lg><lg type="halfverse" n="cd"><l>jagāhire yasya jaganti ramyāḥ</l>
+						<l>sat-kīrttayaḥ kīrttayitavya-nāmnaḥ||</l>
+					</lg></lg>
+				<lg n="6" met="upajāti">
+					<lg type="halfverse" n="ab">
+						<!-- The metre of v6 is actually pure indravajrā (as noted by Sastri and Sircar), but since it follows an upajāti stanza, I classify it as upajāti. -->
+						<l>tasmāt payodher iva śīta-raśmir</l>
+						<l>ādityavarmmā nṛpatir bbabhūva|</l>
+					</lg><lg type="halfverse" n="cd"><l>varṇṇāśramācāra-vidhi-praṇīte</l>
+						<l>yaṃ prāpya <lb n="6"/>sāphalyam iyāya dhātā||</l>
+					</lg></lg>
+				<lg n="7" met="mālinī">
+					<lg type="halfverse" n="ab">
+						<l>hutabhuji makha-madhyāsaṅgini dhvānta-nīlaM</l>
+						<l>viyati pavana-janma-bhrānti-vikṣepa-bhūyaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>mukharayati samantād utpatad-dhūma-jālaM</l>
+						<l>śikhi-kulam uru-meghā-śaṅki yasya <lb n="7"/>prasaktaM||</l>
+					</lg></lg>
+				<lg n="8" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>tenāpīśvaravarmmaṇaḥ kṣiti-pateḥ kṣatra-prabhāvāptāye<surplus><add place="below">|</add></surplus></l>
+						<!-- The punctuation sign at the end of v8a (l7) also seems to be a later addition, added below (between ye and ja). This, coupled with the halanta Ms at the ends of odd quarters (e.g. v7 above) strongly suggests that the composer or scribe regarded quarter ends (almost) as marked as halfverse-ends. The occasional punctuation signs at the ends of odd quarters above could be simply mistakes, but one inserted subsequently cannot be a mistake. -->
+						<l>janmākāri kṛtātmanaḥ kkratu-gaṇeṣv āhūta-vṛttra-dviṣaḥ<add place="below">|</add></l>
+						<!-- The punctuation mark after v8b again seems to be a later addition, practically touching the cisarga and squeezed into the small space between the visarga and the next ya, above the subscript ya of syo. -->
+					</lg><lg type="halfverse" n="cd"><l>yasyotkhāta-kali-svabhāva<space type="descender" quantity="1" unit="character"/>-caritasyācāra-mārggaṃ nṛpā</l>
+						<l>yatnenāpi yayāti-<lb n="8"/>tulya-yaśaso nānye nugantuṃ kṣamāḥ||</l>
+					</lg></lg>
+				<lg n="9" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>nītyā śauryaṃ viśālaṃ suhṛdam akuṭhinenottamecchāṅ kulena|</l>
+						<!-- For akuṭhinena° in l8, Sastri offers the emendation akuṭilena; Sircar follows suit. Sastri translates "[qualifying] his friendship by honesty". I'm sure the meaning must be something such, but perhaps there is no need to emend, just suppose this is an idiosyncratic word, probably a the bastard child of kaṭhina and kuṭila. The reading is clear. suhṛd(a) for sauhārda is surprising but no more so than some other turns of phrase in this verse. -->
+						<!-- Sastri omits the tta of uttama in l8, while Sircar prints it as supplied - but it is most definitely there in the rubbing, so this must be a typo in Sastri and an oversight in Sircar. -->
+						<!-- For °uttamecchāṅ in l8, Sastri offers the tentative emendation °uttamorvvīṃ. Sircar keeps uttamecchāṅ [not even noting that the ṅ should be emended to an anusvāra], and misquotes Sastri as suggesting °uttamurvvīṃ. I am not sure why Sastri brings in urvvīṃ; he translates "[qualifying...] his lofty ambition by his noble descent", so the translation is based on uttameccha. -->
+						<l>tyāgaṃ pātreṇa vitta-prabhavam api h<sic>ṛ</sic>yā yauvanaṃ saṃyamena</l>
+						<!-- hṛyā in l8 may be an alteration metri causa rather than carelessness. -->
+					</lg><lg type="halfverse" n="cd"><l>vācaṃ satyena ceṣṭāṃ śruti-patha-vidhinā praśraye<lb break="no" n="9"/>ṇottama-rddhiM</l>
+						<l>yo badhna<choice><sic>ṃ</sic><corr>n</corr></choice> naiva khedaṃ vrajati kali-maya-dhvānta-magne pi loke||</l>
+					</lg></lg>
+				<lg n="10" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>yasyejyāsv aniśaṃ yathā-vidhi-huta-jyotir-jvalaj-janmanā|</l>
+						<!-- Both Sastri and Sircar print a space after yathāvidhi in l9. While this is OK as an avyayībhāva adverb, it obviously qualifies huta (and not tate), so it should be construed as in compound. -->
+						<l>dhūmen-āñjana-bhaṅga-mecaka-rucā dik-cakkravāle tate|</l>
+					</lg><lg type="halfverse" n="cd"><l>āyātā nava-<lb n="10"/>vāri-bhāra-vinaman-meghāvalī prāvṛḍ ity</l>
+						<!-- Obscured "caesura" of the glide type at the end of v10c. -->
+						<l>unmādoddhata-cetasaḥ śikhi-gaṇā vācalatām āyayuḥ||</l>
+					</lg></lg>
+				<lg n="11" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>tasmāt sūryya ivodayādri-śiraso dhātur mmarutvān iva</l>
+						<l>kṣīrodād iva tarjjitendu-kiraṇaḥ kānta-prabhaḥ kaustubhaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l><lb n="11"/>bhūtānām udapadyata sthiti-karaḥ stheṣṭhaṃ mahimnaḥ padaM</l>
+						<l>rājan rājaka-maṇḍalāmbara-śaśī śrīśānavarmmā nṛpaḥ||</l>
+						<!-- I'm not sure about rājan. The reading is clear but I don't see how it can be correct, yet neither Sircar nor Sastri (nor Thaplyal) emends it. Sastri translates "a resplendent moon", but I believe the masculine nominative of rājat- ought to be rājān (or it could be rājad in compound). Probably just a bit of non-standard usage. -->
+					</lg></lg>
+				<lg n="12" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>lokānām upakāriṇāri-kumuda-vyālupta-kānti-śriyā<surplus><add place="below">|</add></surplus></l>
+						<!-- As in l7 above, the he punctuation sign at the end of v12a (l11) also seems to be a later addition, added below (between ye and mi). -->
+						<l>mitrāsyāmburuhā<choice><sic>g</sic><corr>k</corr></choice>ara-dyuti-kṛtā bhūri-<lb n="12"/>pratāpa-tviśā<add place="below">|</add></l>
+					</lg><lg type="halfverse" n="cd"><l>yenācchādita-sat-pathaṃ kali-yuga-dhvāntāvamagnañ-jagat</l>
+						<!-- Note that the end of the third pāda (v12c, l12) is not a halanta consonant; it's in ligature with sū. -->
+						<l>sūryeṇeva samudyatā kṛtam idaṃ bhūyaḥ pravṛtta-kkriyaM||</l>
+					</lg></lg>
+				<lg n="13" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>jitvāndhrādhipatiṃ sahasra-gaṇita-tredhā-kṣarad-vāraṇaM</l>
+						<l>vyāvalgan niyutāti<lb break="no" n="13"/>saṃkhya-turagān bhaṅktvā raṇe sūlikā<unclear>N</unclear></l>
+						<!-- Sastri reads śūlikām in l13; Sircar reads sū°, which is what I see in the rubbing. Thaplyal reads ś with Sastri. All emend to °n. The halanta character is small; it could well be M, but it could just as easily be an N so I prefer to read it as such. -->
+					</lg><lg type="halfverse" n="cd"><l>kṛtvā cāyati-m<choice><sic>au</sic><corr>o</corr></choice>cita-sthala-bhuvo gauḍān samudrāśrayān</l>
+						<!-- No halanta in 13c (āśrayān/ a is with a na). -->
+						<!-- In l13 Sastri emends cāyatimaucita to cāyatimocita, translating "causing the Gauḍas, living on the seashore, in future to remain within their proper realm". I'm not sure how he reasoned, but evidently he took āyati as "in future" and saw some derivative of ucita here. Sircar also emends to mocita and also hyphenates āyati-mocita. He notes that Īśānavarman here "claims to have driven the Gauḍas out of land for al time to come and to have compelled them to take shelter in the waters of the sea." Sircar discusses the issue at more length in Sircar_1945:69-70n4. Here it seems that he does indeed see āyati as in compound to mocita, to mean something like "given up for the future = permanently". I think I buy it. However, #Majumdar_1944-45:123-124 believes the correct reading should be cāpratimocita, noting that the problematic character differs from other ya-s in the inscription ("the central vertical stroke, instead of joining the base, is turned to the right and connected with the righ hand vertical stroke"), though admitting that it also differs from other pra-s. He interprets this to mean "that the Gauḍas, having failed to redeem or recover their land territory, were forced to remain on the seashore." Bakker_2014:59 and n162 translates "having made the Gauḍas, driven from their territory by (his) might, to take refuge at the ocean" and says translating āyati as "might" follows a suggestion by Alexis Sanderson, based on the Anekārthasaṃgraha of Hemacandra which says āyatiḥ syāt prabhāvottarakālayoḥ. -->
+						<l>adhyāsiṣṭa nata-kṣitīśa-caraṇaḥ si<sic>ṅ</sic>hāsanaṃ yo jitī||</l>
+					</lg></lg>
+				<lg n="14" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>prasthāneṣu balārṇṇav-ābhigamana-kṣobha-sphuṭad-bhūtala-</l>
+						<l><lb n="14"/>prodbhūta-sthagitārkka-maṇḍala-rucā dig-vāypinā reṇunā<add place="below">|</add></l>
+					</lg><lg type="halfverse" n="cd"><l>yasyāmūḍha-dinādi-madhya-viratau loke ndhakārī-kṛte|</l>
+						<l>vyaktiṃ nāḍikayaiva yānti jayino yāmās tri-yāmāsv iva||</l>
+					</lg></lg>
+				<lg n="15" met="drutavilambita">
+					<lg type="halfverse" n="ab">
+						<l>praviśatī kali-māruta-ghaṭṭitā</l>
+						<l><lb n="15"/>kṣitir alakṣya-rasātala-vāridhau|</l>
+					</lg><lg type="halfverse" n="cd"><l>guṇa-śatair avabadhya samantataḥ</l>
+						<l>sphuṭita-naur iva yena balād dh<sic>ri</sic>tā||</l>
+					</lg></lg>
+				<lg n="16" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>jyāghāta-vraṇa-rūḍhi-karkkaśa-bhujā vyākṛṣṭa-śārṅga-cyutāny</l>
+						<!-- Obscured "caesura" of the glide type at the end of v16a. -->
+						<l>asyāvāpya patattriṇo raṇa-mukhe prāṇān amuñca<lb break="no" n="16"/>n dviṣaḥ<add place="below">|</add></l>
+					</lg><lg type="halfverse" n="cd"><l>yasmin śāsati ca kṣitiṃ kṣiti-patau jāteva bhūyas trayī|</l>
+						<l>tena dhvasta-kali-pravṛtti-timiraḥ śrī-sūryyavarmmājani||</l>
+					</lg></lg>
+				<lg n="17" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>yo bālendu-sakānti-kṛtsna-bhuvana-preyo dadhad yauvanaM</l>
+						<l>śāntaḥ śāstra-vicāraṇā-<lb n="17"/>hita-manāḥ pāraṅ kalānāṅ gataḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>lakṣmī-kīrtti-sarasvatī-prabhṛtayo yaṃ spardhayevāśritā</l>
+						<l>loke kāmita-kāmi-bhāva-rasikaḥ kāntā-jano bhūyasā||</l>
+					</lg></lg>
+				<lg n="18" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>sad-vṛttena balāt kaler avanat<choice><sic>i</sic><corr>aṃ</corr></choice> tāvat pravṛddhātmano</l>
+						<!-- For avanati in l17, Sastri proposes the emendation avanatis or avanatiṃ; Sircar emends to avanataṃ (Thaplyal follows Sircar). This is the only way that makes sense to me, sad-vṛttena ... avanatam, decency bowed to Kali. -->
+						<l>bāṇai<lb break="no" n="18"/>s tāvad avasthitaṃ smṛti-bhuvaḥ kāntā-śarīra-kṣatau|</l>
+					</lg><lg type="halfverse" n="cd"><l>lakṣmyā tāvad akāṇḍa-bhaṅga-ja-bhayaṃ tyaktam parāpāśrayaM</l>
+						<l>yāvan nāvirakāri yasya janatā-kāntaṃ vapur vvedhasā||</l>
+					</lg></lg>
+				<lg n="19" met="śārdūlavikrīḍita">
+					<lg type="halfverse" n="ab">
+						<l>lakṣmyaḥ śatru-bhuvaḥ kuca-graha-bhayāveśa-bhrama<lb break="no" n="19"/>l-locanā<surplus><add place="below">|</add></surplus></l>
+						<l>yenākṛṣya bhujena visphurad-asi-jyotiḥ kalāsaṅginā<add place="below">|</add></l>
+					</lg><lg type="halfverse" n="cd"><l>kāntā manmathineva kāmita-vidā gāḍhaṃ nipīḍyorasā<surplus>| </surplus></l>
+						<l>prāyeṇānya-manuṣya-saṃśraya-kṛtaṃ bhā<space type="descender" quantity="1" unit="character"/>vaṃ parityājitā||</l>
+					</lg></lg>
+				<lg n="20" met="vasantatilaka">
+					<lg type="halfverse" n="ab">
+						<l>tenānatonnati-kṛtā <lb n="20"/>mṛgayā-gatena</l>
+						<l>dṛṣṭvādyam andhaka-bhido bhavanaṃ viśīrṇṇaM</l>
+					</lg><lg type="halfverse" n="cd"><l>svecchā-samunnatam akāri lalāma bhūmeḥ</l>
+						<l>kṣemeśvara-pratitha-nāma śaśāṅka-śubhraM||</l>
+					</lg></lg>
+				<lg n="21" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ekādaśātirikteṣu</l><l>ṣaṭsu śātita-vidviṣi|</l>
+					</lg><lg type="halfverse" n="cd"><l>śateṣu śaradāṃ <lb n="21"/>patyau</l><l>bhuvaḥ śrīśānavarmmaṇi||</l>
+						<!-- Sastri remarks that the date might be 589 rather than 611. Sircar only mentions 611 and I also believe the phrasing quite certainly means that: six of hundreds and a leftover of 11. -->
+					</lg></lg>
+				<lg n="22" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l>yasmin kāle mbu-vāhā nava-gavala-rucaḥ prānta-lagnendra-cāpās</l>
+						<l>tanvanty āśā-vitānaṃ sphurad-uru-taḍitaḥ sāndra-dhīraṃ kvaṇantaḥ|</l>
+					</lg><lg type="halfverse" n="cd"><l>vātāś cāvānti nīpān nava-kusuma-cayānamra-mūrdhno <lb n="22"/>dhunānās</l>
+						<!-- In l21 Sastri, Sircar and Thaplyal all print vātāś ca vānti, which is unmetrical; the rubbing clearly has cāvānti. This seems to be a typo/misreading inherited by all editors from Sastri. -->
+						<l>tasmin muktāmbu-megha-dyuti bhavanam ado nirmmitaṃ śūlapāṇeḥ||</l>
+					</lg></lg>
+				<lg n="23" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>kumāraśānteḥ putreṇa</l><l>garggarākaṭa-vāsinā|</l>
+					</lg><lg type="halfverse" n="cd"><l>nṛpānurāgāt pūrvveyam</l><l>akāri raviśāntinā||</l>
+					</lg></lg>
+				<p>
+utkīrṇṇā mihiravarmmaṇā<supplied reason="omitted">||</supplied>
+					<!-- There is no clear punctuation sign or end marker at the end, but there are a couple of dots and lines, some of which may be more than random scratches. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

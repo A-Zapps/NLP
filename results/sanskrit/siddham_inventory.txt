@@ -1,0 +1,28 @@
+Siddham EpiDoc element inventory
+files: 427
+
+lb	6409
+unclear	5259
+l	4943
+supplied	4597
+lg	3894
+sic	2919
+gap	2777
+choice	2290
+corr	2237
+seg	960
+p	869
+div	652
+space	631
+surplus	503
+num	485
+pb	455
+ab	133
+add	125
+g	91
+del	81
+milestone	60
+subst	59
+damage	6
+
+dummy headers: 427/427

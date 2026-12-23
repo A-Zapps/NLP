@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Devagiri Grant of Mṛgeśavarman, Year 3</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01058</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>siddham||
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>jayaty arhaṃs trilоkеśaḥ</l>
+						<l>sarvva-bhūta-hitе rataḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>rāgādy-ari-harо <lb n="2"/><supplied reason="omitted">'</supplied>nantо</l>
+						<l><supplied reason="omitted">'</supplied>nanta-jñāna-dṛg īśvaraḥ||</l>
+						<!--v1d. The ru file has jñānā(na). -->
+					</lg>
+				</lg>
+				<p>
+svasti vijaya-vaija<supplied reason="omitted">ya</supplied>ntyā<unclear>M</unclear> svāmi-mahāsеna-
+					<!-- L2. If I identify the fn. number correctly, the ed. here says that the m before svāmi was omitted "in the original", and its place left blank.-->
+					<lb n="3"/>mātṛ-gaṇānu<surplus>d</surplus>dhyātābhiṣiktānām <surplus>na</surplus> mānavya-sagоtrāṇāM hāritī-putrāṇāṃ
+					<!--L3. the surplus na is "partially erased" -->
+					<lb n="4"/><choice><sic>a</sic><corr>ā</corr></choice>ṅgirasāṃ pratikṛta-svā<surplus>d</surplus>dhy<choice><sic>a</sic><corr>ā</corr></choice>ya-carccakānā<unclear>m</unclear> sad-dharmma-sad-aṃbānā<supplied reason="omitted">m</supplied> kadaṃbānāṃ anеka-janmāntarо
+					<!-- L4. The m before saddharma was omitted"in the original", and its place left blank.-->
+					<lb n="5" break="no"/>pārjjita-vipula-puṇya-skandhaḥ āhavārjjita-parama-rucira-dṛ<choice><sic>ḍ</sic><corr>ḍh</corr></choice>a-sa<sic>tv</sic>aḥ viśuddhānvaya-
+					<pb n="2recto"/>
+					<lb n="6"/>prakṛtyānеka-puruṣa-para<supplied reason="omitted">ṃ</supplied>parāgatе jagat-pradīpa-bhūtе mahaty <unclear>u</unclear>ditоditе kāku
+					<lb n="7" break="no"/><supplied reason="omitted">t</supplied>sthānvayе śrī-śāntivaravarmma-tanayaḥ śrī-mṛgеśavaravarmmā ātmanaḥ rājyasya
+					<!--L7. Note that the ed. really reads śāntivaravarmma! Not śāntivarmma. Same with mṛgeśavaravarmmā. -->
+					<lb n="8"/>tṛtīyе varṣе pauṣе saṃvatsarе kārttika-māsa-bahula-pakṣе daśamyām
+					<lb n="9"/>tithau uttarābhadrapade nakṣatrе bṛhat-paralūrе t<choice><sic>ṛ</sic><corr>ri</corr></choice>daśapati-makuṭa-pari<choice><sic>p</sic><corr>gh</corr></choice>ṛṣṭa-
+					<!-- L9. Ru file suggests bhādrapade -->
+					<lb n="10"/>cāru-caraṇеbhyaḥ paramārhad-dеvеbhyaḥ saṃmārjjanоpalеpanābhyarccana-bhagna-saṃskāra-
+					<pb n="2verso"/>
+					<lb n="11"/>mahimārttham grāmāpara-dig-vigbhāga-sīmābhyantarе rājamānеna catvāriṃśan nivarttanaṃ kṛṣṇa-bhūmi-
+					<lb n="12"/>kṣеtraṃ catvāri kṣеtra nivarttanaṃ ca caityālayasya bahiḥ еkaṃ nivarttanaṃ pu<choice><sic>p</sic><corr>ṣ</corr></choice>pārttham
+					<!-- L12. FN.: "Probably what is intended is catur-nivarttanaṃ ... ca" (blurred) -->
+					<!-- L12. ārttham is said to be followed by some sort of a sign. It is probably the da of the next word, which is then repeated. -->
+					<lb n="13"/>dеva-kulasyāṅganañ ca еkaṃ nivarttanam еva sarvva-parihāra-yuktaṃ dattavān
+					<lb n="14"/>mahārājaḥ<supplied reason="omitted">||</supplied> lоbhād adharmmād vā y<choice><sic>ā</sic><corr>о</corr></choice> <supplied reason="omitted">'</supplied>syābhiharttā sa pañca-mahāpātaka-samyuktо bhavati
+					<lb n="15"/>yо <supplied reason="omitted">'</supplied>syābhirakṣitā sa tat-puṇya-phala-bhāg bhavati<supplied reason="omitted">||</supplied>
+uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l>
+						<l><pb n="3recto"/><lb n="16"/>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhūmiḥ</l>
+						<l>tasya tasya tadā phala<unclear>M</unclear></l>
+					</lg>
+				</lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattām para-datt<choice><sic>a</sic><corr>ā</corr></choice>ṃ vā</l>
+						<!-- v3a. da of dattaṃ is in round brackets, which is ambiguous. -->
+						<l><lb n="17"/>yо harеta vasundharāṃ<supplied reason="omitted">M</supplied></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣṭiṃ varṣa-sahasrāṇi</l>
+						<l>narakе pacyatе tu saḥ</l>
+					</lg>
+				</lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>adbhir ddattaṃ tribhir bhuktaṃ</l>
+						<l><lb n="18"/>sadbhiś ca paripālita<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>еtāni na nivarttantе</l>
+						<l>pūrvva-rāja-kṛtāni ca</l>
+					</lg>
+				</lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva<sic>n</sic> dātuṃ<lb n="19"/>sumahac chakyaṃ</l>
+						<l>duXkham anyārttha-pālana<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>dānaṃ vā pālanaṃ vеti</l>
+						<l>dānāc chrеyо <supplied reason="omitted">'</supplied>nupālana<choice><sic>ṃ</sic><corr>M</corr></choice></l>
+					</lg>
+				</lg>
+				<p>
+					<lb n="20"/>parama-dhārmmikеṇa dāmakīrtti-bhоjakеna likhitеyaṃ paṭṭikā<supplied reason="omitted">||</supplied>
+iti siddhir astu<supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

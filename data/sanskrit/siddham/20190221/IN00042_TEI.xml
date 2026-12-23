@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sarnath Buddha Image Inscription 2 of the Time of Budhagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00042</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="1"/><milestone unit="fragment" n="A"/>
+							<unclear>guptānāṃ samati</unclear><supplied reason="undefined">krānte</supplied></l><l><unclear>sapta-paṃcāśa</unclear>d-uttare
+							<!-- The punctuation sign is largely invisible in the facsimile, but I assume it's a double vertical. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+śate samānāṃ pṛthivīṃ</l><l>budhagu<supplied reason="lost">pte</supplied> <milestone unit="fragment" n="B"/>praśāsati<unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+vaiśākha-māsa-saptamyāṃ</l><l>mūle śma-<lb n="2"/><milestone unit="fragment" n="A"/> <unclear cert="low">pragate</unclear> <lb n="2"/><unclear>mayā</unclear>
+							<!-- Agrawala reads śyāmagate for śma-pragate. Don't know if he follows Sircar or someone else in this. Bhandarkar puts the line break before pragate, but I don't think he is right. Agrawala breaks the line where I do. There certainly are 3 (or possibly 2) characters after śma at the end of the first line. However, both these as well as those at the beginning of l2 are too unclear in the facsimile to read. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<unclear cert="low">kāritābhayamitreṇa</unclear></l><l><unclear>pra</unclear>timā <unclear>śākya-bhikṣuṇā||</unclear>
+							<!-- Bhandarkar prints most of this half-verse as legible, but on the facsimile timā is the only thing I can make out with some confidence, before the clear i of imām. -->
+							<!-- The punctuation sign is quite clearly a double vertical. --></l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+imām <supplied reason="lost">uddhasta-sa</supplied><milestone unit="fragment" n="B"/> <unclear>ccha</unclear>ttra-</l><l>padmāsana-vibhū<unclear>ṣitāṃ</unclear>
+							<!-- Bhandarkar reads m instead of anusvāra at the end, but the admittedly unclear facsimile does not seem to support that; also compare the use of anusvāra at verse end in specimen A, L3 (end of v3). --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+d<unclear>eva-pu</unclear>ttravato <unclear>divyāṃ</unclear></l><l><lb n="3"/><milestone unit="fragment" n="A"/><supplied reason="undefined">citra-vinyāsa-citritāṃ|</supplied>
+							<!-- Gupte's original reading was citra-vidyā-sacitritāṃ. The correction to vinyāsa was first proposed by #Agrawal_1940:60. --></l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+							<supplied reason="undefined">yad asti puṇyaṃ pratimāṃ</supplied></l><l><supplied reason="lost">kārayitvā mamāstu</supplied> <milestone unit="fragment" n="B"/><supplied reason="undefined">taT</supplied>
+							<!-- Gupte's original reading was yad atra puṇyaṃ pratimāṃ kārayitvā mayā bhṛtam. #Agrawal_1940:60 corrects to yad asti ... mamāstu; he does not read "tat". --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+mātā-pittror g<unclear>u</unclear>r<unclear>ū</unclear>ṇāṃ ca</l><l>loka<unclear>s</unclear>ya ca<unclear>śa</unclear>māpta<unclear>ye</unclear><supplied reason="undefined">|</supplied>
+							<!-- the m of mātā is clearly not nmā here and may be preceded by a daṇḍa and a subscript t. --></l>
+					</lg></lg>
+			</div>
+		</body>
+	</text>
+</TEI>

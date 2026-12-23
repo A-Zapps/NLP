@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Devagiri Grant of Mṛgeśavarman, Year 4</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01059</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>siddham|| vijaya-vaijayantyām svāmi-mahāsеna-mātṛ-gaṇ<choice><sic>a</sic><corr>ā</corr></choice>nu<surplus>d</surplus>dhyātā
+					<lb n="2" break="no"/>bhiṣiktasya mānavya-sagоtrasya hāritī-putrasya pratikṛta-
+					<lb n="3"/>carccā-pāra<supplied reason="omitted">ga</supplied>sya vibudha-pratibiṃbānāṃ kadambānāṃ dharmma-mahārāja
+					<lb n="4" break="no"/>sya śrī-vijaya-śiva-mṛgеśavarmmaṇaḥ vijayāyur-ārоgyaiśvaryya-
+					<pb n="2recto"/>
+					<lb n="5"/>pravarddhana-karaḥ saṃ<surplus>v</surplus>vatsaraḥ caturtthaḥ varṣā-pakṣaḥ aṣṭamaḥ tithiḥ
+					<lb n="6"/>paurṇṇamāsī<supplied reason="omitted">|</supplied> anayānupūrvyān<choice><sic>ai</sic><corr>e</corr></choice>ka-janmāntarоpārjjita-vipula-pu
+					<lb n="7" break="no"/>ṇya-skandhaḥ su-viśuddha-piṭr-mātṛ-vaṃśaḥ ubhaya-lоka-priya-hita-
+					<lb n="8"/>karānеka-śāstrārttha-ta<sic>tv</sic>a-vijñāna-vivеc<surplus>c</surplus>ana-viniviṣṭa-viśālоdāra-matiḥ
+					<lb n="9"/>hastyaśvārоhaṇa-praharaṇādiṣu vyāyāmikīṣu bhūmiṣu yathā
+					<pb n="2verso" break="no"/>
+					<lb n="10" break="no"/>vat-kṛta-śramaḥ dakṣо dakṣiṇaḥ naya-vinaya-kuśalaḥ <choice><sic>nai</sic><corr>ane</corr></choice>kāha
+					<lb n="11" break="no"/>vārjjita-parama-dṛ<choice><sic>ḍ</sic><corr>ḍh</corr></choice>a-sa<sic>tv</sic>aḥ udātta-buddhi-dhairyya-vīryya-tyāga-sampannaḥ
+					<lb n="12"/>su-mahati samara-saṅkaṭе sva-bhuja-bala-parākramāvāpta-vipu
+					<lb n="13" break="no"/>laiśvaryyaḥ samyak-prajā-pālana-paraḥ sva-jana-ku<del>da</del>muda-
+					<lb n="14"/>vana-prabоdhana-śaśāṅkaḥ dеva-dvija-guru-sādhu-janеbhyaḥ gо-bhū
+					<pb n="3recto" break="no"/>
+					<lb n="15" break="no"/>mi-hiraṇya-śayanācchādanānnād<choice><sic>i</sic><corr>y</corr></choice>-<choice><sic>nai</sic><corr>ane</corr></choice>ka-vidha-pradāna-nityaḥ vidvat-suhṛ
+					<lb n="16" break="no"/>t-svajana-sāmānyоpabhujyamāna-mahā-vibhavaḥ ādi-kāla-
+					<lb n="17"/>rāja-vṛttānusārī dharmma-mahārājaX kadambānāṃ śrī-vijaya-
+					<lb n="18"/>śivamṛgеśavarmmā kālavaṅgā-grāmaṃ tridhā vibhajya dattavān<supplied reason="omitted">||</supplied>
+					<pb n="3verso"/>
+					<lb n="19"/>atra pūrvvam arhac-chālā-parama-puṣkala-sthāna-nivāsibhyaḥ
+					<lb n="20"/>bhagavad-arhan-mahā-jinеndra-dеva<subst><del rend="corrected">bhya</del><add place="overstrike">tā</add></subst>bhyaḥ еkо bhāgaḥ
+					<lb n="21"/>dvītiyо <supplied reason="omitted">'</supplied>rhat-prоkta-sad-dharmma-karaṇa-parasya śvеtapaṭa-mahāśra
+					<!-- L21. FN: the construction is bad, the ed. suggests either karaṇa-parasya śvetapaṭa-mahāśramaṇa-saṅghasya upabhogāya OR karaṇa-para-śvetapaṭa-mahāśramaṇa-saṅghopabhogāya. -->
+					<lb n="22" break="no"/>maṇa-saṅghоpabhоgāya tṛtīyо nirgrantha-mahāśramaṇa-saṃghо
+					<lb n="23" break="no"/>pabhоgāyеti<supplied reason="omitted">|</supplied> atra dеva-bhāga-dhānya-dеva-pūjā-bali-charu-
+					<pb n="4recto"/>
+					<lb n="24"/>dеva-karmma-kara-bhagna-kriyā-pravarttanādy-artthоpayоgāya еtad еvaṃ
+					<!-- The ru file had artthopabhogāya, check. -->
+					<lb n="25"/>nyāya-labdhaṃ dеva-bhоga-samayеna yо <supplied reason="omitted">'</supplied>bhirakṣati sa tat-phala-bhā
+					<lb n="26" break="no"/>g bhavati<supplied reason="omitted">|</supplied> yо vināśayеt sa pañca-mahāpātaka-saṃyuktо bhavati<supplied reason="omitted">||</supplied>
+					<lb n="27"/>uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya<lb n="28"/>yadā bhūmis</l>
+						<l>tasya tasya tadā phalaṃ||</l>
+					</lg>
+				</lg>
+				<p>
+naravara-sеnāpatinā likhitā<supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Kura Inscription of Toramāṇa</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00101</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p><lb n="1"/><supplied reason="undefined">rājādhi</supplied><unclear>rā</unclear>ja-mahārāja-toramāṇa-ṣāh<unclear>i</unclear>-jaū<supplied reason="undefined">vlasyā</supplied><unclear cert="low">bhivardha</unclear><unclear>mānarā</unclear>j<unclear>y</unclear>e <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">saṃvatsare</unclear>
+					<!-- Sircar (SI) restores an oṃ/siddham symbol at the beginning of line 1, saying it is "probable in consideration of the space and traces." -->
+					<!-- Humbach (1966:27n2) was the first to read jaūvkha instead of jaūvla here and in l10. Melzer (2006:261) prefers jaūxkha and notes (ibid n79) that jihvāmūlīya is often wrongly read as v because the two cannot be differentiated graphically. -->
+					<lb n="2"/><gap reason="illegible" precision="low" quantity="4" unit="character"/>me mārgaśira-māsa-śukla-dvitīyāyāM candra-<unclear>ma-gra</unclear><unclear cert="low">haṇa</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/> gaga<supplied reason="undefined" cert="low">na</supplied>-
+					<!-- Sircar thinks the first word in l2 may (very uncertainly) have been prathame. I think the space is much larger than 2 akṣaras, thus a number upwards of 20 seems required. This is pretty thin evidence, but seems to indicate that Toramāṇa did not have just a brief reign. (Tsukamoto also shows 4 spaces here.) -->
+					<!-- Tsukamoto reads cā(ndram agra) _ _ _ _ _ gaya. I think gaya is unlikely; this may be a typo. -->
+					<!-- The halanta M is a slightly reduced subscript form. Sircar emends it to anusvāra, but the halanta character may signify a break. -->
+					<lb n="3"/><unclear cert="low">care ca</unclear> vara <gap reason="illegible" precision="low" quantity="2" unit="character"/> śuci-śāta-dhyānādhyayana-mokṣa-cittānukūle prad<unclear>i</unclear><unclear cert="low">ṣṭa</unclear> <gap reason="illegible" precision="low" quantity="8" unit="character"/> <supplied reason="undefined">na</supplied>
+					<!-- The reading care ca at the beginning of l3 is Sircar's. -->
+					<!-- Sircar also observes that the gap between vara and śuci may contain a deleted śu (followed by blank space), so perhaps no actual text is lost here. -->
+					<!-- Sircar suggests emending śāta to śānta [or better, to śāṃta as anusvāras are omitted elsewhere in the inscription as well] and cittā° to cintā°. -->
+					<!-- For cittānukūle Tsukamoto prints cittānukuśale, this must be a typo. -->
+					<lb break="no" n="4"/>kṣatre bhagavato buddhasya de<space quantity="1" unit="character"/>vātidevasya sarva-pāpa-parikṣīṇa-sarva-puṇya-samudgata<unclear>sya</unclear>
+					<!-- There is no apparent reason for the space in devātidevasya. -->
+					<lb n="5"/>tīrṇa-sa<supplied reason="omitted">ṃ</supplied>sārārṇava sa<sic>tv</sic>ānāṃ tārayitā daśa-bala-balina cat<unclear>u</unclear>-vaiśāradya-catasra-prati<unclear>sa</unclear><unclear cert="low">ṃvidā</unclear>
+					<!-- I'm recording only the diplomatic reading for the time being. Sircar emends to °ārṇavasya (whereas Bühler reads this in compound with satvānāṃ); tārayituḥ; balinaḥ; catur- (for which Bühler notes the alternative reading catva, as a mistake for catvāri); and catuḥ-prati. Bühler and Sircar agree on the reading saṃvidā at the end of l5, though I'd expect saṃvida or saṃvido. -->
+					<!-- Sircar prints pratisaṃbhidā both in his text and in his emendation; this seems to be a typo, though the facsimile is not clear enough for me to tell if this is in fact what Sircar read. -->
+					<lb n="6"/>aṣṭādaśāveṇīkādbhuta-dharma-samanvāgatasya sarva-sa<sic>tv</sic>a-vatsala-mahā-kāruṇikasya bu
+					<!-- As Bühler observes, there are some additional strokes attached to the ī of āveṇīkā, which may have been intended as correction to i. -->
+					<lb break="no" n="7"/>ddha-pramukha-cāturdiśe bhikṣu-saṃghe deya-dharmo ya<supplied reason="omitted">ṃ</supplied> vihāra pratiṣṭhāpana naścīra-pati-praśastā
+					<lb break="no" n="8"/>dārita-nāmadheya-viśeṣa-vṛddhiḥ roṭṭa-jaya<space quantity="1" unit="character"/>vṛddhi aneka-vihāra-svāmino satputreṇa<supplied reason="omitted">|</supplied> yad atra puṇyaṃ tad bhava<unclear>tu</unclear>
+					<!-- The space in jayavṛddhi has a big blotch in it that may be a deleted character, but (being above baseline) seems more like a fault of the stone that had presumably been present before the inscription was engraved. -->
+					<!-- Sircar takes viśeṣavṛddhi as a name (emending it to an instrumental, and jayavṛddhi to a genitive), while Bühler construes viśeṣavṛddhi as a qualifier, emending both to genitives. Thus Bühler's translation is "by the virtuous son of Roṭṭa-Jayavṛddhi, the lord of many Vihāras, whose name, praised and honoured by the lord of Naścīra, (indicates a) particularly (great) prosperity." See comment at end of file for my interpretation/translation. -->
+					<lb n="9"/>m<unclear>ā</unclear>tāpitro<supplied reason="omitted">ḥ</supplied> āpāyaka-poṣaka-citrasya jaṃbudvīpasya darśayitāro agre-bhāva-pratyaṃśatāyāstu tathā vihāra-svāmino
+					<!-- Sircar's emendations in l9: 1. āpyāyaka, which I accept wholeheartedly (Bühler makes no emendation but translates "nurses"); 2. °poṣakayoḥ, where I prefer Bühler's interpretation as a compound (Bühler seems to interpret the phrase to mean that though Jambudvīpa is full of [citra, brilliant with] nourishers, the donor's parents can serve as examples for all of them); 3. agra-bhāga-pratyaṃśāya/°śatāyai. 4. Sircar supplies a daṇḍa here and begins a new sentence with astu. For 3 and 4, Bühler's (slightly emended) interpretation is agre-bhava-pratyaṃśatāyās tu. I'm inclined to go with Sircar, but see comment at end for my further thoughts. -->
+					<lb n="10"/>roṭa-siddhavṛddhi sarveṣāṃ bhrātarāṇāṃ bhaginīnāṃ patnīnāṃ putrāṇāṃ duhitṛṇāṃ mahārāja-toramāṇa-ṣāha-ja<unclear>ūvlaḥ</unclear> sa
+					<!-- Sircar and Bühler print jaūvla as clear, but to me it doesn't look any clearer than in l1. -->
+					<!-- However, ṣāha is quite clear here, so I'm not sure why both editors read ṣāhi in l1, where there are some scratches above ha, but certainly no clear hi. Perhaps the actual stone more clearly has hi there. Here, Sircar actually emends to ṣāhi. -->
+					<!-- Sircar's emendations in l10: °vṛddheḥ; bhrātṝṇāṃ; jaūvlasya. -->
+					<!-- Both Sircar and Bühler print duhitṝṇāṃ, but the vowel mātrā doesn't look any different to me than the one in vṛddhi. -->
+					<lb break="no" n="11"/>rveṣāṃ devīnāṃ rājaputrāṇāṃ rāja-duhitānāṃ ca sarva-sa<sic>tv</sic>ānāṃ a<surplus>||</surplus>nuttara-jñānāvāptaye<supplied reason="omitted">|</supplied> ayaṃ puna<supplied reason="omitted">r</supplied> vihārasyo
+					<!-- Between a and nuttara there are two dashes shown here as unnecessary punctuation characters. The second is slightly longer than the first and seems to have a thin stroke extending upward (leaning right) from the centre. Bühler interprets them "as if something had been lost" while Sircar says "two aksharas appear to be struck out". -->
+					<lb break="no" n="12"/>pakaraṇa cāturdiśe bhikṣu-saṃghe parigrahe ācārya-<unclear>ma</unclear>hī-ś<unclear>āsakānāṃ</unclear><supplied reason="omitted">|</supplied> <unclear cert="low">sāddha</unclear>ka-pu <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear>treṇa</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear>ā</unclear><unclear cert="low">cā</unclear><unclear>rya</unclear>
+					<!-- Bühler notes that "There is a vertical stroke" to the left of the first ācārya in l12, which "may have been an ā-stroke or a continuation of the upright of ya". Sircar reads ācāya and emends to ācāryāṇāṃ. The inscribed character is actually definitely rya, but of the regular r plus subscript ya type, not a superscript r plus regular ya. The character seems to reoccur in the unclear ācārya at the end of the line. -->
+					<!-- The ma after ācārya is, according to Bühler, "abnormal and looks like tma", but Bühler thinks, and I agree, that ma is quite certain. -->
+					<!-- A horizontal stroke begins above this ma and continues, more faintly, to the right for several more characters' length. Bühler says the characters sakānāṃ sāddhakapu "seem to have been written under a line of intentionally obliterated characters". I am not sure what he means - there is certainly no line of obliterated characters above this bit, but perhaps the horizontal stroke itself is meant to be a deletion sign, and perhaps this is what Bühler wanted to say too. If it is deletion, its target is probably mahīśāsakānāṃ. -->
+					<!-- I cannot see the characters sāddha at all in the facsimile; the lacuna between nāṃ and ka looks more like 3 characters than 2 to me. -->
+					<!-- The characters treṇa are shown as clear by Bühler and Sircar. I find them very unclear and they look more like cārye (again with full r plus subscript ya) to me. -->
+					<lb n="13"/><gap reason="illegible" extent="unknown"/>
+					<!-- Bühler reads #1# #e #1# ta ### in line 13. Since these are tentative at best and unintelligible in any case, I do not include them in my edition (neither does Sircar). Bühler seems to be right that the text of this line appears to have been deleted intentionally. This should perhaps be marked up. -->
+					<!-- Previous editors say the rest of the stone is blank, but from the facsimile it is my impression that there may in fact have been writing on the entire surface (probably 18 lines total, the last short), but everything from line 13 has been erased. -->
+					<!-- Interpretation issues in l7-11. I'd expect the formula to say whose donation it is, and I'd expect the donor to be named and not just identified. I also believe the composer's approach to case endings was probably not entirely chaotic. He uses cases in a non-standard way, but we can probably expect him to use a non-nominative case at least at the end (and possibly also at the beginning) of a long string of words that belong to the same phrase. That is to say, just as buddhasya ... kāruṇikasya comprise one chunk and buddha-pramukha cāturdiśe bhikṣu-saṃghe comprises another, so all the stuff after pratiṣṭhāpana should be about the donor. I am equivocal about viśeṣavṛddhi, which could be a description rhyming with the name of the donor, in which case the father is not named; or it could be the name of the donor. But vihārasvāmin Roṭa-Siddhavṛddhi in l10 looks very much like someone who could be Jayavṛddhi's father. True, the father is mentioned separately in l9, but then again, the two roṭa-...vṛddhis could be in a non-biological father-child relation. Another possibility is to read roṭa-siddhavṛddhi only in a genitive sense, i.e. "my mother and father ... and Siddhavṛddhi's [i.e. my father's] brothers etc". But then, toramāṇa in l10 is also a nominative and must, by my intuition, be read as both a nominative and a genitive ("Toramāṇa _and his_ queens" etc, not just "Toramāṇa's queens"). The final solution may be simply to understand "let the merit go to all these people (including daddy and his wives), among whom daddy and mummy should get the foremost share." That is to say, emend in l9 to °pratyaṃśatayā+astu, with astu as just a sort of restatement of the earlier bhavatu. -->
+					<!-- So now for my (partially) emended reading: ...kāruṇikasya buddha-pramukhāya cāturdiśāya bhikṣu-saṃghāya deya-dharmo 'yaṃ vihāra-pratiṣṭhāpanaḥ naścīra-pati-praśastādārita-nāmadheya-viśeṣa-vṛddheḥ roṭṭa-jayavṛddheḥ aneka-vihāra-svāminaḥ satputrasya| etc.. -->
+					<!-- And the most likely translation: "the erection (pratiṣṭhāpana) of this monastery is the meritorious gift of Roṭṭa-Jayavṛddhi, [who is] the virtuous son of a master of many monasteries [and who is] increased in distinction (viśeṣa-vṛddhi) on account of his name being praised and respected by the lord of Naścīra, to the such-and-such saṃgha of the such-and-such Buddha. What merit there is in this, may it serve (bhavatu), with the foremost share going to my mother and father - those who show [an example] to Jambudvīpa [even though it is already] radiant with [good] nurturers (āpāyaka em. āpyāyaka) and nourishers - may it serve (astu, reiterated after the long detour) for the attainment of unsurpassed wisdom by the monastery master Roṭa-Siddhavṛddhi [and] all [his] brothers, sisters, wives, sons [and] daughters, [and by] the mahārāja toramāṇa-ṣāha-jaūvla [and] all [his] queens, princes and princesses [as well as] all beings." -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

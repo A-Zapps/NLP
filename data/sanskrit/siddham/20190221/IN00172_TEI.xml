@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Balaghat Charter Fragment of Pravarasena II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00172</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- I follow Mirashi in numbering the pages from 3recto but numbering the lines from 1. -->
+					<!-- As Mirashi notes, there is a dot inside the i of prabhāvati in l1, but Mirashi is confident that this is not a mark of ī but a fault in the copper. -->
+					<!-- Mirashi emends nāmna in l5 to nāmnā; I think nāma is more natural. -->
+					<!-- Mirashi reads kuṭumbino in l5, but kū is clear. -->
+					<!-- I accept Mirashi's reading of pañcāśako and emendation to pañcāśatko in l10; the inscription may, actually, be pañcāśatko, with the t largely coinciding with the bottom of the boxhead. -->
+					<pb n="3recto"/>
+					<lb n="1"/>prabhāvat<sic>i</sic>guptāyā<choice><sic>s</sic><corr>ṃ</corr></choice> samutpannasya śambho<supplied reason="omitted">ḥ</supplied> prasāda-dhṛt<choice><sic>i</sic><corr>a</corr></choice>-śūl<choice><sic>a</sic><corr>ā</corr></choice>yu
+					<lb break="no" n="2"/>dhasya vākāṭakānām mahārāja-śr<choice><sic>i</sic><corr>ī</corr></choice>-pravarasenasya vacanā<supplied reason="omitted">t</supplied> sundhāti-
+					<lb n="3"/>mārgge <space type="hole" quantity="2" unit="character"/> brahmapurakasya pūrvvata<supplied reason="omitted">ḥ</supplied> millukadrathasyāparata<supplied reason="omitted">ḥ</supplied>
+					<lb n="4"/>madhukajjharyyā<supplied reason="omitted">ḥ</supplied> cottarara<supplied reason="omitted">ḥ</supplied> darbbhavirakasy<choice><sic>ā</sic><corr>a</corr></choice> dakṣiṇata<supplied reason="omitted">ḥ</supplied> śrīparṇṇakā-
+					<lb n="5"/>nām<surplus>n</surplus>a grāmaḥ<supplied reason="omitted">|</supplied> tatra k<choice><sic>ū</sic><corr>u</corr></choice>ṭumbino grāma-vāsinaś ca vaktavyā<supplied reason="omitted">ḥ</supplied>
+					<pb n="3verso"/>
+					<lb n="6"/>yathāsmābhiḥ yaśapur<choice><sic>e</sic><corr>a</corr></choice>-mārgge māṇāpallikāyāf pūrvva-parigra
+					<lb break="no" n="7"/>ha-prativastu mātṛ-bhaṭṭārikā<choice><sic>n</sic><corr>ṇ</corr></choice>āṃ puṇyopacaye aihikāmuṣmi<supplied reason="omitted">ka-hitārtthaṃ</supplied>
+					<lb break="no" n="8"/>bhāradvā<space type="hole" quantity="2" unit="character"/>ja-sagotra-vedāryya-putra-gaṅgāryya-kauṇḍi<choice><sic>ṇ</sic><corr>n</corr></choice>ya-sago
+					<lb break="no" n="9"/>tra-vasurāryya<surplus>sya</surplus>-kauṇḍi<choice><sic>ṇ</sic><corr>n</corr></choice>ya-taitti<choice><sic>rika</sic><corr>rīya</corr></choice>-rudrāryyāṇ<choice><sic>a</sic><corr>ā</corr></choice>ṃ sa-sīmānta-
+					<lb n="10"/>paricchedena sapañcāśa<supplied reason="omitted">t</supplied>ko grāmo dat<supplied reason="omitted">t</supplied>aḥ<supplied reason="omitted">|</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Manawar Charter of Rudradāsa, Year 69</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00531</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+svasti<supplied reason="omitted">|</supplied> valkhāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-rudradāsas samājñāpayati
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vas samanujānīmo <supplied reason="omitted">'</supplied>sya
+						<lb n="3"/>
+kāśyapa-sagotra-brāhmaṇa-hūnāḍhyakasya dāsilakapal<unclear cert="low">l</unclear>yāṃ dakṣiṇāpara-
+						<lb n="4"/>
+sīmāyām āryadāsa-kumbhakāra-pratyaya-kṣetrapadaṃ brahmadeyam ācandrā<sic>rk</sic>a-tā
+						<lb break="no" n="5"/>
+rakā-kālīnam anvaya-bhojyaṃ bhogāyaivam idānīm asyāsmābhiḥ kṛtānujñasyo
+						<lb break="no" n="6"/>
+citayā brahmadeya-bhuktyā bhuñjataḥ kṛṣataḥ kṛṣāpayataś ca sarvvair evā
+						<lb break="no" n="7"/>
+smat-pakṣa-tat-kulīnārakṣika-preṣaṇika-bhaṭa-cchatrājñā-vinirggatakādibhiḥ
+						<lb n="8"/>
+samanumantavyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+bhaṭṭīśvaradatta-dūtakaM<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="69">60 <unclear>9</unclear></num> caitra śudi <num value="10">10</num><supplied reason="omitted">|</supplied>
+						<!-- L8 RT read the date as 67, but 69 is much more likely. See Balogh_Kiss_2019 -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-rudradāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

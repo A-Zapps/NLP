@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (3) Charter of Bhuluṇḍa, Year 50</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00503</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+svasti<supplied reason="omitted">|</supplied> valkhāḥ parama-bhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍaḥ samājñāpayati sarvvān evāsma
+						<lb break="no" n="2"/>
+t-santakān āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānīmo <supplied reason="omitted">'</supplied>sya valkhādhiṣṭhāne <supplied reason="omitted">'</supplied>smābhiḥ prati
+						<lb break="no" n="3"/>
+ṣṭhāpitaka-svāmi-nārāyaṇadevasya narmmadāpara-kūle pippalojjhara-grāmam iti
+						<lb n="4"/>
+vijñāyamānakaṃ bali-caru-satropayojyam ācandrārkka-tārakā-kālīnena <choice><sic>kk</sic><corr>k</corr></choice>rameṇā
+						<lb break="no" n="5"/>
+nujānīmaḥ<supplied reason="omitted">|</supplied> yato <supplied reason="omitted">'</supplied>dya-prabhṛtyā devak<choice><sic>i</sic><corr>ī</corr></choice>ya-karṣakāḥ kṛṣanto vapantaḥ pāśupatā
+						<lb n="6"/>
+ārya-cokṣāḥ deva-prasādakāś ca gandha-dhūpa-bali-caru-satropayogādi
+						<lb break="no" n="7"/>
+ṣūpayojyamānās sarvvair evāsmat-pakṣa-tat-kulīnārakṣika-preṣaṇika-bhaṭa-cchatrā
+						<lb break="no" n="8"/>
+dibhis samanumantavyaḥ<supplied reason="omitted">|</supplied> pratiṣedhaś ca na kāryyaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+samukhaṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+varṣe <num value="50">50 </num> phalgu śu <num value="5">5</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° couterclockweise.. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

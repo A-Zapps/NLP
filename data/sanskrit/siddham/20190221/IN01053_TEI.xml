@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Halsi Grant of Mṛgeśavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01053</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- In this article daṇḍas enclosed in []s seem to be mean "supplied", so I marked them as supplied. -->
+					<pb n="1verso"/>
+					<lb n="1"/>svasti<supplied reason="omitted">||</supplied> jayati bhagavā<choice><sic>n</sic><corr>ñ</corr></choice> jinendro guṇarudraf prathita-parama-kāruṇikaḥ trailokyāśvāsa-karī
+					<!--L1. svasti is sort of in the margin, but also integral part of line 1... -->
+					<lb n="2"/>dayā-patākocchritā yasya<supplied reason="omitted">||</supplied> kadamba-kula-sat-ketoḥ hetof puṇyaika-saṃ
+					<lb n="3" break="no"/>padāM śrī-kāku<supplied reason="omitted">t</supplied>stha-narendrasya sūnur bhānur ivāparaḥ<supplied reason="omitted">||</supplied> śrī-śāntivara
+					<lb n="4" break="no"/>varmmeti rājā rājīva-locanaḥ khaleva vanitākṛṣṭā
+					<pb n="2recto"/>
+					<lb n="5"/>yena lakṣmīr dviṣad-gṛhāT<supplied reason="omitted">||</supplied> tat-priya-jyeṣṭha-tanayaḥ śrī-mṛgeśa-narādhipaḥ
+					<lb n="6"/>lokaika-dharmma-vijayī dvija-sāmanta-pūjitaḥ<supplied reason="omitted">||</supplied> matvā dānaṃ daridrāṇāM
+					<lb n="7"/>mahā-phalam itīva yaḥ svayaṃ bhaya-daridr<choice><sic>ā</sic><corr>o</corr></choice> <supplied reason="omitted">'</supplied>pi śatrubhyo dād mahā-bhayaM<supplied reason="omitted">||</supplied>
+					<lb n="8"/>tuṅga-gaṅga-kulotsādī pallava-pralayānalaḥ svāryyake nṛpatau bhaktyā
+					<pb n="2verso"/>
+					<lb n="9"/>kārayitvā jinālayaM<supplied reason="omitted">||</supplied> śrī-vijaya-palāśikāyāM yāpan<choice><sic>i</sic><corr>ī</corr></choice>ya-nirgrantha-kūrcca
+					<!-- L9. The pdf looks a bit like reading palāśikrāyāM. -->
+					<lb n="10" break="no"/>kānāM sva-vaijayike aṣṭame vaiśākhe saṃvatsare kārttika-paurṇṇamāsyāM
+					<lb n="11"/>mātṛ-sarita ārabhya ā iṅgiṇī-saṅgamāT rāja-mānena tray<choice><sic>o</sic><corr>a</corr></choice><supplied reason="omitted">s</supplied> tri<choice><sic>ṅ</sic><corr>ṃ</corr></choice>śan-nivarttanaṃ
+					<lb n="12"/>śrī-vijaya-vaijayantī-nivāsī dattavāN bhagavadbhyo <supplied reason="omitted">'</supplied>rhadbhyaḥ<supplied reason="omitted">|</supplied> tatrājñāptiḥ
+					<pb n="3recto"/>
+					<lb n="13"/>dāmakīrtti-bhojakaḥ jiyantaś cāyuktakaḥ sarvvasyānuṣṭhātā iti<supplied reason="omitted">||</supplied> api ca
+					<lb n="14"/>uktaM<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā dattā</l>
+						<l>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā <lb n="15"/>bhūmiḥ</l>
+						<l>tasya tasya tadā phalaM</l>
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-dattā<supplied reason="omitted">ṃ</supplied> para-dattā<supplied reason="omitted">ṃ</supplied> vā<surplus>M</surplus></l>
+						<l>yo hareta vasu<lb n="16" break="no"/>ndharāM</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣṭi-varṣa-sahasrāṇi</l>
+						<l>kumbhīpāke sa pacyate</l>
+					</lg>
+				</lg>
+				<p>
+siddhir astu||
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bhitari Seal Legend of Kumāragupta II</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00055</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/>
+					<unclear>sar</unclear>v<unclear>v</unclear>a-rājocchettuhf pṛthivyām apratirathasya mahārāja-śrī-g<unclear>u</unclear>pta-prapaut<unclear>tr</unclear>asya mahārāja-śrī-ghaṭotkaca-pauttrasya ma<unclear>hā</unclear><lb break="no" n="2"/><unclear>rājā</unclear>dhir<unclear>ā</unclear>ja-śrī-candragupta-puttrasya licchav<unclear>i-dauhittras</unclear>ya ma<unclear>hāde</unclear>vyā<unclear>ṃ kumā</unclear>rad<unclear>e</unclear>vyām utpannasya mahārājādhirāja<lb n="3"/>ś<unclear>rī</unclear>-samudraguptasya puttras tat-parig<unclear>ṛ</unclear>h<unclear>ī</unclear>to ma<unclear>hāde</unclear>vyā<sic><unclear>n</unclear></sic> <unclear>da</unclear>t<unclear>t</unclear>ad<unclear>e</unclear>vy<unclear>ā</unclear>m utpannas svayaṃ c<unclear>ā</unclear>pratirathaf paramabhāga<lb break="no" n="4"/><unclear>vato mahā</unclear>r<unclear>ā</unclear>j<unclear>ā</unclear>dhirāja-śrī-candrag<unclear>u</unclear>p<unclear>t</unclear>a<unclear>s ta</unclear>sya p<unclear>u</unclear>t<unclear>tr</unclear>as tat-pād <unclear>ā</unclear>nud<unclear>dh</unclear>y<unclear>ā</unclear>to mahādevy<unclear>āṃ</unclear> dhr<unclear>u</unclear>vadevyām utpanno mah<unclear>ā</unclear>r<unclear>ā</unclear><lb break="no" n="5"/><unclear>jādhi</unclear>rāja-śrī-kumārag<unclear>u</unclear>ptas tasya puttras tat-pādānuddhyāto mahādevyām anantadevy<unclear>ā</unclear>m utpanno mahā<unclear>rā</unclear>
+					<!-- The end of l5 and the beginning of l6 are both indistinct. The character rā could be at either place. -->
+					<lb break="no" n="6"/><unclear>jā</unclear>dh<unclear>i</unclear>r<unclear>ā</unclear>ja-śrī-pur<unclear>u</unclear>g<unclear>u</unclear>p<unclear>t</unclear>as tasya puttras tat-pādānuddhy<unclear>ā</unclear>t<unclear>o</unclear> mahādev<unclear>y</unclear>ā<unclear>ṃ</unclear> śrī-can<unclear>dr</unclear>adevyām utpan<unclear>no</unclear> ma<unclear>hā</unclear>
+					<!-- Hoernle_1889 and Fleet_1890 read Puragupta instead of Purugupta. The reading puru may have been first proposed by #Agrawal_1940:60-61, who says that according to Hoernle, Cunningham had also read Puru on a coin (ref JASB 1894 p212, untraced). -->
+					<!-- Fleet_1890 reads the queen's name as vatsadevyām. Hoernle reads the same, but takes her name to be Śrīvatsadevī, while Fleet goes for an honorific śrī. -->
+					<lb break="no" n="7"/>r<unclear>ā</unclear>j<unclear>ā</unclear>dh<unclear>i</unclear>r<unclear>ā</unclear>ja-śrī-naras<unclear>i</unclear>ṃhaguptas tasya p<unclear>u</unclear>ttras tat-<unclear>p</unclear>ād-ā<unclear>nu</unclear>d<unclear>dh</unclear>y<unclear>ā</unclear>t<unclear>o</unclear> mah<unclear>ā</unclear>d<unclear>e</unclear>v<unclear>yāṃ</unclear> śrī-m<unclear>i</unclear>t<unclear>tr</unclear>a<unclear>de</unclear>
+					<!-- Fleet reads this queen's name śrī mahā..., conjecturing śrī-Mahālakṣmīdevī but can also conceive it as Mahādevidevī and plain Mahādevī. Hoernle's suggestion for this name is Śrīmatīdevī. Sircar (SI) conjectures śrīman-mitradevī. śrī-mittradevī, with the line break before vyām, is from Bhandarkar; Agrawala agrees. -->
+					<lb break="no" n="8"/>v<unclear>yā</unclear>m ut<unclear>p</unclear>annaf paramabh-<unclear>ā</unclear>gavato mah<unclear>ā</unclear>r<unclear>ā</unclear>j<unclear>ā</unclear>dh<unclear>i</unclear>r<unclear>ā</unclear>ja-śrī-kum<unclear>ā</unclear>rag<unclear>uptaḥ</unclear><supplied reason="omitted">||</supplied>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,26 @@
+[train] 144265 training inscriptions (17990 test ids strictly excluded)
+[cache] loaded n-gram counts from C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\cache\char_ngram.pkl
+[perplexity] 100 held-out inscriptions
+  order=3: held-out perplexity = 8.201
+  order=4: held-out perplexity = 5.706
+  order=5: held-out perplexity = 4.476
+  order=6: held-out perplexity = 3.956
+[restore] 1000 instances in 8.0s -> C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\baseline_restoration.csv
+
+=== Mean CER comparison: Aeneas (beam=1) vs char n-gram ===
+-- known gap --
+gap_size |     aeneas | char_ngram |    n
+       1 |     0.0005 |     0.0064 |  100
+       3 |     0.0072 |     0.0220 |  100
+       5 |     0.0147 |     0.0435 |  100
+      10 |     0.0399 |     0.0907 |  100
+      20 |     0.1211 |     0.1907 |  100
+-- unknown gap --
+gap_size |     aeneas | char_ngram |    n
+       1 |     0.0124 |     0.0139 |  100
+       3 |     0.0441 |     0.0275 |  100
+       5 |     0.0521 |     0.0447 |  100
+      10 |     0.0999 |     0.0986 |  100
+      20 |     0.1626 |     0.2173 |  100
+
+[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\restoration_comparison.csv

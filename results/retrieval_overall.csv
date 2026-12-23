@@ -1,0 +1,9 @@
+group,system,k,n_queries,mean_relevant_candidates,recall_at_k,hit_at_k,precision_at_k
+all,aeneas_embedding,1,100,3085.51,0.000253,0.24,0.24
+all,aeneas_embedding,5,100,3085.51,0.001329,0.6,0.286
+all,aeneas_embedding,10,100,3085.51,0.00229,0.63,0.277
+all,aeneas_embedding,20,100,3085.51,0.003731,0.71,0.263
+all,tfidf_char35,1,100,3085.51,0.000262,0.27,0.27
+all,tfidf_char35,5,100,3085.51,0.000909,0.47,0.216
+all,tfidf_char35,10,100,3085.51,0.001528,0.54,0.206
+all,tfidf_char35,20,100,3085.51,0.003116,0.65,0.2055

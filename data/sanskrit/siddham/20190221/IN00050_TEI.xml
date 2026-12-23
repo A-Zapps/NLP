@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Eran Pillar Inscription of Goparāja</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00050</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="margin">
+					<ab>
+						<lb n="margin.1"/> <unclear>si</unclear>ddha<unclear>ṃ</unclear><supplied reason="omitted">|</supplied>
+						<!-- Not noted in editions I've consulted, but I think siddham is written in letters above the first line. ddha is clear; sa is conspicuous but indistinct; there may be an anusvāra or a small subscript m after it. However, the "dha" part of what I see as ddha may in fact be the anusvāra of saṃvat written as a circle, and the sa is very unclear, so perhaps these are just random cracks in the stone. -->
+						<!-- A NOTE TO SELF: What if Goparāja was not a local ruler, but someone from Gwalior? Possibly ousted from there by Mihirakula? -->
+					</ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+						<g type="mangala"/><!-- The mangala symbol at the beginning seems to look like a bass clef or a mirrored C leaning to the right, with a serif at the top right and possibly a dot or some mark above. Editors transliterate it as oṃ. If I'm right that siddham is there in letters above the line, then oṃ is warranted. -->
+saṃvatsara-śate eka-navaty-uttare srāvaṇa-bahula-pakṣa-sap<unclear>t</unclear>amy<unclear>āṃ</unclear> <lb n="2"/>saṃvat <num value="191">100 90 1</num> śrāvaṇa ba di <num value="7">7</num>||
+						<!-- The punctuation sign, which Bhandarkar omits (a typographic error), is a double daṇḍa; the first of the pair has a hook at the top left. -->
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<unclear cert="low">śulakkha</unclear>-va<sic>ṅ</sic>śād utpanno</l><l><gap reason="illegible" quantity="2" unit="character"/> <lb n="3"/>rājeti viśrutaḥ
+								<!-- Bhandarkar, whom I follow here, reads the dynasty name as śulakkha and shows no uncertainty in his reading. He theorises (1981:353n6) that they may be identical to the Śūlikas mentioned as vanquished by Īśānavarman of the Maukhari dynasty. Fleet reads #(?la)kṣa (taking this somehow to mean bahulapakṣa), while Sircar reads ##kla. Agrawala does not hazard a decision. Neither do I except to note that the k in ligature is quite certain; the character before it looks more like sa or ma than la to me, and the one before that looks like a ligature beginning with pa. There may be original punctuation at the end of this line, consisting of a single daṇḍa. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+tasya puttro tivikkrānto</l><l>nāmnā rājātha mādhavaḥ||
+								<!-- rājātha in fact looks more like rājārthta or suchlike. -->
+								<!--I cannot make out the original punctuation at the end (what I see may be the "go" of goparāja or a double daṇḍa with a hook to the left; subsequent characters are illegible on the facsimile), but both Bhandarkar and Agrawala print the daṇḍas as original. --></l>
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+goparāja<unclear>ḥ</unclear> <lb n="4"/>sutas tasya</l><l>śrīmān vikhyāta-pauruṣaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+śarabharāja-dauhittraḥ</l><l>sva-va<sic>ṅ</sic>śa-tilako <supplied reason="undefined" cert="low">dbhutaḥ</supplied> <supplied reason="undefined">||</supplied>
+								<!-- for my dbhutaḥ at the end, Bhandarkar's conjecture is bhavad; Agrawala (following Fleet and perhaps Sircar too) offers dhunā. Neither seem very convincing to me based on the facsimile, and the first character looks very much like dbhu, though taḥ is not discernible. --></l>
+						</lg></lg>
+					<lg n="3" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="5"/>
+śrī-bhānugupto jagati pravīro</l>
+							<l>
+rājā mahān pārtha-samo <supplied reason="omitted">'</supplied>tiśūraḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+tenātha sārddha<sic>n</sic> tv iha gopar<unclear>ā</unclear>j<unclear>o</unclear></l>
+							<l>
+								<lb n="6"/>
+m<unclear>i</unclear>t<unclear>t</unclear>rānu<unclear>v</unclear><supplied reason="undefined">ṛ</supplied>t<unclear>t</unclear>yā <unclear>ca kilā</unclear>nuyā<unclear>ta</unclear>ḥ||
+								<!-- Bhandarkar reads m(ai)ttrān udaśyācakitānuyātaḥ (eager to see a battle against the Maitrakas). He translates "following (him) [#anuyātaḥ] without fear [#acakita], having overtaken the Maittras" and offers no explanation for the awkward phrasing or for tena sārdham anuyātaḥ, which I find unlikely. Agrawala (following Sircar) has mittrānu(gatyena) kilānuyātaḥ. Fleet's uninterpreted reading is mittrānuvatyāra kilānuyātaḥ. I'm far from sure about my reading, but if I'm right, it seems that Goparāja actually fought _against_ Bhānugupta, who pretended to join Goparāja as a friend then attacked him (though this is pretty awkward too, sārdham just does not fit). -->
+								<!-- The punctuation sign is a clear double daṇḍa with a hook at the top left. --></l>
+						</lg></lg>
+					<lg n="4" met="indravajrā">
+						<lg type="halfverse" n="ab">
+							<l>
+kṛtvā <supplied reason="undefined">ca</supplied> y<unclear>u</unclear>ddhaṃ sumahat-prak<unclear>ā</unclear>śaṃ</l>
+							<l>
+svarggaṃ gato divya-<unclear>v</unclear>ar<unclear cert="low">e</unclear><supplied reason="undefined">ndra-kalpaḥ|</supplied>
+								<!-- Agrawala (Sircar?) reads/restores narendrakalpam. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<lb n="7"/>
+bhaktānuraktā ca priyā ca kāntā
+								<!-- Note the metrical licence of reading ca as light in spite of following pr. Muta cum liquida, a rare case. Bhandarkar's editor (1981:353n4) says this is covered by "the rule prahare vā" (presumably a typo for prahre vā), which allows a vowel to remain short before pra and hra; he does not name his authority. --></l>
+							<l>
+bh<unclear>ā</unclear>r<unclear>yy</unclear>ā<unclear>va</unclear>lag<unclear>n</unclear>ānugatāg<unclear>n</unclear>i-r<unclear>ā</unclear>śi<unclear>M||</unclear><space quantity="1" unit="character"/><unclear><g type="closer"/></unclear>
+								<!-- Neither the final m nor the closing punctuation are clear in the facsimile. There may be an ornamental flower or box something after a space of one character. --></l>
+						</lg></lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

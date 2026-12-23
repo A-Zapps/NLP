@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Sonaguthi Stone Inscription of Sivadeva II</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02084</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">svasti kailāsa</supplied>-kūṭa-bhavanād ā <gap reason="illegible" precision="low" quantity="7" unit="character"/> vihita-guṇa <gap reason="illegible" precision="low" quantity="2" unit="character"/> sthi <gap reason="illegible" precision="low" quantity="1" unit="character"/> licchavi-kula-
+<lb n="2"/>ketur bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-pādānudhyātaḥ parama-bhaṭṭāraka-
+<lb n="3"/>mahārājādhirāja-śrī-śivadevaḥ <supplied reason="undefined">kuśalī</supplied> <gap reason="illegible" precision="low" quantity="4" unit="character"/> varttinyaḥ samadhikaraṇā <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="4"/>prasādopajīvi<unclear cert="low">nyās ca</unclear> yathā hi <gap reason="illegible" precision="low" quantity="5" unit="character"/> samājñāpayati viditam bhavatu bhavatāṃ <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="5"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> m aparimita-jalāśayo <unclear cert="low">ve</unclear>śatay<unclear cert="low">ā</unclear> #i <gap reason="illegible" precision="low" quantity="2" unit="character"/> yi <gap reason="illegible" precision="low" quantity="2" unit="character"/> pāñcālika <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> pajīvena vījñāpitair asmābhiś ca prasādānuvartibhir dharmādhikāra<supplied reason="undefined">tayā</supplied>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> <unclear cert="low">tā</unclear>ya #<unclear cert="low">o</unclear> brāhmaṇa-purassarāṇāṃś ca pāñcālikānāṃ prajām <gap reason="illegible" precision="low" quantity="3" unit="character"/> ni
+<lb n="8" break="no"/>mitta ājñā <gap reason="illegible" precision="low" quantity="1" unit="character"/> krama <gap reason="illegible" precision="low" quantity="2" unit="character"/> dhyāya-bhṛṅgāreśvara-deva-kula-sthitaye <gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">si</unclear>-tilamaka <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> pra <gap reason="illegible" precision="low" quantity="1" unit="character"/> te #ī yasmād iti tad-deva-kula <gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">āgu</unclear>las<unclear cert="low">yādi</unclear>-grāma
+<lb n="10"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> yū <gap reason="illegible" precision="low" quantity="4" unit="character"/> hī <gap reason="illegible" precision="low" quantity="2" unit="character"/> lī-tilamakas sa <gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">tāla</unclear>pa <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="11"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> bhṛṅgāreśvara-pāñcā <gap reason="illegible" precision="low" quantity="13" unit="character"/>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> m upabhogatvād <unclear cert="low">asmābhi</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/> ṇya <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="15" unit="character"/> rvasya <gap reason="illegible" precision="low" quantity="14" unit="character"/>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="10" unit="character"/> #i <gap reason="illegible" precision="low" quantity="1" unit="character"/> vyas te <supplied reason="omitted">'</supplied>pi <gap reason="illegible" precision="low" quantity="14" unit="character"/>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="8" unit="character"/> dvi <gap reason="illegible" precision="low" quantity="3" unit="character"/> rāṇāṃ <gap reason="illegible" precision="low" quantity="15" unit="character"/>
+<lb n="16"/><gap reason="illegible" precision="low" quantity="18" unit="character"/> pi <gap reason="illegible" precision="low" quantity="1" unit="character"/> kṛ <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="17"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> pra <gap reason="illegible" precision="low" quantity="1" unit="character"/> ma <gap reason="illegible" precision="low" quantity="2" unit="character"/> ni <gap reason="illegible" precision="low" quantity="10" unit="character"/>
+<lb n="18"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> pa <gap reason="illegible" precision="low" quantity="5" unit="character"/> yad aṇḍena ya <gap reason="illegible" precision="low" quantity="2" unit="character"/> śvi <gap reason="illegible" precision="low" quantity="1" unit="character"/> ta <gap reason="illegible" precision="low" quantity="3" unit="character"/> mi <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<!--L18. CHECK mi is blurred in Gnoli's ed., is it ml? -->
+<lb n="19"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> kartavyaḥ kārayitavyo vā ye tv imām ājñām <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="20"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> marṣayitavyā <gap reason="illegible" precision="low" quantity="2" unit="character"/> yu <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="21"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> purātana-rāja <gap reason="illegible" precision="low" quantity="1" unit="character"/> i <gap reason="illegible" precision="low" quantity="1" unit="character"/> ha <gap reason="illegible" precision="low" quantity="2" unit="character"/> i <gap reason="illegible" precision="low" quantity="1" unit="character"/> y *ya#i#is ta<unclear cert="low">m</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="22"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> śrūyate
+</p>
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>bahubhir vasudhā dattā</l>
+<l><supplied reason="undefined">rājabhiḥ</supplied> <lb n="23"/>sagarādibhiḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l><supplied reason="undefined">yasya yasya yadā bhūmis</supplied></l>
+<l>tasya tasya tadā <supplied reason="undefined">phalam||</supplied></l>
+</lg>
+</lg>
+<lg n="2" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>pūrva-dattāṃ <lb n="24"/>dvi-jātibhyo</l>
+<l><supplied reason="undefined">yatnād rakṣa yu</supplied>dhiṣṭhira|</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>mahīm mahībhūjaṃ śreṣṭha</l>
+<!--v2c. Is bhūjaṃ only a typo in Gnoli for bhujāṃ? CHECK -->
+<l>dānā<supplied reason="undefined">c chreyo</supplied> <supplied reason="omitted">'</supplied>nupālanaM||</l>
+</lg>
+</lg>
+<p>
+<lb n="25"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> svayam ājñā dūtakaś cātra rāja-putra-jayadevaḥ
+<lb n="26"/>saṃvaT <num value="125">100 <unclear cert="low">20</unclear> 5</num> bhādrapada-śukla
+</p>
+</div>
+</body>
+</text>
+</TEI>

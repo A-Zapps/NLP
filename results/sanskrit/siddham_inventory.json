@@ -1,0 +1,8129 @@
+{
+  "source_dir": "C:\\Users\\SAI SRIVATSAVA\\OneDrive\\Desktop\\potfolideo\\ancient-inscriptions\\data\\sanskrit\\siddham\\20190221",
+  "n_files": 427,
+  "edition_element_counts": {
+    "div": 652,
+    "p": 869,
+    "lb": 6409,
+    "unclear": 5259,
+    "gap": 2777,
+    "choice": 2290,
+    "lg": 3894,
+    "l": 4943,
+    "seg": 960,
+    "supplied": 4597,
+    "sic": 2919,
+    "corr": 2237,
+    "space": 631,
+    "num": 485,
+    "ab": 133,
+    "g": 91,
+    "milestone": 60,
+    "surplus": 503,
+    "pb": 455,
+    "add": 125,
+    "subst": 59,
+    "del": 81,
+    "damage": 6
+  },
+  "header_field_counts": {
+    "title": 427,
+    "idno": 427,
+    "repository": 427
+  },
+  "dummy_header_files": 427,
+  "per_file": [
+    {
+      "file": "IN00001_TEI.xml",
+      "idno": "IN00001",
+      "title": "Allahabad Praśasti of Samudragupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "lb": 33,
+        "unclear": 67,
+        "gap": 23,
+        "choice": 3,
+        "lg": 21,
+        "l": 28,
+        "seg": 13,
+        "supplied": 21,
+        "sic": 4,
+        "corr": 2,
+        "space": 2
+      },
+      "edition_chars": 4978
+    },
+    {
+      "file": "IN00002_TEI.xml",
+      "idno": "IN00002",
+      "title": "Eran Stone Inscription of Samudragupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 24,
+        "l": 32,
+        "lb": 28,
+        "gap": 30,
+        "seg": 25,
+        "num": 6,
+        "unclear": 5,
+        "supplied": 4,
+        "sic": 2,
+        "p": 1
+      },
+      "edition_chars": 1718
+    },
+    {
+      "file": "IN00003_TEI.xml",
+      "idno": "IN00003",
+      "title": "Nalanda Grant of Samudragupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 13,
+        "g": 2,
+        "p": 3,
+        "supplied": 14,
+        "unclear": 41,
+        "gap": 2,
+        "choice": 3,
+        "sic": 1,
+        "corr": 1,
+        "space": 3,
+        "num": 2
+      },
+      "edition_chars": 1424
+    },
+    {
+      "file": "IN00004_TEI.xml",
+      "idno": "IN00004",
+      "title": "Gaya Grant of Samudragupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 20,
+        "gap": 5,
+        "unclear": 5,
+        "g": 1,
+        "choice": 4,
+        "sic": 5,
+        "corr": 4,
+        "supplied": 7,
+        "num": 2
+      },
+      "edition_chars": 1372
+    },
+    {
+      "file": "IN00005_TEI.xml",
+      "idno": "IN00005",
+      "title": "Vidisha Inscription of Rāmagupta on the Image of Candraprabha",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4
+      },
+      "edition_chars": 281
+    },
+    {
+      "file": "IN00006_TEI.xml",
+      "idno": "IN00006",
+      "title": "Vidisha Inscription of Rāmagupta on the Image of Puspadanta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "unclear": 4,
+        "gap": 2
+      },
+      "edition_chars": 210
+    },
+    {
+      "file": "IN00007_TEI.xml",
+      "idno": "IN00007",
+      "title": "Vidisha Inscription of Rāmagupta on the Image of Padmaprabha",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "unclear": 9,
+        "supplied": 3,
+        "gap": 3
+      },
+      "edition_chars": 144
+    },
+    {
+      "file": "IN00008_TEI.xml",
+      "idno": "IN00008",
+      "title": "Mathura Lakulīśa Pilaster Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "lb": 17,
+        "supplied": 7,
+        "unclear": 24,
+        "gap": 3,
+        "num": 1,
+        "sic": 2,
+        "choice": 1,
+        "corr": 1
+      },
+      "edition_chars": 1060
+    },
+    {
+      "file": "IN00009_TEI.xml",
+      "idno": "IN00009",
+      "title": "Udayagiri Cave 6 Inscription of the Time of Candragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "num": 1,
+        "sic": 2,
+        "unclear": 6,
+        "supplied": 2,
+        "gap": 1
+      },
+      "edition_chars": 288
+    },
+    {
+      "file": "IN00010_TEI.xml",
+      "idno": "IN00010",
+      "title": "Gadhwa Donation 1 of the Time of Candragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 9,
+        "supplied": 9,
+        "gap": 6,
+        "unclear": 4,
+        "sic": 2,
+        "choice": 1,
+        "corr": 1,
+        "num": 1
+      },
+      "edition_chars": 400
+    },
+    {
+      "file": "IN00011_TEI.xml",
+      "idno": "IN00011",
+      "title": "Gadhwa Donation 2 of the Time of Candragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 8,
+        "supplied": 7,
+        "num": 2,
+        "gap": 6,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "unclear": 2
+      },
+      "edition_chars": 394
+    },
+    {
+      "file": "IN00012_TEI.xml",
+      "idno": "IN00012",
+      "title": "Sanchi Rail Inscription of the Time of Candragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 12,
+        "unclear": 8,
+        "p": 3,
+        "supplied": 9,
+        "gap": 3,
+        "sic": 2,
+        "choice": 1,
+        "corr": 1,
+        "num": 2
+      },
+      "edition_chars": 1159
+    },
+    {
+      "file": "IN00013_TEI.xml",
+      "idno": "IN00013",
+      "title": "Mathura Stone Inscription of Candragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 12,
+        "gap": 2,
+        "supplied": 27
+      },
+      "edition_chars": 599
+    },
+    {
+      "file": "IN00014_TEI.xml",
+      "idno": "IN00014",
+      "title": "Udayagiri Cave 8 Inscription of the Time of Candragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 6,
+        "lg": 15,
+        "l": 20,
+        "unclear": 10,
+        "supplied": 6,
+        "seg": 6,
+        "gap": 6,
+        "num": 5
+      },
+      "edition_chars": 742
+    },
+    {
+      "file": "IN00015_TEI.xml",
+      "idno": "IN00015",
+      "title": "Mehrauli Iron Pillar Inscription of Candra",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 9,
+        "l": 12,
+        "lb": 6,
+        "unclear": 1,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2
+      },
+      "edition_chars": 904
+    },
+    {
+      "file": "IN00016_TEI.xml",
+      "idno": "IN00016",
+      "title": "Basarh Seal Legend of Dhruvasvāminī",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "supplied": 10,
+        "unclear": 2
+      },
+      "edition_chars": 138
+    },
+    {
+      "file": "IN00017_TEI.xml",
+      "idno": "IN00017",
+      "title": "Mandsaur Stone Inscription of Naravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 14,
+        "milestone": 2,
+        "unclear": 21,
+        "lg": 63,
+        "l": 84,
+        "sic": 7,
+        "choice": 2,
+        "corr": 2,
+        "supplied": 7,
+        "seg": 23,
+        "gap": 23
+      },
+      "edition_chars": 2525
+    },
+    {
+      "file": "IN00018_TEI.xml",
+      "idno": "IN00018",
+      "title": "Bihar Kotra Stone Inscription of Naravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 6,
+        "supplied": 7,
+        "surplus": 1,
+        "sic": 3
+      },
+      "edition_chars": 347
+    },
+    {
+      "file": "IN00019_TEI.xml",
+      "idno": "IN00019",
+      "title": "Bilsad Stone Pillar Inscription of the time of Kumāragupta I: primary (north column)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 13,
+        "gap": 8,
+        "supplied": 9,
+        "unclear": 31,
+        "sic": 3,
+        "choice": 1,
+        "corr": 1,
+        "lg": 6,
+        "l": 8,
+        "seg": 5
+      },
+      "edition_chars": 1723
+    },
+    {
+      "file": "IN00020_TEI.xml",
+      "idno": "IN00020",
+      "title": "Bilsad Stone Pillar Inscription of the time of Kumāragupta I: duplicate (south column)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 16,
+        "gap": 23,
+        "lg": 6,
+        "l": 8,
+        "unclear": 1
+      },
+      "edition_chars": 409
+    },
+    {
+      "file": "IN00021_TEI.xml",
+      "idno": "IN00021",
+      "title": "Gadhwa Donation 3 of the Time of Kumāragupta I, GE 98",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 9,
+        "supplied": 10,
+        "unclear": 12,
+        "num": 1,
+        "gap": 12,
+        "choice": 1
+      },
+      "edition_chars": 416
+    },
+    {
+      "file": "IN00022_TEI.xml",
+      "idno": "IN00022",
+      "title": "Mathura Jaina Image Inscription of the time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 2,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "supplied": 10,
+        "num": 2,
+        "unclear": 11
+      },
+      "edition_chars": 387
+    },
+    {
+      "file": "IN00023_TEI.xml",
+      "idno": "IN00023",
+      "title": "Dhanaidaha Charter of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "lb": 17,
+        "supplied": 16,
+        "gap": 18,
+        "sic": 3,
+        "unclear": 30,
+        "choice": 2,
+        "corr": 2,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 1666
+    },
+    {
+      "file": "IN00024_TEI.xml",
+      "idno": "IN00024",
+      "title": "Tumain Stone Inscription of Harideva and Brothers",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "lb": 7,
+        "gap": 25,
+        "lg": 33,
+        "l": 44,
+        "supplied": 6,
+        "seg": 20,
+        "unclear": 14,
+        "choice": 5,
+        "sic": 7,
+        "corr": 5,
+        "space": 1
+      },
+      "edition_chars": 1936
+    },
+    {
+      "file": "IN00025_TEI.xml",
+      "idno": "IN00025",
+      "title": "Karamdanda Liṅga of the Reign of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 11,
+        "unclear": 13,
+        "supplied": 8,
+        "choice": 4,
+        "sic": 4,
+        "corr": 3,
+        "gap": 2
+      },
+      "edition_chars": 834
+    },
+    {
+      "file": "IN00026_TEI.xml",
+      "idno": "IN00026",
+      "title": "Damodarpur Charter 1 (GE 124) of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 13,
+        "sic": 19,
+        "num": 2,
+        "unclear": 5,
+        "choice": 7,
+        "corr": 7,
+        "supplied": 9,
+        "lg": 4,
+        "l": 4
+      },
+      "edition_chars": 1080
+    },
+    {
+      "file": "IN00027_TEI.xml",
+      "idno": "IN00027",
+      "title": "Mathura Buddha Image Inscription of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "gap": 3,
+        "supplied": 5,
+        "unclear": 12,
+        "num": 2,
+        "space": 1,
+        "sic": 1
+      },
+      "edition_chars": 239
+    },
+    {
+      "file": "IN00028_TEI.xml",
+      "idno": "IN00028",
+      "title": "Damodarpur Charter 2 (GE 128) of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 2,
+        "lb": 13,
+        "supplied": 9,
+        "num": 2,
+        "unclear": 40,
+        "sic": 7,
+        "gap": 1,
+        "choice": 4,
+        "corr": 3,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1205
+    },
+    {
+      "file": "IN00029_TEI.xml",
+      "idno": "IN00029",
+      "title": "Mankuwar Buddha Image Inscription of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "g": 1,
+        "supplied": 2,
+        "num": 2,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 257
+    },
+    {
+      "file": "IN00030_TEI.xml",
+      "idno": "IN00030",
+      "title": "Gadhwa Donation 4 of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "lb": 9,
+        "unclear": 10,
+        "supplied": 9,
+        "gap": 9,
+        "num": 2,
+        "sic": 1
+      },
+      "edition_chars": 410
+    },
+    {
+      "file": "IN00031_TEI.xml",
+      "idno": "IN00031",
+      "title": "Basarh Seal Legend of Ghaṭotkacagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "unclear": 3
+      },
+      "edition_chars": 54
+    },
+    {
+      "file": "IN00032_TEI.xml",
+      "idno": "IN00032",
+      "title": "Junagadh Rock Inscription 1 of the Time of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 23,
+        "g": 1,
+        "unclear": 59,
+        "supplied": 11,
+        "lg": 117,
+        "l": 154,
+        "sic": 11,
+        "choice": 6,
+        "corr": 6,
+        "surplus": 1,
+        "seg": 11,
+        "gap": 11
+      },
+      "edition_chars": 7354
+    },
+    {
+      "file": "IN00033_TEI.xml",
+      "idno": "IN00033",
+      "title": "Junagadh Rock Inscription 2 of the Time of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 24,
+        "l": 30,
+        "lb": 6,
+        "sic": 1,
+        "unclear": 3,
+        "seg": 17,
+        "gap": 18,
+        "supplied": 1
+      },
+      "edition_chars": 1158
+    },
+    {
+      "file": "IN00034_TEI.xml",
+      "idno": "IN00034",
+      "title": "Kahaum Pillar Inscription of the Time of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 13,
+        "unclear": 2,
+        "lg": 9,
+        "l": 12,
+        "sic": 4,
+        "supplied": 1,
+        "choice": 2,
+        "corr": 2
+      },
+      "edition_chars": 1145
+    },
+    {
+      "file": "IN00035_TEI.xml",
+      "idno": "IN00035",
+      "title": "Indor Charter of the Time of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 12,
+        "supplied": 6,
+        "lg": 6,
+        "l": 8,
+        "sic": 9,
+        "unclear": 1,
+        "choice": 4,
+        "corr": 4,
+        "surplus": 4,
+        "num": 1
+      },
+      "edition_chars": 1464
+    },
+    {
+      "file": "IN00036_TEI.xml",
+      "idno": "IN00036",
+      "title": "Bhitari Pillar Inscription of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 20,
+        "unclear": 73,
+        "supplied": 7,
+        "p": 2,
+        "sic": 5,
+        "lg": 36,
+        "l": 48,
+        "choice": 1,
+        "corr": 1,
+        "seg": 8,
+        "gap": 8
+      },
+      "edition_chars": 3225
+    },
+    {
+      "file": "IN00037_TEI.xml",
+      "idno": "IN00037",
+      "title": "Supia Pillar Inscription of the Time of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 17,
+        "unclear": 34,
+        "supplied": 16,
+        "sic": 8,
+        "choice": 6,
+        "corr": 6,
+        "gap": 1
+      },
+      "edition_chars": 735
+    },
+    {
+      "file": "IN00038_TEI.xml",
+      "idno": "IN00038",
+      "title": "Nalanda Seal Legend of Vainyagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "gap": 8,
+        "unclear": 7,
+        "supplied": 3
+      },
+      "edition_chars": 264
+    },
+    {
+      "file": "IN00039_TEI.xml",
+      "idno": "IN00039",
+      "title": "Sarnath Buddha Image Inscription of the Time of Kumāragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 4,
+        "unclear": 11,
+        "supplied": 2,
+        "lg": 9,
+        "l": 6,
+        "sic": 1,
+        "gap": 1
+      },
+      "edition_chars": 567
+    },
+    {
+      "file": "IN00040_TEI.xml",
+      "idno": "IN00040",
+      "title": "Mandsaur Stone Inscription of the Silk Weavers",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 24,
+        "supplied": 25,
+        "lg": 132,
+        "l": 160,
+        "unclear": 92,
+        "sic": 14,
+        "choice": 3,
+        "corr": 3
+      },
+      "edition_chars": 8958
+    },
+    {
+      "file": "IN00041_TEI.xml",
+      "idno": "IN00041",
+      "title": "Sarnath Buddha Image Inscription 1 of the Time of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 12,
+        "l": 16,
+        "lb": 3,
+        "unclear": 9,
+        "supplied": 9
+      },
+      "edition_chars": 580
+    },
+    {
+      "file": "IN00042_TEI.xml",
+      "idno": "IN00042",
+      "title": "Sarnath Buddha Image Inscription 2 of the Time of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 12,
+        "l": 16,
+        "lb": 4,
+        "milestone": 6,
+        "unclear": 17,
+        "supplied": 8
+      },
+      "edition_chars": 581
+    },
+    {
+      "file": "IN00043_TEI.xml",
+      "idno": "IN00043",
+      "title": "Varanasi Stone Pillar Inscription of the Time of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "unclear": 7,
+        "num": 2,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "supplied": 3
+      },
+      "edition_chars": 205
+    },
+    {
+      "file": "IN00044_TEI.xml",
+      "idno": "IN00044",
+      "title": "Damodarpur Charter 1 (GE 163) of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 13,
+        "supplied": 16,
+        "num": 2,
+        "unclear": 23,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "add": 1,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 1757
+    },
+    {
+      "file": "IN00045_TEI.xml",
+      "idno": "IN00045",
+      "title": "Eran Pillar Inscription of the time of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 9,
+        "l": 6,
+        "lb": 9,
+        "unclear": 12,
+        "supplied": 4,
+        "p": 3,
+        "num": 1,
+        "surplus": 2,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 1242
+    },
+    {
+      "file": "IN00046_TEI.xml",
+      "idno": "IN00046",
+      "title": "Damodarpur Charter 2 of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 19,
+        "gap": 6,
+        "p": 3,
+        "pb": 2,
+        "num": 1,
+        "unclear": 47,
+        "supplied": 18,
+        "sic": 6,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 1962
+    },
+    {
+      "file": "IN00047_TEI.xml",
+      "idno": "IN00047",
+      "title": "Bihar Sharif Pillar Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 30,
+        "l": 40,
+        "lb": 13,
+        "seg": 29,
+        "gap": 37,
+        "unclear": 13,
+        "sic": 3,
+        "supplied": 3,
+        "p": 1,
+        "num": 2
+      },
+      "edition_chars": 1498
+    },
+    {
+      "file": "IN00048_TEI.xml",
+      "idno": "IN00048",
+      "title": "Bihar Sharif Pillar Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 20,
+        "gap": 15,
+        "supplied": 18,
+        "sic": 1,
+        "unclear": 9
+      },
+      "edition_chars": 1282
+    },
+    {
+      "file": "IN00049_TEI.xml",
+      "idno": "IN00049",
+      "title": "Nalanda Seal Legend of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 16,
+        "unclear": 20,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 754
+    },
+    {
+      "file": "IN00050_TEI.xml",
+      "idno": "IN00050",
+      "title": "Eran Pillar Inscription of Goparāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 8,
+        "unclear": 26,
+        "supplied": 7,
+        "p": 1,
+        "g": 2,
+        "num": 2,
+        "lg": 12,
+        "l": 16,
+        "sic": 3,
+        "gap": 1,
+        "space": 1
+      },
+      "edition_chars": 938
+    },
+    {
+      "file": "IN00051_TEI.xml",
+      "idno": "IN00051",
+      "title": "Nalanda Seal Legend 1 of Narasiṃhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 23,
+        "unclear": 48,
+        "sic": 2
+      },
+      "edition_chars": 725
+    },
+    {
+      "file": "IN00052_TEI.xml",
+      "idno": "IN00052",
+      "title": "Nalanda Seal Legend 2 of Narasiṃhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 9,
+        "unclear": 19,
+        "sic": 2
+      },
+      "edition_chars": 732
+    },
+    {
+      "file": "IN00053_TEI.xml",
+      "idno": "IN00053",
+      "title": "Nalanda Seal Legend 1 of Kumāragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "unclear": 28,
+        "sic": 1,
+        "supplied": 1
+      },
+      "edition_chars": 813
+    },
+    {
+      "file": "IN00054_TEI.xml",
+      "idno": "IN00054",
+      "title": "Nalanda Seal Legend 2 of Kumāragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 4,
+        "unclear": 25,
+        "sic": 1
+      },
+      "edition_chars": 834
+    },
+    {
+      "file": "IN00055_TEI.xml",
+      "idno": "IN00055",
+      "title": "Bhitari Seal Legend of Kumāragupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "unclear": 80,
+        "sic": 1,
+        "supplied": 1
+      },
+      "edition_chars": 864
+    },
+    {
+      "file": "IN00056_TEI.xml",
+      "idno": "IN00056",
+      "title": "Damodarpur Charter of Xgupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 23,
+        "unclear": 35,
+        "supplied": 20,
+        "p": 4,
+        "pb": 2,
+        "num": 2,
+        "choice": 2,
+        "sic": 8,
+        "corr": 1,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 2378
+    },
+    {
+      "file": "IN00057_TEI.xml",
+      "idno": "IN00057",
+      "title": "Nalanda Seal Legend of Viṣṇugupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "gap": 5,
+        "unclear": 7,
+        "supplied": 8
+      },
+      "edition_chars": 267
+    },
+    {
+      "file": "IN00058_TEI.xml",
+      "idno": "IN00058",
+      "title": "Gadhwa Donation 5 Possibly of the Time of Kumāragupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 14,
+        "gap": 15,
+        "supplied": 14,
+        "unclear": 10,
+        "num": 1
+      },
+      "edition_chars": 403
+    },
+    {
+      "file": "IN00059_TEI.xml",
+      "idno": "IN00059",
+      "title": "Gadhwa Donation 6",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 13,
+        "unclear": 7,
+        "gap": 6,
+        "sic": 1,
+        "num": 3
+      },
+      "edition_chars": 358
+    },
+    {
+      "file": "IN00060_TEI.xml",
+      "idno": "IN00060",
+      "title": "Udayagiri Jaina Cave Inscription of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 1,
+        "lg": 15,
+        "l": 20,
+        "unclear": 3
+      },
+      "edition_chars": 980
+    },
+    {
+      "file": "IN00061_TEI.xml",
+      "idno": "IN00061",
+      "title": "Baigram Charter of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 2,
+        "lb": 25,
+        "supplied": 22,
+        "choice": 13,
+        "sic": 16,
+        "corr": 13,
+        "space": 13,
+        "unclear": 5,
+        "num": 4,
+        "lg": 9,
+        "l": 12,
+        "surplus": 1
+      },
+      "edition_chars": 2745
+    },
+    {
+      "file": "IN00062_TEI.xml",
+      "idno": "IN00062",
+      "title": "Jagadispur Charter of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 6,
+        "pb": 2,
+        "lb": 29,
+        "supplied": 39,
+        "unclear": 23,
+        "add": 2,
+        "choice": 10,
+        "sic": 21,
+        "corr": 10,
+        "surplus": 3,
+        "gap": 1,
+        "lg": 12,
+        "l": 16,
+        "num": 2
+      },
+      "edition_chars": 3290
+    },
+    {
+      "file": "IN00063_TEI.xml",
+      "idno": "IN00063",
+      "title": "Gadhwa Inscription of GE 148",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 4,
+        "gap": 7,
+        "sic": 6,
+        "unclear": 8,
+        "supplied": 2
+      },
+      "edition_chars": 458
+    },
+    {
+      "file": "IN00064_TEI.xml",
+      "idno": "IN00064",
+      "title": "Mandsaur Inscription of Dattabhaṭa",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 15,
+        "supplied": 11,
+        "lg": 54,
+        "l": 72,
+        "unclear": 17,
+        "choice": 4,
+        "sic": 5,
+        "corr": 4,
+        "surplus": 1
+      },
+      "edition_chars": 3368
+    },
+    {
+      "file": "IN00065_TEI.xml",
+      "idno": "IN00065",
+      "title": "Paharpur Charter of the Time of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 2,
+        "lb": 25,
+        "supplied": 21,
+        "unclear": 9,
+        "choice": 2,
+        "sic": 8,
+        "corr": 1,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "damage": 6,
+        "num": 4,
+        "lg": 15,
+        "l": 20
+      },
+      "edition_chars": 3419
+    },
+    {
+      "file": "IN00066_TEI.xml",
+      "idno": "IN00066",
+      "title": "Mathura Pedestal Inscription of the Time of Budhagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "unclear": 21,
+        "lg": 15,
+        "l": 10,
+        "gap": 1,
+        "supplied": 4,
+        "sic": 6,
+        "choice": 4,
+        "corr": 4,
+        "space": 1,
+        "add": 1
+      },
+      "edition_chars": 829
+    },
+    {
+      "file": "IN00067_TEI.xml",
+      "idno": "IN00067",
+      "title": "Shankarpur Charter of Harivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 10,
+        "g": 1,
+        "choice": 8,
+        "sic": 9,
+        "corr": 8,
+        "supplied": 9,
+        "unclear": 22,
+        "gap": 3,
+        "lg": 6,
+        "l": 8,
+        "space": 1
+      },
+      "edition_chars": 1071
+    },
+    {
+      "file": "IN00068_TEI.xml",
+      "idno": "IN00068",
+      "title": "Bhitari Inscription of the Time of Budhagupta, Front",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 6,
+        "milestone": 12,
+        "gap": 3,
+        "unclear": 9,
+        "num": 1,
+        "supplied": 3
+      },
+      "edition_chars": 273
+    },
+    {
+      "file": "IN00069_TEI.xml",
+      "idno": "IN00069",
+      "title": "Bhitari Inscription of the Time of Budhagupta, Side",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 6,
+        "unclear": 1,
+        "gap": 7
+      },
+      "edition_chars": 121
+    },
+    {
+      "file": "IN00070_TEI.xml",
+      "idno": "IN00070",
+      "title": "Gunaighar Charter of Vainyagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 32,
+        "unclear": 27,
+        "p": 12,
+        "pb": 2,
+        "supplied": 47,
+        "gap": 5,
+        "sic": 8,
+        "lg": 9,
+        "l": 12,
+        "choice": 2,
+        "corr": 1,
+        "num": 2
+      },
+      "edition_chars": 4066
+    },
+    {
+      "file": "IN00071_TEI.xml",
+      "idno": "IN00071",
+      "title": "Sarnath Inscription of Prakaṭāditya",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "lb": 16,
+        "unclear": 42,
+        "gap": 64,
+        "supplied": 15,
+        "lg": 33,
+        "l": 28,
+        "seg": 10
+      },
+      "edition_chars": 1865
+    },
+    {
+      "file": "IN00072_TEI.xml",
+      "idno": "IN00072",
+      "title": "Bhitari Fragmentary Inscription of GE 221",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "gap": 10,
+        "num": 1,
+        "unclear": 6,
+        "supplied": 1
+      },
+      "edition_chars": 140
+    },
+    {
+      "file": "IN00073_TEI.xml",
+      "idno": "IN00073",
+      "title": "Govindnagar Buddha Image Inscription of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 4,
+        "g": 1,
+        "p": 1,
+        "num": 2,
+        "supplied": 7,
+        "surplus": 2,
+        "sic": 2,
+        "unclear": 2
+      },
+      "edition_chars": 404
+    },
+    {
+      "file": "IN00074_TEI.xml",
+      "idno": "IN00074",
+      "title": "Kalaikuri-Sultanpur Plate of the Time of Kumāragupta I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 2,
+        "lb": 34,
+        "supplied": 40,
+        "unclear": 76,
+        "sic": 16,
+        "gap": 7,
+        "num": 4,
+        "lg": 15,
+        "l": 20,
+        "choice": 1,
+        "corr": 1,
+        "del": 1,
+        "space": 2
+      },
+      "edition_chars": 4222
+    },
+    {
+      "file": "IN00075_TEI.xml",
+      "idno": "IN00075",
+      "title": "Sanchi Pillar Inscription of GE 131",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 12,
+        "unclear": 5,
+        "p": 2,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "supplied": 7,
+        "num": 2
+      },
+      "edition_chars": 869
+    },
+    {
+      "file": "IN00076_TEI.xml",
+      "idno": "IN00076",
+      "title": "Gangdhar Inscription of Mayūrākṣaka",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 75,
+        "l": 100,
+        "lb": 41,
+        "seg": 22,
+        "gap": 22,
+        "unclear": 102,
+        "supplied": 67,
+        "choice": 17,
+        "sic": 30,
+        "corr": 16,
+        "surplus": 3,
+        "p": 1
+      },
+      "edition_chars": 5577
+    },
+    {
+      "file": "IN00077_TEI.xml",
+      "idno": "IN00077",
+      "title": "Khoh Charter 1 of Hastin, year 156",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 23,
+        "p": 4,
+        "pb": 2,
+        "supplied": 11,
+        "surplus": 6,
+        "sic": 14,
+        "choice": 3,
+        "corr": 3,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 1715
+    },
+    {
+      "file": "IN00078_TEI.xml",
+      "idno": "IN00078",
+      "title": "Khoh Charter 2 of Hastin, year 163",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 31,
+        "p": 4,
+        "pb": 3,
+        "supplied": 24,
+        "space": 3,
+        "sic": 39,
+        "unclear": 15,
+        "choice": 23,
+        "corr": 23,
+        "subst": 3,
+        "del": 3,
+        "add": 3,
+        "gap": 1,
+        "lg": 12,
+        "l": 16,
+        "surplus": 4
+      },
+      "edition_chars": 2616
+    },
+    {
+      "file": "IN00079_TEI.xml",
+      "idno": "IN00079",
+      "title": "Majhgawam Charter of Hastin, year 191",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 22,
+        "sic": 9,
+        "p": 4,
+        "pb": 2,
+        "supplied": 13,
+        "space": 3,
+        "unclear": 2,
+        "choice": 3,
+        "corr": 3,
+        "lg": 15,
+        "l": 20,
+        "num": 2
+      },
+      "edition_chars": 2245
+    },
+    {
+      "file": "IN00080_TEI.xml",
+      "idno": "IN00080",
+      "title": "Bhumara Pillar Inscription of Hastin and Śarvanātha",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 9,
+        "supplied": 3,
+        "unclear": 1,
+        "sic": 2,
+        "num": 1
+      },
+      "edition_chars": 262
+    },
+    {
+      "file": "IN00081_TEI.xml",
+      "idno": "IN00081",
+      "title": "Khoh Charter of Saṃkṣobha, year 209",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 25,
+        "gap": 1,
+        "p": 4,
+        "pb": 2,
+        "g": 1,
+        "supplied": 12,
+        "space": 4,
+        "unclear": 15,
+        "choice": 10,
+        "sic": 16,
+        "corr": 9,
+        "subst": 1,
+        "del": 1,
+        "add": 2,
+        "surplus": 2,
+        "lg": 12,
+        "l": 16,
+        "num": 1
+      },
+      "edition_chars": 2376
+    },
+    {
+      "file": "IN00082_TEI.xml",
+      "idno": "IN00082",
+      "title": "Karitalai Charter of Jayanātha, year 174",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 2,
+        "lb": 25,
+        "g": 1,
+        "supplied": 12,
+        "space": 3,
+        "unclear": 14,
+        "choice": 7,
+        "sic": 12,
+        "corr": 7,
+        "lg": 18,
+        "l": 24,
+        "num": 2
+      },
+      "edition_chars": 2178
+    },
+    {
+      "file": "IN00083_TEI.xml",
+      "idno": "IN00083",
+      "title": "Khoh Charter of Jayanātha, year 177",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 2,
+        "lb": 26,
+        "supplied": 20,
+        "space": 3,
+        "unclear": 16,
+        "choice": 11,
+        "sic": 16,
+        "corr": 11,
+        "lg": 15,
+        "l": 20,
+        "surplus": 2
+      },
+      "edition_chars": 2630
+    },
+    {
+      "file": "IN00084_TEI.xml",
+      "idno": "IN00084",
+      "title": "Khoh Charter 1 of Śarvanātha, year 193",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 34,
+        "unclear": 6,
+        "p": 4,
+        "pb": 2,
+        "g": 1,
+        "supplied": 19,
+        "sic": 23,
+        "space": 13,
+        "choice": 9,
+        "corr": 9,
+        "add": 1,
+        "lg": 15,
+        "l": 20
+      },
+      "edition_chars": 2693
+    },
+    {
+      "file": "IN00085_TEI.xml",
+      "idno": "IN00085",
+      "title": "Khoh Deleted Charter of Śarvanātha",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 16,
+        "supplied": 10,
+        "gap": 9
+      },
+      "edition_chars": 641
+    },
+    {
+      "file": "IN00086_TEI.xml",
+      "idno": "IN00086",
+      "title": "Khoh Initial Charter Fragment of Śarvanātha",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 16,
+        "g": 1,
+        "supplied": 11,
+        "sic": 18,
+        "space": 2,
+        "unclear": 7,
+        "choice": 12,
+        "corr": 12
+      },
+      "edition_chars": 1298
+    },
+    {
+      "file": "IN00087_TEI.xml",
+      "idno": "IN00087",
+      "title": "Khoh Final Charter Fragment of Śarvanātha, year 197",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 13,
+        "supplied": 10,
+        "surplus": 1,
+        "sic": 9,
+        "space": 3,
+        "lg": 15,
+        "l": 20,
+        "choice": 4,
+        "corr": 4,
+        "unclear": 4
+      },
+      "edition_chars": 1207
+    },
+    {
+      "file": "IN00088_TEI.xml",
+      "idno": "IN00088",
+      "title": "Khoh Charter 2 of Śarvanātha, year 214",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 2,
+        "lb": 29,
+        "g": 1,
+        "supplied": 27,
+        "unclear": 5,
+        "space": 3,
+        "choice": 17,
+        "sic": 21,
+        "corr": 17,
+        "lg": 18,
+        "l": 24
+      },
+      "edition_chars": 2552
+    },
+    {
+      "file": "IN00089_TEI.xml",
+      "idno": "IN00089",
+      "title": "Sohawal Charter of Śarvanātha, year 191",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 3,
+        "lb": 35,
+        "g": 1,
+        "supplied": 19,
+        "sic": 15,
+        "unclear": 9,
+        "space": 5,
+        "choice": 5,
+        "corr": 5,
+        "lg": 15,
+        "l": 20
+      },
+      "edition_chars": 2799
+    },
+    {
+      "file": "IN00090_TEI.xml",
+      "idno": "IN00090",
+      "title": "Betul Charter of Saṃkṣobha, year 199",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 2,
+        "lb": 29,
+        "g": 1,
+        "supplied": 11,
+        "space": 2,
+        "choice": 8,
+        "sic": 16,
+        "corr": 8,
+        "unclear": 7,
+        "lg": 12,
+        "l": 16,
+        "num": 2
+      },
+      "edition_chars": 2271
+    },
+    {
+      "file": "IN00091_TEI.xml",
+      "idno": "IN00091",
+      "title": "Jabalpur Charter of Hastin, year 170",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 24,
+        "g": 1,
+        "supplied": 15,
+        "space": 2,
+        "surplus": 1,
+        "sic": 9,
+        "unclear": 35,
+        "lg": 9,
+        "l": 12,
+        "choice": 4,
+        "corr": 4
+      },
+      "edition_chars": 2132
+    },
+    {
+      "file": "IN00092_TEI.xml",
+      "idno": "IN00092",
+      "title": "Navagrama Fragmentary Charter of Hastin, year 198",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 14,
+        "g": 1,
+        "supplied": 19,
+        "space": 1,
+        "gap": 7,
+        "unclear": 3,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 1157
+    },
+    {
+      "file": "IN00093_TEI.xml",
+      "idno": "IN00093",
+      "title": "Katni Charter of Jayanātha, year 182",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 8,
+        "pb": 3,
+        "lb": 39,
+        "g": 1,
+        "supplied": 18,
+        "sic": 40,
+        "space": 15,
+        "choice": 6,
+        "corr": 6,
+        "subst": 1,
+        "del": 1,
+        "unclear": 15,
+        "add": 3,
+        "num": 2,
+        "surplus": 1,
+        "lg": 15,
+        "l": 20
+      },
+      "edition_chars": 3324
+    },
+    {
+      "file": "IN00094_TEI.xml",
+      "idno": "IN00094",
+      "title": "Sondhni Pillar Inscription of Yaśodharman, Primary Copy",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 27,
+        "l": 36,
+        "lb": 9,
+        "unclear": 10,
+        "sic": 5,
+        "supplied": 4,
+        "choice": 1,
+        "corr": 1,
+        "p": 1
+      },
+      "edition_chars": 2570
+    },
+    {
+      "file": "IN00095_TEI.xml",
+      "idno": "IN00095",
+      "title": "Sondhni Pillar Inscription of Yaśodharman, Secondary Copy",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 27,
+        "l": 36,
+        "lb": 9,
+        "unclear": 20,
+        "supplied": 37,
+        "sic": 3,
+        "p": 1
+      },
+      "edition_chars": 2443
+    },
+    {
+      "file": "IN00096_TEI.xml",
+      "idno": "IN00096",
+      "title": "Sondhni Pillar Graffito",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "unclear": 4,
+        "space": 1
+      },
+      "edition_chars": 41
+    },
+    {
+      "file": "IN00097_TEI.xml",
+      "idno": "IN00097",
+      "title": "Mandsaur Inscription of Nirdoṣa",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 25,
+        "supplied": 17,
+        "lg": 84,
+        "l": 110,
+        "sic": 11,
+        "unclear": 20,
+        "choice": 4,
+        "corr": 4,
+        "surplus": 1,
+        "g": 1
+      },
+      "edition_chars": 6186
+    },
+    {
+      "file": "IN00098_TEI.xml",
+      "idno": "IN00098",
+      "title": "Risthal Inscription of Prakāśadharman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 87,
+        "l": 116,
+        "lb": 21,
+        "unclear": 23,
+        "supplied": 11,
+        "sic": 3,
+        "subst": 1,
+        "del": 1,
+        "add": 1
+      },
+      "edition_chars": 5040
+    },
+    {
+      "file": "IN00099_TEI.xml",
+      "idno": "IN00099",
+      "title": "Eran Boar Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 8,
+        "g": 1,
+        "lg": 9,
+        "l": 8,
+        "space": 3,
+        "supplied": 5,
+        "p": 2,
+        "surplus": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "unclear": 6
+      },
+      "edition_chars": 1298
+    },
+    {
+      "file": "IN00100_TEI.xml",
+      "idno": "IN00100",
+      "title": "Gwalior Inscription of Mihirakula",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 9,
+        "supplied": 18,
+        "g": 1,
+        "lg": 39,
+        "l": 32,
+        "unclear": 17,
+        "add": 1,
+        "seg": 2,
+        "gap": 5,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "surplus": 2
+      },
+      "edition_chars": 2153
+    },
+    {
+      "file": "IN00101_TEI.xml",
+      "idno": "IN00101",
+      "title": "Kura Inscription of Toramāṇa",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 13,
+        "supplied": 11,
+        "unclear": 25,
+        "gap": 8,
+        "space": 2,
+        "sic": 3,
+        "surplus": 1
+      },
+      "edition_chars": 1362
+    },
+    {
+      "file": "IN00102_TEI.xml",
+      "idno": "IN00102",
+      "title": "Schøyen Copper Scroll Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 9,
+        "lb": 52,
+        "supplied": 100,
+        "unclear": 310,
+        "lg": 30,
+        "l": 40,
+        "space": 3,
+        "seg": 12,
+        "gap": 19,
+        "surplus": 3,
+        "sic": 21,
+        "choice": 20,
+        "corr": 16,
+        "g": 2,
+        "num": 1
+      },
+      "edition_chars": 5994
+    },
+    {
+      "file": "IN00103_TEI.xml",
+      "idno": "IN00103",
+      "title": "Sanjeli Charter of the Merchants",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "lb": 16,
+        "supplied": 17,
+        "unclear": 11,
+        "num": 2,
+        "surplus": 3,
+        "choice": 5,
+        "sic": 7,
+        "corr": 4,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "space": 3
+      },
+      "edition_chars": 1945
+    },
+    {
+      "file": "IN00104_TEI.xml",
+      "idno": "IN00104",
+      "title": "Sanjeli Charter of Bhūta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "lb": 12,
+        "unclear": 20,
+        "supplied": 16,
+        "space": 1,
+        "choice": 15,
+        "sic": 20,
+        "corr": 15,
+        "surplus": 4,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "lg": 3,
+        "l": 4,
+        "num": 2
+      },
+      "edition_chars": 2312
+    },
+    {
+      "file": "IN00105_TEI.xml",
+      "idno": "IN00105",
+      "title": "Sanjeli Charter of Mātṛdāsa",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "lb": 9,
+        "unclear": 4,
+        "supplied": 8,
+        "choice": 7,
+        "sic": 9,
+        "corr": 7,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "num": 2,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1235
+    },
+    {
+      "file": "IN00106_TEI.xml",
+      "idno": "IN00106",
+      "title": "Gardez Inscription of Khiṅgāla",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "g": 2,
+        "choice": 4,
+        "sic": 3,
+        "corr": 3,
+        "num": 2,
+        "unclear": 11,
+        "gap": 1
+      },
+      "edition_chars": 307
+    },
+    {
+      "file": "IN00107_TEI.xml",
+      "idno": "IN00107",
+      "title": "Bijayagadh Inscription of the Yaudheyas",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 3,
+        "supplied": 2,
+        "unclear": 2,
+        "gap": 9
+      },
+      "edition_chars": 226
+    },
+    {
+      "file": "IN00108_TEI.xml",
+      "idno": "IN00108",
+      "title": "Bijayagadh Pillar Inscription of Viṣṇuvardhana",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "supplied": 4,
+        "sic": 5,
+        "num": 1,
+        "choice": 1,
+        "corr": 1
+      },
+      "edition_chars": 515
+    },
+    {
+      "file": "IN00109_TEI.xml",
+      "idno": "IN00109",
+      "title": "Mathura Pedestal Inscription of the Time of Skandagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "surplus": 1,
+        "supplied": 8,
+        "num": 2,
+        "sic": 2,
+        "lg": 3,
+        "l": 4,
+        "choice": 2,
+        "corr": 1,
+        "unclear": 4,
+        "seg": 3,
+        "gap": 3
+      },
+      "edition_chars": 506
+    },
+    {
+      "file": "IN00110_TEI.xml",
+      "idno": "IN00110",
+      "title": "Kosam Image Inscription of Bhīmavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "gap": 6,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "unclear": 4,
+        "num": 3,
+        "supplied": 2
+      },
+      "edition_chars": 121
+    },
+    {
+      "file": "IN00111_TEI.xml",
+      "idno": "IN00111",
+      "title": "Tusam Rock Inscription of Somatrāta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 8,
+        "p": 1,
+        "unclear": 2,
+        "supplied": 1
+      },
+      "edition_chars": 482
+    },
+    {
+      "file": "IN00112_TEI.xml",
+      "idno": "IN00112",
+      "title": "Tusam Graffiti 1 on Larger Rock",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1
+      },
+      "edition_chars": 65
+    },
+    {
+      "file": "IN00113_TEI.xml",
+      "idno": "IN00113",
+      "title": "Tusam Graffiti 2 on Larger Rock",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 2,
+        "unclear": 2
+      },
+      "edition_chars": 55
+    },
+    {
+      "file": "IN00114_TEI.xml",
+      "idno": "IN00114",
+      "title": "Tusam Graffiti 1 on Smaller Rock",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "supplied": 1,
+        "unclear": 1
+      },
+      "edition_chars": 46
+    },
+    {
+      "file": "IN00115_TEI.xml",
+      "idno": "IN00115",
+      "title": "Tusam Graffiti 2 on Smaller Rock",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 3,
+        "unclear": 3
+      },
+      "edition_chars": 106
+    },
+    {
+      "file": "IN00116_TEI.xml",
+      "idno": "IN00116",
+      "title": "Deoriya Buddha Image Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "supplied": 7,
+        "add": 1,
+        "sic": 1
+      },
+      "edition_chars": 160
+    },
+    {
+      "file": "IN00117_TEI.xml",
+      "idno": "IN00117",
+      "title": "Kasia Pedestal Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "supplied": 1,
+        "gap": 1,
+        "unclear": 2
+      },
+      "edition_chars": 135
+    },
+    {
+      "file": "IN00118_TEI.xml",
+      "idno": "IN00118",
+      "title": "Mathura Buddha Image Inscription of GE 230",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "unclear": 1,
+        "supplied": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "num": 1
+      },
+      "edition_chars": 220
+    },
+    {
+      "file": "IN00119_TEI.xml",
+      "idno": "IN00119",
+      "title": "Bodhgaya Stela Inscription of Mahānāman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 15,
+        "g": 2,
+        "lg": 27,
+        "l": 32,
+        "sic": 5,
+        "unclear": 2,
+        "surplus": 1,
+        "choice": 1,
+        "corr": 1,
+        "p": 1,
+        "num": 2
+      },
+      "edition_chars": 2360
+    },
+    {
+      "file": "IN00120_TEI.xml",
+      "idno": "IN00120",
+      "title": "Bodhgaya Image Inscription of Mahānāman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "supplied": 2,
+        "sic": 1
+      },
+      "edition_chars": 171
+    },
+    {
+      "file": "IN00121_TEI.xml",
+      "idno": "IN00121",
+      "title": "Sanchi Pillar Inscription of the 5th Century",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 3,
+        "gap": 2,
+        "supplied": 1
+      },
+      "edition_chars": 162
+    },
+    {
+      "file": "IN00122_TEI.xml",
+      "idno": "IN00122",
+      "title": "Calcutta Museum Broken Buddha Image Inscription of the 5th Century",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "supplied": 3,
+        "sic": 1
+      },
+      "edition_chars": 165
+    },
+    {
+      "file": "IN00123_TEI.xml",
+      "idno": "IN00123",
+      "title": "Sarnath Relief Inscription of the 5th Century",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 2
+      },
+      "edition_chars": 138
+    },
+    {
+      "file": "IN00124_TEI.xml",
+      "idno": "IN00124",
+      "title": "Bodhgaya Image Inscription of the 6th Century",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 3,
+        "g": 1,
+        "p": 1,
+        "supplied": 3,
+        "unclear": 1,
+        "sic": 1
+      },
+      "edition_chars": 299
+    },
+    {
+      "file": "IN00125_TEI.xml",
+      "idno": "IN00125",
+      "title": "Lahore Seal Legend of Maheśvaranāga",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 2
+      },
+      "edition_chars": 76
+    },
+    {
+      "file": "IN00126_TEI.xml",
+      "idno": "IN00126",
+      "title": "Susuniya Inscription of Candravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "sic": 1,
+        "supplied": 1
+      },
+      "edition_chars": 127
+    },
+    {
+      "file": "IN00127_TEI.xml",
+      "idno": "IN00127",
+      "title": "Susuniya Secondary Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "choice": 2,
+        "unclear": 7,
+        "supplied": 1
+      },
+      "edition_chars": 75
+    },
+    {
+      "file": "IN00128_TEI.xml",
+      "idno": "IN00128",
+      "title": "Faridpur Charter of Dharmaditya, Year 3",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 29,
+        "unclear": 7,
+        "p": 8,
+        "pb": 2,
+        "g": 1,
+        "supplied": 21,
+        "surplus": 2,
+        "sic": 18,
+        "choice": 11,
+        "corr": 10,
+        "space": 2,
+        "lg": 3,
+        "l": 4,
+        "num": 2
+      },
+      "edition_chars": 2458
+    },
+    {
+      "file": "IN00129_TEI.xml",
+      "idno": "IN00129",
+      "title": "Faridpur Undated Charter of Dharmāditya",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 29,
+        "supplied": 18,
+        "p": 5,
+        "pb": 2,
+        "choice": 12,
+        "sic": 19,
+        "corr": 11,
+        "unclear": 12,
+        "surplus": 4,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 2053
+    },
+    {
+      "file": "IN00130_TEI.xml",
+      "idno": "IN00130",
+      "title": "Faridpur Charter of the Time of Gopacandra, Year 18",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "ab": 2,
+        "lb": 28,
+        "p": 4,
+        "pb": 2,
+        "supplied": 56,
+        "unclear": 35,
+        "add": 2,
+        "choice": 2,
+        "sic": 2,
+        "corr": 1,
+        "gap": 14,
+        "space": 1,
+        "lg": 3,
+        "l": 4,
+        "num": 1
+      },
+      "edition_chars": 1787
+    },
+    {
+      "file": "IN00131_TEI.xml",
+      "idno": "IN00131",
+      "title": "Ghagrahati Charter of the Time of Samācāradeva, Year 14",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 7,
+        "pb": 2,
+        "lb": 24,
+        "supplied": 17,
+        "unclear": 11,
+        "choice": 12,
+        "sic": 13,
+        "corr": 12,
+        "lg": 9,
+        "l": 12,
+        "surplus": 3,
+        "space": 2,
+        "num": 2
+      },
+      "edition_chars": 1909
+    },
+    {
+      "file": "IN00132_TEI.xml",
+      "idno": "IN00132",
+      "title": "Mallasarul Charter of Vijayasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 26,
+        "supplied": 39,
+        "unclear": 22,
+        "lg": 30,
+        "l": 36,
+        "gap": 2,
+        "choice": 23,
+        "sic": 25,
+        "corr": 22,
+        "p": 7,
+        "surplus": 5,
+        "pb": 1,
+        "num": 3,
+        "space": 2
+      },
+      "edition_chars": 4135
+    },
+    {
+      "file": "IN00133_TEI.xml",
+      "idno": "IN00133",
+      "title": "Nandapur Charter of GE 169",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 2,
+        "lb": 19,
+        "supplied": 14,
+        "choice": 3,
+        "sic": 5,
+        "corr": 3,
+        "unclear": 4,
+        "gap": 1,
+        "add": 1,
+        "num": 3,
+        "lg": 6,
+        "l": 8,
+        "space": 4
+      },
+      "edition_chars": 1979
+    },
+    {
+      "file": "IN00134_TEI.xml",
+      "idno": "IN00134",
+      "title": "Kotalipada Charter of the Time of Dvādaśāditya",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "ab": 2,
+        "lb": 38,
+        "unclear": 37,
+        "p": 5,
+        "pb": 2,
+        "num": 3,
+        "supplied": 22,
+        "choice": 7,
+        "sic": 12,
+        "corr": 7,
+        "del": 1,
+        "gap": 1,
+        "lg": 15,
+        "l": 20,
+        "surplus": 1
+      },
+      "edition_chars": 3894
+    },
+    {
+      "file": "IN00135_TEI.xml",
+      "idno": "IN00135",
+      "title": "Badva Yūpa Inscription of Balavardhana",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "supplied": 3,
+        "num": 1,
+        "sic": 1,
+        "g": 1
+      },
+      "edition_chars": 199
+    },
+    {
+      "file": "IN00136_TEI.xml",
+      "idno": "IN00136",
+      "title": "Badva Yūpa Inscription of Somadeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "supplied": 3,
+        "num": 1,
+        "sic": 1,
+        "g": 2
+      },
+      "edition_chars": 194
+    },
+    {
+      "file": "IN00137_TEI.xml",
+      "idno": "IN00137",
+      "title": "Badva Yūpa Inscription of Balasiṃha",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "num": 1,
+        "supplied": 4,
+        "choice": 2,
+        "sic": 3,
+        "corr": 2,
+        "unclear": 1,
+        "g": 1
+      },
+      "edition_chars": 187
+    },
+    {
+      "file": "IN00138_TEI.xml",
+      "idno": "IN00138",
+      "title": "Badva Inscription Fragment",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "gap": 2
+      },
+      "edition_chars": 32
+    },
+    {
+      "file": "IN00139_TEI.xml",
+      "idno": "IN00139",
+      "title": "Badva Yūpa Inscription of Dhanuttrāta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "unclear": 3
+      },
+      "edition_chars": 132
+    },
+    {
+      "file": "IN00140_TEI.xml",
+      "idno": "IN00140",
+      "title": "Nalanda Seal Inscription of a Descendant of Harivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "gap": 5,
+        "sic": 1
+      },
+      "edition_chars": 149
+    },
+    {
+      "file": "IN00141_TEI.xml",
+      "idno": "IN00141",
+      "title": "Jaunpur Inscription of a Successor of Īśvaravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 39,
+        "l": 52,
+        "lb": 11,
+        "gap": 44,
+        "supplied": 23,
+        "unclear": 15,
+        "seg": 40,
+        "g": 1,
+        "ab": 1
+      },
+      "edition_chars": 1557
+    },
+    {
+      "file": "IN00142_TEI.xml",
+      "idno": "IN00142",
+      "title": "Haraha Inscription of Sūryavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 69,
+        "l": 92,
+        "lb": 22,
+        "sic": 9,
+        "choice": 5,
+        "corr": 5,
+        "add": 9,
+        "surplus": 4,
+        "space": 2,
+        "unclear": 1,
+        "p": 1,
+        "supplied": 1
+      },
+      "edition_chars": 5553
+    },
+    {
+      "file": "IN00143_TEI.xml",
+      "idno": "IN00143",
+      "title": "Nalanda Seal Inscription of Īśānavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "gap": 1,
+        "unclear": 2
+      },
+      "edition_chars": 141
+    },
+    {
+      "file": "IN00144_TEI.xml",
+      "idno": "IN00144",
+      "title": "Asirgadh Seal Inscription of Śarvavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "supplied": 5,
+        "unclear": 6
+      },
+      "edition_chars": 641
+    },
+    {
+      "file": "IN00145_TEI.xml",
+      "idno": "IN00145",
+      "title": "Nalanda Intact Seal Inscription of Śarvavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "supplied": 4,
+        "unclear": 1
+      },
+      "edition_chars": 628
+    },
+    {
+      "file": "IN00146_TEI.xml",
+      "idno": "IN00146",
+      "title": "Nalanda Broken Seal Inscription of Śarvavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "supplied": 18,
+        "unclear": 8,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3
+      },
+      "edition_chars": 628
+    },
+    {
+      "file": "IN00147_TEI.xml",
+      "idno": "IN00147",
+      "title": "Siroli Inscription of Naravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 7,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "unclear": 11,
+        "surplus": 2,
+        "supplied": 2
+      },
+      "edition_chars": 277
+    },
+    {
+      "file": "IN00148_TEI.xml",
+      "idno": "IN00148",
+      "title": "Sohnag Seal Inscription of Avantivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "choice": 1,
+        "sic": 2,
+        "corr": 1,
+        "unclear": 4,
+        "supplied": 2
+      },
+      "edition_chars": 726
+    },
+    {
+      "file": "IN00149_TEI.xml",
+      "idno": "IN00149",
+      "title": "Nalanda Seal Inscription of Avantivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "unclear": 10,
+        "supplied": 9
+      },
+      "edition_chars": 719
+    },
+    {
+      "file": "IN00150_TEI.xml",
+      "idno": "IN00150",
+      "title": "Nalanda Seal Inscription of a Son of Avantivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "gap": 6,
+        "lb": 8,
+        "unclear": 12,
+        "supplied": 16
+      },
+      "edition_chars": 539
+    },
+    {
+      "file": "IN00151_TEI.xml",
+      "idno": "IN00151",
+      "title": "Kannauj Maukhari Seal Matrix Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "supplied": 5,
+        "unclear": 2,
+        "gap": 2
+      },
+      "edition_chars": 508
+    },
+    {
+      "file": "IN00152_TEI.xml",
+      "idno": "IN00152",
+      "title": "Lomasa Risi Cave Inscription of Anantavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 7,
+        "g": 1,
+        "lg": 9,
+        "l": 12,
+        "supplied": 3,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "sic": 3,
+        "choice": 2,
+        "corr": 2
+      },
+      "edition_chars": 934
+    },
+    {
+      "file": "IN00153_TEI.xml",
+      "idno": "IN00153",
+      "title": "Vadathika Cave Inscription of Anantavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "ab": 2,
+        "lb": 10,
+        "g": 1,
+        "lg": 12,
+        "l": 16,
+        "supplied": 5,
+        "space": 6,
+        "choice": 2,
+        "sic": 3,
+        "corr": 2,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "unclear": 1
+      },
+      "edition_chars": 1280
+    },
+    {
+      "file": "IN00154_TEI.xml",
+      "idno": "IN00154",
+      "title": "Gopika Cave Inscription of Anantavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 11,
+        "g": 1,
+        "lg": 15,
+        "l": 20,
+        "sic": 5,
+        "choice": 1,
+        "corr": 1,
+        "supplied": 3,
+        "unclear": 2,
+        "surplus": 1,
+        "del": 1,
+        "seg": 1,
+        "gap": 1
+      },
+      "edition_chars": 1491
+    },
+    {
+      "file": "IN00155_TEI.xml",
+      "idno": "IN00155",
+      "title": "Deotek Inscription of Rudrasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "unclear": 15,
+        "gap": 8,
+        "choice": 2,
+        "supplied": 4
+      },
+      "edition_chars": 174
+    },
+    {
+      "file": "IN00156_TEI.xml",
+      "idno": "IN00156",
+      "title": "Pune Charter of Prabhāvatīguptā",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "lg": 6,
+        "l": 8,
+        "lb": 28,
+        "unclear": 22,
+        "supplied": 24,
+        "ab": 1,
+        "sic": 19,
+        "p": 4,
+        "pb": 2,
+        "space": 7,
+        "choice": 13,
+        "corr": 13,
+        "surplus": 1
+      },
+      "edition_chars": 2297
+    },
+    {
+      "file": "IN00157_TEI.xml",
+      "idno": "IN00157",
+      "title": "Jamb Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 6,
+        "lb": 36,
+        "sic": 34,
+        "supplied": 30,
+        "choice": 26,
+        "corr": 26,
+        "space": 7,
+        "surplus": 13,
+        "unclear": 11,
+        "lg": 3,
+        "l": 4,
+        "g": 1
+      },
+      "edition_chars": 2999
+    },
+    {
+      "file": "IN00158_TEI.xml",
+      "idno": "IN00158",
+      "title": "Belora Charter Fragment A1 of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 1,
+        "lb": 6,
+        "sic": 6,
+        "supplied": 5,
+        "space": 6,
+        "choice": 3,
+        "corr": 3,
+        "surplus": 1
+      },
+      "edition_chars": 658
+    },
+    {
+      "file": "IN00159_TEI.xml",
+      "idno": "IN00159",
+      "title": "Belora Charter Fragment A2 of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 12,
+        "sic": 17,
+        "supplied": 8,
+        "unclear": 6,
+        "space": 4,
+        "choice": 14,
+        "corr": 14,
+        "surplus": 5,
+        "g": 1
+      },
+      "edition_chars": 1196
+    },
+    {
+      "file": "IN00160_TEI.xml",
+      "idno": "IN00160",
+      "title": "Belora Charter Fragment B2 of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 12,
+        "supplied": 9,
+        "sic": 22,
+        "space": 6,
+        "choice": 19,
+        "corr": 19,
+        "surplus": 7,
+        "unclear": 2,
+        "subst": 1,
+        "del": 1,
+        "add": 1
+      },
+      "edition_chars": 1284
+    },
+    {
+      "file": "IN00161_TEI.xml",
+      "idno": "IN00161",
+      "title": "Belora Charter Fragment B3 of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 12,
+        "choice": 17,
+        "sic": 18,
+        "corr": 17,
+        "supplied": 13,
+        "space": 6,
+        "unclear": 2,
+        "surplus": 2,
+        "lg": 6,
+        "l": 8,
+        "num": 2,
+        "g": 1
+      },
+      "edition_chars": 1313
+    },
+    {
+      "file": "IN00162_TEI.xml",
+      "idno": "IN00162",
+      "title": "Cammak Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 9,
+        "l": 12,
+        "lb": 65,
+        "unclear": 9,
+        "p": 7,
+        "pb": 12,
+        "supplied": 83,
+        "space": 37,
+        "choice": 64,
+        "sic": 69,
+        "corr": 64,
+        "surplus": 6,
+        "subst": 5,
+        "del": 8,
+        "add": 6,
+        "num": 2
+      },
+      "edition_chars": 4912
+    },
+    {
+      "file": "IN00163_TEI.xml",
+      "idno": "IN00163",
+      "title": "Siwani Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "lg": 9,
+        "l": 12,
+        "lb": 47,
+        "supplied": 16,
+        "unclear": 4,
+        "ab": 1,
+        "p": 4,
+        "pb": 8,
+        "choice": 30,
+        "sic": 39,
+        "corr": 30,
+        "space": 17,
+        "surplus": 15,
+        "subst": 2,
+        "del": 2,
+        "add": 2
+      },
+      "edition_chars": 3538
+    },
+    {
+      "file": "IN00164_TEI.xml",
+      "idno": "IN00164",
+      "title": "Riddhapur Charter of Prabhāvatīguptā",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 6,
+        "lb": 32,
+        "unclear": 6,
+        "g": 1,
+        "supplied": 38,
+        "choice": 31,
+        "sic": 37,
+        "corr": 31,
+        "space": 20,
+        "surplus": 3,
+        "add": 1,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 2569
+    },
+    {
+      "file": "IN00165_TEI.xml",
+      "idno": "IN00165",
+      "title": "Indore Charter Preamble of a Vākāṭaka Ruler",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 6,
+        "sic": 2,
+        "unclear": 4,
+        "supplied": 4,
+        "space": 4,
+        "choice": 1,
+        "corr": 1
+      },
+      "edition_chars": 591
+    },
+    {
+      "file": "IN00166_TEI.xml",
+      "idno": "IN00166",
+      "title": "Indore Incomplete Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 5,
+        "lb": 34,
+        "choice": 43,
+        "sic": 48,
+        "corr": 42,
+        "supplied": 45,
+        "unclear": 36,
+        "space": 28,
+        "surplus": 5,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 2922
+    },
+    {
+      "file": "IN00167_TEI.xml",
+      "idno": "IN00167",
+      "title": "Dudia Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 6,
+        "l": 8,
+        "lb": 33,
+        "choice": 49,
+        "sic": 54,
+        "corr": 49,
+        "p": 4,
+        "pb": 5,
+        "unclear": 7,
+        "supplied": 22,
+        "subst": 1,
+        "del": 3,
+        "add": 3,
+        "space": 10,
+        "surplus": 14
+      },
+      "edition_chars": 3275
+    },
+    {
+      "file": "IN00168_TEI.xml",
+      "idno": "IN00168",
+      "title": "Tirodi Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 6,
+        "l": 8,
+        "lb": 36,
+        "choice": 37,
+        "sic": 44,
+        "corr": 37,
+        "space": 22,
+        "supplied": 30,
+        "p": 5,
+        "pb": 6,
+        "unclear": 13,
+        "surplus": 13,
+        "subst": 1,
+        "del": 1,
+        "add": 1
+      },
+      "edition_chars": 3422
+    },
+    {
+      "file": "IN00169_TEI.xml",
+      "idno": "IN00169",
+      "title": "Wadgaon Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 6,
+        "lb": 42,
+        "g": 3,
+        "supplied": 38,
+        "choice": 104,
+        "sic": 103,
+        "corr": 102,
+        "unclear": 25,
+        "space": 6,
+        "add": 5,
+        "subst": 3,
+        "del": 3,
+        "surplus": 2,
+        "num": 1,
+        "gap": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 3480
+    },
+    {
+      "file": "IN00170_TEI.xml",
+      "idno": "IN00170",
+      "title": "Pattan Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 9,
+        "l": 12,
+        "lb": 51,
+        "surplus": 10,
+        "choice": 33,
+        "sic": 40,
+        "corr": 33,
+        "p": 5,
+        "pb": 8,
+        "unclear": 14,
+        "supplied": 28,
+        "space": 16,
+        "subst": 2,
+        "del": 2,
+        "add": 2
+      },
+      "edition_chars": 3587
+    },
+    {
+      "file": "IN00171_TEI.xml",
+      "idno": "IN00171",
+      "title": "Tigaon Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 5,
+        "pb": 8,
+        "lb": 55,
+        "supplied": 59,
+        "surplus": 5,
+        "choice": 62,
+        "sic": 72,
+        "corr": 62,
+        "space": 42,
+        "unclear": 31,
+        "num": 11,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 4192
+    },
+    {
+      "file": "IN00172_TEI.xml",
+      "idno": "IN00172",
+      "title": "Balaghat Charter Fragment of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 2,
+        "lb": 10,
+        "sic": 13,
+        "choice": 12,
+        "corr": 12,
+        "supplied": 13,
+        "space": 2,
+        "surplus": 2
+      },
+      "edition_chars": 729
+    },
+    {
+      "file": "IN00173_TEI.xml",
+      "idno": "IN00173",
+      "title": "Mansar Charter Fragment of a Vākāṭaka Ruler",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 2,
+        "lb": 10,
+        "choice": 17,
+        "sic": 17,
+        "corr": 17,
+        "supplied": 13,
+        "surplus": 4,
+        "space": 2
+      },
+      "edition_chars": 799
+    },
+    {
+      "file": "IN00174_TEI.xml",
+      "idno": "IN00174",
+      "title": "Mohalla Unfinished Charter of a Vākāṭaka Ruler",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "space": 5,
+        "supplied": 1,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "surplus": 1
+      },
+      "edition_chars": 539
+    },
+    {
+      "file": "IN00175_TEI.xml",
+      "idno": "IN00175",
+      "title": "Balaghat Unfinished Charter of Pṛthivīṣeṇa II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 35,
+        "space": 16,
+        "supplied": 10,
+        "choice": 29,
+        "sic": 41,
+        "corr": 29,
+        "surplus": 5,
+        "unclear": 5
+      },
+      "edition_chars": 1949
+    },
+    {
+      "file": "IN00176_TEI.xml",
+      "idno": "IN00176",
+      "title": "Washim Charter of Vindhyasakti II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "lb": 32,
+        "ab": 2,
+        "unclear": 33,
+        "p": 5,
+        "pb": 6,
+        "supplied": 7,
+        "sic": 13,
+        "space": 26,
+        "choice": 5,
+        "corr": 3,
+        "subst": 3,
+        "del": 5,
+        "add": 3,
+        "surplus": 38,
+        "num": 4,
+        "gap": 2,
+        "g": 2
+      },
+      "edition_chars": 2622
+    },
+    {
+      "file": "IN00177_TEI.xml",
+      "idno": "IN00177",
+      "title": "India Office Charter Fragment of Devasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "supplied": 8,
+        "space": 2,
+        "choice": 9,
+        "sic": 9,
+        "corr": 9
+      },
+      "edition_chars": 313
+    },
+    {
+      "file": "IN00178_TEI.xml",
+      "idno": "IN00178",
+      "title": "Ajanta Cave 16 Inscription of Varahadeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 96,
+        "l": 126,
+        "lb": 27,
+        "unclear": 155,
+        "seg": 59,
+        "gap": 68,
+        "supplied": 21,
+        "sic": 2,
+        "space": 3,
+        "choice": 4,
+        "corr": 1
+      },
+      "edition_chars": 5194
+    },
+    {
+      "file": "IN00179_TEI.xml",
+      "idno": "IN00179",
+      "title": "Ghatotkaca Cave Inscription of Varahadeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 54,
+        "l": 70,
+        "lb": 18,
+        "supplied": 5,
+        "unclear": 71,
+        "space": 24,
+        "subst": 5,
+        "del": 5,
+        "gap": 36,
+        "add": 5,
+        "sic": 1,
+        "seg": 9,
+        "p": 1
+      },
+      "edition_chars": 2714
+    },
+    {
+      "file": "IN00180_TEI.xml",
+      "idno": "IN00180",
+      "title": "Ajanta Cave 17 Inscription of Ravisamba",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 87,
+        "l": 116,
+        "lb": 29,
+        "seg": 46,
+        "gap": 46,
+        "supplied": 8,
+        "unclear": 104,
+        "sic": 1,
+        "surplus": 1,
+        "choice": 1,
+        "g": 1
+      },
+      "edition_chars": 4513
+    },
+    {
+      "file": "IN00181_TEI.xml",
+      "idno": "IN00181",
+      "title": "Ajanta Cave 4 Image Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "unclear": 7,
+        "g": 1,
+        "supplied": 2,
+        "gap": 1,
+        "sic": 2,
+        "choice": 1,
+        "corr": 1
+      },
+      "edition_chars": 279
+    },
+    {
+      "file": "IN00182_TEI.xml",
+      "idno": "IN00182",
+      "title": "Mandhal Charter of Rudrasena II, Year 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lb": 34,
+        "ab": 1,
+        "p": 4,
+        "pb": 6,
+        "supplied": 34,
+        "choice": 24,
+        "unclear": 23,
+        "sic": 30,
+        "corr": 23,
+        "space": 23,
+        "surplus": 3,
+        "add": 2,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 3484
+    },
+    {
+      "file": "IN00183_TEI.xml",
+      "idno": "IN00183",
+      "title": "Mandhal Charter of Pravarasena II, Year 17",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 6,
+        "l": 8,
+        "lb": 48,
+        "choice": 90,
+        "sic": 92,
+        "corr": 89,
+        "unclear": 56,
+        "supplied": 45,
+        "p": 4,
+        "pb": 8,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "space": 29,
+        "surplus": 7
+      },
+      "edition_chars": 3867
+    },
+    {
+      "file": "IN00184_TEI.xml",
+      "idno": "IN00184",
+      "title": "Masod Charter of Pravarasena II, Year 19",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 50,
+        "supplied": 60,
+        "choice": 110,
+        "sic": 116,
+        "corr": 110,
+        "p": 3,
+        "pb": 9,
+        "unclear": 54,
+        "surplus": 13,
+        "space": 32,
+        "add": 7,
+        "subst": 5,
+        "del": 5,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 4534
+    },
+    {
+      "file": "IN00185_TEI.xml",
+      "idno": "IN00185",
+      "title": "Miregaon Charter of Prabhāvatīguptā",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "lg": 6,
+        "l": 8,
+        "lb": 39,
+        "supplied": 39,
+        "sic": 39,
+        "unclear": 20,
+        "ab": 1,
+        "p": 6,
+        "pb": 7,
+        "space": 10,
+        "choice": 34,
+        "corr": 33,
+        "surplus": 7,
+        "subst": 2,
+        "del": 2,
+        "add": 2,
+        "gap": 1
+      },
+      "edition_chars": 3228
+    },
+    {
+      "file": "IN00186_TEI.xml",
+      "idno": "IN00186",
+      "title": "Yavatmal Charter Fragment, probably of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 2,
+        "lb": 12,
+        "surplus": 1,
+        "sic": 12,
+        "choice": 9,
+        "corr": 9,
+        "space": 2,
+        "subst": 1,
+        "del": 1,
+        "unclear": 9,
+        "add": 1,
+        "supplied": 5
+      },
+      "edition_chars": 1096
+    },
+    {
+      "file": "IN00187_TEI.xml",
+      "idno": "IN00187",
+      "title": "Yavatmal Final Charter Fragment of Pravarasena II, Year 26",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 6,
+        "unclear": 5,
+        "choice": 5,
+        "sic": 5,
+        "corr": 5,
+        "supplied": 7,
+        "lg": 6,
+        "l": 8,
+        "surplus": 1,
+        "space": 2,
+        "num": 3
+      },
+      "edition_chars": 571
+    },
+    {
+      "file": "IN00188_TEI.xml",
+      "idno": "IN00188",
+      "title": "Pauni Charter of Pravarasena II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 9,
+        "l": 12,
+        "lb": 46,
+        "space": 17,
+        "unclear": 70,
+        "supplied": 40,
+        "p": 4,
+        "pb": 6,
+        "choice": 35,
+        "sic": 36,
+        "corr": 35,
+        "surplus": 11,
+        "num": 1
+      },
+      "edition_chars": 3487
+    },
+    {
+      "file": "IN00189_TEI.xml",
+      "idno": "IN00189",
+      "title": "Mandhal Charter of Pṛthivīṣeṇa II, Year 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 9,
+        "l": 12,
+        "lb": 45,
+        "space": 11,
+        "choice": 52,
+        "sic": 57,
+        "corr": 51,
+        "supplied": 41,
+        "unclear": 83,
+        "p": 4,
+        "pb": 7,
+        "surplus": 10,
+        "subst": 1,
+        "del": 1,
+        "add": 1
+      },
+      "edition_chars": 3999
+    },
+    {
+      "file": "IN00190_TEI.xml",
+      "idno": "IN00190",
+      "title": "Mandhal Charter of Pṛthivīṣeṇa II, Year 10",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "lg": 9,
+        "l": 12,
+        "lb": 51,
+        "unclear": 76,
+        "choice": 90,
+        "sic": 96,
+        "corr": 90,
+        "surplus": 28,
+        "supplied": 41,
+        "ab": 1,
+        "p": 4,
+        "pb": 7,
+        "space": 14,
+        "subst": 1,
+        "del": 1,
+        "add": 1
+      },
+      "edition_chars": 4398
+    },
+    {
+      "file": "IN00191_TEI.xml",
+      "idno": "IN00191",
+      "title": "Mahurjhari Charter of Pṛthivīṣeṇa II, Year 17",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 8,
+        "lb": 52,
+        "supplied": 25,
+        "space": 13,
+        "sic": 26,
+        "del": 2,
+        "gap": 2,
+        "unclear": 68,
+        "choice": 18,
+        "corr": 17,
+        "surplus": 4,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 3797
+    },
+    {
+      "file": "IN00192_TEI.xml",
+      "idno": "IN00192",
+      "title": "Hisse-Borala Inscription of Devasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lb": 5,
+        "ab": 1,
+        "supplied": 6,
+        "p": 2,
+        "gap": 2,
+        "unclear": 26,
+        "sic": 6,
+        "num": 1,
+        "choice": 4,
+        "corr": 4,
+        "lg": 3,
+        "l": 3,
+        "add": 1
+      },
+      "edition_chars": 579
+    },
+    {
+      "file": "IN00193_TEI.xml",
+      "idno": "IN00193",
+      "title": "Thalner Charter of Hariṣeṇa",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lb": 28,
+        "ab": 1,
+        "p": 3,
+        "pb": 4,
+        "supplied": 18,
+        "choice": 8,
+        "sic": 9,
+        "corr": 8,
+        "space": 14,
+        "unclear": 12,
+        "surplus": 3,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1746
+    },
+    {
+      "file": "IN00194_TEI.xml",
+      "idno": "IN00194",
+      "title": "Bidar Charter of Devasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "lb": 24,
+        "ab": 2,
+        "supplied": 22,
+        "p": 5,
+        "pb": 4,
+        "space": 7,
+        "choice": 15,
+        "sic": 16,
+        "corr": 15,
+        "surplus": 4,
+        "unclear": 35,
+        "gap": 1,
+        "num": 3
+      },
+      "edition_chars": 1783
+    },
+    {
+      "file": "IN00195_TEI.xml",
+      "idno": "IN00195",
+      "title": "Ramtek Inscription of a Daughter of Prabhāvatīguptā",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 102,
+        "l": 136,
+        "lb": 15,
+        "supplied": 65,
+        "unclear": 100,
+        "seg": 115,
+        "gap": 121,
+        "choice": 3,
+        "sic": 1
+      },
+      "edition_chars": 3500
+    },
+    {
+      "file": "IN00196_TEI.xml",
+      "idno": "IN00196",
+      "title": "Ramtek Kevala Narasiṃha Temple Graffito 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 1
+      },
+      "edition_chars": 35
+    },
+    {
+      "file": "IN00197_TEI.xml",
+      "idno": "IN00197",
+      "title": "Ramtek Kevala Narasiṃha Temple Graffito 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 1
+      },
+      "edition_chars": 36
+    },
+    {
+      "file": "IN00198_TEI.xml",
+      "idno": "IN00198",
+      "title": "Nachna Unfinished Inscription of Vyāghradeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "add": 1,
+        "unclear": 2
+      },
+      "edition_chars": 94
+    },
+    {
+      "file": "IN00199_TEI.xml",
+      "idno": "IN00199",
+      "title": "Nachna Inscription of Vyāghradeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "unclear": 2,
+        "g": 1,
+        "add": 1,
+        "supplied": 2
+      },
+      "edition_chars": 160
+    },
+    {
+      "file": "IN00200_TEI.xml",
+      "idno": "IN00200",
+      "title": "Ganj Inscription of Vyāghradeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "supplied": 4,
+        "g": 1
+      },
+      "edition_chars": 148
+    },
+    {
+      "file": "IN00201_TEI.xml",
+      "idno": "IN00201",
+      "title": "Amaravati Graffito 550 of 1907",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1
+      },
+      "edition_chars": 30
+    },
+    {
+      "file": "IN00202_TEI.xml",
+      "idno": "IN00202",
+      "title": "Amaravati Graffito 493 of 1913",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "gap": 6,
+        "unclear": 6
+      },
+      "edition_chars": 216
+    },
+    {
+      "file": "IN00203_TEI.xml",
+      "idno": "IN00203",
+      "title": "Choti Sadri Inscription of Gauri",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 17,
+        "supplied": 17,
+        "lg": 39,
+        "l": 52,
+        "sic": 52,
+        "unclear": 24,
+        "surplus": 14,
+        "choice": 28,
+        "corr": 28,
+        "g": 3
+      },
+      "edition_chars": 3472
+    },
+    {
+      "file": "IN00204_TEI.xml",
+      "idno": "IN00204",
+      "title": "Mandsaur Fragmentary Inscription of Gauri",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 23,
+        "l": 30,
+        "lb": 11,
+        "supplied": 19,
+        "unclear": 35,
+        "sic": 9,
+        "seg": 15,
+        "gap": 18,
+        "choice": 4,
+        "corr": 4,
+        "p": 1
+      },
+      "edition_chars": 1119
+    },
+    {
+      "file": "IN00205_TEI.xml",
+      "idno": "IN00205",
+      "title": "Chittorgarh Inscription Fragment 1 of the Naigamas",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 9,
+        "l": 12,
+        "lb": 3,
+        "seg": 11,
+        "gap": 11,
+        "unclear": 8,
+        "supplied": 4,
+        "sic": 1
+      },
+      "edition_chars": 334
+    },
+    {
+      "file": "IN00206_TEI.xml",
+      "idno": "IN00206",
+      "title": "Chittorgarh Inscription Fragment 2 of the Naigamas",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 27,
+        "l": 36,
+        "lb": 9,
+        "seg": 35,
+        "gap": 35,
+        "choice": 1,
+        "unclear": 14,
+        "supplied": 22,
+        "p": 1
+      },
+      "edition_chars": 1049
+    },
+    {
+      "file": "IN00207_TEI.xml",
+      "idno": "IN00207",
+      "title": "Mandsaur Fragmentary Inscription of Kumāravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 3,
+        "lb": 20,
+        "gap": 125,
+        "lg": 144,
+        "l": 190,
+        "seg": 105,
+        "unclear": 68,
+        "space": 2,
+        "supplied": 65,
+        "choice": 2,
+        "sic": 3,
+        "corr": 1,
+        "p": 1,
+        "g": 1
+      },
+      "edition_chars": 6222
+    },
+    {
+      "file": "IN00208_TEI.xml",
+      "idno": "IN00208",
+      "title": "Shahpur Image Inscription of Ādityasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 4,
+        "unclear": 14,
+        "supplied": 4,
+        "p": 1,
+        "g": 1,
+        "num": 2,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 406
+    },
+    {
+      "file": "IN00209_TEI.xml",
+      "idno": "IN00209",
+      "title": "Aphsad Inscription of Ādityasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 28,
+        "g": 1,
+        "lg": 90,
+        "l": 108,
+        "sic": 18,
+        "unclear": 69,
+        "choice": 6,
+        "corr": 6,
+        "supplied": 6,
+        "seg": 24,
+        "gap": 24
+      },
+      "edition_chars": 6082
+    },
+    {
+      "file": "IN00210_TEI.xml",
+      "idno": "IN00210",
+      "title": "Mandar Hill Inscription 1 of Ādityasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "g": 1,
+        "unclear": 18,
+        "supplied": 1
+      },
+      "edition_chars": 198
+    },
+    {
+      "file": "IN00211_TEI.xml",
+      "idno": "IN00211",
+      "title": "Mandar Hill Inscription 2 of Ādityasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "g": 1,
+        "supplied": 13
+      },
+      "edition_chars": 185
+    },
+    {
+      "file": "IN00212_TEI.xml",
+      "idno": "IN00212",
+      "title": "Mangraon Inscription of the Time of Viṣṇugupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 9,
+        "g": 1,
+        "num": 2,
+        "sic": 2,
+        "supplied": 2,
+        "unclear": 3,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 846
+    },
+    {
+      "file": "IN00213_TEI.xml",
+      "idno": "IN00213",
+      "title": "Kaulesvari Inscription of Viṣṇugupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "g": 1,
+        "unclear": 2,
+        "supplied": 1,
+        "gap": 1
+      },
+      "edition_chars": 122
+    },
+    {
+      "file": "IN00214_TEI.xml",
+      "idno": "IN00214",
+      "title": "Deo-Baranark Inscription of Jīvitagupta II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 20,
+        "milestone": 40,
+        "gap": 54,
+        "supplied": 52,
+        "unclear": 229,
+        "choice": 5,
+        "sic": 4,
+        "corr": 4,
+        "g": 1,
+        "space": 1,
+        "add": 1,
+        "surplus": 1
+      },
+      "edition_chars": 2920
+    },
+    {
+      "file": "IN00215_TEI.xml",
+      "idno": "IN00215",
+      "title": "Katra Charter of Jīvagupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 2,
+        "lb": 22,
+        "g": 1,
+        "supplied": 13,
+        "choice": 5,
+        "unclear": 48,
+        "lg": 9,
+        "l": 12,
+        "add": 4,
+        "sic": 4,
+        "corr": 4,
+        "surplus": 1,
+        "subst": 1,
+        "del": 1,
+        "gap": 6,
+        "num": 1
+      },
+      "edition_chars": 1716
+    },
+    {
+      "file": "IN00216_TEI.xml",
+      "idno": "IN00216",
+      "title": "Nandsa Yūpa Vertical Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 6,
+        "supplied": 10,
+        "num": 1,
+        "choice": 5,
+        "sic": 6,
+        "corr": 5,
+        "unclear": 7,
+        "surplus": 1
+      },
+      "edition_chars": 1262
+    },
+    {
+      "file": "IN00217_TEI.xml",
+      "idno": "IN00217",
+      "title": "Nandsa Yūpa Horizontal Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 18,
+        "supplied": 10,
+        "num": 1,
+        "choice": 7,
+        "sic": 7,
+        "corr": 7,
+        "unclear": 15
+      },
+      "edition_chars": 1165
+    },
+    {
+      "file": "IN00218_TEI.xml",
+      "idno": "IN00218",
+      "title": "Nandsa Fragmentary Yūpa Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "gap": 5,
+        "supplied": 5,
+        "unclear": 1
+      },
+      "edition_chars": 147
+    },
+    {
+      "file": "IN00219_TEI.xml",
+      "idno": "IN00219",
+      "title": "Nandsa Fragmentary Yūpa Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "gap": 4,
+        "unclear": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 151
+    },
+    {
+      "file": "IN00220_TEI.xml",
+      "idno": "IN00220",
+      "title": "Charchoma Temple Exterior Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 5,
+        "g": 1,
+        "lg": 6,
+        "l": 6,
+        "unclear": 9,
+        "choice": 2,
+        "sic": 1,
+        "corr": 1,
+        "supplied": 3
+      },
+      "edition_chars": 403
+    },
+    {
+      "file": "IN00221_TEI.xml",
+      "idno": "IN00221",
+      "title": "Charchoma Temple Interior Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 6,
+        "l": 8,
+        "lb": 8,
+        "unclear": 33,
+        "supplied": 3,
+        "space": 1,
+        "del": 1,
+        "gap": 1,
+        "surplus": 1
+      },
+      "edition_chars": 637
+    },
+    {
+      "file": "IN00222_TEI.xml",
+      "idno": "IN00222",
+      "title": "Charchoma Temple Interior Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 3,
+        "unclear": 13,
+        "g": 1,
+        "lg": 3,
+        "l": 4,
+        "supplied": 2,
+        "space": 1
+      },
+      "edition_chars": 346
+    },
+    {
+      "file": "IN00223_TEI.xml",
+      "idno": "IN00223",
+      "title": "Deogarh Inscription of Svāmibhaṭa",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 2,
+        "lb": 7,
+        "unclear": 22,
+        "g": 2,
+        "lg": 21,
+        "l": 26,
+        "seg": 1,
+        "gap": 1,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "surplus": 1,
+        "add": 1,
+        "space": 1,
+        "del": 1
+      },
+      "edition_chars": 1191
+    },
+    {
+      "file": "IN00224_TEI.xml",
+      "idno": "IN00224",
+      "title": "Bihar Kotra Cave Inscription of the Time of Naravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "sic": 11,
+        "unclear": 6,
+        "choice": 5,
+        "corr": 5,
+        "supplied": 4,
+        "space": 1
+      },
+      "edition_chars": 464
+    },
+    {
+      "file": "IN00225_TEI.xml",
+      "idno": "IN00225",
+      "title": "Badoh-Pathari Saptamātṛkā Panel Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 10,
+        "unclear": 113,
+        "supplied": 28,
+        "lg": 12,
+        "l": 16,
+        "seg": 7,
+        "gap": 16,
+        "sic": 1,
+        "choice": 1
+      },
+      "edition_chars": 1159
+    },
+    {
+      "file": "IN00226_TEI.xml",
+      "idno": "IN00226",
+      "title": "Eran Pillar Graffito N2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "supplied": 1
+      },
+      "edition_chars": 51
+    },
+    {
+      "file": "IN00227_TEI.xml",
+      "idno": "IN00227",
+      "title": "Eran Pillar Graffito N5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 6,
+        "supplied": 2
+      },
+      "edition_chars": 66
+    },
+    {
+      "file": "IN00228_TEI.xml",
+      "idno": "IN00228",
+      "title": "Eran Pillar Graffito N6",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 1,
+        "space": 1
+      },
+      "edition_chars": 47
+    },
+    {
+      "file": "IN00229_TEI.xml",
+      "idno": "IN00229",
+      "title": "Eran Pillar Graffito W2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 5,
+        "supplied": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 55
+    },
+    {
+      "file": "IN00230_TEI.xml",
+      "idno": "IN00230",
+      "title": "Eran Pillar Graffito S2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 1,
+        "unclear": 7
+      },
+      "edition_chars": 83
+    },
+    {
+      "file": "IN00501_TEI.xml",
+      "idno": "IN00501",
+      "title": "Bagh Hoard (1) Charter of Bhuluṇḍa, Year 47",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 7,
+        "choice": 11,
+        "sic": 11,
+        "corr": 11,
+        "unclear": 1,
+        "num": 1,
+        "ab": 1
+      },
+      "edition_chars": 1300
+    },
+    {
+      "file": "IN00502_TEI.xml",
+      "idno": "IN00502",
+      "title": "Bagh Hoard (2) Charter of Bhuluṇḍa, Year 50 (100?)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 8,
+        "choice": 5,
+        "sic": 5,
+        "corr": 5,
+        "supplied": 9,
+        "surplus": 1,
+        "del": 1,
+        "add": 1,
+        "num": 2,
+        "unclear": 1,
+        "ab": 1
+      },
+      "edition_chars": 997
+    },
+    {
+      "file": "IN00503_TEI.xml",
+      "idno": "IN00503",
+      "title": "Bagh Hoard (3) Charter of Bhuluṇḍa, Year 50",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 10,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 820
+    },
+    {
+      "file": "IN00504_TEI.xml",
+      "idno": "IN00504",
+      "title": "Bagh Hoard (4) Charter of Bhuluṇḍa, Year 51",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "supplied": 4,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 818
+    },
+    {
+      "file": "IN00505_TEI.xml",
+      "idno": "IN00505",
+      "title": "Bagh Hoard (5) Charter of Bhuluṇḍa, Year 54",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "choice": 6,
+        "sic": 7,
+        "corr": 6,
+        "supplied": 10,
+        "del": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 837
+    },
+    {
+      "file": "IN00506_TEI.xml",
+      "idno": "IN00506",
+      "title": "Bagh Hoard (6) Charter of Bhuluṇḍa, Year 54",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 8,
+        "sic": 5,
+        "choice": 4,
+        "corr": 4,
+        "unclear": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 971
+    },
+    {
+      "file": "IN00507_TEI.xml",
+      "idno": "IN00507",
+      "title": "Bagh Hoard (7) Charter of Bhuluṇḍa (II), Year 104 (54?)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 3,
+        "lb": 9,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "supplied": 8,
+        "num": 2,
+        "unclear": 1,
+        "ab": 1
+      },
+      "edition_chars": 675
+    },
+    {
+      "file": "IN00508_TEI.xml",
+      "idno": "IN00508",
+      "title": "Bagh Hoard (8) Charter of Bhuluṇḍa, Year 55-56",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "supplied": 14,
+        "choice": 11,
+        "sic": 12,
+        "corr": 11,
+        "unclear": 3,
+        "num": 3,
+        "ab": 1
+      },
+      "edition_chars": 860
+    },
+    {
+      "file": "IN00509_TEI.xml",
+      "idno": "IN00509",
+      "title": "Bagh Hoard (9) Charter of Bhuluṇḍa, Year 55",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "supplied": 11,
+        "choice": 4,
+        "sic": 5,
+        "corr": 4,
+        "unclear": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 865
+    },
+    {
+      "file": "IN00510_TEI.xml",
+      "idno": "IN00510",
+      "title": "Bagh Hoard (10) Charter of Bhuluṇḍa, Year 56",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 3,
+        "lb": 9,
+        "supplied": 7,
+        "add": 2,
+        "choice": 6,
+        "sic": 6,
+        "corr": 6,
+        "unclear": 2,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 758
+    },
+    {
+      "file": "IN00511_TEI.xml",
+      "idno": "IN00511",
+      "title": "Bagh Hoard (11) Charter of Bhuluṇḍa (II), Year 107 (57?)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 5,
+        "sic": 1,
+        "num": 2,
+        "unclear": 1,
+        "ab": 1
+      },
+      "edition_chars": 765
+    },
+    {
+      "file": "IN00512_TEI.xml",
+      "idno": "IN00512",
+      "title": "Bagh Hoard (12) Charter of Bhuluṇḍa, Year 57",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "g": 1,
+        "supplied": 8,
+        "choice": 4,
+        "sic": 5,
+        "corr": 4,
+        "unclear": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 896
+    },
+    {
+      "file": "IN00513_TEI.xml",
+      "idno": "IN00513",
+      "title": "Bagh Hoard (13) Charter of Bhuluṇḍa, Year 59",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 11,
+        "g": 1,
+        "supplied": 9,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "surplus": 3,
+        "choice": 5,
+        "sic": 5,
+        "corr": 5,
+        "unclear": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 972
+    },
+    {
+      "file": "IN00514_TEI.xml",
+      "idno": "IN00514",
+      "title": "Bagh Hoard (14) Charter of Svāmidāsa, Year 63",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "choice": 3,
+        "sic": 4,
+        "corr": 3,
+        "supplied": 5,
+        "unclear": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 804
+    },
+    {
+      "file": "IN00515_TEI.xml",
+      "idno": "IN00515",
+      "title": "Bagh Hoard (15) Charter of Svāmidāsa, Year 63",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 3,
+        "lb": 10,
+        "supplied": 5,
+        "choice": 2,
+        "sic": 4,
+        "corr": 2,
+        "surplus": 1,
+        "unclear": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 823
+    },
+    {
+      "file": "IN00516_TEI.xml",
+      "idno": "IN00516",
+      "title": "Bagh Hoard (16) Charter of Svāmidāsa, Year 65",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 11,
+        "supplied": 5,
+        "choice": 1,
+        "sic": 2,
+        "corr": 1,
+        "unclear": 2,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 750
+    },
+    {
+      "file": "IN00517_TEI.xml",
+      "idno": "IN00517",
+      "title": "Bagh Hoard (17) Charter of Svāmidāsa, Year 65",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "supplied": 8,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "surplus": 2,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 790
+    },
+    {
+      "file": "IN00518_TEI.xml",
+      "idno": "IN00518",
+      "title": "Bagh Hoard (18) Charter of Svāmidāsa, Year 66",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 5,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 742
+    },
+    {
+      "file": "IN00519_TEI.xml",
+      "idno": "IN00519",
+      "title": "Bagh Hoard (19) Charter of Rudradāsa, Year 68",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 5,
+        "lb": 10,
+        "supplied": 9,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 935
+    },
+    {
+      "file": "IN00520_TEI.xml",
+      "idno": "IN00520",
+      "title": "Bagh Hoard (20) Charter of Rudradāsa, Year 68",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "g": 1,
+        "supplied": 6,
+        "sic": 3,
+        "choice": 2,
+        "corr": 2,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 721
+    },
+    {
+      "file": "IN00521_TEI.xml",
+      "idno": "IN00521",
+      "title": "Bagh Hoard (21) Charter of Rudradāsa, Year 69",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "supplied": 10,
+        "choice": 10,
+        "sic": 11,
+        "corr": 10,
+        "add": 2,
+        "surplus": 3,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 693
+    },
+    {
+      "file": "IN00522_TEI.xml",
+      "idno": "IN00522",
+      "title": "Bagh Hoard (22) Charter of Rudradāsa, Year 69",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 8,
+        "unclear": 1,
+        "supplied": 5,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 759
+    },
+    {
+      "file": "IN00523_TEI.xml",
+      "idno": "IN00523",
+      "title": "Bagh Hoard (23) Charter of Rudradāsa, Year 70",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 10,
+        "supplied": 8,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "add": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 726
+    },
+    {
+      "file": "IN00524_TEI.xml",
+      "idno": "IN00524",
+      "title": "Bagh Hoard (24) Charter of Bhaṭṭāraka, Year 130",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 2,
+        "p": 3,
+        "lb": 8,
+        "supplied": 6,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "unclear": 3,
+        "num": 2
+      },
+      "edition_chars": 517
+    },
+    {
+      "file": "IN00525_TEI.xml",
+      "idno": "IN00525",
+      "title": "Bagh Hoard (25) Charter of Bhaṭṭāraka, Year 129",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 5,
+        "lb": 10,
+        "unclear": 3,
+        "supplied": 5,
+        "num": 2,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "ab": 1
+      },
+      "edition_chars": 733
+    },
+    {
+      "file": "IN00526_TEI.xml",
+      "idno": "IN00526",
+      "title": "Bagh Hoard (26) Charter of Bhaṭṭāraka, Year 129",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 5,
+        "lb": 9,
+        "supplied": 10,
+        "unclear": 2,
+        "choice": 5,
+        "sic": 6,
+        "corr": 5,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 670
+    },
+    {
+      "file": "IN00527_TEI.xml",
+      "idno": "IN00527",
+      "title": "Bagh Hoard (27) Charter of Nāgabhaṭa, Year 134",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 6,
+        "lb": 10,
+        "supplied": 10,
+        "choice": 5,
+        "sic": 6,
+        "corr": 5,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 825
+    },
+    {
+      "file": "IN00528_TEI.xml",
+      "idno": "IN00528",
+      "title": "Indore Charter (1) of Bhuluṇḍa, Year 38 and 47",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 5,
+        "lb": 11,
+        "supplied": 9,
+        "choice": 12,
+        "sic": 12,
+        "corr": 12,
+        "surplus": 2,
+        "unclear": 2,
+        "num": 4,
+        "ab": 1
+      },
+      "edition_chars": 1270
+    },
+    {
+      "file": "IN00529_TEI.xml",
+      "idno": "IN00529",
+      "title": "Indore Charter (2) of Bhuluṇḍa (II), Year 109 (59?)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "choice": 2,
+        "sic": 3,
+        "corr": 2,
+        "supplied": 7,
+        "unclear": 2,
+        "surplus": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 722
+    },
+    {
+      "file": "IN00530_TEI.xml",
+      "idno": "IN00530",
+      "title": "Indore Charter of Svāmidāsa, Year 67",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 10,
+        "choice": 7,
+        "sic": 8,
+        "corr": 7,
+        "surplus": 2,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 738
+    },
+    {
+      "file": "IN00531_TEI.xml",
+      "idno": "IN00531",
+      "title": "Manawar Charter of Rudradāsa, Year 69",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 6,
+        "unclear": 2,
+        "sic": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 771
+    },
+    {
+      "file": "IN00532_TEI.xml",
+      "idno": "IN00532",
+      "title": "Manawar Charter of Rudradāsa, Year 69",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 4,
+        "lb": 9,
+        "supplied": 6,
+        "unclear": 4,
+        "choice": 3,
+        "sic": 4,
+        "corr": 3,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 827
+    },
+    {
+      "file": "IN00533_TEI.xml",
+      "idno": "IN00533",
+      "title": "Sirpur Charter of Rudradāsa (II), Year 117",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 9,
+        "supplied": 19,
+        "unclear": 10,
+        "choice": 14,
+        "sic": 14,
+        "corr": 14,
+        "surplus": 2,
+        "gap": 2,
+        "num": 1
+      },
+      "edition_chars": 698
+    },
+    {
+      "file": "IN00534_TEI.xml",
+      "idno": "IN00534",
+      "title": "Manawar Charter of Bhuluṇḍa (II), Year 107 (57?)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 1,
+        "lb": 10,
+        "choice": 26,
+        "sic": 28,
+        "corr": 26,
+        "unclear": 36,
+        "supplied": 10,
+        "surplus": 1,
+        "num": 1,
+        "ab": 1
+      },
+      "edition_chars": 958
+    },
+    {
+      "file": "IN00535_TEI.xml",
+      "idno": "IN00535",
+      "title": "National Museum Charter of Bhuluṇḍa, Year 52",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 6,
+        "supplied": 9,
+        "unclear": 11,
+        "gap": 4,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3,
+        "space": 2,
+        "num": 2
+      },
+      "edition_chars": 488
+    },
+    {
+      "file": "IN00536_TEI.xml",
+      "idno": "IN00536",
+      "title": "National Museum Charter of Svāmidāsa, Year 65",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 1,
+        "lb": 9,
+        "unclear": 14,
+        "supplied": 4,
+        "choice": 1,
+        "sic": 2,
+        "corr": 1,
+        "num": 2,
+        "ab": 1
+      },
+      "edition_chars": 688
+    },
+    {
+      "file": "IN00537_TEI.xml",
+      "idno": "IN00537",
+      "title": "Bhopal Museum Charter of Rudradāsa (II), Year 117",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 7,
+        "space": 7,
+        "surplus": 1,
+        "unclear": 7,
+        "supplied": 8,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "num": 2
+      },
+      "edition_chars": 621
+    },
+    {
+      "file": "IN00538_TEI.xml",
+      "idno": "IN00538",
+      "title": "Bhopal Museum Deleted Charter of Rudradāsa (II)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 1,
+        "lb": 9,
+        "gap": 19,
+        "supplied": 13,
+        "unclear": 46,
+        "ab": 1
+      },
+      "edition_chars": 385
+    },
+    {
+      "file": "IN01001_TEI.xml",
+      "idno": "IN01001",
+      "title": "Rithapur Charter of Bhavattavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "pb": 5,
+        "p": 6,
+        "lb": 26,
+        "unclear": 8,
+        "supplied": 10,
+        "subst": 1,
+        "del": 1,
+        "add": 4,
+        "surplus": 3,
+        "choice": 35,
+        "sic": 38,
+        "corr": 35,
+        "lg": 3,
+        "l": 2
+      },
+      "edition_chars": 2280
+    },
+    {
+      "file": "IN01002_TEI.xml",
+      "idno": "IN01002",
+      "title": "Rajim Temple Construction of Vilāsatuṅga",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lb": 22,
+        "p": 1,
+        "gap": 87,
+        "supplied": 38,
+        "lg": 87,
+        "l": 113,
+        "seg": 86,
+        "unclear": 85,
+        "choice": 17,
+        "sic": 17,
+        "corr": 17
+      },
+      "edition_chars": 6431
+    },
+    {
+      "file": "IN01003_TEI.xml",
+      "idno": "IN01003",
+      "title": "Kesaribedā Donation of Arthapati",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 5,
+        "lb": 14,
+        "supplied": 19,
+        "unclear": 6,
+        "choice": 17,
+        "sic": 17,
+        "corr": 17,
+        "lg": 6,
+        "l": 8,
+        "g": 1
+      },
+      "edition_chars": 1315
+    },
+    {
+      "file": "IN01004_TEI.xml",
+      "idno": "IN01004",
+      "title": "Poḍāgaḍh Foundation of Viṣṇu Footprint of Skandavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 16,
+        "lg": 39,
+        "l": 49,
+        "unclear": 30,
+        "choice": 7,
+        "sic": 5,
+        "corr": 5,
+        "seg": 10,
+        "gap": 10,
+        "supplied": 4
+      },
+      "edition_chars": 2012
+    },
+    {
+      "file": "IN01005_TEI.xml",
+      "idno": "IN01005",
+      "title": "Mallār Charter of Pravararāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 25,
+        "l": 24,
+        "unclear": 21,
+        "choice": 17,
+        "sic": 17,
+        "corr": 17,
+        "p": 6,
+        "pb": 5,
+        "g": 1,
+        "surplus": 5,
+        "supplied": 15,
+        "num": 2
+      },
+      "edition_chars": 2371
+    },
+    {
+      "file": "IN01006_TEI.xml",
+      "idno": "IN01006",
+      "title": "Rawan Charter of Narendra",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 6,
+        "g": 1,
+        "supplied": 5,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 411
+    },
+    {
+      "file": "IN01007_TEI.xml",
+      "idno": "IN01007",
+      "title": "Kauvatal Charter of Sudevarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 27,
+        "l": 24,
+        "choice": 17,
+        "sic": 17,
+        "corr": 17,
+        "pb": 5,
+        "p": 5,
+        "g": 1,
+        "supplied": 16,
+        "surplus": 8,
+        "num": 2,
+        "unclear": 1
+      },
+      "edition_chars": 2486
+    },
+    {
+      "file": "IN01008_TEI.xml",
+      "idno": "IN01008",
+      "title": "Thākurdiyā Charter of Pravararāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 25,
+        "l": 24,
+        "unclear": 8,
+        "supplied": 21,
+        "choice": 17,
+        "sic": 16,
+        "corr": 16,
+        "p": 5,
+        "pb": 4,
+        "g": 1,
+        "surplus": 10,
+        "del": 1,
+        "add": 1,
+        "num": 2
+      },
+      "edition_chars": 2371
+    },
+    {
+      "file": "IN01009_TEI.xml",
+      "idno": "IN01009",
+      "title": "Sārangarh Charter of Sudevarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 3,
+        "lb": 18,
+        "g": 1,
+        "supplied": 12,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "surplus": 3,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1635
+    },
+    {
+      "file": "IN01010_TEI.xml",
+      "idno": "IN01010",
+      "title": "Pīparḍūlā Charter of Narendra",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 9,
+        "lb": 22,
+        "l": 12,
+        "unclear": 2,
+        "supplied": 9,
+        "p": 3,
+        "pb": 4,
+        "g": 1,
+        "sic": 4,
+        "choice": 2,
+        "corr": 2
+      },
+      "edition_chars": 1407
+    },
+    {
+      "file": "IN01011_TEI.xml",
+      "idno": "IN01011",
+      "title": "Sirpur Charter of Sudevarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 27,
+        "l": 24,
+        "supplied": 15,
+        "choice": 15,
+        "sic": 14,
+        "unclear": 4,
+        "corr": 14,
+        "p": 4,
+        "pb": 5,
+        "g": 1,
+        "gap": 1,
+        "surplus": 2,
+        "num": 2
+      },
+      "edition_chars": 2468
+    },
+    {
+      "file": "IN01012_TEI.xml",
+      "idno": "IN01012",
+      "title": "Arang Charter of Jayarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 25,
+        "l": 24,
+        "surplus": 18,
+        "unclear": 5,
+        "p": 4,
+        "pb": 5,
+        "supplied": 22,
+        "choice": 14,
+        "sic": 14,
+        "corr": 14,
+        "num": 2
+      },
+      "edition_chars": 2440
+    },
+    {
+      "file": "IN01013_TEI.xml",
+      "idno": "IN01013",
+      "title": "Raipur Charter of Sudevarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 20,
+        "lb": 29,
+        "l": 25,
+        "unclear": 5,
+        "choice": 12,
+        "sic": 13,
+        "corr": 12,
+        "p": 5,
+        "pb": 5,
+        "g": 1,
+        "supplied": 32,
+        "del": 3,
+        "subst": 2,
+        "add": 2,
+        "surplus": 6,
+        "num": 2
+      },
+      "edition_chars": 2806
+    },
+    {
+      "file": "IN01014_TEI.xml",
+      "idno": "IN01014",
+      "title": "Kurud Charter of Narendra",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 12,
+        "lb": 23,
+        "l": 16,
+        "unclear": 6,
+        "supplied": 22,
+        "p": 2,
+        "pb": 4,
+        "g": 1,
+        "choice": 9,
+        "sic": 10,
+        "corr": 9,
+        "surplus": 1,
+        "num": 2
+      },
+      "edition_chars": 1914
+    },
+    {
+      "file": "IN01015_TEI.xml",
+      "idno": "IN01015",
+      "title": "Dhamatari Charter of Sudevarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 30,
+        "l": 24,
+        "surplus": 9,
+        "supplied": 35,
+        "unclear": 4,
+        "choice": 37,
+        "sic": 37,
+        "corr": 37,
+        "p": 5,
+        "pb": 5,
+        "g": 1,
+        "num": 2
+      },
+      "edition_chars": 2553
+    },
+    {
+      "file": "IN01016_TEI.xml",
+      "idno": "IN01016",
+      "title": "Nahna Charter of Sudevarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 25,
+        "l": 24,
+        "supplied": 12,
+        "unclear": 3,
+        "p": 5,
+        "pb": 5,
+        "choice": 6,
+        "sic": 6,
+        "corr": 6,
+        "subst": 2,
+        "del": 2,
+        "add": 3,
+        "surplus": 2,
+        "num": 2
+      },
+      "edition_chars": 2360
+    },
+    {
+      "file": "IN01017_TEI.xml",
+      "idno": "IN01017",
+      "title": "Amgura Charter of Jayarāja",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 15,
+        "lb": 21,
+        "l": 20,
+        "unclear": 4,
+        "supplied": 17,
+        "p": 3,
+        "pb": 4,
+        "g": 1,
+        "choice": 9,
+        "sic": 9,
+        "corr": 9,
+        "surplus": 2,
+        "num": 2
+      },
+      "edition_chars": 1783
+    },
+    {
+      "file": "IN01018_TEI.xml",
+      "idno": "IN01018",
+      "title": "Mallār Grant of Jayarāja, Year 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 4,
+        "pb": 4,
+        "supplied": 8,
+        "lb": 23,
+        "surplus": 19,
+        "unclear": 13,
+        "choice": 10,
+        "sic": 10,
+        "corr": 10,
+        "subst": 1,
+        "del": 2,
+        "add": 1,
+        "lg": 12,
+        "l": 16,
+        "ab": 1,
+        "space": 1,
+        "num": 2
+      },
+      "edition_chars": 1995
+    },
+    {
+      "file": "IN01019_TEI.xml",
+      "idno": "IN01019",
+      "title": "Mallār Grant of Jayarāja, Year 9",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 28,
+        "l": 24,
+        "surplus": 13,
+        "supplied": 19,
+        "choice": 14,
+        "sic": 14,
+        "corr": 14,
+        "p": 3,
+        "pb": 5,
+        "unclear": 8,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "space": 2,
+        "num": 2,
+        "g": 1
+      },
+      "edition_chars": 2457
+    },
+    {
+      "file": "IN01020_TEI.xml",
+      "idno": "IN01020",
+      "title": "Arang Grant of Sudevarāja, Year 7",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "lg": 18,
+        "lb": 26,
+        "l": 24,
+        "unclear": 13,
+        "supplied": 26,
+        "choice": 15,
+        "sic": 15,
+        "corr": 15,
+        "p": 3,
+        "pb": 6,
+        "g": 1,
+        "subst": 1,
+        "del": 1,
+        "add": 4,
+        "surplus": 5,
+        "num": 2
+      },
+      "edition_chars": 2618
+    },
+    {
+      "file": "IN01021_TEI.xml",
+      "idno": "IN01021",
+      "title": "Saṅgoḷḷi Grant of Harivarman , Year 8",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lg": 9,
+        "l": 12,
+        "pb": 4,
+        "lb": 21,
+        "unclear": 25,
+        "p": 2,
+        "choice": 4,
+        "sic": 6,
+        "corr": 4,
+        "supplied": 10
+      },
+      "edition_chars": 1984
+    },
+    {
+      "file": "IN01022_TEI.xml",
+      "idno": "IN01022",
+      "title": "Halsi Grant of Harivarman , Year 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 4,
+        "ab": 2,
+        "g": 2,
+        "p": 1,
+        "pb": 4,
+        "lb": 16,
+        "unclear": 5,
+        "sic": 2,
+        "add": 2,
+        "supplied": 3,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 1687
+    },
+    {
+      "file": "IN01023_TEI.xml",
+      "idno": "IN01023",
+      "title": "Kuṇṭagaṇi Grant of Ravivarman , Year 12",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 13,
+        "supplied": 7,
+        "unclear": 15,
+        "choice": 6,
+        "sic": 6,
+        "corr": 6,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1063
+    },
+    {
+      "file": "IN01024_TEI.xml",
+      "idno": "IN01024",
+      "title": "Sirsi Grant of Kṛṣṇavarman , Year 19",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 16,
+        "supplied": 25,
+        "choice": 6,
+        "sic": 6,
+        "corr": 6,
+        "unclear": 3,
+        "add": 2,
+        "gap": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1160
+    },
+    {
+      "file": "IN01025_TEI.xml",
+      "idno": "IN01025",
+      "title": "Akki-Ālūr (Kiṛukuppuṭūra) Grant of Kṛṣṇavarman II, Year 15",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 19,
+        "g": 1,
+        "supplied": 6,
+        "choice": 5,
+        "sic": 7,
+        "corr": 5,
+        "unclear": 4,
+        "surplus": 2,
+        "lg": 12,
+        "l": 16
+      },
+      "edition_chars": 1723
+    },
+    {
+      "file": "IN01026_TEI.xml",
+      "idno": "IN01026",
+      "title": "Devagiri Grant of Devavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 16,
+        "g": 1,
+        "choice": 15,
+        "sic": 15,
+        "corr": 15,
+        "supplied": 15,
+        "surplus": 2,
+        "lg": 21,
+        "l": 28,
+        "unclear": 1
+      },
+      "edition_chars": 1983
+    },
+    {
+      "file": "IN01027_TEI.xml",
+      "idno": "IN01027",
+      "title": "Hireśakuna Grant of Mṛgeśavarman, Year 8",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 18,
+        "supplied": 7,
+        "unclear": 3,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1417
+    },
+    {
+      "file": "IN01028_TEI.xml",
+      "idno": "IN01028",
+      "title": "Maḷavaḷḷi Inscription of a Kadamba King",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "gap": 1,
+        "num": 1,
+        "supplied": 4
+      },
+      "edition_chars": 1013
+    },
+    {
+      "file": "IN01029_TEI.xml",
+      "idno": "IN01029",
+      "title": "Kūḍgere Grant of Māndhātṛvarman , Year 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 4,
+        "lb": 18,
+        "subst": 1,
+        "del": 2,
+        "add": 2,
+        "choice": 7,
+        "sic": 8,
+        "corr": 7,
+        "supplied": 10,
+        "unclear": 12,
+        "lg": 6,
+        "l": 8,
+        "surplus": 2
+      },
+      "edition_chars": 1274
+    },
+    {
+      "file": "IN01030_TEI.xml",
+      "idno": "IN01030",
+      "title": "Hosanagara Grant of Mṛgeśavarman, Year 6",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "p": 3,
+        "pb": 4,
+        "lb": 16,
+        "supplied": 14,
+        "unclear": 14,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "gap": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1440
+    },
+    {
+      "file": "IN01031_TEI.xml",
+      "idno": "IN01031",
+      "title": "Dāvaṇagere Grant of Ravivarman, Year 34",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "pb": 4,
+        "supplied": 7,
+        "lg": 69,
+        "l": 92,
+        "unclear": 29,
+        "lb": 24,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "surplus": 1
+      },
+      "edition_chars": 4125
+    },
+    {
+      "file": "IN01032_TEI.xml",
+      "idno": "IN01032",
+      "title": "Kāsipura Grant of Ravivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 5,
+        "lb": 21,
+        "supplied": 8,
+        "choice": 10,
+        "sic": 11,
+        "corr": 10,
+        "surplus": 1,
+        "lg": 24,
+        "l": 32
+      },
+      "edition_chars": 2416
+    },
+    {
+      "file": "IN01033_TEI.xml",
+      "idno": "IN01033",
+      "title": "Devarahaḷḷi Grant of Māndhātṛrāja, Year 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 20,
+        "supplied": 12,
+        "choice": 11,
+        "sic": 11,
+        "corr": 11,
+        "unclear": 1,
+        "lg": 6,
+        "l": 8,
+        "surplus": 1
+      },
+      "edition_chars": 1468
+    },
+    {
+      "file": "IN01034_TEI.xml",
+      "idno": "IN01034",
+      "title": "Birur Grant of Viṣṇuvarman, Year 3 (spurious)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 7,
+        "lb": 30,
+        "supplied": 6,
+        "lg": 9,
+        "l": 12,
+        "sic": 8,
+        "choice": 6,
+        "corr": 6,
+        "unclear": 3,
+        "surplus": 1
+      },
+      "edition_chars": 2474
+    },
+    {
+      "file": "IN01035_TEI.xml",
+      "idno": "IN01035",
+      "title": "Beṇṇūr Grant of Kṛṣṇavarman II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 4,
+        "lb": 20,
+        "supplied": 4,
+        "lg": 15,
+        "l": 20,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4
+      },
+      "edition_chars": 1593
+    },
+    {
+      "file": "IN01036_TEI.xml",
+      "idno": "IN01036",
+      "title": "Bannahaḷḷi Grant of Kṛṣṇavarman II, Year 7",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "g": 1,
+        "p": 3,
+        "pb": 6,
+        "lb": 27,
+        "lg": 15,
+        "l": 20,
+        "choice": 8,
+        "sic": 8,
+        "corr": 8,
+        "supplied": 10,
+        "unclear": 1,
+        "add": 1
+      },
+      "edition_chars": 2293
+    },
+    {
+      "file": "IN01037_TEI.xml",
+      "idno": "IN01037",
+      "title": "Mūḍigere Grant of Siṁhavarman, Year 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "g": 1,
+        "p": 2,
+        "pb": 6,
+        "lb": 19,
+        "lg": 9,
+        "l": 10,
+        "sic": 3,
+        "choice": 1,
+        "corr": 1,
+        "supplied": 2,
+        "unclear": 1,
+        "surplus": 1
+      },
+      "edition_chars": 1928
+    },
+    {
+      "file": "IN01038_TEI.xml",
+      "idno": "IN01038",
+      "title": "Tagare Grant of Bhogivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 4,
+        "lb": 20,
+        "lg": 12,
+        "l": 16,
+        "choice": 19,
+        "sic": 19,
+        "corr": 19,
+        "supplied": 10,
+        "surplus": 5,
+        "gap": 1
+      },
+      "edition_chars": 1864
+    },
+    {
+      "file": "IN01039_TEI.xml",
+      "idno": "IN01039",
+      "title": "Kora (Perbbaṭa) Grant of Viṣṇuvarman, Year 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 14,
+        "lg": 3,
+        "l": 4,
+        "unclear": 1,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "supplied": 2
+      },
+      "edition_chars": 1093
+    },
+    {
+      "file": "IN01040_TEI.xml",
+      "idno": "IN01040",
+      "title": "Hiṭnahebbāgilu Grant of Mṛgeśavarman, Year 7",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 25,
+        "lg": 12,
+        "l": 14,
+        "unclear": 3,
+        "p": 4,
+        "supplied": 9,
+        "pb": 4,
+        "choice": 1,
+        "sic": 2,
+        "corr": 1
+      },
+      "edition_chars": 2084
+    },
+    {
+      "file": "IN01041_TEI.xml",
+      "idno": "IN01041",
+      "title": "Unprovenanced Grant of Mṛgeśavarman, Year 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 17,
+        "surplus": 1,
+        "supplied": 7,
+        "unclear": 3,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 1176
+    },
+    {
+      "file": "IN01042_TEI.xml",
+      "idno": "IN01042",
+      "title": "Nilambur Grant of Ravivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 16,
+        "unclear": 22,
+        "surplus": 1,
+        "supplied": 6,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 1158
+    },
+    {
+      "file": "IN01043_TEI.xml",
+      "idno": "IN01043",
+      "title": "Mūḍigere Grant of Viṣṇuvarman, Year 9",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 5,
+        "lb": 13,
+        "supplied": 5,
+        "lg": 9,
+        "l": 12,
+        "unclear": 2,
+        "choice": 3,
+        "sic": 3,
+        "corr": 3
+      },
+      "edition_chars": 1436
+    },
+    {
+      "file": "IN01044_TEI.xml",
+      "idno": "IN01044",
+      "title": "Chandravaḷḷi Inscription of Mayūravarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "unclear": 1
+      },
+      "edition_chars": 140
+    },
+    {
+      "file": "IN01045_TEI.xml",
+      "idno": "IN01045",
+      "title": "Koṇṇūr Inscription of Dāmodara",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 2,
+        "unclear": 1,
+        "sic": 1
+      },
+      "edition_chars": 160
+    },
+    {
+      "file": "IN01046_TEI.xml",
+      "idno": "IN01046",
+      "title": "Guḍnāpur Grant of Ravivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 90,
+        "l": 64,
+        "lb": 27,
+        "seg": 3,
+        "gap": 20,
+        "supplied": 8,
+        "choice": 2,
+        "sic": 5,
+        "corr": 2,
+        "unclear": 12,
+        "p": 1,
+        "surplus": 1
+      },
+      "edition_chars": 6653
+    },
+    {
+      "file": "IN01047_TEI.xml",
+      "idno": "IN01047",
+      "title": "Taḍagaṇi Inscription of Madhuvarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 12,
+        "supplied": 1,
+        "unclear": 4,
+        "gap": 5,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 588
+    },
+    {
+      "file": "IN01048_TEI.xml",
+      "idno": "IN01048",
+      "title": "Banavāsi Inscription of Mṛgeśavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 5,
+        "supplied": 2,
+        "lg": 18,
+        "l": 24,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "unclear": 3,
+        "seg": 10,
+        "gap": 10
+      },
+      "edition_chars": 1043
+    },
+    {
+      "file": "IN01049_TEI.xml",
+      "idno": "IN01049",
+      "title": "Kāvaḍi Fragmentary Inscription of Ravivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 13,
+        "l": 9,
+        "lb": 5,
+        "supplied": 3
+      },
+      "edition_chars": 387
+    },
+    {
+      "file": "IN01050_TEI.xml",
+      "idno": "IN01050",
+      "title": "Tāḷagunda Inscription of Śāntivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 14,
+        "unclear": 12,
+        "lg": 102,
+        "l": 88,
+        "choice": 4,
+        "sic": 5,
+        "corr": 4,
+        "del": 1,
+        "surplus": 1,
+        "supplied": 6
+      },
+      "edition_chars": 6521
+    },
+    {
+      "file": "IN01051_TEI.xml",
+      "idno": "IN01051",
+      "title": "Honnāvar Grant of Citrasena",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "pb": 3,
+        "lb": 13,
+        "g": 1,
+        "lg": 12,
+        "l": 16,
+        "sic": 3,
+        "p": 2,
+        "choice": 2,
+        "corr": 2,
+        "supplied": 2
+      },
+      "edition_chars": 1018
+    },
+    {
+      "file": "IN01052_TEI.xml",
+      "idno": "IN01052",
+      "title": "Halsi Grant of Kākutsthavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 12,
+        "unclear": 8,
+        "supplied": 7,
+        "choice": 4,
+        "sic": 4,
+        "corr": 4,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1014
+    },
+    {
+      "file": "IN01053_TEI.xml",
+      "idno": "IN01053",
+      "title": "Halsi Grant of Mṛgeśavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 16,
+        "supplied": 16,
+        "choice": 5,
+        "sic": 5,
+        "corr": 5,
+        "lg": 6,
+        "l": 8,
+        "surplus": 1
+      },
+      "edition_chars": 1406
+    },
+    {
+      "file": "IN01054_TEI.xml",
+      "idno": "IN01054",
+      "title": "Halsi Grant of Ravivarman, Year 11",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 1,
+        "pb": 4,
+        "lb": 17,
+        "choice": 7,
+        "sic": 8,
+        "corr": 7,
+        "supplied": 4,
+        "surplus": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1388
+    },
+    {
+      "file": "IN01055_TEI.xml",
+      "idno": "IN01055",
+      "title": "Halsi Grant of Ravivarman (5 plates)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "p": 2,
+        "pb": 8,
+        "lb": 29,
+        "choice": 4,
+        "sic": 5,
+        "corr": 4,
+        "unclear": 3,
+        "surplus": 2,
+        "supplied": 6,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 2608
+    },
+    {
+      "file": "IN01056_TEI.xml",
+      "idno": "IN01056",
+      "title": "Halsi Grant of Ravivarman to Jinendra (3 plates)",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 16,
+        "unclear": 2,
+        "supplied": 5,
+        "surplus": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1242
+    },
+    {
+      "file": "IN01057_TEI.xml",
+      "idno": "IN01057",
+      "title": "Halsi Grant of Harivarman, Year 4",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "p": 2,
+        "pb": 4,
+        "lb": 19,
+        "choice": 2,
+        "sic": 3,
+        "corr": 2,
+        "subst": 1,
+        "del": 1,
+        "add": 1,
+        "surplus": 1,
+        "supplied": 6,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 1747
+    },
+    {
+      "file": "IN01058_TEI.xml",
+      "idno": "IN01058",
+      "title": "Devagiri Grant of Mṛgeśavarman, Year 3",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "pb": 4,
+        "lb": 20,
+        "lg": 15,
+        "l": 20,
+        "supplied": 15,
+        "unclear": 4,
+        "surplus": 3,
+        "choice": 11,
+        "sic": 13,
+        "corr": 11
+      },
+      "edition_chars": 2144
+    },
+    {
+      "file": "IN01059_TEI.xml",
+      "idno": "IN01059",
+      "title": "Devagiri Grant of Mṛgeśavarman, Year 4",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "pb": 6,
+        "lb": 28,
+        "choice": 6,
+        "sic": 8,
+        "corr": 6,
+        "surplus": 3,
+        "supplied": 10,
+        "del": 2,
+        "subst": 1,
+        "add": 1,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 2046
+    },
+    {
+      "file": "IN01060_TEI.xml",
+      "idno": "IN01060",
+      "title": "Sirsi Grant of Ravivarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 23,
+        "supplied": 6,
+        "unclear": 14,
+        "choice": 6,
+        "sic": 8,
+        "corr": 6,
+        "gap": 7,
+        "add": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1399
+    },
+    {
+      "file": "IN01061_TEI.xml",
+      "idno": "IN01061",
+      "title": "Tāḷagunda Inscription of Queen Prabhāvatī, Time of Mṛgeśavarman",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "unclear": 2,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2
+      },
+      "edition_chars": 410
+    },
+    {
+      "file": "IN01062_TEI.xml",
+      "idno": "IN01062",
+      "title": "Śivaḷḷi Grant of Kṛṣṇavarman II, Year 7",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 4,
+        "lb": 22,
+        "supplied": 10,
+        "choice": 8,
+        "sic": 8,
+        "corr": 8,
+        "surplus": 2,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1633
+    },
+    {
+      "file": "IN01063_TEI.xml",
+      "idno": "IN01063",
+      "title": "Śivaḷḷi Grant of Kṛṣṇavarman II, Year 22",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 2,
+        "pb": 4,
+        "lb": 20,
+        "lg": 9,
+        "l": 12,
+        "unclear": 2,
+        "p": 1,
+        "choice": 8,
+        "sic": 12,
+        "corr": 8,
+        "supplied": 4,
+        "surplus": 2
+      },
+      "edition_chars": 1664
+    },
+    {
+      "file": "IN01064_TEI.xml",
+      "idno": "IN01064",
+      "title": "Mahāmāḷappaḷḷi Grant of Harivarman, Year 8",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "pb": 3,
+        "lb": 13,
+        "supplied": 4,
+        "unclear": 1,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2
+      },
+      "edition_chars": 763
+    },
+    {
+      "file": "IN02001_TEI.xml",
+      "idno": "IN02001",
+      "title": "Changu Narayana Pillar East Shaft Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 26,
+        "num": 2,
+        "supplied": 38,
+        "lg": 18,
+        "l": 24,
+        "seg": 16,
+        "gap": 16
+      },
+      "edition_chars": 1448
+    },
+    {
+      "file": "IN02002_TEI.xml",
+      "idno": "IN02002",
+      "title": "Changu Narayana Pillar North Shaft Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 18,
+        "l": 24,
+        "lb": 24,
+        "supplied": 3
+      },
+      "edition_chars": 1379
+    },
+    {
+      "file": "IN02003_TEI.xml",
+      "idno": "IN02003",
+      "title": "Changu Narayana Pillar West Shaft Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 21,
+        "l": 28,
+        "lb": 28,
+        "supplied": 4
+      },
+      "edition_chars": 1612
+    },
+    {
+      "file": "IN02004_TEI.xml",
+      "idno": "IN02004",
+      "title": "Changu Narayana Base of Pillar Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "gap": 6,
+        "num": 2
+      },
+      "edition_chars": 47
+    },
+    {
+      "file": "IN02005_TEI.xml",
+      "idno": "IN02005",
+      "title": "Tilaganga Trivikrama Image of Mānadeva Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 4,
+        "num": 2,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 298
+    },
+    {
+      "file": "IN02006_TEI.xml",
+      "idno": "IN02006",
+      "title": "Lajampat Trivikrama Pedestal of Mānadeva Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 4,
+        "num": 2,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 305
+    },
+    {
+      "file": "IN02007_TEI.xml",
+      "idno": "IN02007",
+      "title": "Lajampat Liṅga Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 4,
+        "num": 2,
+        "lg": 3,
+        "l": 4,
+        "seg": 3,
+        "gap": 6,
+        "p": 1
+      },
+      "edition_chars": 216
+    },
+    {
+      "file": "IN02008_TEI.xml",
+      "idno": "IN02008",
+      "title": "Indal-Devi Bisal Nagar Relief of Divinity Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "num": 2
+      },
+      "edition_chars": 48
+    },
+    {
+      "file": "IN02009_TEI.xml",
+      "idno": "IN02009",
+      "title": "Deopatan Sivaliṅga Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 3,
+        "ab": 1,
+        "lb": 8,
+        "num": 11,
+        "lg": 6,
+        "l": 8,
+        "supplied": 3,
+        "p": 1,
+        "unclear": 1,
+        "gap": 2
+      },
+      "edition_chars": 715
+    },
+    {
+      "file": "IN02010_TEI.xml",
+      "idno": "IN02010",
+      "title": "Te-Bahal Pedestal Inscription of Mānadeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 3,
+        "supplied": 2,
+        "num": 1,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 281
+    },
+    {
+      "file": "IN02011_TEI.xml",
+      "idno": "IN02011",
+      "title": "Pasupati Base of Liṅga Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 3,
+        "num": 1,
+        "lg": 3,
+        "l": 4,
+        "supplied": 2,
+        "gap": 5
+      },
+      "edition_chars": 302
+    },
+    {
+      "file": "IN02012_TEI.xml",
+      "idno": "IN02012",
+      "title": "Changu Narayana Base of Effigy Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "num": 2,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 372
+    },
+    {
+      "file": "IN02013_TEI.xml",
+      "idno": "IN02013",
+      "title": "Deopatan Base of Liṅga 1 Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "supplied": 4,
+        "gap": 11,
+        "num": 13,
+        "lg": 3,
+        "l": 4,
+        "seg": 3,
+        "unclear": 2,
+        "lb": 4
+      },
+      "edition_chars": 551
+    },
+    {
+      "file": "IN02014_TEI.xml",
+      "idno": "IN02014",
+      "title": "Harigaon Pilaster Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 93,
+        "l": 124,
+        "lb": 73,
+        "seg": 78,
+        "gap": 89,
+        "unclear": 9,
+        "p": 2,
+        "supplied": 22,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 4083
+    },
+    {
+      "file": "IN02015_TEI.xml",
+      "idno": "IN02015",
+      "title": "Adi-Narayana Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 30,
+        "supplied": 21,
+        "gap": 7,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "lg": 6,
+        "l": 8,
+        "num": 2
+      },
+      "edition_chars": 1909
+    },
+    {
+      "file": "IN02016_TEI.xml",
+      "idno": "IN02016",
+      "title": "Hlugal Devi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 23,
+        "supplied": 8,
+        "gap": 15,
+        "add": 1,
+        "unclear": 2,
+        "num": 2
+      },
+      "edition_chars": 634
+    },
+    {
+      "file": "IN02017_TEI.xml",
+      "idno": "IN02017",
+      "title": "Kisipidi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 8,
+        "gap": 5,
+        "supplied": 2,
+        "num": 1
+      },
+      "edition_chars": 245
+    },
+    {
+      "file": "IN02018_TEI.xml",
+      "idno": "IN02018",
+      "title": "Chowkitar Stone 1 Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 15,
+        "gap": 10,
+        "supplied": 6,
+        "unclear": 2,
+        "num": 5
+      },
+      "edition_chars": 1003
+    },
+    {
+      "file": "IN02019_TEI.xml",
+      "idno": "IN02019",
+      "title": "Pasupati Base of Liṅga of Ābhīrī",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 5,
+        "lg": 9,
+        "l": 6,
+        "add": 1,
+        "supplied": 2,
+        "p": 1,
+        "unclear": 1,
+        "gap": 1,
+        "num": 1
+      },
+      "edition_chars": 777
+    },
+    {
+      "file": "IN02020_TEI.xml",
+      "idno": "IN02020",
+      "title": "Deopatan Base of Liṅga 2 Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 5,
+        "num": 3
+      },
+      "edition_chars": 309
+    },
+    {
+      "file": "IN02021_TEI.xml",
+      "idno": "IN02021",
+      "title": "Lagan Tole Base of Image of Avalokitesvara Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 4,
+        "supplied": 5,
+        "gap": 1
+      },
+      "edition_chars": 336
+    },
+    {
+      "file": "IN02022_TEI.xml",
+      "idno": "IN02022",
+      "title": "Chowkitar Stone 2 Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 17,
+        "unclear": 1,
+        "supplied": 2,
+        "num": 1
+      },
+      "edition_chars": 869
+    },
+    {
+      "file": "IN02023_TEI.xml",
+      "idno": "IN02023",
+      "title": "Balambu Inscription of Luk-Mahadev",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 14,
+        "supplied": 4,
+        "gap": 1,
+        "unclear": 3,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "surplus": 1,
+        "num": 2
+      },
+      "edition_chars": 856
+    },
+    {
+      "file": "IN02024_TEI.xml",
+      "idno": "IN02024",
+      "title": "Kulanche Tole Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 16,
+        "sic": 1,
+        "unclear": 26,
+        "gap": 2,
+        "supplied": 3,
+        "num": 1,
+        "add": 1
+      },
+      "edition_chars": 760
+    },
+    {
+      "file": "IN02025_TEI.xml",
+      "idno": "IN02025",
+      "title": "Kisipidi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 16,
+        "unclear": 4,
+        "supplied": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "num": 2
+      },
+      "edition_chars": 870
+    },
+    {
+      "file": "IN02026_TEI.xml",
+      "idno": "IN02026",
+      "title": "Deopatan Base of Image of Hari-Hara Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 11,
+        "lg": 15,
+        "l": 20,
+        "supplied": 8,
+        "p": 1,
+        "num": 1,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1
+      },
+      "edition_chars": 1537
+    },
+    {
+      "file": "IN02027_TEI.xml",
+      "idno": "IN02027",
+      "title": "Tsapaligaon Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 23,
+        "supplied": 7,
+        "gap": 34,
+        "unclear": 4,
+        "num": 1
+      },
+      "edition_chars": 464
+    },
+    {
+      "file": "IN02028_TEI.xml",
+      "idno": "IN02028",
+      "title": "Patan Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 10,
+        "gap": 21,
+        "unclear": 3,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "num": 1,
+        "supplied": 1
+      },
+      "edition_chars": 304
+    },
+    {
+      "file": "IN02029_TEI.xml",
+      "idno": "IN02029",
+      "title": "Bhimasena Bridge Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 15,
+        "supplied": 16,
+        "gap": 8,
+        "unclear": 1,
+        "num": 1
+      },
+      "edition_chars": 985
+    },
+    {
+      "file": "IN02030_TEI.xml",
+      "idno": "IN02030",
+      "title": "Bhadgaon Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 15,
+        "supplied": 2,
+        "num": 1
+      },
+      "edition_chars": 995
+    },
+    {
+      "file": "IN02031_TEI.xml",
+      "idno": "IN02031",
+      "title": "Bhadgaon Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 18,
+        "supplied": 13,
+        "unclear": 2,
+        "num": 1,
+        "gap": 1
+      },
+      "edition_chars": 1004
+    },
+    {
+      "file": "IN02032_TEI.xml",
+      "idno": "IN02032",
+      "title": "Dharampur Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 15,
+        "supplied": 11,
+        "gap": 13,
+        "unclear": 2,
+        "sic": 1,
+        "num": 1
+      },
+      "edition_chars": 706
+    },
+    {
+      "file": "IN02033_TEI.xml",
+      "idno": "IN02033",
+      "title": "Budha Nilkanth Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 18,
+        "add": 1,
+        "supplied": 4,
+        "num": 1
+      },
+      "edition_chars": 1079
+    },
+    {
+      "file": "IN02034_TEI.xml",
+      "idno": "IN02034",
+      "title": "Satungal Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 19,
+        "supplied": 23,
+        "sic": 1,
+        "unclear": 2,
+        "num": 1
+      },
+      "edition_chars": 1009
+    },
+    {
+      "file": "IN02035_TEI.xml",
+      "idno": "IN02035",
+      "title": "Tokha Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 29,
+        "gap": 54,
+        "supplied": 9,
+        "unclear": 4,
+        "num": 1
+      },
+      "edition_chars": 849
+    },
+    {
+      "file": "IN02036_TEI.xml",
+      "idno": "IN02036",
+      "title": "Dharampur Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 9,
+        "gap": 5,
+        "supplied": 1,
+        "num": 1
+      },
+      "edition_chars": 356
+    },
+    {
+      "file": "IN02037_TEI.xml",
+      "idno": "IN02037",
+      "title": "Khopasi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 18,
+        "supplied": 9,
+        "num": 1
+      },
+      "edition_chars": 1173
+    },
+    {
+      "file": "IN02038_TEI.xml",
+      "idno": "IN02038",
+      "title": "Chapagaon Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 20,
+        "supplied": 13,
+        "gap": 27,
+        "unclear": 3
+      },
+      "edition_chars": 839
+    },
+    {
+      "file": "IN02039_TEI.xml",
+      "idno": "IN02039",
+      "title": "Banepa Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 23,
+        "supplied": 25,
+        "gap": 44,
+        "unclear": 1
+      },
+      "edition_chars": 1113
+    },
+    {
+      "file": "IN02040_TEI.xml",
+      "idno": "IN02040",
+      "title": "Changu Narayana Stone Inscription of Sivadeva I",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 31,
+        "gap": 22,
+        "unclear": 17,
+        "supplied": 15,
+        "surplus": 1,
+        "lg": 9,
+        "l": 12
+      },
+      "edition_chars": 2534
+    },
+    {
+      "file": "IN02041_TEI.xml",
+      "idno": "IN02041",
+      "title": "Harigaon Stone Inscription of Amsuvarma 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 22,
+        "supplied": 6,
+        "gap": 13,
+        "num": 56,
+        "unclear": 5,
+        "sic": 1
+      },
+      "edition_chars": 1553
+    },
+    {
+      "file": "IN02042_TEI.xml",
+      "idno": "IN02042",
+      "title": "Harigaon Stone Inscription of Amsuvarma 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 23,
+        "gap": 10,
+        "supplied": 12,
+        "num": 52,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 1330
+    },
+    {
+      "file": "IN02043_TEI.xml",
+      "idno": "IN02043",
+      "title": "Sanga Stone Inscription of Amsuvarma",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 19,
+        "seg": 9,
+        "gap": 12,
+        "unclear": 7,
+        "p": 1,
+        "supplied": 1,
+        "num": 2
+      },
+      "edition_chars": 961
+    },
+    {
+      "file": "IN02044_TEI.xml",
+      "idno": "IN02044",
+      "title": "Sundhara Stone Inscription of Amsuvarma",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 17,
+        "supplied": 8,
+        "gap": 1,
+        "num": 1
+      },
+      "edition_chars": 1046
+    },
+    {
+      "file": "IN02045_TEI.xml",
+      "idno": "IN02045",
+      "title": "Bungmati Stone Inscription of Amsuvarma",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 14,
+        "supplied": 7,
+        "gap": 10,
+        "unclear": 1,
+        "num": 1
+      },
+      "edition_chars": 607
+    },
+    {
+      "file": "IN02046_TEI.xml",
+      "idno": "IN02046",
+      "title": "Kathmandu Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 19,
+        "gap": 24,
+        "unclear": 5,
+        "supplied": 7,
+        "num": 1
+      },
+      "edition_chars": 759
+    },
+    {
+      "file": "IN02047_TEI.xml",
+      "idno": "IN02047",
+      "title": "Deopatan Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 22,
+        "supplied": 6,
+        "num": 1
+      },
+      "edition_chars": 1176
+    },
+    {
+      "file": "IN02048_TEI.xml",
+      "idno": "IN02048",
+      "title": "Bhansa Hiti Kathmandu Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 13,
+        "supplied": 9,
+        "gap": 1
+      },
+      "edition_chars": 814
+    },
+    {
+      "file": "IN02049_TEI.xml",
+      "idno": "IN02049",
+      "title": "Kathmandu Inscription of the Image of Mrtyunjaya",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 15,
+        "supplied": 25,
+        "gap": 24,
+        "unclear": 5
+      },
+      "edition_chars": 720
+    },
+    {
+      "file": "IN02050_TEI.xml",
+      "idno": "IN02050",
+      "title": "Kisipidi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 11,
+        "supplied": 20,
+        "gap": 12,
+        "unclear": 5
+      },
+      "edition_chars": 654
+    },
+    {
+      "file": "IN02051_TEI.xml",
+      "idno": "IN02051",
+      "title": "Patan Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 11,
+        "gap": 41,
+        "unclear": 6,
+        "num": 1
+      },
+      "edition_chars": 288
+    },
+    {
+      "file": "IN02052_TEI.xml",
+      "idno": "IN02052",
+      "title": "Ban Kali Pedestal Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "seg": 4,
+        "gap": 4,
+        "unclear": 2,
+        "supplied": 2
+      },
+      "edition_chars": 186
+    },
+    {
+      "file": "IN02053_TEI.xml",
+      "idno": "IN02053",
+      "title": "Patan Water Tank Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "gap": 4,
+        "unclear": 2
+      },
+      "edition_chars": 84
+    },
+    {
+      "file": "IN02054_TEI.xml",
+      "idno": "IN02054",
+      "title": "Water Reservoir Inscription of Amsuvarma",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 3,
+        "num": 1,
+        "gap": 1,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 130
+    },
+    {
+      "file": "IN02055_TEI.xml",
+      "idno": "IN02055",
+      "title": "Thimi Fragment of Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 11,
+        "supplied": 4,
+        "gap": 2
+      },
+      "edition_chars": 212
+    },
+    {
+      "file": "IN02056_TEI.xml",
+      "idno": "IN02056",
+      "title": "Patan Stone Inscription of Jisnugupta",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 21,
+        "gap": 4,
+        "supplied": 12,
+        "lg": 3,
+        "l": 4,
+        "seg": 1,
+        "num": 8
+      },
+      "edition_chars": 1568
+    },
+    {
+      "file": "IN02057_TEI.xml",
+      "idno": "IN02057",
+      "title": "Maltar Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 16,
+        "gap": 31,
+        "supplied": 9,
+        "unclear": 5,
+        "lg": 3,
+        "l": 4,
+        "seg": 4,
+        "num": 1
+      },
+      "edition_chars": 715
+    },
+    {
+      "file": "IN02058_TEI.xml",
+      "idno": "IN02058",
+      "title": "Kathmandu Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 3,
+        "lb": 24,
+        "lg": 6,
+        "l": 8,
+        "seg": 15,
+        "gap": 42,
+        "supplied": 11,
+        "unclear": 1
+      },
+      "edition_chars": 1353
+    },
+    {
+      "file": "IN02059_TEI.xml",
+      "idno": "IN02059",
+      "title": "Adisvara Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 14,
+        "supplied": 4,
+        "gap": 22,
+        "unclear": 6
+      },
+      "edition_chars": 925
+    },
+    {
+      "file": "IN02060_TEI.xml",
+      "idno": "IN02060",
+      "title": "Kevalpur Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 23,
+        "lg": 3,
+        "l": 4,
+        "supplied": 12,
+        "seg": 1,
+        "gap": 7
+      },
+      "edition_chars": 1454
+    },
+    {
+      "file": "IN02061_TEI.xml",
+      "idno": "IN02061",
+      "title": "Balambu Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 20,
+        "supplied": 10,
+        "gap": 8,
+        "unclear": 3,
+        "num": 1
+      },
+      "edition_chars": 1221
+    },
+    {
+      "file": "IN02062_TEI.xml",
+      "idno": "IN02062",
+      "title": "Thankot Stone Inscription of the time of Bhimarjunadeva",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 30,
+        "lg": 3,
+        "l": 4,
+        "seg": 10,
+        "gap": 14,
+        "unclear": 5,
+        "supplied": 10,
+        "num": 1
+      },
+      "edition_chars": 1786
+    },
+    {
+      "file": "IN02063_TEI.xml",
+      "idno": "IN02063",
+      "title": "Maligaon Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 18,
+        "supplied": 8,
+        "gap": 26,
+        "unclear": 3,
+        "choice": 2,
+        "sic": 2,
+        "corr": 2,
+        "lg": 3,
+        "l": 4,
+        "seg": 2,
+        "num": 1
+      },
+      "edition_chars": 1202
+    },
+    {
+      "file": "IN02064_TEI.xml",
+      "idno": "IN02064",
+      "title": "Yenga Hiti Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 24,
+        "lg": 3,
+        "l": 4,
+        "seg": 4,
+        "gap": 32,
+        "supplied": 9,
+        "unclear": 3
+      },
+      "edition_chars": 1041
+    },
+    {
+      "file": "IN02065_TEI.xml",
+      "idno": "IN02065",
+      "title": "Pasupati Pillar of Chandesvara Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 30,
+        "supplied": 8,
+        "p": 1,
+        "surplus": 1,
+        "gap": 15,
+        "unclear": 4,
+        "num": 6
+      },
+      "edition_chars": 971
+    },
+    {
+      "file": "IN02066_TEI.xml",
+      "idno": "IN02066",
+      "title": "Pasupati Pedestal of Chandesvara Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 2,
+        "unclear": 1,
+        "seg": 5,
+        "gap": 5
+      },
+      "edition_chars": 189
+    },
+    {
+      "file": "IN02067_TEI.xml",
+      "idno": "IN02067",
+      "title": "Yenga Hiti Stone of Bhimarjuna and Viṣṇugupta Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 26,
+        "lg": 3,
+        "l": 4,
+        "p": 1,
+        "supplied": 10,
+        "gap": 12,
+        "unclear": 1,
+        "num": 1
+      },
+      "edition_chars": 1701
+    },
+    {
+      "file": "IN02068_TEI.xml",
+      "idno": "IN02068",
+      "title": "Sonaguthi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 21,
+        "seg": 6,
+        "gap": 34,
+        "p": 1,
+        "supplied": 6,
+        "unclear": 8,
+        "num": 1
+      },
+      "edition_chars": 1467
+    },
+    {
+      "file": "IN02069_TEI.xml",
+      "idno": "IN02069",
+      "title": "Te-Bahal Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 4
+      },
+      "edition_chars": 167
+    },
+    {
+      "file": "IN02070_TEI.xml",
+      "idno": "IN02070",
+      "title": "Patan Water-Conduit Stone Inscription 1",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1
+      },
+      "edition_chars": 54
+    },
+    {
+      "file": "IN02071_TEI.xml",
+      "idno": "IN02071",
+      "title": "Deopatan Pedestal Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 6,
+        "num": 4,
+        "gap": 12,
+        "unclear": 10
+      },
+      "edition_chars": 693
+    },
+    {
+      "file": "IN02072_TEI.xml",
+      "idno": "IN02072",
+      "title": "Kathmandu Stone Inscription 4",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 24,
+        "lg": 3,
+        "l": 4,
+        "supplied": 11,
+        "unclear": 3,
+        "gap": 6,
+        "surplus": 1,
+        "sic": 2,
+        "choice": 1,
+        "corr": 1,
+        "num": 1
+      },
+      "edition_chars": 2289
+    },
+    {
+      "file": "IN02073_TEI.xml",
+      "idno": "IN02073",
+      "title": "Patan Stone Inscription 3",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 1,
+        "lb": 24,
+        "lg": 6,
+        "l": 8,
+        "p": 1,
+        "supplied": 5,
+        "sic": 4,
+        "choice": 2,
+        "corr": 2,
+        "num": 1
+      },
+      "edition_chars": 1951
+    },
+    {
+      "file": "IN02074_TEI.xml",
+      "idno": "IN02074",
+      "title": "Deopatan Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "gap": 34,
+        "lb": 19,
+        "unclear": 6,
+        "supplied": 5,
+        "num": 1
+      },
+      "edition_chars": 1292
+    },
+    {
+      "file": "IN02075_TEI.xml",
+      "idno": "IN02075",
+      "title": "Kathmandu Water Conduit Slab Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 2,
+        "lg": 6,
+        "l": 8,
+        "lb": 5,
+        "supplied": 4,
+        "choice": 1,
+        "sic": 1,
+        "corr": 1,
+        "num": 1,
+        "gap": 1
+      },
+      "edition_chars": 516
+    },
+    {
+      "file": "IN02076_TEI.xml",
+      "idno": "IN02076",
+      "title": "Patan Stone Inscription 4",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 30,
+        "gap": 20,
+        "supplied": 11,
+        "unclear": 7,
+        "sic": 1,
+        "num": 1
+      },
+      "edition_chars": 1368
+    },
+    {
+      "file": "IN02077_TEI.xml",
+      "idno": "IN02077",
+      "title": "Vatuka Bhairava Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 21,
+        "gap": 54,
+        "unclear": 3,
+        "num": 1
+      },
+      "edition_chars": 471
+    },
+    {
+      "file": "IN02078_TEI.xml",
+      "idno": "IN02078",
+      "title": "Patan Stone Inscription 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 20,
+        "gap": 19,
+        "supplied": 11,
+        "unclear": 2,
+        "num": 1
+      },
+      "edition_chars": 621
+    },
+    {
+      "file": "IN02079_TEI.xml",
+      "idno": "IN02079",
+      "title": "Vajraghar Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 37,
+        "supplied": 25,
+        "gap": 8,
+        "unclear": 1,
+        "lg": 3,
+        "l": 4,
+        "num": 1
+      },
+      "edition_chars": 3194
+    },
+    {
+      "file": "IN02080_TEI.xml",
+      "idno": "IN02080",
+      "title": "Yengu Bahai Tole Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 32,
+        "supplied": 55,
+        "gap": 8,
+        "lg": 3,
+        "l": 4,
+        "num": 1
+      },
+      "edition_chars": 2658
+    },
+    {
+      "file": "IN02081_TEI.xml",
+      "idno": "IN02081",
+      "title": "Sanku Fragment Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "supplied": 1,
+        "gap": 2
+      },
+      "edition_chars": 75
+    },
+    {
+      "file": "IN02082_TEI.xml",
+      "idno": "IN02082",
+      "title": "Balambu Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 30,
+        "supplied": 11,
+        "gap": 28,
+        "unclear": 10,
+        "add": 1,
+        "lg": 3,
+        "l": 4,
+        "seg": 1,
+        "num": 1
+      },
+      "edition_chars": 2703
+    },
+    {
+      "file": "IN02083_TEI.xml",
+      "idno": "IN02083",
+      "title": "Kathmandu Black Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 24,
+        "supplied": 11,
+        "num": 2,
+        "gap": 2,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 1826
+    },
+    {
+      "file": "IN02084_TEI.xml",
+      "idno": "IN02084",
+      "title": "Sonaguthi Stone Inscription of Sivadeva II",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 26,
+        "supplied": 10,
+        "gap": 65,
+        "unclear": 12,
+        "lg": 6,
+        "l": 8,
+        "num": 1
+      },
+      "edition_chars": 1191
+    },
+    {
+      "file": "IN02085_TEI.xml",
+      "idno": "IN02085",
+      "title": "Patan Stone Inscription 6",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 18,
+        "gap": 41,
+        "supplied": 6,
+        "unclear": 8,
+        "num": 1
+      },
+      "edition_chars": 1179
+    },
+    {
+      "file": "IN02086_TEI.xml",
+      "idno": "IN02086",
+      "title": "Patan Stone Inscription 8",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 18,
+        "gap": 33,
+        "unclear": 7,
+        "supplied": 8,
+        "lg": 3,
+        "l": 4,
+        "num": 1
+      },
+      "edition_chars": 1364
+    },
+    {
+      "file": "IN02087_TEI.xml",
+      "idno": "IN02087",
+      "title": "Pasupati Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "ab": 6,
+        "lb": 34,
+        "lg": 102,
+        "l": 136,
+        "supplied": 17,
+        "seg": 13,
+        "gap": 13,
+        "unclear": 1,
+        "p": 1,
+        "num": 1
+      },
+      "edition_chars": 7305
+    },
+    {
+      "file": "IN02088_TEI.xml",
+      "idno": "IN02088",
+      "title": "Thimi Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 17,
+        "gap": 24,
+        "supplied": 11,
+        "lg": 6,
+        "l": 8
+      },
+      "edition_chars": 821
+    },
+    {
+      "file": "IN02089_TEI.xml",
+      "idno": "IN02089",
+      "title": "Kathmandu Stone Inscription 5",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 2,
+        "lb": 71,
+        "gap": 139,
+        "unclear": 31,
+        "supplied": 3,
+        "num": 1,
+        "lg": 3,
+        "l": 4
+      },
+      "edition_chars": 4843
+    },
+    {
+      "file": "IN02090_TEI.xml",
+      "idno": "IN02090",
+      "title": "Kathmandu Stone Inscription 6",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 12,
+        "gap": 13,
+        "supplied": 4,
+        "unclear": 1
+      },
+      "edition_chars": 237
+    },
+    {
+      "file": "IN02091_TEI.xml",
+      "idno": "IN02091",
+      "title": "Patan Stone Inscription 9",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 13,
+        "gap": 22,
+        "unclear": 2,
+        "supplied": 1
+      },
+      "edition_chars": 189
+    },
+    {
+      "file": "IN02092_TEI.xml",
+      "idno": "IN02092",
+      "title": "Patan Water Conduit Stone Inscription 2",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "lg": 3,
+        "l": 4,
+        "lb": 1,
+        "seg": 2,
+        "gap": 2,
+        "unclear": 1
+      },
+      "edition_chars": 93
+    },
+    {
+      "file": "IN02093_TEI.xml",
+      "idno": "IN02093",
+      "title": "Pasupati Solar Disc Ring Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "gap": 4,
+        "unclear": 4
+      },
+      "edition_chars": 96
+    },
+    {
+      "file": "IN02094_TEI.xml",
+      "idno": "IN02094",
+      "title": "Kumbhesvara Stone Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 1,
+        "gap": 4,
+        "supplied": 2
+      },
+      "edition_chars": 105
+    },
+    {
+      "file": "IN02095_TEI.xml",
+      "idno": "IN02095",
+      "title": "Changu Narayana Base of Liṅga Inscription",
+      "dummy_header": true,
+      "edition_elements": {
+        "div": 1,
+        "p": 1,
+        "lb": 2,
+        "gap": 12,
+        "num": 1,
+        "unclear": 8
+      },
+      "edition_chars": 187
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (2) Charter of Bhuluṇḍa, Year 50 (100?)</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00502</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+svast<choice><sic>a</sic><corr>i</corr></choice><supplied reason="omitted">|</supplied> valkhāḥ parama-bhaṭṭāraka-pādānuddhyāto mahārāja-bhuluṇḍas samājñāpayati sarvvān evāsmat-santakān ārakṣikā
+						<!-- L1. Ramesh&Tiwari: sarvvan evasmat. -->
+						<lb break="no" n="2"/>
+mātya-kṛtyakara-bhojaka-bhaṭa-cchatrādīn āyuktakān
+					</p>
+					<p>
+vijñātam astu vaḥ samanujānāmy āsām bhagavat<choice><sic>i</sic><corr>ī</corr></choice>nām asmābhiḥ
+						<lb n="3"/>
+pratiṣṭhāpitikānāṃ navataṭāka-mātṝṇāṃ mūla-śarmma-pratyayaṃ dubhodikā-grāmaṃ dvitīyakaṃ ca dharmmāṇakam iti vijñā
+						<lb break="no" n="4"/>
+yam<choice><sic>a</sic><corr>ā</corr></choice>nakam-arjunapaṅktikāyāṃ ca bhūta-bhojaka-pratyayaṃ kṣetra-padaṃ <surplus>m</surplus> bali-caru-satropayogārttham <choice><sic>a</sic><corr>ā</corr></choice>candrārkka-tāra
+						<lb break="no" n="5"/>
+kā-kālīnena kkram<choice><sic>a</sic><corr>e</corr></choice>ṇātma-puṇyāpyāyanārtthaṃ visṛjāmaḥ<supplied reason="omitted">|</supplied> yat<del>r</del>o <supplied reason="omitted">'</supplied>dya-prabhṛtyā mahā-mātṝṇā<supplied reason="omitted">ṃ</supplied> santakāyuktaka-deva-karmmi
+						<lb break="no" n="6"/>
+ṇaś ca bali-caru-satropayogādiṣu gandha-dhūpa-mālyopayogādiṣu copayojayamānā sarvvair evāsmat-pakṣa-tat-kulīnā
+						<lb break="no" n="7"/>
+rakṣika-preṣaṇika-bhaṭa-cchatrādibhir apy anumanta<add place="below">vyaM</add><supplied reason="omitted">|</supplied> pratiṣedhaś ca na kāryya<supplied reason="omitted">ḥ|</supplied>
+					</p>
+					<p>
+samukhaM<supplied reason="omitted">|</supplied>
+					</p>
+					<!-- L7. Ramesh&Tiwari: pratiṣedhas ca. -->
+					<!-- L7. Ramesh&Tiwari: samukhaṃ. -->
+					<p>
+varṣe <num value="50"><unclear>50</unclear></num> caitra ba <num value="11">10 1 </num><supplied reason="omitted">|</supplied>
+						<!-- L7. The date may be 100 instead of 50, but this is quite unlikely. See Balogh_Kiss_2019. -->
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-bhuluṇḍasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Halsi Grant of Kākutsthavarman</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01052</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<!-- In this article daṇḍas enclosed in [s] seem to be mean "supplied", so I marked them as supplied. --><pb n="1verso"/>
+					<lb n="1"/>namaḥ|| jayati bhagavāñ jinendro guṇarudraḥ pra<unclear>thi</unclear>ta-<supplied reason="omitted">parama</supplied>-kāruṇikaḥ
+					<!--L1. rudraḥ with visarga, not upadhmānīya as in other inscriptions -->
+					<lb n="2"/>trailokyāśvāsa-karī dayā-patākocchritā yasya|| parama-
+					<lb n="3"/>śrī-vijaya-palāśikāyāM prajā-sādhāraṇā<unclear>śā</unclear>nāM||
+					<!-- L3. Double daṇḍa superfluous.-->
+					<pb n="2recto"/>
+					<lb n="4"/>kadambānāM yuva-rājaḥ śrī-kākusthavarmmā sva-vaijayike aśītitame
+					<lb n="5"/>saṃvatsare bhagavatām arhatāM sarvva-bhūta-śaraṇyānāM trailokya-nistāra
+					<lb n="6" break="no"/>kāṇāM kheṭa-grāme badovara-kṣetra<unclear>M</unclear> śruta-kīrti-senā-pataye||
+					<!-- L6. Double daṇḍa superfluous.-->
+					<pb n="2verso"/>
+					<lb n="7"/>ātmanas tāraṇārtthaM dattavā<unclear>N</unclear><supplied reason="omitted">||</supplied> tad yo <unclear>hi</unclear>nasti sva-vaṃśyaḥ <unclear>pa</unclear>ra-vaṃśyo vā
+					<lb n="8"/>sa pañca-mahā-pātaka-saṃyukto bhavat<choice><sic>ī</sic><corr>i</corr></choice><supplied reason="omitted">|</supplied> yo <supplied reason="omitted">'</supplied>bhirakṣat<choice><sic>ī</sic><corr>i</corr></choice> tasya satyarvva-gu
+					<!--L8. Are these really long ī-s on the plate? -->
+					<!-- L8. Emend either to sarvva-guṇa or satyaṃ sarvva-guṇa -->
+					<lb n="9" break="no"/>ṇa-puṇyāvāptiḥ<supplied reason="omitted">||</supplied> api coktaM<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā dattā||</l>
+						<!-- L9. Double daṇḍa superfluous.-->
+						<l><pb n="3recto"/><lb n="10"/><unclear>rā</unclear>jabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya ya<unclear>dā bhū</unclear>miḥ</l>
+						<l>tasya tasya tadā phalaM</l>
+					</lg>
+				</lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="11"/>sva-dattāṃ para-dattāṃ vā</l>
+						<l>yo hareta vasundharāṃ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>ṣaṣṭi-varṣa-sahasr<choice><sic>a</sic><corr>ā</corr></choice>ṇ<choice><sic>ī</sic><corr>i</corr></choice></l>
+						<l><lb n="12"/>narake pacyate tu saḥ||</l>
+					</lg>
+				</lg>
+				<p>
+namo namaḥ<supplied reason="omitted">||</supplied> ṛṣabhāya namaḥ||
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

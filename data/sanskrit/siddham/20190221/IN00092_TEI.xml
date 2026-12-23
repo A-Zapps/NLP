@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Navagrama Fragmentary Charter of Hastin, year 198</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00092</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<lb n="1"/><g type="mangala"/>namo mahādevāya| svasti<supplied reason="omitted">|</supplied> sa<space quantity="2" unit="character"/>ptatyuttare bda-śate gupta-nṛpa-
+					<!-- Restored text (from other Hastin charters, particularly IN00079) following Dikshit but taking less for granted. -->
+					<!-- The mangala symbol, not reported by Dikshit, is a horizontal dash bulging upward. Its position is inline. -->
+namo mahādevāya|| svasty aṣṭa-navaty-u<supplied reason="lost">ttare bda-śate gupta-nṛpa-rājya-bhuktau
+śrī-</supplied>
+					<!-- The punctuation sign is a regular double daṇḍa. -->
+					<lb break="no" n="2"/>mati pravarddhamāne mahāśvayuja-sambatsare <gap reason="lost" extent="unknown"/> <supplied reason="lost">māsa</supplied> <gap reason="lost" extent="unknown"/> <supplied reason="lost">pakṣa</supplied> <gap reason="lost" extent="unknown"/> <supplied reason="lost">yā</supplied>
+					<lb break="no" n="3"/>m<supplied reason="omitted">|</supplied> asyāṃ sambatsara-māsa-divasa-pūrvvāyāṃ n<supplied reason="lost">ṛpati-parivrājaka-kulotpannena mahārāja-</supplied>
+					<lb n="4"/>devāḍhya-pranaptrā mahārāja-śrī-prabhaṃjana-<supplied reason="lost">naptrā mahārāja-śrī-dāmodara-sutena go-sa</supplied>
+					<lb break="no" n="5"/>hasra-hasty-aśva-hiraṇyāneka-bhūmi-prade<unclear>na</unclear> <supplied reason="lost">guru-pitṛ-mātṛ-pūjā-tatpareṇātyanta-deva-</supplied>
+					<lb n="6"/>brāhmaṇa-bhaktenāneka-samara-śata-vija<supplied reason="lost">yinā sva-vaṃś-āmoda-kareṇa mahārāja-śrī</supplied>
+					<lb n="7"/>hastinā pulinda-rāja-rāṣṭre navagrāmak<unclear>ā</unclear> <gap reason="lost" extent="unknown"/> <supplied reason="lost">sodra</supplied>
+					<!-- Dikshit reads °grāmakā and emends to °grāmako, supplying pūrvvāghāṭa-pariccheda-maryyādayā after it. In fact the ā mātrā itself is far from certain (there is a dot right at the broken edge, which may be a remnant of it, but it is not connected to the character ka, which is otherwise very clear). So conjectures like navagrāmakāyāṃ or navagrāmaka-something, and a slightly shorter phrase afterward, seem just as likely. -->
+					<lb break="no" n="8"/>ṅgaḥ soparikaro <supplied reason="omitted">'</supplied>cāṭa-bhaṭa-prāveśyo <supplied reason="lost">mātā-pitror ātmanaś ca puṇyābhivṛddhaye</supplied>
+					<lb n="9"/>parāśara-sagotrebhy<choice><sic>au</sic><corr>o</corr></choice> mādhyandina-vā<supplied reason="lost">jasaneya-sabrahmacāribhyo mībhyo</supplied>
+					<lb n="10"/>brāhmaṇa-bhaṭṭā-yajñāḍhyasvāmi-tat-putra-bha<supplied reason="lost">ṭṭa</supplied> <gap reason="lost" extent="unknown"/>
+					<!-- Dikshit reads bhaṭṭa here and in l12, but in both loci the plate clearly has bhaṭṭā. Emending to bhaṭṭa seems plausible. -->
+					<lb break="no" n="11"/>nasvāmi-tat-putra-gopayajñasvāmi <gap reason="lost" extent="unknown"/>
+					<lb n="12"/>bhaṭṭā-śaṃbhuyajñasvāmi-bhaṭṭeśāna-<unclear>ya</unclear><supplied reason="lost">jñasvāmibhyo
+putra-pautr-ānvay-opabhogyaḥ</supplied>
+					<lb n="13"/>tāmra-śāsanenāgrāhāro=tisṛṣṭa<supplied reason="lost">ḥ caura-varjjaṃ</supplied>
+				</p>
+				<p><supplied reason="lost">tad asmat-kul-otthair mat-pāda-piṇḍo</supplied>
+					<lb break="no" n="14"/>pajīvibhir vvā kālāntareṣv api na <supplied reason="lost">vyāghātaḥ karaṇīyaḥ</supplied> <gap reason="lost" extent="unknown"/>
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Riddhapur Charter of Prabhāvatīguptā</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00164</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/><lb n="1"/><unclear><g type="mangala"/></unclear> jita<supplied reason="omitted">ṃ</supplied> bhagavatā|| rāmagiri-svāminaf pāda-mūlād guptān<choice><sic>a</sic><corr>ā</corr></choice>m ādi-
+					<lb n="2"/>rājo mahārāja-śrī-ghaṭotkacas tasya putro mahārāja-śrī-candra
+					<lb break="no" n="3"/>gupta<supplied reason="omitted">ḥ</supplied> <space type="hole" quantity="2" unit="character"/> tasya putras tat-pāda-parigṛh<choice><sic>i</sic><corr>ī</corr></choice>ta<supplied reason="omitted">ḥ</supplied> licchavi-dauhitro
+					<lb n="4"/>mahādevyā<supplied reason="omitted">ṃ</supplied> kumāradevyām utpanno mahārāja-śrī-samudraguptas tasya putra
+					<lb break="no" n="5"/>s tat-pādānuddhyāto nyāyāgatāneka-go-hiraṇya-koṭi-sahasra-pradas sarvva-rājo
+					<pb break="no" n="2recto"/><lb break="no" n="6"/>cchettā pṛthivyām apratirathaf parama-bhāgavato mahādevyā<supplied reason="omitted">ṃ</supplied> dattadevyām u
+					<lb break="no" n="7"/>tpan<supplied reason="omitted">n</supplied>o mahārājādhirāja-śrī-candraguptas tasya duhitā dhāraṇa-sagotrā
+					<lb n="8"/>nāga-kulo<space type="hole" quantity="2" unit="character"/>tpannāyā<supplied reason="omitted">ṃ</supplied> kuber<choice><sic>ā</sic><corr>a</corr></choice>nāga<choice><sic>a</sic><corr>ā</corr></choice>-devyām utpannā ubhaya-kulāla
+					<lb break="no" n="9"/>ṅkārabhūtā <space type="hole" quantity="2" unit="character"/> vākāṭakānā<supplied reason="omitted">ṃ</supplied> mahārāja-śrī-rudrasenasyāgra-mahiṣī
+					<lb n="10"/>vākāṭakānām mahārāja-śrī-dāmodarasena-pravarasena-jananī bhagava
+					<lb break="no" n="11"/>t-pādānuddhyātā sāgra-varṣa-śata-<unclear>j</unclear>īva-putra-pautrā
+śr<choice><sic>a</sic><corr>ī</corr></choice>-mahādevī-prabh<choice><sic>a</sic><corr>ā</corr></choice>vat<sic>ī</sic>
+					<pb break="no" n="2verso"/><lb break="no" n="12"/>guptā|| kośika-<space quantity="1" unit="character"/>mārgg<choice><sic>a</sic><corr>e</corr></choice> aśvattha-nagare <space quantity="1" unit="character"/>
+sa-<choice><sic>brahaṃṇa</sic><corr>brāhmaṇa</corr></choice>-pur<choice><sic>a</sic><corr>o</corr></choice>ga-grāma-mahattarā<supplied reason="omitted">ṃ</supplied>ś ca
+					<lb n="13"/>kuśalam uktvā sam<choice><sic>a</sic><corr>ā</corr></choice>jñāpayat<choice><sic>a</sic><corr>i</corr></choice><supplied reason="omitted">|</supplied>
+					<!-- The unclear mangala sign at the beginning is shown in Sircar's edition, but not mentioned in any way in others. The first line begins with an indent of about 1 akṣara and there are some lines in the blank space which may be a mangala symbol. Alternatively, perhaps some space was left here for inscribing driṣṭam at a later time - if this was omitted, then maybe the plates were never issued? Editors do point out the surprising absence of driṣṭam. -->
+					<!-- Punctuation signs transcribed as double daṇḍas are double short verticals, floating at about mid-character height. -->
+					<!-- The space in l12 after kośika (which, by the way, looks more like kāśika in the rubbing) is not noted by editors and I cannot think of an explanation for it. No traces are visible in the space, neither punctuation nor a deleted character. Perhaps the space was meant to be after mārgga? -->
+				</p>
+				<p>
+aihikāmutrikam asmin nagare svapuṇyāpyā<unclear>yan-ā</unclear><supplied reason="omitted">r</supplied>ttha<supplied reason="omitted">ṃ</supplied>
+					<lb n="14"/>parāśara-sagotrāṇā<supplied reason="omitted">ṃ</supplied> t<surplus>t</surplus>aittirīya-brāhmaṇānām <sic>apyaputrāputrāṇā<unclear>ṃ</unclear></sic> abhya
+					<lb break="no" n="15"/>ntara-pura-<space type="hole" quantity="2" unit="character"/>niveśane<supplied reason="omitted">na</supplied>
+saha karṣaka-nive<add place="below">śa</add>nāni ca <sic>catvāra<unclear>ḥ</unclear></sic>
+					<lb n="16"/>bhukt<choice><sic>ā</sic><corr>a</corr></choice>kābhoga-kṣetram udaka-pūrvva<supplied reason="omitted">ṃ</supplied> <sic>śāsanenosatibaddhaṃ</sic>| ucitāṃ<surplus>ś</surplus> cāsya
+					<lb n="17"/>pūrvva-rājānumatā<choice><sic>ñ</sic><corr>ṃ</corr></choice> cāturvv<choice><sic>i</sic><corr>ai</corr></choice>d<unclear>y</unclear>a-grāma-maryyādā<choice><sic>n</sic><corr>ṃ</corr></choice> vitarāmas<supplied reason="omitted">|</supplied> tad yathā <space quantity="3" unit="character"/>
+					<pb n="3recto"/><lb n="18"/>a-kara-dāy<choice><sic>ī</sic><corr>i</corr></choice> <space quantity="1" unit="character"/> a-bhaṭa-cch<sic>a</sic>tra-prāveśya<supplied reason="omitted">ṃ</supplied> <space quantity="1" unit="character"/> a-puṣpa-kṣīra-sandohaṃ a-cārā
+					<lb break="no" n="19"/>sana-carmmāṅgāra<supplied reason="omitted">ṃ</supplied> <space quantity="1" unit="character"/> a-lavaṇa-klinna-kreṇi-khanaka<supplied reason="omitted">ṃ</supplied> <space quantity="1" unit="character"/> sarvva-vi<choice><sic>sv</sic><corr>ṣṭ</corr></choice>i-parihār<choice><sic>ā</sic><corr>a</corr></choice>-
+					<lb n="20"/>parihṛta<supplied reason="omitted">ṃ</supplied> <space type="hole" quantity="2" unit="character"/> sa-nidhānaṃ sopanidhānaṃ <space quantity="1" unit="character"/> sa-k<choice><sic>la</sic><corr>ḷ</corr></choice>ptopak<choice><sic>li</sic><corr>ḷ</corr></choice>ptam <choice><sic>a</sic><corr>ā</corr></choice>candrā
+					<lb break="no" n="21"/>ditya-kālī<space type="hole" quantity="2" unit="character"/>ya<supplied reason="omitted">ṃ</supplied> <space quantity="1" unit="character"/> putra-pautrānugāmi <space quantity="1" unit="character"/> bhuñjatā<supplied reason="omitted">ṃ</supplied> na kenacid vyāghāta
+					<lb break="no" n="22"/>x karttavyaḥ sarvva-kriyābhis saṃrakṣitavyaf parivarddhayitavyaś ca<supplied reason="omitted">|</supplied> yaś c<choice><sic>a</sic><corr>ā</corr></choice>sm<choice><sic>ā</sic><corr>a</corr></choice>
+					<lb break="no" n="23"/>c-chāsanam agaṇayamāna<supplied reason="omitted">ḥ</supplied> svalpām api paribādhā<supplied reason="omitted">ṃ</supplied> kuryyāt <choice><sic>kārayita</sic><corr>kārayeta</corr></choice> vā tasya
+					<pb n="3verso"/><lb n="24"/>brāhmaṇ<choice><sic>a</sic><corr>ai</corr></choice>r āveditasya <space quantity="1" unit="character"/> sa-daṇḍa-nigrahaṃ kariṣyāmaḥ<supplied reason="omitted">|</supplied>
+					<!-- Mirashi prints taittirīya in l14 with a single initial t. Gupte and Sircar, correctly, read ttai. -->
+					<!-- In l14 Mirashi apparently reads apyaputrāputrāṇā without an anusvāra, and emends to saputrāputrāṇā, also without a final anusvāra unless it was lost in my scan [in fact, he probably does print an anusvāra in both his original and his emended reading; Lielukhine's digital text has an anusvāra]. He also emends the preceding m of °nām to anusvāra. He translates "to the Brāhmaṇas ... of the Parāśara gotra and the Taittirīya śākhā, whether they have or do not have sons"; footnote to ...: names omitted inadvertently. I have no better solution, but all this seems rather cheesy. The words of the whole passage seem jumbled up. Could the intent have been saputrapautrāṇām for this particular bit? -->
+					<!-- In l15 Mirashi omits pura. His translation is "together with a farm-house situated in it"; this does not reveal whether he read pura and the omission is a typo, or if he overlooked the word somehow. Gupte and Sircar do not omit the word. -->
+					<!-- In l15 I emend niveśane to niveśanena with Mirashi and Sircar. Gupte, however, keeps niveśane and reads saha in compound with karṣaka-niveśana. He translates abhyantarapuraniveśane as "while our camp is located here", which is strange; and he takes catvārabhuktakābhoga to be the name of the field that was donated. -->
+					<!-- After saha in l15 there seems to be a punctuation dot (short dash), or if this is a random dot, then there is a space of about half a character. Not noted by Mirashi and not transcribed here by me, but I note it because it may be a clue to this obscure passage. -->
+					<!-- None of the previous editors note that the śa of niveśanāni in l15 is added below the line, between ve and nā. -->
+					<!-- Mirashi notes that the ca in l15 is superfluous. He may be right, but the intent was probably something like "together with an abhyantarapuraniveśana _and_ four karṣaka-niveśanas". -->
+					<!-- All previous editors read catvāra without a visarga in l15, Mirashi and Sircar emending to catvāri and Gupte taking catvārabhuktakābhoga to be the name of the field that was donated. -->
+					<!-- For śāsanenosatibaddhaṃ in l16, Mirashi reads this without an anusvāra (unless it's lost in my scan). I can't see what he wants to emend to; in his notation it is śāsaneno[na] sati(ni)baddha(ddhaM). There is certainly no unclear na after the no, so he probably meant na as an emendation of no, in which case his emended text would be śāsanena sanibaddhaM, which doesn't seem to make much sense. Sircar suggests the emendation śāsanena pratibaddhāni; I don't see why he wants a plural. I think the original intent was most likely śāsanenopanibaddhaṃ. (Or, it's a very big blunder for śāsanenātisṛṣṭaṃ...) -->
+					<!-- The punctuation sign in l16 is a dash, not very short, near baseline height. So are others transcribed as single daṇḍas. -->
+					<!-- In l17 Mirashi reads cāturvidya and maryādān; rvv and ryy are both clear in the facsimile. -->
+					<!-- Line 17 does not reach the margin, but the scribe clearly didn't want to begin the list in such a short space, preferring to keep it as one chunk. -->
+					<!-- In l21 Sircar reads paitrānugāmī (emending to pautrā°). I go with Gupte and Mirashi and think the third stroke of au is visible as a dot near the bottom right of p. -->
+					<!-- Line 23, the last on the page, is squeezed into rather less vertical space than needed, so some of the bottoms of characters are at the extreme edge, while many of the vowel mātrās are compressed and/or interfere with the bottoms of characters in the previous line. -->
+				</p>
+				<p>
+asmi<supplied reason="omitted">ṃ</supplied>ś ca dharmmādara-
+					<lb n="25"/>karaṇe a<choice><sic>n</sic><corr>t</corr></choice>ītāneka-rāja-datt<choice><sic>ā</sic><corr>a</corr></choice>-sañci<supplied reason="omitted">n</supplied>tana-paripālanaṃ puṇyānukīrttana-
+					<lb n="26"/>parihārā<space type="hole" quantity="2" unit="character"/>rtthaṃ na kīrttayāmaḥ<supplied reason="omitted">|</supplied> saṅkalpā<choice><sic>dh</sic><corr>bh</corr></choice>iyoga-parākkramopaji
+					<lb break="no" n="27"/>tān varttamā<space type="hole" quantity="2" unit="character"/>nā<choice><sic>m</sic><corr>n</corr></choice> ājñāpayāmaḥ| vyāsa-gītaś cātra ślokaf pramāṇaṃ<supplied reason="omitted">|</supplied>
+					<!-- Mirashi prints the ji of °opajitān at both the end of l26 and the beginning of l27. There is no ji at the beginning of l27 (as printed correctly by Sircar). -->
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>
+							<lb n="28"/>sva-dattā<supplied reason="omitted">ṃ</supplied> para-dattāṃ vā</l><l>yo hareta vasundharāM</l>
+						<!-- The halanta M in l28 is a reduced and simplified subscript character. -->
+					</lg><lg type="halfverse" n="cd"><l>gavāṃ śata-sahasrasya</l><l><lb n="29"/>hantuf pibati duṣkṛtam iti||</l>
+						<!-- The punctuation mark in l29 is unclear; it may be two short verticals or something more complex. -->
+					</lg></lg>
+				<p>vākāṭakānā<supplied reason="omitted">ṃ</supplied> mahārāja-śrī-pravara
+					<pb break="no" n="4recto"/><lb break="no" n="30"/>senasya rājya<supplied reason="omitted">ṃ</supplied> praśāsata<supplied reason="omitted">ḥ</supplied> sa<supplied reason="omitted">ṃ</supplied>v<surplus>v</surplus>vatsare <choice><sic>ekunaviṃśatime</sic><corr>ekonaviṃśatitame</corr></choice> kārttika-mā
+					<lb break="no" n="31"/>sa-śukla-pakṣa-dvādaśyā<supplied reason="omitted">ṃ|</supplied><space quantity="1" unit="character"/> dūtaka<supplied reason="omitted">ḥ</supplied> devanandasvāmī<supplied reason="omitted">|</supplied> l<choice><sic>ī</sic><corr>i</corr></choice>khitaṃ
+					<lb n="32"/>prabhusi<sic>ṅgh</sic>ena||
+					<!-- Mirashi prints the mā of māsa at the beginning of l31. It is in fact at the end of l30, very close to the edge (correct in Sircar). -->
+					<!-- Mirashi notes that Gupte reads the name in l31 as vevanandasvāmī in both his editions. Mirashi feels the character is clearly d; I largely agree. A damaged v cannot be ruled out, but seems unlikely; this is probably a recurring typo in Gupte's text. -->
+					<!-- Mirashi prints līkhitaṃ in l31 as clear, so I follow him. But in the rubbing, there is no clear anusvāra, only a faint dot above the ta; there is, however, a pair of dots that looks very much like a visarga after the ta. -->
+					<!-- The punctuation sign at the end of the document seems to be a pair of very short verticals, like a colon or a visarga, and the top one seems to be connected with a horizontal stroke to the ta. This is probably why Sircar reads līkhitā, but I think if this were an ā mātrā, then it would be connected to the very top of t, and not to the middle of the box-head. -->
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

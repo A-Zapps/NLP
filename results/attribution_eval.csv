@@ -1,0 +1,101 @@
+id,record_number,period,text_length,truth_region,predicted_region_top1,top1_score,province_top1,province_top5,true_date_min,true_date_max,predicted_year,date_error_years,in_date_range,predicted_year_mode,date_error_mode_years,seed,runtime_seconds
+23523,HD033570,Crisis & Severan (193-284),548,Aegyptus,Aegyptus,0.967618,1,1,221,221,182.224,38.776,0,195.0,26.0,42,3.47
+120833,HD014055,Republican & Early Empire (<=96),73,Macedonia,Samnium,0.478838,0,0,1,100,190.715,90.715,0,175.0,75.0,42,2.359
+125403,EDR097621,Republican & Early Empire (<=96),112,Venetia et Histria,Roma,0.625985,0,0,1,100,43.322,0.0,1,15.0,0.0,42,0.117
+155143,HD069915,High Empire (97-192),33,Britannia,Britannia,0.931615,1,1,71,300,205.589,0.0,1,205.0,0.0,42,2.292
+155933,HD070626,High Empire (97-192),26,Britannia,Dalmatia,0.716952,0,0,122,138,95.494,26.506,0,75.0,47.0,42,0.125
+178433,HD006303,High Empire (97-192),70,Dacia,Moesia inferior,0.653852,0,1,107,200,221.383,21.383,0,225.0,25.0,42,0.123
+179873,HD043604,Crisis & Severan (193-284),38,Dacia,Moesia superior,0.665393,0,0,201,300,211.948,0.0,1,205.0,0.0,42,0.098
+181223,HD047285,Crisis & Severan (193-284),68,Dacia,Dacia,0.951068,1,1,222,250,244.463,0.0,1,245.0,0.0,42,0.141
+181753,HD003532,High Empire (97-192),48,Dalmatia,Dalmatia,0.880772,1,1,1,200,232.574,32.574,0,235.0,35.0,42,0.114
+181973,HD019705,Crisis & Severan (193-284),248,Dalmatia,Moesia superior,0.111736,0,0,209,209,204.354,4.646,0,205.0,4.0,42,2.239
+182823,HD034230,Crisis & Severan (193-284),81,Dalmatia,Dalmatia,0.883071,1,1,231,270,217.885,13.115,0,205.0,26.0,42,0.162
+184593,HD053862,Crisis & Severan (193-284),57,Dalmatia,Moesia inferior,0.289508,0,0,151,300,216.327,0.0,1,255.0,0.0,42,0.136
+186353,HD061151,Republican & Early Empire (<=96),189,Dalmatia,Roma,0.868076,0,0,1,150,229.441,79.441,0,215.0,65.0,42,0.242
+192723,HD016261,Crisis & Severan (193-284),61,Moesia superior,Moesia inferior,0.388196,0,0,151,250,210.14,0.0,1,205.0,0.0,42,0.144
+192973,HD032818,High Empire (97-192),196,Moesia superior,Moesia superior,0.936201,1,1,101,150,117.449,0.0,1,115.0,0.0,42,0.231
+195303,HD051732,Crisis & Severan (193-284),112,Pannonia inferior,Pannonia inferior,0.847271,1,1,206,206,207.406,1.406,0,205.0,1.0,42,0.068
+195333,HD051763,High Empire (97-192),51,Pannonia inferior,Pannonia inferior,0.908354,1,1,151,230,183.257,0.0,1,185.0,0.0,42,0.106
+195493,HD000496,High Empire (97-192),119,Pannonia superior,Pannonia superior,0.936965,1,1,131,170,154.45,0.0,1,175.0,5.0,42,0.114
+195603,HD007968,Crisis & Severan (193-284),213,Pannonia superior,Lugdunensis,0.219274,0,1,231,270,232.632,0.0,1,205.0,26.0,42,0.224
+195813,HD017524,Late Antiquity & later (>=285),87,Pannonia superior,Pannonia superior,0.965412,1,1,271,300,226.801,44.199,0,225.0,46.0,42,0.127
+196963,HD040104,Republican & Early Empire (<=96),136,Pannonia superior,Pannonia superior,0.943411,1,1,51,100,130.862,30.862,0,135.0,35.0,42,0.218
+206793,HD041169,High Empire (97-192),32,Numidia,Numidia,0.872052,1,1,101,200,155.718,0.0,1,155.0,0.0,42,0.143
+215143,HD038680,High Empire (97-192),107,Noricum,Pannonia superior,0.673689,0,1,151,230,168.202,0.0,1,155.0,0.0,42,0.186
+215243,HD038924,High Empire (97-192),70,Noricum,Noricum,0.940406,1,1,101,200,199.229,0.0,1,205.0,5.0,42,0.122
+215373,HD039706,Crisis & Severan (193-284),87,Noricum,Pannonia superior,0.556552,0,1,244,244,245.001,1.001,0,245.0,1.0,42,0.104
+216203,HD057549,High Empire (97-192),32,Noricum,Hispania citerior,0.763237,0,1,1,300,144.145,0.0,1,105.0,0.0,42,0.069
+216223,HD057578,High Empire (97-192),36,Noricum,Noricum,0.904125,1,1,131,200,163.766,0.0,1,155.0,0.0,42,0.16
+217063,HD058493,High Empire (97-192),43,"Raetia, Noricum, and Pannonia",Germania superior,0.825383,0,1,1,300,201.131,0.0,1,195.0,0.0,42,0.131
+217353,HD063750,High Empire (97-192),28,"Raetia, Noricum, and Pannonia",Germania superior,0.585605,0,0,110,260,168.004,0.0,1,185.0,0.0,42,0.126
+222673,HD030908,Crisis & Severan (193-284),51,Baetica,Baetica,0.885067,1,1,171,230,196.986,0.0,1,205.0,0.0,42,0.071
+232613,HD016576,Republican & Early Empire (<=96),34,Hispania citerior,Hispania citerior,0.926059,1,1,1,100,135.505,35.505,0,105.0,5.0,42,0.151
+235173,HD047539,Republican & Early Empire (<=96),31,Hispania citerior,Asia,0.688943,0,0,31,100,2.53,28.47,0,-5.0,36.0,42,0.113
+245813,HD004323,Republican & Early Empire (<=96),37,Apulia et Calabria,Africa Proconsularis,0.465009,0,1,1,100,107.08,7.08,0,85.0,0.0,42,0.178
+245953,EDR017216,High Empire (97-192),148,Apulia et Calabria,Apulia et Calabria,0.950653,1,1,108,109,105.002,2.998,0,105.0,3.0,42,0.273
+248553,EDR103928,High Empire (97-192),92,Roma,Roma,0.895187,1,1,51,150,103.83,0.0,1,105.0,0.0,42,0.173
+251093,HD001433,High Empire (97-192),36,Latium et Campania,Dalmatia,0.845218,0,0,1,200,116.749,0.0,1,105.0,0.0,42,0.062
+252143,EDR005537,High Empire (97-192),47,Latium et Campania,Latium et Campania,0.882698,1,1,101,200,141.346,0.0,1,105.0,0.0,42,0.16
+257233,EDR105173,Republican & Early Empire (<=96),35,Latium et Campania,Samnium,0.339435,0,1,-30,30,21.475,0.0,1,5.0,0.0,42,0.128
+260293,HD002733,High Empire (97-192),29,Picenum,Venetia et Histria,0.279866,0,0,101,200,67.417,33.583,0,5.0,96.0,42,0.112
+263953,HD015841,Republican & Early Empire (<=96),48,Roma,Roma,0.897413,1,1,1,50,65.398,15.398,0,55.0,5.0,42,0.069
+266263,HD003649,Republican & Early Empire (<=96),63,Roma,Roma,0.915531,1,1,1,100,128.39,28.39,0,105.0,5.0,42,0.152
+268413,EDR006407,Republican & Early Empire (<=96),85,Roma,Roma,0.909288,1,1,1,100,94.86,0.0,1,105.0,5.0,42,0.178
+273183,EDR105728,Republican & Early Empire (<=96),56,Roma,Roma,0.34056,1,1,1,100,161.225,61.225,0,175.0,75.0,42,0.148
+274213,EDR108236,High Empire (97-192),58,Roma,Roma,0.913643,1,1,101,130,50.575,50.425,0,35.0,66.0,42,0.22
+276083,EDR114003,Republican & Early Empire (<=96),75,Roma,Roma,0.936668,1,1,-9,-9,29.306,38.306,0,25.0,34.0,42,0.189
+277133,EDR118009,High Empire (97-192),83,Roma,Roma,0.811372,1,1,101,200,153.714,0.0,1,115.0,0.0,42,0.188
+277563,EDR118729,High Empire (97-192),63,Roma,Roma,0.900189,1,1,101,200,138.567,0.0,1,105.0,0.0,42,0.061
+278803,EDR120954,High Empire (97-192),146,Roma,Roma,0.914364,1,1,51,150,65.174,0.0,1,55.0,0.0,42,0.242
+287963,EDR015735,High Empire (97-192),74,Umbria,Umbria,0.911071,1,1,101,200,138.994,0.0,1,135.0,0.0,42,0.174
+289413,EDR117495,Republican & Early Empire (<=96),89,Venetia et Histria,Venetia et Histria,0.802092,1,1,-50,-27,-17.888,9.112,0,-25.0,2.0,42,0.208
+402693,HD067299,Late Antiquity & later (>=285),369,Noricum,Arabia,0.51291,0,0,370,370,369.817,0.183,0,365.0,5.0,42,2.458
+405993,HD068584,Republican & Early Empire (<=96),47,Pannonia inferior,Germania inferior,0.425238,0,0,31,71,38.165,0.0,1,35.0,0.0,42,0.095
+407763,HD071914,Crisis & Severan (193-284),41,Pannonia superior,Germania superior,0.710591,0,0,151,300,200.217,0.0,1,175.0,0.0,42,0.118
+415133,HD082148,Republican & Early Empire (<=96),64,Germania inferior,Germania superior,0.577181,0,1,51,83,75.904,0.0,1,75.0,0.0,42,0.115
+424233,HD067181,Republican & Early Empire (<=96),46,Germania superior,Pannonia superior,0.763872,0,1,14,50,48.167,0.0,1,45.0,0.0,42,0.123
+492313,EDR145661,Late Antiquity & later (>=285),106,Roma,Roma,0.915957,1,1,457,472,470.136,0.0,1,475.0,3.0,42,0.138
+545163,EDR131516,Republican & Early Empire (<=96),87,Samnium,Latium et Campania,0.639428,0,1,-89,-50,-25.452,24.548,0,-35.0,15.0,42,0.064
+597803,EDR136710,Republican & Early Empire (<=96),31,Roma,Roma,0.895667,1,1,-27,14,40.351,26.351,0,5.0,0.0,42,0.049
+5500553,EDCS-05500553,High Empire (97-192),75,Lusitania,Lusitania,0.864804,1,1,101,200,160.497,0.0,1,175.0,0.0,42,0.066
+5500563,EDCS-05500563,High Empire (97-192),71,Lusitania,Lusitania,0.928467,1,1,151,200,172.685,0.0,1,175.0,0.0,42,0.128
+5501883,EDCS-05501883,High Empire (97-192),69,Hispania citerior,Syria and Phoenicia,0.589379,0,1,132,132,134.959,2.959,0,135.0,3.0,42,0.124
+10200083,EDCS-10200083,Late Antiquity & later (>=285),126,Hispania citerior,Aemilia,0.27412,0,0,401,600,181.941,219.059,0,205.0,196.0,42,0.181
+10500803,EDCS-10500803,Late Antiquity & later (>=285),135,Lugdunensis,Transpadana,0.433091,0,1,351,400,264.307,86.693,0,215.0,136.0,42,0.224
+12001033,EDCS-12001033,Late Antiquity & later (>=285),81,Roma,Roma,0.906738,1,1,301,500,253.285,47.715,0,305.0,0.0,42,0.074
+12400273,EDCS-12400273,Late Antiquity & later (>=285),47,Belgica,Africa Proconsularis,0.806036,0,0,351,353,325.201,25.799,0,325.0,26.0,42,0.056
+14805243,EDCS-14805243,High Empire (97-192),46,Samnium,Samnium,0.753392,1,1,71,130,68.424,2.576,0,55.0,16.0,42,0.059
+14805383,EDCS-14805383,Late Antiquity & later (>=285),37,Samnium,Roma,0.241803,0,0,301,350,207.244,93.756,0,205.0,96.0,42,0.064
+22000843,EDCS-22000843,Republican & Early Empire (<=96),54,"Sicily, Sardinia",Syria and Phoenicia,0.526438,0,0,-52,-52,22.486,74.486,0,-5.0,47.0,42,0.129
+24600563,EDCS-24600563,Late Antiquity & later (>=285),36,Hispania citerior,Transpadana,0.374021,0,1,351,450,490.296,40.296,0,405.0,0.0,42,0.066
+30000323,EDCS-30000323,Late Antiquity & later (>=285),36,Arabia,Asia,0.43559,0,0,306,307,303.358,2.642,0,305.0,1.0,42,0.077
+33100073,EDCS-33100073,Crisis & Severan (193-284),43,Roma,Roma,0.932165,1,1,251,300,318.335,18.335,0,305.0,5.0,42,0.068
+33101653,EDCS-33101653,Late Antiquity & later (>=285),32,Roma,Roma,0.915438,1,1,351,400,375.894,0.0,1,355.0,0.0,42,0.069
+33300313,EDCS-33300313,Late Antiquity & later (>=285),42,Roma,Roma,0.92029,1,1,326,375,395.189,20.189,0,405.0,30.0,42,0.129
+33400863,EDCS-33400863,Late Antiquity & later (>=285),27,Roma,Roma,0.896103,1,1,301,400,409.961,9.961,0,405.0,5.0,42,0.16
+33900183,EDCS-33900183,Late Antiquity & later (>=285),75,Roma,Roma,0.911884,1,1,460,460,399.099,60.901,0,385.0,75.0,42,0.105
+33900393,EDCS-33900393,Late Antiquity & later (>=285),72,Roma,Roma,0.919853,1,1,351,400,346.473,4.527,0,355.0,0.0,42,0.162
+34200903,EDCS-34200903,Late Antiquity & later (>=285),45,Roma,Roma,0.474544,1,1,351,425,308.124,42.876,0,305.0,46.0,42,0.131
+34300803,EDCS-34300803,Late Antiquity & later (>=285),121,Roma,Roma,0.505958,1,1,301,400,178.573,122.427,0,155.0,146.0,42,0.164
+34800973,EDCS-34800973,Late Antiquity & later (>=285),36,Roma,Roma,0.90084,1,1,301,400,373.912,0.0,1,355.0,0.0,42,0.064
+35800033,EDCS-35800033,Late Antiquity & later (>=285),89,Roma,Roma,0.906803,1,1,301,500,349.624,0.0,1,365.0,0.0,42,0.092
+35802073,EDCS-35802073,Late Antiquity & later (>=285),33,Roma,Roma,0.904054,1,1,301,500,305.49,0.0,1,325.0,0.0,42,0.062
+35901203,EDCS-35901203,Late Antiquity & later (>=285),29,Roma,Roma,0.914408,1,1,301,500,366.514,0.0,1,355.0,0.0,42,0.07
+36100943,EDCS-36100943,Late Antiquity & later (>=285),168,Roma,Moesia inferior,0.324543,0,1,301,400,278.456,22.544,0,305.0,0.0,42,0.246
+36901883,EDCS-36901883,Late Antiquity & later (>=285),63,Roma,Roma,0.914199,1,1,301,400,362.644,0.0,1,355.0,0.0,42,0.06
+38700973,EDCS-38700973,Late Antiquity & later (>=285),46,Roma,Roma,0.912657,1,1,301,350,357.773,7.773,0,325.0,0.0,42,0.066
+38701023,EDCS-38701023,Late Antiquity & later (>=285),93,Roma,Roma,0.922389,1,1,301,350,364.292,14.292,0,355.0,5.0,42,0.193
+38801073,EDCS-38801073,Late Antiquity & later (>=285),61,Roma,Roma,0.934088,1,1,395,395,396.668,1.668,0,395.0,0.0,42,0.063
+39700313,EDCS-39700313,Late Antiquity & later (>=285),71,Roma,Roma,0.916644,1,1,351,400,365.824,0.0,1,355.0,0.0,42,0.088
+40300983,EDCS-40300983,Late Antiquity & later (>=285),39,Roma,Roma,0.912358,1,1,301,400,382.251,0.0,1,405.0,5.0,42,0.128
+40700053,EDCS-40700053,Late Antiquity & later (>=285),44,Roma,Roma,0.914009,1,1,301,400,324.531,0.0,1,325.0,0.0,42,0.145
+43600343,EDCS-43600343,High Empire (97-192),61,Roma,Roma,0.890106,1,1,149,149,145.002,3.998,0,145.0,4.0,42,0.065
+48700913,EDCS-48700913,Republican & Early Empire (<=96),172,Samnium,Roma,0.929232,0,1,1,100,83.986,0.0,1,75.0,0.0,42,0.206
+51200003,EDCS-51200003,Republican & Early Empire (<=96),25,Samnium,Picenum,0.883239,0,1,-27,-14,20.72,34.72,0,15.0,29.0,42,0.13
+69100063,EDCS-69100063,Republican & Early Empire (<=96),48,Britannia,Lugdunensis,0.296864,0,0,51,90,203.487,113.487,0,235.0,145.0,42,0.069
+73400023,EDCS-73400023,Late Antiquity & later (>=285),65,Belgica,Belgica,0.86688,1,1,451,600,508.747,0.0,1,505.0,0.0,42,0.184
+73900433,EDCS-73900433,Crisis & Severan (193-284),219,Mauretania Caesariensis,Mauretania Caesariensis,0.911996,1,1,241,244,240.735,0.265,0,245.0,1.0,42,0.252
+75300173,EDCS-75300173,Republican & Early Empire (<=96),27,Narbonensis,Narbonensis,0.839397,1,1,31,70,34.175,0.0,1,35.0,0.0,42,0.046
+76000033,EDCS-76000033,Crisis & Severan (193-284),33,Sardinia,Dalmatia,0.255094,0,0,201,250,230.564,0.0,1,235.0,0.0,42,0.057
+77100003,EDCS-77100003,Republican & Early Empire (<=96),44,Roma,Roma,0.845562,1,1,-6,-6,7.216,13.216,0,5.0,11.0,42,0.056
+81200153,EDCS-81200153,Republican & Early Empire (<=96),27,Lusitania,Lusitania,0.523347,1,1,1,100,142.059,42.059,0,205.0,105.0,42,0.061

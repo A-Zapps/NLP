@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Patan Stone Inscription 5</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02078</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti bhadrādhivāsa-bhavanāt <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> bappa <gap reason="illegible" precision="low" quantity="12" unit="character"/>
+<lb n="3"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> la <gap reason="illegible" precision="low" quantity="14" unit="character"/>
+<lb n="4"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="5"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="6"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="7"/><gap reason="lost" quantity="1" unit="line"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> lakarala <gap reason="illegible" precision="low" quantity="7" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> vartamānān bhaviṣyataś ca <gap reason="illegible" precision="low" quantity="3" unit="character"/> <supplied reason="undefined">kuśa</supplied>
+<lb n="10" break="no"/><supplied reason="undefined">la</supplied>m ābhāṣya samājñāpayati viditam bhavatu <supplied reason="undefined">bhava</supplied>
+<lb n="11" break="no"/><supplied reason="undefined">tāṃ ya</supplied>thaiṣāiṅ gaṇigulmakomālihi <gap reason="illegible" precision="low" quantity="2" unit="character"/> māśi <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> ñ cāṭa-bhaṭānām apraveśyena <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">tva</unclear>nāsa <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">tu</unclear>ṣṭaiḥ prasādaḥ kṛta evam adhigatārthai
+<lb n="14" break="no"/><supplied reason="undefined">r a</supplied>smat-pādopajīvibhir anyair vā na kaiścid ayam prasā
+<lb n="15" break="no"/><supplied reason="undefined">do</supplied> <supplied reason="omitted">'</supplied>nyathā karaṇīyo ya imām ājñām ullaṅghyānyathā <supplied reason="undefined">ku</supplied>
+<lb n="16" break="no"/>ryāt kārayed vā so <supplied reason="omitted">'</supplied>smābhir na marṣaṇīyo ye cāsmad-ū<supplied reason="undefined">rdhvaṃ</supplied>
+<lb n="17"/><supplied reason="undefined">bha</supplied>vitāro bhūmi-pālās tair api pūrva-rāja-prasāda-saṃ
+<lb n="18" break="no"/>rakṣaṇa-pravaṇa-mānasair eva bhāvyam iti svayam ājñā
+<lb n="19"/>dūtakaś cātra śrī-yuvarāja-śauryadevaḥ samvaT <num value="95">90 5</num>
+<lb n="20"/>pauṣa-śukla-divā daśamyāM||
+</p>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Bhimasena Bridge Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02029</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">oṃ svasti mānagṛhāt</supplied> <gap reason="illegible" precision="low" quantity="6" unit="character"/> mā <gap reason="illegible" precision="low" quantity="1" unit="character"/> kalyāṇo nirupam aguṇa
+<!--L1. shd we read nirūpam? -->
+<lb n="2"/><gap reason="illegible" precision="low" quantity="8" unit="character"/> <supplied reason="undefined">bha</supplied>ṭṭāraka-mahārāja-śrī-śivadevaḥ kuśalī
+<lb n="3"/><gap reason="illegible" precision="low" quantity="6" unit="character"/> <supplied reason="undefined">nivāsi</supplied>naḥ pradhāna-purassarān grāma-kuṭumbinaḥ ku
+<lb n="4" break="no"/><supplied reason="undefined">śalam ābhāṣya samājñā</supplied>payati viditam bhavatu bhavatāṃ yathāne
+<lb n="5" break="no"/><supplied reason="undefined">na</supplied> <gap reason="illegible" precision="low" quantity="4" unit="character"/> praṇata <gap reason="illegible" precision="low" quantity="1" unit="character"/> <unclear cert="low">ñja</unclear> <gap reason="illegible" precision="low" quantity="4" unit="character"/> caraṇa-yugalena prakhyātā
+<lb n="6" break="no"/><supplied reason="undefined">mala-vipula-yaśasā</supplied> śrī-sāmantāṃśuvarmmaṇā vijñāpitena mayaitad-gauravād <supplied reason="undefined">yuṣma</supplied>
+<lb n="7" break="no"/><supplied reason="undefined">d-anukampayā ca</supplied> kūther-vṛtty-adhikṛtānāṃ samucitas tri-kara-māttra-sādhanā<supplied reason="undefined">yai</supplied>
+<lb n="8" break="no"/><supplied reason="undefined">va praveśo</supplied> <supplied reason="omitted">'</supplied>smin draṅge <gap reason="illegible" precision="low" quantity="3" unit="character"/> #i liṅgvvalśulli-pañcāparādhādi-nimittan tv apra<supplied reason="undefined">ve</supplied>
+<!--L8. CHECK after draṅge to end of line written over an erasure; Markup like this?
+<add place="overstrike"><gap reason="illegible" precision="low" quantity="3" unit="character"/> #i liṅgvvalśulli-pañcāparādhādi-nimittan tv apra<supplied reason="undefined">ve</supplied></add>
+-->
+<lb n="9" break="no"/><supplied reason="undefined">śa iti</supplied> prasādo vaḥ kṛto laśuna-<supplied reason="undefined">pa</supplied>lāṇḍu-karābhyāṃ pratimuktaś cira-sthitaye cāsya
+<lb n="10"/><supplied reason="undefined">pra</supplied>sādasya śilā-paṭṭaka-śāsanam idan dattan tad evaṃ-vedibhir asma
+<lb n="11" break="no"/>t-pādopajīvibhir anyair vvā na kaiścid ayam prasādo <supplied reason="omitted">'</supplied>nyathā karaṇīyo yas tv e
+<lb n="12" break="no"/>tām ājñāṃ vilaṅghyānyathā kuryyāt kārayed vā tam aham atitarān na marṣayi
+<lb n="13" break="no"/>ṣyāmi bhāvibhir api bhū-patibhir dharmma-gurubhir gguru-kṛta-prasādānu
+<lb n="14" break="no"/>varttibhir iyam ājñā samyak pālanīyeti samājñāpanā dūtakaś cātra
+<lb n="15"/>rāmaśīlavārttaḥ saṃvaT <num value="517">500 10 7</num> vaiśākha-māse śukla-divā daśamyāM
+</p>
+</div>
+</body>
+</text>
+</TEI>

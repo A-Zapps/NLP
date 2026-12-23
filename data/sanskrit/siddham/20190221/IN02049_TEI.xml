@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Inscription of the Image of Mrtyunjaya</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02049</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><supplied reason="undefined">oṃ svasti kailāsa-kūṭa-bhavanāt</supplied> <gap reason="illegible" precision="low" quantity="11" unit="character"/>
+<lb n="2"/><gap reason="illegible" precision="low" quantity="2" unit="character"/>  d<supplied reason="undefined">i</supplied>ṅ-ma<supplied reason="undefined">ṇ</supplied>ḍa<supplied reason="undefined">lo</supplied> bhagavat-paśupati-bhaṭṭāraka-pādā<supplied reason="undefined">nudhyāto</supplied>
+<!--L2. It looks like maṇdalo in the ed.  -->
+<lb n="3"/><supplied reason="undefined">bappa-pā</supplied>da-parigṛhītaḥ śrī-mahā-sāmantāṃśuvarmā ku<supplied reason="undefined">śalī</supplied> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="4"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> <supplied reason="undefined">pā</supplied>ñcālikān yathāpradhānaṅ kuśalam ābhāṣya samājñāpayati
+<lb n="5"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> śālā-praṇālī-karma-paritoṣitair asmābhir <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="6"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> la <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṃ <gap reason="illegible" precision="low" quantity="1" unit="character"/> braṃśāmalla-pota-sūkara-karā <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> <unclear cert="low">cāka</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">ḍam muktvā</unclear> pañcāparādhenāsya <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> <unclear cert="low">ṇḍani</unclear> <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">ṇḍāni</unclear> tathaiva kartu #<unclear cert="low">i</unclear> <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> ka <gap reason="illegible" precision="low" quantity="3" unit="character"/> m bahir anativāhya vi <gap reason="illegible" precision="low" quantity="4" unit="character"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> <supplied reason="undefined">va</supplied>ḥ kṛ<supplied reason="undefined">tas tad e</supplied>vaṃ-vedibhi<supplied reason="undefined">r asma</supplied>t-pāda-pratibaddha-jīvanair a<supplied reason="undefined">nyair vā na</supplied>
+<lb n="11"/><supplied reason="undefined">kaiści</supplied>d a<supplied reason="undefined">yam pra</supplied>sādo <supplied reason="omitted">'</supplied>nyathā <supplied reason="undefined">karaṇīyo</supplied> yas tv etām ājñām ullaṅghyā<supplied reason="undefined">nyathā</supplied>
+<lb n="12"/><supplied reason="undefined">ku</supplied>ryāt kārayye<supplied reason="undefined">d vā</supplied> <gap reason="illegible" precision="low" quantity="6" unit="character"/> niyatam puṣkalā ma <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> bhaviṣya<supplied reason="undefined">dbhir api bhūpa</supplied>tibhir guru-kṛta-prasādā<supplied reason="undefined">nuva</supplied>
+<!--L12-13. Dhanavajra Vajrācārya (S.S., I, No. 8, p. 42 ff.) reads, (12) (t kāra)ye(d vā taṃ vayaṃ na marṣayiṣyāmo) niyatam puṣkalā ma(ryādeyam) (13) bhāvibhir api bhūpatibhir, etc. -->
+<lb n="14" break="no"/><supplied reason="undefined">rtibhir e</supplied>va <supplied reason="undefined">bha</supplied>vitavyam iti svayam ājñā dūtakaś cātra yu<supplied reason="undefined">varāja</supplied>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> āṣādha-śukla-divā pañcamyāM<supplied reason="omitted">||</supplied>
+</p>
+</div>
+</body>
+</text>
+</TEI>

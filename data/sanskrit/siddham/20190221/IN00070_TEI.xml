@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Gunaighar Charter of Vainyagupta</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00070</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="seal">
+					<ab><lb n="seal.1"/>mahārāja-śrī-vai<unclear>nyaguptaḥ</unclear></ab>
+				</div>
+				<div type="textpart" subtype="body">
+					<p><pb n="1recto"/><lb n="1"/>svasti<supplied reason="omitted">|</supplied> mahā-nau-hasty-aśva-jayaskandhāvārāt krīpurād bhagavan-mahādeva-pādānuddhyāto mahārāja-śrī-vainyaguptaḥ
+						<lb n="2"/>kuśalī <gap reason="illegible" precision="low" quantity="8" unit="character"/> sva-pādopajīvinaś ca kuśalam āśaṃsya samājñāpayati<supplied reason="omitted">|</supplied>
+						<!-- Sircar proposes to restore the lacuna as brāhmaṇādīn (or samavetān) kuṭumbinaḥ. -->
+					</p>
+					<p>viditaṃ bhavatām astu yathā
+						<lb n="3"/>mayā mātā-pittror ātmanaśca pu<unclear>ṇyā</unclear>bhivṛ<unclear>ddha</unclear>ye smat-pāda-dāsa-mahārāja-rudradatta-vijñāpyād anenaiva māhāyānika-śākya-bhikṣv-ā
+						<lb break="no" n="4"/>cāryya-śāntidevam uddiśya <unclear cert="low">gopa</unclear> <gap reason="illegible" precision="low" quantity="8" unit="character"/> <unclear cert="low">digbhāge</unclear> kāryyamāṇa-kāryyāvalokiteśvarāśrama-vihāre anenai
+						<lb break="no" n="5"/>vācāryyeṇa pratipādita<unclear cert="low">ka</unclear>-māhāyānika-vaivarttika-bhikṣu- saṃgh<unclear>ā</unclear>nām parigrahe bhagavato buddhasya satataṃ tri<sic>ṣ</sic>-kālaṃ
+						<!-- Or maybe read trixkālaṃ? -->
+						<lb n="6"/>gandha-puṣpa-dīpa-dhūpādi-pra<supplied reason="undefined" cert="low">varttanāya ta</supplied>sya bhikṣu-saṃghasya ca cīvara-piṇḍa-pāta-śayanāsana-glāna-pratyaya-bhaiṣajyādi-
+						<!-- Ghose_1930 proposes pradānāya tasya for the lacuna. -->
+						<lb n="7"/>paribhogāya vihāre <unclear>ca</unclear> khaṇḍa-phuṭṭa-pratisaṃskāra-karaṇāya uttara-māṇḍalika-kānteḍadaka-grāme sarvato bho
+						<lb break="no" n="8"/>genāgrahāratvenaikādaśa-khila-pāṭakāḥ pañcabhiḥ khaṇḍais tāmra-paṭṭenātisṛṣṭāḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>api ca khalu śruti-smṛtī<lb break="no" n="9"/><supplied reason="undefined">ti</supplied>hā<supplied reason="undefined">sa</supplied>-vihitāṃ puṇya-bhūmidāna-śrutim aihikāmuttrika-phala-viṣeṣe smṛto bhāvataḥ samupagamya svatas tu pī
+						<!-- The conjecture smṛtītihāsa, which sounds absolutely convincing, is from Ghose_1930. Bhattacharyya's (uninterpreted?) reading was smṛtīhāpa. Thus the ti of itihāsa may actually be an editorial addition, not a conjectural reading. -->
+						<!-- Agrawala notes that smṛto should be corrected to smṛtāṃ, or to viśeṣeṇa smṛtau. I add viśeṣa-smṛtau as a less invasive option. -->
+						<lb break="no" n="10"/>ḍām apy ūrīkṛtya pāttrebhyo bhūmiṃ <gap reason="lost" precision="low" quantity="4" unit="character"/> <unclear cert="low">dviṣa</unclear>dbhir asmad-vacana-gauravāt sva-yaśo-dharmmāvāptaye caite
+						<!-- Ghose_1930 suggests na haret for the lacuna. Agrawala (Sircar?) offers nāpaharet. Both would be followed by an editorial daṇḍa. I find this less than convincing, and the reading dviṣadbhir is also dubious imo. Perhaps sadbhir? -->
+						<lb n="11"/>pāṭakā asmi<unclear cert="low">n vi</unclear>hāre śaśvat-kālam abhya<supplied reason="undefined" cert="low">nupālayitavyāḥ</supplied><supplied reason="omitted">|</supplied> anupālanam prati ca bhagavatā parāśarātmajena vedavyā
+						<!-- Ghose_1930 had been the originator of nupālayitavyāḥ for the lacuna. -->
+						<lb break="no" n="12"/>sena vyāsena gītāḥ ślokā bhavanti<supplied reason="omitted">|</supplied>
+					</p>
+					<lg n="1" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+ṣaṣṭiṃ varṣa-sa<unclear>hasrā</unclear>ṇi</l><l>svargge modati bhūmidaḥ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+ākṣeptā cānumantā ca</l><l>tā<lb break="no" n="13"/>nyeva na<supplied reason="undefined">ra</supplied>ke vaseT
+								<!-- Bhattacharyya_1930:48 notes that the halanta t has a double top line. --></l>
+						</lg></lg>
+					<lg n="2" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+sva-dattāṃ para-dattām vā</l><l>yo hareta <unclear>vasu</unclear>ndharāṃ</l>
+						</lg><lg type="halfverse" n="cd"><l>
+								<unclear>sa</unclear> viṣṭhāyāṃ kṛmir bhūtvā</l><l>pitṛbhiḥ saha pacyate
+								<!-- Sircar prints bhutvā. Bhattacharyya and Agrawala both have bhūtvā; I assume this is a typo in Sircar. --></l>
+						</lg></lg>
+					<lg n="3" met="anuṣṭubh">
+						<lg type="halfverse" n="ab">
+							<l>
+								<lb n="14"/>pūrva-dattāṃ dvijātibhyo</l><l>yatnād rakṣa yudhiṣṭhira
+								<!-- pūrva sic (not rvv) in all editions; Bhattacharyya actually has purva. --></l>
+						</lg><lg type="halfverse" n="cd"><l>
+mahīṃ mahimatāṃ śreṣtha</l><l>dānā<sic>t ś</sic>reyo nupālanaṃ
+								<!-- dānāt śreyo apparently with a tśr ligature? Bhattacharyya talks about halanta consonants in his introduction and does not mention this line. --></l>
+						</lg></lg>
+					<p>varttamānāṣṭāśīty-u
+						<!-- Sircar reads °śīttyu (Bhattacharyya: śityu sic), Agrawala explicitly notes that tt is not supported from the facsimile. -->
+						<lb break="no" n="15"/>ttara-śata-saṃvatsare pauṣa-māsasya caturvvi<sic>n</sic>śatitama-divase dūtakena mahā-pratīhāra-mahā-pīlupati-pañcādhi
+						<lb break="no" n="16"/>karaṇoparika-pāṭy-uparika-<unclear cert="low">pura</unclear>-purapāloparika-mahārāja-śrī-mahā-sāmanta-vijayasenenaitad ekādaśa-pāṭaka-dā
+						<!-- Repetition of pura probably erroneous dittography. Bhattacharyya also notes that the first word may also be sura. -->
+						<lb break="no" n="17"/>nāyājñām anubhāvitāḥ kumārāmātya-revajjasvāmī bhāmaha-vatsa-bhogikāḥ<supplied reason="omitted">|</supplied> likhitaṃ sandhi-vigrahā<choice><sic>r</sic><corr>dh</corr></choice>ikaraṇa-kāya
+						<!-- Sircar wants to emend to bhogikau. Agrawala thinks this is "uncalled for and only attempts a simplifying the original for no cogent reason". -->
+						<lb break="no" n="18"/>stha-naradattena<supplied reason="omitted">|</supplied>
+					</p>
+					<p>yattraika-kṣettrakhaṇḍe nava-droṇa-vāpādhika-sapta-pāṭaka-parimāṇe sīmā-liṅgāni<supplied reason="omitted">|</supplied> pūrvveṇa guṇekā
+						<lb break="no" n="19"/>grahāra-grāma-sīmā viṣṇuvardhaki-kṣetra<sic>ś</sic> ca<supplied reason="omitted">|</supplied> dakṣiṇena <unclear cert="low">miduvilāla</unclear>-kṣettraṃ rāja-vihāra-kṣetra<sic>ś</sic> ca<supplied reason="omitted">|</supplied> paścimena sūrīnāśīrampūrṇṇeka-
+						<!-- guṇekāgrahāra (spelt guṇikāgrahāra in l21) must be the findspot, Guṇāīghar. -->
+						<lb n="20"/>kṣettraṃ<supplied reason="omitted">|</supplied> uttareṇa doṣī-bhoga-puṣkariṇ<supplied reason="undefined">ī</supplied> <gap reason="illegible" precision="low" quantity="15" unit="character"/> vampiyākāditya-vandhu-kṣetrāṇāñ ca sīmā<supplied reason="omitted">|</supplied>
+						<!-- Agrawala (Sircar?) restores an *e before vampiyā. I see no reason to assume we have evam here. -->
+					</p>
+					<p><lb n="21"/>dvitīya-khaṇḍasyāṣṭāvi<sic>n</sic>śati-droṇa-vāpa-parimāṇasya sīmā<supplied reason="omitted">|</supplied> pūrvveṇa guṇikāgrahāra-grāma-sīmā<supplied reason="omitted">|</supplied> dakṣiṇena pakka
+						<lb break="no" n="22"/><unclear cert="low">vilāla</unclear>-kṣettraṃ<supplied reason="omitted">|</supplied> paścimena rāja-vihāra-kṣettraṃ<supplied reason="omitted">|</supplied> uttareṇa <unclear cert="low">vaidya</unclear>-kṣettraṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>tṛtīya-khaṇḍasya trayovi<sic>n</sic>śati-droṇa-vāpa-
+						<lb n="23"/>parimāṇasya sīmā<supplied reason="omitted">|</supplied> pūrvveṇa <gap reason="illegible" precision="low" quantity="15" unit="character"/> kṣettraṃ<supplied reason="omitted">|</supplied> dakṣiṇena <unclear cert="low">nakhaddārccarika</unclear>-kṣettra-sīmā<supplied reason="omitted">|</supplied> paścimena
+						<pb n="1verso"/>
+						<lb n="24"/>
+j<choice><unclear>a</unclear><unclear>o</unclear><unclear>c</unclear></choice>lārī-kṣettraṃ<supplied reason="omitted">|</supplied> uttareṇa nāgī-joḍāka-kṣettraṃ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>caturthasya triṃśad-droṇa-vāpa-parimāṇa-kṣettra-khaṇḍasya sīmā<supplied reason="omitted">|</supplied> pūrvveṇa
+						<!-- Interesting how vinśati is consistently spelt with n, but triṃśat with anusvāra. -->
+						<lb n="25"/>buddhāka-kṣettra-sīmā<supplied reason="omitted">|</supplied> dakṣiṇena kālāka-kṣettraM<supplied reason="omitted">|</supplied> paścimena <unclear>sū</unclear>ryya-kṣettra-sīmā<supplied reason="omitted">|</supplied> uttareṇa mahīpāla-kṣettraṃ<supplied reason="omitted">|</supplied>
+						<!-- Agrawala prints kālāka-kṣettraṃ and emends to final m, but Bhattacharyya's edition has an m here and he (p48) explicitly mentions a halanta m in line 25, so I assume Agrawala is wrong. -->
+					</p>
+					<p><unclear>pa</unclear>ṇcamasya <lb n="26"/>pādona-pāṭaka-dvaya-parimāṇa-kṣettra-khaṇḍasya sīmā<supplied reason="omitted">|</supplied> pūrvveṇa khaṇḍa-vi<unclear>ḍu</unclear>ggurika-kṣettraṃ<supplied reason="omitted">|</supplied> dakṣiṇena maṇibhaddra-
+						<lb n="27"/>kṣettraṃ<supplied reason="omitted">|</supplied> paścimena yajñarāta-kṣettra-sīmā<supplied reason="omitted">|</supplied> uttareṇa nādaḍadakagrāma-sīmeti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>vihāra-tala-bhūmer-api sīmā-liṅgāni<supplied reason="omitted">|</supplied><lb n="28"/>pūrvveṇa cūḍāmaṇi-nagara-śrī-nau-yogayor mmaddhye jolā<supplied reason="omitted">|</supplied> dakṣiṇena gaṇeśvara-vilāla-puṣkariṇyā nau-khāṭaḥ<unclear>|*</unclear>
+						<!-- Sircar explains tala-bhūmi as land granted to a religious establishment for its maintenance at the time of consecration. -->
+						<!-- Bhattacharyya_1930:49, nauyoga probably means a small harbour [I must add that at least presently there's no sizeable watercourse nearby]; jolā means a water-course, cf. jolaka in Khalimpur grant and juli/jolā in Bengali; vilāla is evidently derived from vila with its peculiar meaning (a large watery hollow) current in Bengal; khāṭa means channel, cf. khāṭikā in Khalimpur grant and Bengali khāḍī. Sircar considers vilāla to be "possibly, a mechanic caste, like vardhika". -->
+						<!-- The word khāṭa (both in l28 and l29) is printed (and explained, see prev. comment) with a retroflex ṭ in Bhattacharyya, but with a dental t in Sircar and Agrawala. Since Sircar does not note Bhattacharyya's reading, I assume this is a typo in Sircar copied by Agrawala. -->
+						<lb n="29"/>paścimena pradyumneśvara-deva-kula-kṣettra-prāntaḥ<supplied reason="omitted">|</supplied> uttareṇa praḍāmāra-nauyoga-khātaḥ<supplied reason="omitted">|</supplied>
+					</p>
+					<p>etad-vihāra-prāvesya-śūnya-pratikara-<lb n="30"/>hajjika-khila-bhūmer api sīmā-liṅgāni<supplied reason="omitted">|</supplied> pūrvveṇa pradyumneśvara-deva-kula-kṣettra-sīmā<supplied reason="omitted">|</supplied> dakṣiṇena śākya-bhikṣv-ācāryya-jita
+						<!-- According to Sircar vihāraprāvesya mean land regarded as a part of the site of the monastery (prāveśya derived from prāveśa) for the purpose of assessment; he refers to J.A.S., Letters, 1952, p.78, note. He also explains śūnyapratikara as not yielding any revenue. -->
+						<!-- Bhattacharyya_1930:49, hajjika seems to be the origin of the Bengali word hājā meaning "water-logged".-->
+						<lb break="no" n="30"/>sena-vaihārika-kṣettrāva<unclear cert="low">sā</unclear>naḥ<supplied reason="omitted">|</supplied> paścimena <unclear cert="low">ha</unclear>cāta-gaṃga<supplied reason="omitted">|</supplied> uttareṇa daṇḍa-puṣkariṇī ceti|
+						<!-- Bhattacharyya_1930:48 describes the punctuation sign as "practically identical with a form of the comma as in Part VII of the Bower MSS.-->
+						<!-- Sircar notes that gaṃga must correspond to Bengali gāṅ, "rivulet". -->
+					</p>
+					<p>saṃ <num value="188">100 80 8</num> poṣṣa di <num value="24">20 4</num><supplied reason="omitted">|</supplied>
+						<!-- Bhattacharyya_1930:46 remarks that the figures for 8 and 4 are unlike any other known figures for these numbers. 8 looks like a later decimal number for 9 (Bühler's table IX, decimals, traverse VI), while 4 is an upright stroke with a horizontal bar projecting from the top, similar to the decimal 8 in Bühler's table traverse V or IX. Since the date is expressed in words above (l15), he has no doubt as to the meaning of the figures. But we could leave open the possibility that the date of the document is different (perhaps about a year later?) than the former date. -->
+						<!-- Bhattacharyya reads the month as possya; Sircar and Agrawala as poṣṣa. Emend pauṣa. -->
+					</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

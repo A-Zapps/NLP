@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Unprovenanced Grant of Mṛgeśavarman, Year 2</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN01041</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss and Dániel Balogh (BD) are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/>
+					<lb n="1"/>siddham|| vijaya-vaijayantyām svāmi-mahāsеna-mātṛ-gaṇā-
+					<!--L1. siddham is actually written out at the beginning of the 2nd line. -->
+					<lb n="2" break="no"/>nuddhyātābhiṣiktasya mānavya-sagоtrasya hāritī-
+					<!--L2 There is a hook-like mark after ṣiktasya. -->
+					<lb n="3"/>putrasya pratikṛta-carccā-pārasya kadambānāM
+					<lb n="4"/>dharmma-mahārājasya śrī-vijaya-śiva-mṛgеśavarmmaṇaḥ
+					<pb n="2recto"/>
+					<lb n="5"/>vijaya-vaijayikaḥ saṃv<surplus>v</surplus>atsaraḥ dvitīyaḥ hеmanta-pakṣaḥ
+					<lb n="6"/>caturtthaḥ tithir ddaśamī anayānupūrvyā brāhmaṇābhyāM
+					<lb n="7"/>bhārggava-sagоtrābhyām sv-ācāra-sampannābhyām rudrāryya-
+					<lb n="8"/>nandyāryyābhyām antarmmalaya-rājyе kоgulipоguya-pallyоḥ
+					<!--L8. pallyoḥ is the Ed.'s reading. The main text reads pall<surplus> <unclear>y</unclear> </surplus>i -->
+					<pb n="2verso"/>
+					<lb n="9"/>sīmni yāvad āpaḥ plava<supplied reason="omitted">ṃ</supplied>ti tāvat pukkоllī-kṣеtram vеlpallī-
+					<lb n="10"/>pоttarayоḥ sīmni ca yāvad āpaḥ plava<supplied reason="omitted">ṃ</supplied>ti tāvad еvaṃ
+					<!--L10. Typo in ed.: plavat<supplied reason="omitted">ṃ</supplied>i -->
+					<lb n="11"/>pukkоllī-kṣеtram anеka-janmāntarоpārjjita-śubha-saṃskāra<unclear>ḥ</unclear>
+					<lb n="12"/>su-viśuddha-pitṛ-mātṛ-vaṃśaḥ naika-vidha-pradāna-nityaḥ parama-brahmaṇya<unclear>ḥ</unclear>
+					<pb n="3recto"/>
+					<lb n="13"/>dharmma-mahārājaḥ śri-mṛgеśavarmmā dattavān ātma-śrеyо<supplied reason="omitted">'</supplied>bhyudaya-
+					<lb n="14"/>nimittam sarvva-parihārеṇa brahmadеya-samayеna<supplied reason="omitted">|</supplied>
+					<lb n="15"/>yо <supplied reason="omitted">'</supplied>bhirakṣati sa tat-puṇya-phala-bhāg bhavati<supplied reason="omitted">|</supplied> yо harati sa
+					<lb n="16"/>mahāpātaka-yuktо bhavati|| uktañ ca<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>bahubhir vvasudhā bhuktā</l>
+						<l><lb n="17"/>rājabhis sagarādibhiḥ</l>
+					</lg>
+					<lg type="halfverse" n="cd">
+						<l>yasya yasya yadā bhūmis</l>
+						<l>tasya tasya tadā pha<unclear>laM</unclear></l>
+					</lg>
+				</lg>
+			</div>
+		</body>
+	</text>
+</TEI>

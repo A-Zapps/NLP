@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Kathmandu Stone Inscription 2</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02058</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ
+</p>
+<lg n="1" met="sragdharā">
+<lg type="halfverse" n="ab">
+<l>devā <seg met="==.==......="><gap reason="lost" quantity="12" unit="character" /></seg> vañcito <seg met="=.="><gap reason="lost" quantity="3" unit="character" /></seg> tmā</l>
+<!--v1a. Bh.I.: yāvasthito -->
+<l>paurastyaṃ ya <seg met=".="><gap reason="lost" quantity="2" unit="character" /></seg> <lb n="2"/> <seg met="=."><gap reason="lost" quantity="2" unit="character" /></seg> bhimukha <seg met="..==.==."><gap reason="lost" quantity="8" unit="character" /></seg> rādim</l>
+<!--v1b. Bh.I.: paurastyayanna & timukha & ṅgerāvim-->
+</lg>
+<lg type="halfverse" n="cd">
+<l>etac cānya-trir-ahnas tvayi para-vaśa <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg> <lb n="3"/> <seg met="=."><gap reason="lost" quantity="2" unit="character" /></seg> nīyo <seg met=".=*"><gap reason="lost" quantity="3" unit="character" /></seg> </l>
+<!--v1c. Bh.I.: cānyat tri & ndanīyo -->
+<l> <seg met="====."><gap reason="lost" quantity="5" unit="character" /></seg> lair vaḥ sva-karam apaharanty a<supplied reason="undefined">bdhi</supplied>jā seśvarā <supplied reason="undefined">śrīḥ</supplied></l>
+<!--v1d. Bh.I.: a<supplied reason="undefined">dri</supplied>jā -->
+</lg>
+</lg>
+<p>
+<lb n="4"/>svasti mānagṛ<supplied reason="undefined">hā</supplied> <gap reason="illegible" precision="low" quantity="5" unit="character"/> dita-citta-santati-licchavi-kula-ketu-bhaṭṭāraka-
+<lb n="5"/>rāja-śrī-dhruvadeva-purassaraḥ sakala-jana-nirupadravopāya-saṃvidhānārpita-<supplied reason="undefined">mā</supplied>
+<!--L5. purassare -->
+<lb n="6" break="no"/>nasaḥ kailāsa-kūṭa-bhavanād bhagavat-paśupati-bhaṭṭāraka-pādānugṛhīto bappa-
+<lb n="7"/>pādānudhyātaḥ śrī-jiṣṇuguptaḥ kuśalī| dakṣiṇa-kolī-grāme gīṭā-pāñcālikā <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> gān kuśalenābhāṣya samanudarśayati viditam bhavatu bhavatām <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+</p>
+<lg n="2" met="śārdūlavikrīḍita">
+<lg type="halfverse" n="ab">
+<l><lb n="9"/> <seg met="===."><gap reason="lost" quantity="4" unit="character" /></seg> sa <seg met="=.=.."><gap reason="lost" quantity="5" unit="character" /></seg> vidhi-jñānād upāttāyati</l>
+<l>rūpeṇānupamo guṇī <lb n="10"/> <seg met="...===.==.*"><gap reason="lost" quantity="11" unit="character" /></seg> </l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>ity evam prathito <supplied reason="omitted">'</supplied>pi yaḥ priya-hitam praty āda <seg met="="><gap reason="lost" quantity="1" unit="character" /></seg> <lb n="11"/> <seg met="=.*"><gap reason="lost" quantity="3" unit="character" /></seg> </l>
+<l> <seg met="===..=.="><gap reason="lost" quantity="8" unit="character" /></seg> balavataḥ śatrūn babhañja svayam</l>
+</lg>
+</lg>
+<p>
+itthaṃ <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> ṣṭhe <gap reason="illegible" precision="low" quantity="8" unit="character"/> smad-anumoditena <unclear cert="low">tadātvā</unclear>yati <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> vyāpriyamāṇo <gap reason="illegible" precision="low" quantity="4" unit="character"/> nugraha-pravṛtta-cetasā mahā-sā<supplied reason="undefined">manta</supplied>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> devena yathāyan tilamako bhavatām anyeṣāñ copakārāyāka <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> piṇḍaka-daśa-bhāgam pratyākalayya bhavadbhir evopasaṃhartavyaḥ <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="16"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> leśvarasvāminaḥ pūjā pāñcālī-bhojanañ ca divasa-niyamena <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="17"/><gap reason="illegible" precision="low" quantity="1" unit="character"/> ya tilamaka-pratisaṃskāraś ca kālānatikrameṇaiva kārya ity eṣo
+<lb n="18"/><supplied reason="omitted">'</supplied>sya puṇyādhikāro vyavasthā cāsmat-prasādopajīvibhir anyair vā na kaiścid a<supplied reason="undefined">py a</supplied>
+<lb n="19"/>nyathā karaṇīyā yaḥ kaścid etām ājñām atilaṅghyānyathā kutyāt kārayed vā
+<lb n="20"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> krama-kṛto vaśyam eva daṇḍo vidhātavyo ye <supplied reason="omitted">'</supplied>py asma <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<!--L20. Bh.I. reads °kramā°  -->
+<lb n="21"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> saṃbhaviṣyanti tair apy ātmīya iva <gap reason="illegible" precision="low" quantity="3" unit="character"/> dhikāre <supplied reason="omitted">'</supplied>smat-kṛta-vra
+<lb n="22" break="no"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> sya rakṣāyām anupālane ca <gap reason="illegible" precision="low" quantity="4" unit="character"/> hitair bhavi<supplied reason="undefined">tavyaṃ</supplied>
+<lb n="23"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> sya deva <gap reason="illegible" precision="low" quantity="10" unit="character"/>
+<lb n="24"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> tra iti <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+</p>
+</div>
+</body>
+</text>
+</TEI>

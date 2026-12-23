@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Tokha Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02035</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="2"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="3"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="4"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="5"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="6"/><gap reason="illegible" quantity="1" unit="line"/>
+<lb n="7"/><gap reason="illegible" precision="low" quantity="8" unit="character"/> yathe <gap reason="illegible" precision="low" quantity="18" unit="character"/>
+<lb n="8"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> lma <gap reason="illegible" precision="low" quantity="13" unit="character"/>
+<lb n="9"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> saṅgamas tatas ta <gap reason="illegible" precision="low" quantity="8" unit="character"/>
+<lb n="10"/><gap reason="illegible" precision="low" quantity="19" unit="character"/> setu <gap reason="illegible" precision="low" quantity="1" unit="character"/> ṅga <gap reason="illegible" precision="low" quantity="5" unit="character"/>
+<lb n="11"/><gap reason="illegible" precision="low" quantity="9" unit="character"/> pari <gap reason="illegible" precision="low" quantity="6" unit="character"/> s tato mārggam anusṛtya <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="12"/><gap reason="illegible" precision="low" quantity="15" unit="character"/> la-vṛkṣas tasya cādhas ti <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="13"/><gap reason="illegible" precision="low" quantity="15" unit="character"/> <supplied reason="undefined">anu</supplied>sṛtya vase <gap reason="illegible" precision="low" quantity="1" unit="character"/> tasmād uttara <gap reason="illegible" precision="low" quantity="3" unit="character"/>
+<lb n="14"/><gap reason="illegible" precision="low" quantity="17" unit="character"/> re udak-pānīya-pātas tasmād utta<supplied reason="undefined">ra</supplied>
+<lb n="15"/><gap reason="illegible" precision="low" quantity="15" unit="character"/> pañcakaś ca tato dakṣiṇānusārato <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="16"/><gap reason="illegible" precision="low" quantity="16" unit="character"/> to tasyaiva <gap reason="illegible" precision="low" quantity="1" unit="character"/> ri <gap reason="illegible" precision="low" quantity="1" unit="character"/> m anusṛtya rin <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="17"/><gap reason="illegible" precision="low" quantity="16" unit="character"/> sya dakṣiṇato jñātikhṛn-nadī ta <gap reason="illegible" precision="low" quantity="2" unit="character"/>
+<lb n="18"/><gap reason="illegible" precision="low" quantity="17" unit="character"/> s tad eva <gap reason="illegible" precision="low" quantity="2" unit="character"/> parikṣipta <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="19"/><gap reason="illegible" precision="low" quantity="4" unit="character"/> <supplied reason="undefined">na kaiścid asmat-pāda-prasādopajīvibhi</supplied>r anyair vvā sūkṣmāpi pīḍā kāryyā
+<lb n="20"/><supplied reason="undefined">yas tv etām ājñāṃ vilaṅghyānyathā kuryyāt kāra</supplied>yed vā tam ahan na marṣayiṣyāmi ye <supplied reason="omitted">'</supplied><supplied reason="undefined">pi</supplied>
+<lb n="21"/><supplied reason="undefined">mad-ūrddhvam bhū-bhujo bhavitāras tair api dharmma</supplied>-gurubhir gguru-kṛta-prasādānuva<supplied reason="undefined">rtti</supplied>
+<lb n="22" break="no"/><supplied reason="undefined">bhir iyam ājñā samyak pratipālanīyā</supplied> <gap reason="illegible" precision="low" quantity="6" unit="character"/> yato <gap reason="illegible" precision="low" quantity="1" unit="character"/> pa <gap reason="illegible" precision="low" quantity="2" unit="character"/> ha <gap reason="illegible" precision="low" quantity="1" unit="character"/>
+<lb n="23"/><gap reason="illegible" precision="low" quantity="18" unit="character"/> ṇḍ*ta#i <gap reason="illegible" precision="low" quantity="1" unit="character"/> māj jita <gap reason="illegible" precision="low" quantity="1" unit="character"/> nair dda
+<!--L23. ṇḍ*ta#i stands for Gnoli's ṇḍ.ta.i CHECK -->
+<lb n="24"/><gap reason="illegible" precision="low" quantity="18" unit="character"/> sattoyāvalīyaṃ <unclear cert="low">kha</unclear>lāy*
+<lb n="25"/><gap reason="illegible" precision="low" quantity="11" unit="character"/> tadā tasya| phalaṃ dattaṃ <gap reason="illegible" precision="low" quantity="6" unit="character"/> <unclear cert="low">pyānāni</unclear>
+<!--L25. part of this line is probably verse. -->
+<lb n="26"/><gap reason="illegible" precision="low" quantity="14" unit="character"/> dā #y* <gap reason="illegible" precision="low" quantity="1" unit="character"/> vanya  #prajā <gap reason="illegible" precision="low" quantity="3" unit="character"/> dattām upaharan
+<!--L26. CHECK Gnoli's dots around stray consonants are somewhat ambiguous. -->
+<lb n="27"/><gap reason="illegible" precision="low" quantity="13" unit="character"/> na <gap reason="illegible" precision="low" quantity="4" unit="character"/> <unclear cert="low">ghen</unclear> na karttavyam bhū <gap reason="illegible" precision="low" quantity="2" unit="character"/> pahar<unclear cert="low">et</unclear>
+<lb n="28"/><gap reason="illegible" precision="low" quantity="7" unit="character"/> || dūtakaś cātra vipravarmmagomī saṃvaT <num value="519">500 10 9</num>
+<lb n="29"/><gap reason="illegible" precision="low" quantity="2" unit="character"/> śukla-divā daśamyām||
+</p>
+<!-- Gnoli:  The reading of L. is as follows: 9, saṅgamas tatas ta; 10, setu ..;
+11, pūrvva - s tato  mārggam anusṛtya; 12, °lav-rkṣas tasya cādhas ti;
+13, °sṛtya .. tasmād uttara; 14, °nīyapātas tasmād uttara;
+15, tato dakṣiṇānusāra: 16, °m anusṛtya;
+17, °sya dakṣiṇato jātikhṛnnadī; 18, parikṣeptā;
+19, °nyair vvā; 20, marṣayiṣy°; 21, prasādānuva°;
+26, tad yaś ca . . .. m apaha; 27, apaha°;
+28, dūtakaś cātra vipravarmmagomī saṃvat 519;
+29, - śukladivā daśamyām -->
+</div>
+</body>
+</text>
+</TEI>

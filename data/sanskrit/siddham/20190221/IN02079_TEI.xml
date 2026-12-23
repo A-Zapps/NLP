@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Vajraghar Stone Inscription</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02079</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>oṃ svasti bhadrādhivāsa-<supplied reason="undefined">bhavanād apratihata-śāsano bhagavat-pa</supplied>śupati-bhaṭṭāraka-pādānu
+<!--L1. CHECK There is some problem with Gnoli's brackets here.  -->
+<lb n="2" break="no"/>gṛhīto bappa-pā<supplied reason="undefined">dānudhyāto licchavi-kula-ketuḥ pa</supplied>rama-māheśvara-parama-bhaṭṭā
+<lb n="3" break="no"/>raka-mahārājādhi<supplied reason="undefined">rāja-śrī-narendradevaḥ kuśalī</supplied> <gap reason="illegible" precision="low" quantity="2" unit="character"/> ñca <gap reason="illegible" precision="low" quantity="1" unit="character"/> garta-grāme pradhāna-purassarā
+<lb n="4" break="no"/>n sarva-kuṭumbinaḥ kuśala<supplied reason="undefined">m ābhāṣya samājñāpa</supplied>yati viditam bhavatu bhavatāṃ yathāya
+<lb n="5" break="no"/>ṅ grāmo bhagavat-paśupatau sva-kārita-mahā-praṇālīnām aśāṭhyena sarveti-kartavyānā
+<lb n="6" break="no"/>m anuṣṭhānārthaṃ viṣṭyājñānuvidhāyitvena cāṭa-bhaṭānām apraveśyena śarīra-koṭṭa-maryā
+<lb n="7" break="no"/>dopapannaḥ śarīra-sarva-karaṇīya-pratimuktaḥ kuṭumbī bahīr-deśa-gamanādi-sarva-vi
+<lb n="8" break="no"/>ṣṭi-rahito gurviṇī-maraṇe garbhoddharaṇāya paṇa-śata-mātra-deyena sa kṣata-goṣṭha-pa-mṛ
+<lb n="9" break="no"/>gāpacāre sa paṇa-purāṇa-traya-mātra-deyena ca yuktaś caura-para-dāra-hatyā-sambandhādi-
+<lb n="10"/>pañcāparādha-kāriṇāṃ śarīra-mātraṃ rāja-kulābhāvyan tad-gṛha-kṣetra-kalatrādi-sarva-dravyā
+<lb n="11" break="no"/>ṇy ārya-saṅghasyety anena ca sampannaḥ śrī-śivadeva-vihāre catur-diśārya-bhikṣu-saṅghāyāsmā
+<lb n="12" break="no"/>bhir atisṛṣṭaḥ sīmā cāsya pūrvottareṇa śreṣṭhi-dulmūdhni-prītubrūmaṭhyamālī tasyāḥ kiñcit-pū
+<!--L12. We have perhaps to read śrepṭhi° -->
+<!--L12. It is not clear whether the reading should be °mūdhni° or °mūṭhni° -->
+<lb n="13" break="no"/>rveṇa vṛhadālyā dakṣiṇam anusṛtya cuhvaṅga-bhūmim pūrva-dakṣiṇena veṣṭayitvā hmupriṅ-gāmī
+<lb n="14"/>mārgas tan dakṣiṇam anusṛtya sarala-vana-gāmī mārgas tam paścimam anusṛtya hmuprim-pāñcā
+<lb n="15" break="no"/>lika-kṣetra-paścima-koṇād dakṣiṇa-paścimam anusṛtya śrī-kharjūrika-vihārasya sarvā
+<lb n="16" break="no"/>paripa-kṣetra-paścimālyā dakṣiṇaṅ gatvā pṛcchibrū-dakṣiṇeśvarāmbutīrtha-kṣetrāṇāṃ sandhiḥ
+<lb n="17"/>tataś ca dakṣiṇam anusṛtya śaśi-kṣetra-pūrva-dakṣiṇa-koṇāt kiñcit-paścimaṅ gatvā mittambrū-pū
+<lb n="18" break="no"/>rvālyā dakṣiṇam anusṛtya tat-sarva-dakṣiṇālyā paścimaṅ gatvā kiñcid-uttarañ ca tataḥ paścima
+<lb n="19" break="no"/>m anusṛtya ca niṃbrū-dakṣiṇa-paścima-koṇād dakṣiṇaṅ gatvā lopriṅ-grāmendra-gauṣṭhika-kṣetra-pūrva-
+<lb n="20"/>dakṣiṇa-koṇāt kiñcit-paścimaṅ gatvā hmuprim-pāñcālika-kṣetra-paścimālyā dakṣiṇam anusṛtya
+<lb n="21"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> uttara-pūrva-koṇe hmupriṅ-gāmī vṛhat-pathas tam paścimam anusṛtya hmupriṃlo-
+<lb n="22"/>pri <gap reason="illegible" precision="low" quantity="2" unit="character"/> <unclear cert="low">sti</unclear>sroto <supplied reason="omitted">'</supplied>dho <supplied reason="omitted">'</supplied>nusṛtya mekaṇḍidul-tilamaka-saṅgamas tat-paścimordhvam adhiruhya kandara-
+<lb n="23"/><gap reason="illegible" precision="low" quantity="3" unit="character"/> nusāreṇottara-paścimam anusṛtya pānīya-pāto yāval lopriṅ-gāminam mārgam u
+<lb n="24"/><gap reason="illegible" precision="low" quantity="5" unit="character"/> kharā-kṣetra-sarva-dakṣiṇālyā paścimaṅ gatvā lopriṃ <gap reason="illegible" precision="low" quantity="4" unit="character"/> ta-kṣetran tataḥ
+<lb n="25"/>pa<supplied reason="undefined">ścimam a</supplied>nusṛtyottarañ ca vṛhad-ārāmasya pūrva-mukhe mahā-pathas tata <supplied reason="undefined">u</supplied>ttaran gatvā vṛha
+<lb n="26" break="no"/>d-ā<supplied reason="undefined">rāma</supplied>sya pūrvottara-koṇād adho <supplied reason="omitted">'</supplied>vatīrya vana-paryantam upādāya phaṃśinpral-srotas tad-u
+<lb n="27" break="no"/>ttaram anusṛtya srota <gap reason="illegible" precision="low" quantity="2" unit="character"/> masa-srotonusāreṇa brahma-tīrtha-saṃvedyan nadī-vāgvatī-pūrvva-
+<lb n="28"/>m anusṛtya <supplied reason="undefined">utta</supplied>raṅ gatvā kandarāgrānusāreṇa śreṣṭhidulmūdhni-savaprītubrūmaṭhyamālīty e
+<!--L28. Cf. notes above. -->
+<lb n="29" break="no"/><supplied reason="omitted">tat-sīma-parikṣipte <supplied reason="undefined">'</supplied>sminn</supplied> agra-hāre yadi kadācid ārya-saṅghasyāśakyaṅ kāryam u<supplied reason="undefined">tpa</supplied>dyeta
+<lb n="30"/>tadā paramā<supplied reason="undefined">sanena vi</supplied>cāraṇīyam āpaṇa-karo <supplied reason="omitted">'</supplied>dhika-māsa-tulā-daṇḍādi<supplied reason="undefined">ka</supplied>-parva evā
+<!--L30. °daṇḍādi<supplied reason="undefined">tya</supplied>parva? -->
+<lb n="31" break="no"/>rya-bhi<supplied reason="undefined">kṣu-saṅghasye</supplied>ty evam avagatārthair asmat-pādopajīvibhir anyair vāyam prasādo <supplied reason="omitted">'</supplied>nyathā na
+<lb n="32"/>kara<supplied reason="undefined">ṇīyo yas tv etā</supplied>m ājñām ullaṅghyānyathā kuryāt kārayed vā so <supplied reason="omitted">'</supplied>smā<supplied reason="undefined">bhi</supplied>s sutarān na marṣanīyo
+<lb n="33"/>ye cās<supplied reason="undefined">mad-ūrdhvam bhavi</supplied>tāro bhūmi-pālās tair apy ubhaya-loka-niravadya-sukhārthibhiḥ pūrva-
+<lb n="34"/>rāja-vihi<supplied reason="undefined">to</supplied> <supplied reason="omitted">'</supplied>yaṃ viśiṣṭaḥ prasāda iti prayatnatas samyak paripālanīya eva yato
+<lb n="35"/>dharma-śāstra-vacanam
+</p>
+<lg n="1" met="anuṣṭubh">
+<lg type="halfverse" n="ab">
+<l>bahubhir vasudhā dattā</l>
+<l>rājabhis sagarādibhiḥ</l>
+</lg>
+<lg type="halfverse" n="cd">
+<l>yasya yasya yadā bhūmi <lb n="36" break="no"/>s</l>
+<l>tasya tasya tadā phalam</l>
+</lg>
+</lg>
+<p>
+iti svayam ājñā dūtakaś cātra bhaṭṭāraka-śrīśivadevaḥ
+<lb n="37"/>saṃvaT <num value="103">100 3</num> jyaiṣṭha-śukla-divā trayodaśyāM||
+<!--L37. Bh.I. reads 143-->
+</p>
+</div>
+</body>
+</text>
+</TEI>

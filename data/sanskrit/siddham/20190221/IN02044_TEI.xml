@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title xml:lang="eng-Latn">Sundhara Stone Inscription of Amsuvarma</title>
+</titleStmt>
+<publicationStmt>
+<authority></authority>
+<idno type="filename">IN02044</idno>
+</publicationStmt>
+<sourceDesc>
+<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+</sourceDesc>
+</fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="san-Latn">
+<!-- Encoded for Siddham by Csaba Kiss. Version of January 2019. Comments below by Csaba Kiss are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+<p>
+<lb n="1"/>svasti kailāsa-kūṭa-bhavanād bhagavat-paśupati-<supplied reason="undefined">bhaṭṭāraka-pādā</supplied>
+<!--L1. B. omits <supplied reason="undefined">bhaṭṭārakapāda</supplied> (sic) -->
+<lb n="2" break="no"/>nugṛ<supplied reason="undefined">hīto</supplied> bappa-pādānudhyātaḥ śrī-<supplied reason="undefined">mahā-sāmantāṃśuvarmā</supplied>
+<lb n="3"/>kuśalī vartamāna-bhaviṣyato mā <gap reason="illegible" precision="low" quantity="10" unit="character"/> <supplied reason="undefined">ku</supplied>
+<!--L2. B. omits <supplied reason="undefined">kuśalī</supplied> -->
+<!--L2. B. omits mā. Probably to be restored as mā<supplied reason="undefined">ṭiṅ-grāma-kuṭumbino yathārhaṃ</supplied> -->
+<lb n="4" break="no"/>śalam ābhāṣya samājñāpayati viditam bhavatu bhavatāṃ <supplied reason="undefined">yathāsmābhi</supplied>
+<!--L4. B. omils <supplied reason="undefined">ku</supplied>śalam ābhāṣya -->
+<!--L4. yathāsmābhi: Certain integration. It is omitted by B. -->
+<lb n="5" break="no"/>r māṭin-deva-kulam ardha-vinipatiteṣṭakāpaṅkti-vivara-praviṣṭa-
+<!--L5. beginning of line: B. reads - - nṛpakulam atha° -->
+<lb n="6"/>nakula-kulākulita-mūṣikā-sārtha-dūra-vighaṭita-nirava
+<!--L6. B. has °mūṣika - - pura vighaṭita nirava -->
+<lb n="7" break="no"/>śeṣa-dvāraka-vāṭa-vātāyanādi-jīrṇa-dāru-saṅghātaṃ yatnataḥ
+<lb n="8"/>pratisaṃskārya tasya dī<supplied reason="undefined">rgha</supplied>tara-paścāt-kāla-sausthitya-nimittaṃ
+<lb n="9"/>tad-akṣaya-nīvi-pratibaddham evaṃ māṭiṅ-grāmasya dakṣiṇato rāja
+<!--L9. B.: °nimiṭṭa (9) <supplied reason="undefined">ma</supplied>kṣaya -->
+<lb n="10"/>bhogyatām āpannaṃ viṃśatikayā catuḥ-ṣaṣṭi-mānikā-piṇḍakāṃ kṣe
+<lb n="11" break="no"/>tram dakṣiṇa-paścimataś ca ṣaṇ-mānikā-piṇḍakam māṭiṅ-grāma-pā
+<!--L11. B. has viṃśatikaya - - ṣaṣṭimānikapiṇḍakāṃ kṣe (11) tram. °piṇḍakāṃ is a probable mistake for °piṇḍakaṃ -->
+<lb n="12" break="no"/>ñcālikebhyaḥ pratipāditam evaṃ-vedibhir na kaiścid asmat-pāda-
+<lb n="13"/>pratibaddha-jīvanair anyair vāyan dharmādhikāro <supplied reason="omitted">'</supplied>nyathā karaṇīyo
+<!--L13. B.: karaṇīya<supplied reason="undefined">ḥ</supplied> -->
+<lb n="14"/>yas tv etām ājñām ullaṅghyānyathā kuryāt kārayed vā taṃ vayan na ma
+<lb n="15" break="no"/>rṣayiṣyāmo bhaviṣyadbhir api bhūpatibhir dharma-gurubhir dharmādhi
+<!--L15.  B.: mā<supplied reason="undefined">rṣa</supplied>yayiṣyāmo; B.: bhavaṣyidbhir -->
+<lb n="16" break="no"/>kāra-pratipālanādṛtair bhavitavyam saṃvaT <num value="34">30 4</num> prathama-pauṣa-
+<lb n="17"/>śukla-dvitīyāyām dūtako <supplied reason="omitted">'</supplied>tra mahā-balādhyakṣa-vindusvāmī||
+</p>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Sondhni Pillar Inscription of Yaśodharman, Secondary Copy</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00095</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- This inscription is digitally edited by Dániel Balogh from Fleet's impression and from photographs of the original pillar (taken in situ in January 2017). Lost portions have been supplied from IN00094. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<lg n="1" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="1"/>vepante yasya <unclear>bh</unclear>ī<unclear>ma-stanita-bha</unclear><supplied reason="undefined">ya-sa</supplied><unclear>mudbh</unclear><supplied reason="undefined">r</supplied><unclear>ā</unclear>nta-<unclear>d</unclear>ai<unclear>t</unclear>y<supplied reason="undefined">ā di</supplied><unclear>gan</unclear><supplied reason="undefined">tāḥ</supplied></l>
+						<l><supplied reason="undefined">śṛṅgāghātaiḥ sumero</supplied><unclear>r v</unclear><supplied reason="undefined">v</supplied><unclear>i</unclear><supplied reason="undefined">ghaṭi</supplied><supplied reason="lost">ta-dṛṣadaḥ kandarā yaḥ karoti|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">Ukṣāṇaṃ taṃ dadhānaḥ kṣitidhara-tanayā-da</supplied><unclear>tta-pañc</unclear>āṅgulāṅkaṃ</l>
+						<l>drāghiṣṭhaḥ śūlapāṇeḥ kṣapayatu bhavatāṃ śattru-tejā<sic>ṅ</sic>si ketuḥ||</l>
+						<!-- L1. Note śattru clear here, cf. śatru in the primary copy. -->
+					</lg></lg>
+				<lg n="2" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="2"/><supplied reason="lost">āvirbhūtāvalepair avinaya-paṭubhir llaṅghitācāra-mārggair</supplied></l>
+						<l><supplied reason="lost">mmohād aidaṃyugīnair apaśubha-ratibhiḥ pīḍyamānā narendraiḥ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">yasya kṣmā śārṅgapāṇer iva kaṭhina-dhanur-</supplied>jy<supplied reason="undefined">ā</supplied>-ki<unclear>ṇā</unclear>ṅka-prakoṣṭhaṃ</l>
+						<l>bāhuṃ lokopakāra-vrata-saphala-<unclear>pari</unclear>spanda-dhīraṃ prapannā||</l>
+					</lg></lg>
+				<lg n="3" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="3"/><supplied reason="lost">nindyācāreṣu yo smin vinaya-muṣi yuge kalpanā-māttra-vṛttyā</supplied></l>
+						<l><supplied reason="lost">rājasv anyeṣu pāṅsuṣv iva kusuma-balir nnābabhāse prayuktaḥ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">sa śreyo-dhāmni samrāḍ iti manu-bharatā</supplied><unclear>la</unclear>rkka-māndhātṛ-kalpe</l>
+						<l>kalyāṇe hemni bhāsvān maṇir iva sutarāṃ bhrājate yattra śa<unclear>bdaḥ||</unclear></l>
+					</lg></lg>
+				<lg n="4" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="4"/><supplied reason="lost">ye bhuktā gupta-nāthair nna sakala vasudhākkrānti-dṛṣṭa-pratāpair</supplied></l>
+						<l><supplied reason="lost">nājñā hūṇādhipānāṃ kṣitipati-mukuṭāddhyāsinī yān praviṣṭā|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">deśāṃs tān dhanva-śaila-druma-gahana-sarid-vī</supplied><unclear>ra-bā</unclear>hūpagūḍhān</l>
+						<l>vīryāvaskanna-rājñaḥ sva-gṛha-parisarāvajñayā yo bhunakti</l>
+					</lg></lg>
+				<lg n="5" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="5"/><supplied reason="lost">ā lauhityopakaṇṭhāt tala-vana-gahanopatyakād ā mahendrād</supplied></l>
+						<l><supplied reason="lost">ā gaṅgāśliṣṭa-sānos tuhina-śikhariṇaf paścimād ā payodheḥ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">sāmantair yasya bāhu-draviṇa-hṛta-madaiḥ</supplied> <unclear>p</unclear>ādayor ānamadbhiś</l>
+						<l>cūḍā-ratnā<sic>ṅ</sic>śu-rāji-vyatikara-śabalā bhūmi-bhāgāḥ kriyante||</l>
+					</lg></lg>
+				<lg n="6" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="6"/><supplied reason="lost">sthāṇor anyattra yena praṇati-kṛpaṇatāṃ prāpitāṃ nottamāṅgaṃ</supplied></l>
+						<l><supplied reason="lost">yasyāśliṣṭo bhujābhyāṃ vahati himagirir durgga-śabdābhimānaM|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">nīcais tenāpi yasya praṇati-bhuja-balāvarj</supplied><unclear>ja</unclear>na-kliṣṭa-mūrddhnā</l>
+						<l>cūḍā-puṣpopahārair mmihirakula-nṛpeṇārccitaṃ pāda-yugma<unclear>ṃ||</unclear></l>
+					</lg></lg>
+				<lg n="7" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="7"/><supplied reason="lost" cert="low">dhā</supplied><supplied reason="lost">mevonmātum ūrddhvaṃ vigaṇayitum iva jyotiṣāṃ cakkravālaṃ</supplied></l>
+						<l><supplied reason="lost">nirddeṣṭuṃ mārggam uccair ddiva Iva sukṛtopārjjitāyāḥ sva-kīrtteḥ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">tenākalpānta-kālāvadhir avanibhujā śrī-</supplied><unclear>ya</unclear>śodharmmaṇāyaṃ</l>
+						<l>stambhaḥ stambhābhirāma-sthira-bhuja-parigheṇocchritiṃ nāyito <supplied reason="omitted">'</supplied>ttra<unclear>||</unclear></l>
+					</lg></lg>
+				<lg n="8" met="sragdharā">
+					<lg type="halfverse" n="ab">
+						<l><lb n="8"/><supplied reason="lost">ślāghye janmāsya va<sic>ṅ</sic>śe caritam agha-haraṃ dṛśyate kāntam asmin</supplied></l>
+						<l><supplied reason="lost">dharmmasyāyaṃ niketaś calati niyamitaṃ nāmunā loka-vṛttaṃ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">Ity utkarṣaṃ guṇānāṃ likhitum iva yaśodha</supplied>rmmaṇaś candra-bimbe</l>
+						<l>rāgād utkṣipta Uccair bhuja Iva rucimān yaḥ pṛthivyā vibhāti||</l>
+					</lg></lg>
+				<lg n="9" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><lb n="9"/><supplied reason="lost">Iti tuṣṭūṣayā tasya</supplied></l><l><supplied reason="lost">nṛpateḥ puṇya-karmmaṇaḥ|</supplied></l>
+					</lg><lg type="halfverse" n="cd"><l><supplied reason="lost">vāsulenoparacitāḥ</supplied></l><l><supplied reason="lost">ślokāḥ ka</supplied>kkasya sūnunā||</l>
+					</lg></lg>
+				<p>Utkīrṇṇā govindena||
+				</p>
+			</div>
+		</body>
+	</text>
+</TEI>

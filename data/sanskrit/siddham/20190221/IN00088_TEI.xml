@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Khoh Charter 2 of Śarvanātha, year 214</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00088</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Dániel Balogh. Version of January 2019. Comments below are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<p>
+					<pb n="1verso"/><!-- This is not explicitly stated anywhere I've read, but I assume that these double plates, each inscribed on one face only, use 1verso and 2 recto, with the blank side of each plate facing outward. --><lb n="1"/><g type="mangala"/>svasty<supplied reason="omitted">|</supplied> uccakalp<unclear>ā</unclear>n mahārājaughadeva<space type="hole" quantity="1" unit="character"/>s tasya puttras tat-pādānudhyāto mahādevyā<supplied reason="omitted">ṃ</supplied>
+					<!-- The maṅgala symbol seems to be a short horizontal dash at the height of the upper baseline. It is at the margin. -->
+					<lb n="2"/>kumāradevyām utpanno mahārāja-kumāradevas tasya putt<supplied reason="omitted">r</supplied>as tat-pādānudhyāto
+					<lb n="3"/>mahādevyā<unclear>ṃ</unclear> jayasvāminyām utpanno mahārāja-jayasvāmī tasya puttras tat-pādā<lb break="no" n="4"/>nudhyāto mahādevyāṃ rāmadevyām utpanno mahārāja-vyāghras tasya puttras tat-pādānudhyā<lb break="no" n="5"/>to mahādevyām ajjhitadevyām utpan<supplied reason="omitted">n</supplied>o mahārāja-jayanāthas tasya puttras tat-pādānu<lb break="no" n="6"/>dhyāto mahādevyā<supplied reason="omitted">ṃ</supplied> muruṇḍasvāminyām utpanno mahārāja-śarvvanāthaḥ kuśalī maṇi
+					<lb break="no" n="7"/>nāga-peṭhe vyāghrapallika-kācarapallika-grāmayo<supplied reason="omitted">r</supplied> brāhmaṇādīn prativāsinaḥ
+					<lb n="8"/>samājñāpayati<supplied reason="omitted">|</supplied></p>
+				<p>vidita<unclear>ṃ</unclear> vo stu <choice><sic>yathaiṣa</sic><corr>yathaitau</corr></choice> grāmau mayā sodraṅgau soparikarau <lb n="9"/>a-cāṭa-bhaṭa-<choice><sic>prāveśyo</sic><corr>prāveśyau</corr></choice> rājābhāvya-sarva-kara-pratyāy<choice><sic>e</sic><corr>o</corr></choice>tpannakotpadyamānaka-sam<choice><sic>o</sic><corr>e</corr></choice>
+					<!-- I accept Fleet's authority that samo was really engraved; to me the additional mātrā looks like just a scratch at the edge of the plate. -->
+					<lb break="no" n="10"/>tau ācandrārkka-samakālikau cora-<choice><sic>t</sic><corr>d</corr></choice>aṇḍa-varjjitau pulindabhaṭasya pras<choice><sic>a</sic><corr>ā</corr></choice>dīkṛtau<lb n="11"/>tenāpi mānapure kāritaka-deva-kul<unclear>e</unclear> bhagavatyāḥ <choice><sic>paṣṭhapurikā</sic><corr>piṣṭapurikā</corr></choice>-devyāḥ pūjā-ni<lb break="no" n="12"/>mittaṃ khaṇḍa-sphuṭita-pratisaṃskaraṇāya ca kumārasvāmine putra-pautrānvayopa<lb break="no" n="13"/> bhojy<choice><sic>o</sic><corr>au</corr></choice> pratipāditau<supplied reason="omitted">|</supplied> mayāpi bhūmi-cchidr<choice><sic>ā</sic><corr>a</corr></choice>-nyāyena tāmra-śāsan<choice><sic>a</sic><corr>e</corr></choice>nānumoditau<supplied reason="omitted">|</supplied></p>
+				<p><lb n="14"/>te yūyam evopalabhyājñā-śravaṇa-vidheyā bhūtvā samucita-bhāga-bhoga-kara-hiraṇyā<lb break="no" n="15"/>vātāy<choice><sic>a</sic><corr>ā</corr></choice>di-pratyāyān upaneṣyatha<supplied reason="omitted">|</supplied>
+					<!-- Line 15 is about half the length of the earlier lines. The text slants downward, so the remaining space in l15 is vertically challenged. -->
+					<pb n="2recto"/><lb n="16"/>y<choice><sic>a</sic><corr>e</corr></choice> cāsmad-va<sic>n</sic>śotpadyamānaka-rājānas tair i<space type="hole" quantity="2" unit="character"/>yaṃ datti<supplied reason="omitted">r</supplied> nna vilopyā yathā-kāla<supplied reason="omitted">ṃ</supplied> sa<supplied reason="omitted">ṃ</supplied>varddha
+					<lb break="no" n="17"/>nīyānumodanīyā pratipālanīyā ca<supplied reason="omitted">|</supplied> <space type="hole" quantity="1" unit="character"/>rājābhāvya-kara-pratyāyā<supplied reason="omitted">ḥ</supplied> sarvve na grāhyā<supplied reason="omitted">ḥ|</supplied>
+					<!-- Fleet understands rāja-a-bhāvya, "taxes which by custom should not belong to the king". I'm not sure about this but haven't checked. If we take rājā as standing for rāja, then there should be a hyphen at the end of the line. -->
+					<lb n="18"/>yaś caitāṃ dattiṃ lopayet saf pañcabhir mahā-pātakair upapātakaiś ca saṃyukto bhūyā<lb break="no" n="19"/>d<supplied reason="omitted">|</supplied> uktañ ca mahābhārate śatasāhasry<choice><sic>a</sic><corr>ā</corr></choice>ṃ saṃhitāyāṃ paramarṣiṇā parāśara-sutena<lb break="no" n="20"/>veda-vyāsena vyāsena<supplied reason="omitted">|</supplied>
+				</p>
+				<lg n="1" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>pūrvva-dattām dvijātibhyo</l><l>yatnād rakṣa yudhiṣṭhira</l>
+					</lg><lg type="halfverse" n="cd"><l>mahī<supplied reason="omitted">ṃ</supplied> <sic>mahi</sic><lb break="no" n="21"/><sic>vatā</sic> śreṣṭha</l><l>dānāc chreyo nupālanaM
+							<!-- The halanta m is very unclear in the facsimile, but seems to be a small subscript form without a line above. --></l>
+					</lg></lg>
+				<lg n="2" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>prāyeṇa hi narendrāṇāṃ</l><l>vidyate n<choice><sic>a</sic><corr>ā</corr></choice>śubhā <lb n="22"/>gatiḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>pūya<choice><sic>t</sic><corr>n</corr></choice>te te <choice><sic>tta</sic><corr>tu</corr></choice> satataṃ</l><l>prayacchanto vasu<supplied reason="omitted">ndharāM</supplied></l>
+					</lg></lg>
+				<lg n="3" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l><supplied reason="omitted">bahubhir vasu</supplied>dhā bhuktā</l><l>rājabhis sagarādibhi<supplied reason="omitted">ḥ</supplied>
+							<!-- Grand eyeskip in l22. --></l>
+					</lg><lg type="halfverse" n="cd"><l>
+							<lb n="23"/>yasya yasya yadā bhūmis</l><l>tasya tasya tadā phalaM
+							<!-- The halanta m is very unclear in the facsimile, but seems to be a small subscript form without a line above. --></l>
+					</lg></lg>
+				<lg n="4" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>ṣaṣṭi-varṣa-sahasrāṇi</l><l><lb n="24"/>svargge modati bhūmidaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>ākṣeptā cānumantā ca</l><l>tāny eva narake vaseT
+							<!-- The halanta t is very unclear in the facsimile, but seems to be a small non-subscript form. --></l>
+					</lg></lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>sva-da<lb n="25"/>ttāṃ para-dattāṃ vā</l><l>yo hareta vasundharā<unclear>M</unclear></l>
+						<!-- Fleet supplies an anusvāra at the end. In the facsimile I see some space after rā, with a couple of specks in it. Given that the plates have been using halanta consonants at the ends of verses (though not at half-verses so far), I think the space and specks are the remnants of a halanta M. -->
+					</lg><lg type="halfverse" n="cd"><l>śva-viṣṭhāyāṃ kṛmir bhūtvā</l><l>pitṛbhis saha <lb n="26"/>majjati</l>
+					</lg></lg>
+				<lg n="5" met="anuṣṭubh">
+					<lg type="halfverse" n="ab">
+						<l>apānīyeṣv araṇyeṣu</l><l>śuṣka-koṭara-vāsinaḥ</l>
+					</lg><lg type="halfverse" n="cd"><l>kṛṣṇāhayo hi jā<lb n="27"/>yaṃte</l><l>pūrvva-dāyaṃ haranti ye</l>
+					</lg></lg>
+				<p>likhitaṃ sa<supplied reason="omitted">ṃ</supplied>vatsara-śata-dvaye caturddaśottare <lb n="28"/>pauṣa-māsa-divase ṣa<choice><sic>p</sic><corr>ṣ</corr></choice>ṭhe ph<sic>a</sic>lgudattāmātya-pranapt<supplied reason="omitted">r</supplied>ā varāhadin<supplied reason="omitted">n</supplied>a-napt<supplied reason="omitted">r</supplied>ā
+					<!-- See comment on IN00084/21 about the name ph(a/ā)lgudatta. -->
+					<lb n="29"/>manoratha-sutena sāndhiviggrahika-nāthena<supplied reason="omitted">|</supplied> dūtako dhṛtisvāmikaḥ</p>
+			</div>
+		</body>
+	</text>
+</TEI>

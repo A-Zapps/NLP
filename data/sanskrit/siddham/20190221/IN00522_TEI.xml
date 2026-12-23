@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="eng-Latn">Bagh Hoard (22) Charter of Rudradāsa, Year 69</title>
+			</titleStmt>
+			<publicationStmt>
+				<authority/>
+				<idno type="filename">IN00522</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc><msIdentifier><repository>empty</repository></msIdentifier></msDesc>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="edition" xml:lang="san-Latn">
+				<!-- Encoded for Siddham by Eszter Somogyi, following Ramesh and Tewari's edition unless otherwise noted in comments. Version of January 2019. Comments below by Dániel Balogh are offered "as is" and do not represent a thoroughly researched or considered opinion. -->
+				<div type="textpart" subtype="body">
+					<p>
+						<lb n="1"/>
+pracakāsāyāḥ paramabhaṭṭāraka-pādānuddhyāto mahārāja-rudradāsas samājñāpayat<unclear>i</unclear>
+						<!-- L1 RT: pracakasāyāḥ; kā is clear. -->
+						<!-- L1 RT: pādānudhyāto. -->
+						<lb n="2"/>
+sarvvān evāsmat-santakān āyuktakān
+						<!-- L1 RT: sarrvvān. -->
+					</p>
+					<p>
+vijñātam astu vas samanujānīmo <supplied reason="omitted">'</supplied>sya valkhādhiṣṭhānak<choice><sic>a</sic><corr>ā</corr></choice>ryya-
+						<lb n="3"/>
+cāturvvaidyasya navar<choice><sic>a</sic><corr>ā</corr></choice>ṣṭraka-pathake śaṅkhikavāsaka-grāmaṃ brahmadeyam ācandrārkka-tārakā-kā
+						<lb break="no" n="4"/>
+līnam anvaya-bhojyaṃ bhogāya evam idānīm asy<choice><sic>a</sic><corr>ā</corr></choice>smābhiḥ kṛtānujñasyaitad grāmam ucitayā
+						<lb n="5"/>
+brahmadeyāgrāhāra-bhuktyā bhuñjataḥ kṛṣatas samāvāsayataś ca sarvvair evāsmat-pakṣa-tat-ku
+						<lb break="no" n="6"/>
+līnārakṣika-preṣaṇika-bhaṭa-cchatrādibhis samanumantavyam iti<supplied reason="omitted">|</supplied>
+					</p>
+					<p>
+bhaṭṭīśvaradatta dūtakaṃ<supplied reason="omitted">|</supplied>
+						<!-- L6 RT: dūtakam. -->
+					</p>
+					<p>
+						<lb n="7"/>
+varṣe <num value="69">60 9</num> āśvayuja ba <num value="13">10 3</num><supplied reason="omitted">|</supplied>
+					</p>
+				</div>
+				<div type="textpart" subtype="margin">
+					<ab><lb n="margin.1"/>
+mahārāja-rudradāsasya<supplied reason="omitted">||</supplied>
+						<!-- L margin.1 is engraved on the left margin, bottom to top, characters rotated 90° counterclockwise. -->
+					</ab>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>
