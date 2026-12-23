@@ -21,25 +21,50 @@ RETRIEVAL_COLS = [
 
 def _section_known_vs_unknown():
     st.header("1. Latin restoration: known-length vs unknown-length gaps (Aeneas)")
-    latin = load_csv("latin_restoration_enriched.csv")
-    grouped = (latin.groupby(["gap_size", "gap_type"])["cer"]
-               .agg(["count", "mean"]).reset_index())
-    pivot = grouped.pivot(index="gap_size", columns="gap_type", values="mean")
-    pivot = pivot.rename(columns=lambda c: f"mean CER ({c})").round(4)
-    pivot["instances per cell"] = (grouped.groupby("gap_size")["count"]
-                                   .max().astype(int))
-    st.markdown("**Mean whole-text CER by gap size and gap type** "
-                "(from `results/latin_restoration_enriched.csv`)")
-    st.dataframe(pivot)
-    show_figure("01_latin_known_vs_unknown_cer.png")
+    comp = load_csv("restoration_comparison.csv")
+    aeneas = comp[comp["system"] == "aeneas_beam1"].sort_values(
+        ["gap_type", "gap_size"])
+    headline_cols = [
+        "gap_type", "gap_size", "n",
+        "exact_match_rate", "exact_ci_low", "exact_ci_high",
+        "median_gap_cer",
+        "mean_gap_cer_capped", "gap_cer_capped_ci_low", "gap_cer_capped_ci_high",
+        "mean_gap_cer", "gap_cer_ci_low", "gap_cer_ci_high",
+        "mean_cer", "prefix_suffix_failures",
+    ]
+    st.markdown(
+        "**Headline: exact match and median gap-span CER** (with capped@1.0 "
+        "`mean_gap_cer_capped`, uncapped `mean_gap_cer`, and secondary "
+        "whole-text `mean_cer`; from `results/restoration_comparison.csv`)")
+    st.dataframe(aeneas[headline_cols].round(4), hide_index=True)
+    show_figure("10_latin_known_vs_unknown_gap_span_cer.png")
+    st.info(
+        "**Runaway fills (unknown N=1):** Four Aeneas instances hit the "
+        "`unk_max_len=20` cap (`237713`, `250083`, `26100423`, `53701583`; "
+        "`gap_cer` 19–20), inflating the uncapped mean to `1.2100` while "
+        "median gap-span CER is `0.0000`, capped@1.0 mean is `0.1400`, and "
+        "exact match is `0.86`.")
+    with st.expander("Secondary metric: whole-text CER (legacy view)"):
+        latin = load_csv("latin_restoration_enriched.csv")
+        grouped = (latin.groupby(["gap_size", "gap_type"])["cer"]
+                   .agg(["count", "mean"]).reset_index())
+        pivot = grouped.pivot(index="gap_size", columns="gap_type", values="mean")
+        pivot = pivot.rename(columns=lambda c: f"mean CER ({c})").round(4)
+        pivot["instances per cell"] = (grouped.groupby("gap_size")["count"]
+                                       .max().astype(int))
+        st.markdown("**Mean whole-text CER by gap size and gap type** "
+                    "(from `results/latin_restoration_enriched.csv`)")
+        st.dataframe(pivot)
+        show_figure("01_latin_known_vs_unknown_cer.png")
     limitation(
-        "Whole-text CER divides edit distance by the full inscription length, "
-        "so it is not comparable across datasets with very different text "
-        "lengths. The benchmark is a fixed seeded sample of held-out Latin "
-        "test inscriptions; unknown-length restorations use a capped search "
-        "and the Aeneas benchmark runs greedy beam search (beam=1). "
-        "Bootstrap CIs describe sampling variability over benchmark "
-        "inscriptions only.")
+        "Gap-span CER (`edit_distance(gap_truth, fill) / len(gap_truth)`) and "
+        "exact match are the headline restoration metrics; whole-text CER is "
+        "secondary because dividing by full inscription length masks error on "
+        "longer texts. On tiny unknown-length gaps (N=1, 3), a few long "
+        "over-insertions inflate mean gap-span CER relative to the median and "
+        "exact match. The Aeneas benchmark runs greedy beam search (beam=1) "
+        "with unknown cap 20; 0 prefix/suffix preservation failures occurred "
+        "across all 2,000 paired rows.")
 
 
 def _section_position_period():
@@ -108,26 +133,49 @@ def _section_perplexity_vs_cer():
 
 def _section_restoration_comparison():
     st.header("4. Latin restoration: Aeneas vs char n-gram baseline")
-    latin = load_csv("latin_restoration_enriched.csv")
-    baseline = load_csv("baseline_restoration.csv")
-    combined = pd.concat(
-        [latin.assign(system="aeneas_beam1"), baseline.assign(system="char_ngram")],
-        ignore_index=True)
-    table = (combined.groupby(["gap_type", "gap_size", "system"])["cer"]
-             .agg(["count", "mean"]).reset_index())
-    pivot = (table.pivot_table(index=["gap_type", "gap_size"],
-                               columns="system", values="mean").round(4))
-    st.markdown("**Mean whole-text CER on the same 1,000 damaged texts** "
-                "(`latin_restoration_enriched.csv` + `baseline_restoration.csv`)")
-    st.dataframe(pivot)
-    show_figure("05_latin_aeneas_vs_ngram.png")
+    comp = load_csv("restoration_comparison.csv")
+    comp_cols = [
+        "system", "gap_type", "gap_size", "n",
+        "exact_match_rate", "exact_ci_low", "exact_ci_high",
+        "median_gap_cer",
+        "mean_gap_cer_capped", "gap_cer_capped_ci_low", "gap_cer_capped_ci_high",
+        "mean_gap_cer", "gap_cer_ci_low", "gap_cer_ci_high",
+        "mean_cer", "prefix_suffix_failures",
+    ]
+    st.markdown(
+        "**Headline: exact match and median gap-span CER on the same 1,000 "
+        "damaged texts** (`results/restoration_comparison.csv`; capped@1.0 and "
+        "uncapped means plus secondary whole-text `mean_cer`)")
+    st.dataframe(comp[comp_cols].sort_values(
+        ["gap_type", "gap_size", "system"]).round(4), hide_index=True)
+    show_figure("11_latin_aeneas_vs_ngram_gap_span_cer.png")
+    show_figure("12_latin_exact_match_aeneas_vs_ngram.png")
+    with st.expander("Secondary metric: whole-text CER comparison"):
+        latin = load_csv("latin_restoration_enriched.csv")
+        baseline = load_csv("baseline_restoration.csv")
+        combined = pd.concat(
+            [latin.assign(system="aeneas_beam1"),
+             baseline.assign(system="char_ngram")],
+            ignore_index=True)
+        table = (combined.groupby(["gap_type", "gap_size", "system"])["cer"]
+                 .agg(["count", "mean"]).reset_index())
+        pivot = (table.pivot_table(index=["gap_type", "gap_size"],
+                                   columns="system", values="mean").round(4))
+        st.markdown("**Mean whole-text CER (secondary)** "
+                    "(`latin_restoration_enriched.csv` + `baseline_restoration.csv`)")
+        st.dataframe(pivot)
+        show_figure("05_latin_aeneas_vs_ngram.png")
     limitation(
-        "Both systems are scored on identical damaged texts (paired rows), but "
-        "the headline is whole-text CER and Aeneas runs greedily (beam=1) "
-        "with a capped unknown-length restoration. The classical n-gram uses "
-        "order-5 interpolation over a small Latin training split and is never "
-        "told the true unknown gap length. Bootstrap CIs overlap in several "
-        "cells, so small differences should not be over-interpreted.")
+        "Both systems are scored on identical damaged texts (paired rows), "
+        "with exact match and median gap-span CER as headlines for "
+        "unknown-length gaps, plus capped@1.0 and uncapped means (whole-text "
+        "CER secondary). Aeneas beats char n-gram in 10/10 cells on exact "
+        "match, 10/10 on median gap-span CER, and 10/10 on capped@1.0 mean "
+        "gap-span CER. On uncapped mean gap-span CER, Aeneas is lower in "
+        "7/10 cells (char n-gram lower in unknown N=1, 3, 5 due to runaway "
+        "fills such as ids `237713`, `250083`, `26100423`, `53701583` at N=1). "
+        "Aeneas runs greedily (beam=1) with unknown cap 20; the char n-gram "
+        "is never told the true unknown gap length.")
 
 
 def _section_retrieval():

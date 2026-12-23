@@ -51,5 +51,5 @@
   date_median_error_mode_years: 0.0
   seed: 42
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\attribution_eval_300.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\attribution_summary_300.csv
+[saved] .\results\attribution_eval_300.csv
+[saved] .\results\attribution_summary_300.csv

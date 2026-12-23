@@ -90,7 +90,7 @@ Group 10 (g_dharma_tfb-maitraka-epigraphy_DHARMA_INSMaitraka00075.xml) size=2
   - dharma:tfb-maitraka-epigraphy:DHARMA_INSMaitraka00077.xml: Kheda plates of Dharasena IV, [Valabh─½] year 330, dvi-M─ürga┼¢ira ┼¢u. 2
       text[:110]: svasti vijayaskandh─üv─ür─üd bharukacchav─üsak─üt prasabhapraß╣çat─ümitr─üß╣ç─üß╣ü maitrak─üß╣ç─üm atulabalasampannama ß╣çß╕ìal─übhog
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\sanskrit_group_examples.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\sanskrit\sanskrit_corpus.jsonl
+[saved] .\results\sanskrit\sanskrit_group_examples.csv
+[saved] .\data\sanskrit\sanskrit_corpus.jsonl
 [split] texts={'valid': 52, 'train': 416, 'test': 50} groups={'train': 403, 'valid': 50, 'test': 50}
 [leakage] groups in more than one split: 0

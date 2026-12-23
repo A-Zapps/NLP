@@ -3,4 +3,4 @@ id=253463 gap_type=unknown gap_size=3 len=87 region=Latium et Campania date=1..1
 id=277153 gap_type=known gap_size=5 len=126 region=Roma date=101..200
 id=281703 gap_type=unknown gap_size=5 len=76 region=Roma date=1..70
 id=590483 gap_type=none gap_size=0 len=85 region=Roma date=1..100
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\demo_examples.json (5 examples)
+[saved] .\data\demo_examples.json (5 examples)

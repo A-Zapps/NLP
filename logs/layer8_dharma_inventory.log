@@ -1,4 +1,4 @@
-[files] 198 XML files under C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\external\dharma\tfa-sii-epigraphy
+[files] 198 XML files under .\external\dharma\tfa-sii-epigraphy
 
 === language codes on <div type='edition'> ===
   'tam-Latn'       183
@@ -125,4 +125,4 @@
     </teiHeader>
     
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\dharma_inventory.json
+[saved] .\results\sanskrit\dharma_inventory.json

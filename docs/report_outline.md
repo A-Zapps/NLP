@@ -103,9 +103,19 @@ figures generated from them in `analysis/figures/`).
   `backend/aeneas_api.py` wraps official `inference.attribute`, `restore` and
   `contextualize` plus `restore_fast` (no saliency), `attribute_scores` (one
   forward pass, no gradients) and `retrieve_ids` (integer dataset ids).
-- Restoration metrics (`evaluation/metrics.py`): exact match, whole-text CER
-  (Levenshtein / reference length), top-k match. `latin_restoration.csv` stores
-  per-instance predictions and CER.
+- Restoration metrics (`evaluation/metrics.py`): **headline** (Layer 14)
+  gap-span CER (`edit_distance(gap_truth, fill) / len(gap_truth)`) and exact
+  match, with predicted fill extracted via `split_damaged_text` /
+  `extract_gap_fill` using prefix/suffix lengths from `damaged_text` (asserting
+  both sides are preserved verbatim; 0 failures across 1,000 Aeneas + 1,000
+  char n-gram rows); **secondary** whole-text CER (Levenshtein / reference
+  length) and top-k match. `latin_restoration.csv` and `baseline_restoration.csv`
+  remain untouched; `scripts/compute_latin_gap_span_cer.py` writes
+  `results/latin_restoration_gap_span.csv`,
+  `results/baseline_restoration_gap_span.csv`,
+  `results/latin_restoration_gap_span_summary.csv`, preserves the original
+  comparison at `results/restoration_comparison_whole_text_only.csv`, and
+  rebuilds `results/restoration_comparison.csv`.
 - Layer 4 benchmark runs greedy beam search (`beam_width=1`) with
   `unk_max_len=20`.
 - Layer 5 char n-gram (`baselines/char_ngram.py`): interpolated add-k,
@@ -237,17 +247,48 @@ figures generated from them in `analysis/figures/`).
    `scripts/build_language_detector.py` fits the train-only trigram cache;
    `scripts/evaluate_language_detection.py` writes
    `results/language_detection.csv` on held-out damaged benchmark texts.
+10. **Layer 14 fixes:** `evaluation/metrics.py` adds `split_damaged_text`,
+    `extract_gap_fill` and `gap_span_cer`;
+    `scripts/compute_latin_gap_span_cer.py` computes Latin gap-span CER and
+    exact match with 95% bootstrap CIs (2,000 resamples, seed 42) for both
+    Aeneas and char n-gram next to the untouched source CSVs, backs up the
+    legacy comparison table to `results/restoration_comparison_whole_text_only.csv`,
+    and rebuilds `results/restoration_comparison.csv`; `analysis/experiments.ipynb`
+    adds headline figures `10`–`12` (12 PNGs total); `DATA_LICENSES.md`
+    documents source licenses from `README.md`; root-level `attribute.json`,
+    `restore.json` and `contextualize.json` moved to `results/smoke/`;
+    `data/sanskrit/siddham/20190221/desktop.ini` removed; full pytest suite
+    run from a clean copy.
 
 ## 6. Results
 
 All tables/charts are in `results/`, `analysis/experiments.ipynb` and
 `analysis/figures/`; quote from these files only.
 
-- **Latin restoration (Aeneas, greedy):** known-length mean whole-text CER
-  0.0005 / 0.0072 / 0.0147 / 0.0399 / 0.1211 and unknown-length 0.0124 /
-  0.0441 / 0.0521 / 0.0999 / 0.1626 for N=1/3/5/10/20
-  (`results/latin_restoration_summary.csv` / enriched CSV); 95% bootstrap CIs
-  computed in notebook Chart 1.
+- **Latin restoration (Aeneas, greedy, Layer 14 / 14b headlines):**
+  (`results/restoration_comparison.csv`; 95% bootstrap CIs, 2,000 resamples,
+  seed 42; 0 prefix/suffix preservation failures across all 2,000 paired rows):
+  - **Unknown-length headlines — exact match / median gap-span CER (N=1/3/5/10/20):**
+    exact match `0.86` / `0.51` / `0.35` / `0.09` / `0.02`; median gap-span CER
+    `0.0000` / `0.0000` / `0.4000` / `0.8000` / `0.7000`.
+  - **Unknown-length capped@1.0 mean gap-span CER:** `0.1400` [0.0700, 0.2100] /
+    `0.3667` [0.2833, 0.4533] / `0.4620` [0.3840, 0.5481] / `0.6990`
+    [0.6340, 0.7640] / `0.6805` [0.6365, 0.7235].
+  - **Unknown-length uncapped mean gap-span CER:** `1.2100` [0.4900, 2.0605] /
+    `1.1633` [0.7532, 1.5668] / `0.8580` [0.6300, 1.0980] / `0.8190`
+    [0.7270, 0.9160] / `0.6805` [0.6365, 0.7235].
+  - **Runaway fills (unknown N=1):** four Aeneas instances hit the
+    `unk_max_len=20` cap: `237713` (`gap_cer=20.0`), `250083` (`20.0`),
+    `26100423` (`19.0`), and `53701583` (`19.0`).
+  - **Known-length gap-span CER (N=1/3/5/10/20):** `0.0500` [0.0100, 0.1000] /
+    `0.1967` [0.1300, 0.2667] / `0.2340` [0.1679, 0.3040] / `0.3060`
+    [0.2460, 0.3700] / `0.4860` [0.4360, 0.5330]; exact match `0.95` / `0.71` /
+    `0.61` / `0.42` / `0.10`; median `0.0000` / `0.0000` / `0.0000` / `0.2000` /
+    `0.5250`.
+  - **Secondary whole-text CER (legacy view):** known-length `0.0005` / `0.0072`
+    / `0.0147` / `0.0399` / `0.1211`; unknown-length `0.0124` / `0.0441` /
+    `0.0521` / `0.0999` / `0.1626` (`results/latin_restoration_summary.csv` /
+    enriched CSV).
 - **Gap position and period:** descriptive charts from enriched CSV; position
   buckets unbalanced; period chart covers dated in-range texts only (48 of 100
   texts, 480 of 1,000 instances); 52 undated texts excluded.
@@ -255,10 +296,24 @@ All tables/charts are in `results/`, `analysis/experiments.ipynb` and
   (p=2.19e-12), Spearman rho=0.49 (p=2.31e-07); scatter + OLS visual guide
   (notebook Chart 4). Order-5 perplexity on 100 texts = 4.4761; orders 3-6 =
   8.2005 / 5.7064 / 4.4761 / 3.9563 (`results/perplexity_by_order.csv`).
-- **Aeneas vs char n-gram:** Aeneas lower mean CER in 7/10 cells; baseline
-  lower in 3 unknown cells (N=3: 0.0275 vs 0.0441; N=5: 0.0447 vs 0.0521;
-  N=10: 0.0986 vs 0.0999) — see `results/restoration_comparison.csv` and
-  notebook Chart 5.
+- **Aeneas vs char n-gram (Layer 14 / 14b gap-span comparisons):**
+  - On **exact match**, Aeneas beats char n-gram in **10/10** cells (known
+    N=1..20: `0.95/0.71/0.61/0.42/0.10` vs `0.47/0.20/0.05/0.01/0.00`; unknown:
+    `0.86/0.51/0.35/0.09/0.02` vs `0.46/0.16/0.03/0.01/0.00`).
+  - On **median gap-span CER**, Aeneas beats char n-gram in **10/10** cells
+    (unknown N=1..20: `0.0000/0.0000/0.4000/0.8000/0.7000` vs
+    `1.0000/0.6667/0.8000/0.9000/0.9000`).
+  - On **capped@1.0 mean gap-span CER**, Aeneas is lower in **10/10** cells
+    with non-overlapping 95% CIs on every cell.
+  - On **uncapped mean gap-span CER**, Aeneas is lower in **7/10** cells (all 5
+    known cells + unknown N=10/20); char n-gram is lower in **3 unknown cells**
+    due to runaway fills: N=1 (`1.1700` vs `1.2100`), N=3 (`0.7267` vs
+    `1.1633`), N=5 (`0.7360` vs `0.8580`).
+  - Legacy secondary **whole-text CER** only
+    (`results/restoration_comparison_whole_text_only.csv`, superseded by
+    gap-span metrics above): Aeneas lower in 7/10 cells; baseline lower in
+    unknown N=3 (`0.0275` vs `0.0441`), N=5 (`0.0447` vs `0.0521`), N=10
+    (`0.0986` vs `0.0999`).
 - **Retrieval (300 queries, headline hit@k / precision@k):** hit@1/5/10/20
   Aeneas 0.2967 / 0.5733 / 0.6500 / 0.7267; TF-IDF 0.2767 / 0.4867 / 0.5667 /
   0.6733; precision@5 Aeneas 0.2980 vs TF-IDF 0.2320
@@ -292,11 +347,11 @@ All tables/charts are in `results/`, `analysis/experiments.ipynb` and
   unknown fill-length exact rate 0.92/0.32/0.24/0.08/0.00 (n=25 per cell).
   Benchmark sources: 190 Siddham rows, 60 Maitraka rows; no SII row.
   Never present these as Aeneas results; there is no Aeneas comparison.
-- **Charts:** nine figures under `analysis/figures/` with title, axis labels,
-  one-line takeaway and limitation note in the notebook (known vs unknown CER
-  with CIs; position; period; perplexity vs CER scatter; Aeneas vs n-gram;
-  Aeneas vs TF-IDF hit/precision; worst-20 groups; Sanskrit own-model CER;
-  Latin vs Sanskrit side-by-side with explicit not-comparable warning).
+- **Charts:** twelve figures under `analysis/figures/` (9 original figures
+  `01`–`09` plus 3 Layer 14 headline figures `10_latin_known_vs_unknown_gap_span_cer.png`,
+  `11_latin_aeneas_vs_ngram_gap_span_cer.png`,
+  `12_latin_exact_match_aeneas_vs_ngram.png`) with title, axis labels, one-line
+  takeaway and limitation note in the notebook.
 
 ## 7. Limitations
 
@@ -422,6 +477,18 @@ All tables/charts are in `results/`, `analysis/experiments.ipynb` and
     forced). Evaluation uses damaged held-out benchmark texts of both
     languages; `uncertain` counts as not correct for accuracy and is also
     reported separately.
+21. Layer 14 gap-span extraction: assumes `prediction = prefix + fill + suffix`
+    where `prefix` and `suffix` are taken directly from `damaged_text` around
+    its single `?` run (known) or `#` (unknown); both sides are asserted
+    verbatim (0 failures observed across all 1,000 Aeneas + 1,000 char n-gram
+    rows). Gap-span CER is `edit_distance(gap_truth, fill) / len(gap_truth)`;
+    bootstrap CIs use 2,000 resamples and seed 42 (`evaluation/stats.py`).
+    Original whole-text-only comparison table is preserved at
+    `results/restoration_comparison_whole_text_only.csv`.
+22. `DATA_LICENSES.md` mirrors only what is documented in `README.md`; no
+    additional legal interpretation is claimed. Root-level smoke outputs
+    (`attribute.json`, `restore.json`, `contextualize.json`) were moved to
+    `results/smoke/` and `data/sanskrit/siddham/20190221/desktop.ini` deleted.
 
 ## Unverified items (do not overclaim)
 
@@ -478,5 +545,11 @@ All tables/charts are in `results/`, `analysis/experiments.ipynb` and
 - **UI/pipeline behaviour** was verified with Streamlit AppTest and direct test
   calls in the local CPU environment, not on every browser/OS combination;
   model runtime, output scores and approximate labels are model-dependent and
-  not scholarly verdicts. The project directory is not a git repository, so no
-  branch/PR workflow or CI run was executed.
+  not scholarly verdicts. Note: the workspace now has a local git repository
+  (pushed to `https://github.com/A-Zapps/NLP.git`), though no CI workflow is
+  configured.
+- **Layer 14 gap-span outliers:** mean gap-span CER on short unknown-length
+  gaps (`N=1`, `N=3`) is strongly skewed by a handful of runaway length-20
+  fills; median gap-span CER and exact match should always be read alongside
+  the mean. Capping/penalising runaway fills or re-running with larger beam
+  widths on all 1,000 instances was not done in Layer 14.

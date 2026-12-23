@@ -31,6 +31,8 @@ Charts and tables for the Latin inscription pipeline (Layers 4-7b) and the Sansk
 
 **Rules for this notebook**
 - Every number is read from a CSV in `results/`; no model is re-run and no metric is hardcoded.
+- **Headline restoration metrics (Layer 14):** **gap-span CER** (`edit_distance(gap_truth, fill) / len(gap_truth)`) and **exact match**, with 95% percentile bootstrap CIs (2,000 resamples, seed 42). **Whole-text CER** is kept as a secondary metric.
+- `results/latin_restoration_gap_span.csv`, `results/baseline_restoration_gap_span.csv`, `results/latin_restoration_gap_span_summary.csv`, and the rebuilt `results/restoration_comparison.csv` are produced by `scripts/compute_latin_gap_span_cer.py` from existing CSVs (original comparison preserved at `results/restoration_comparison_whole_text_only.csv`).
 - `results/latin_restoration_enriched.csv` and `results/worst_restorations_20.csv` are derived tables built by `scripts/prepare_experiment_tables.py` from existing result CSVs (plus inscription dates from `data/led.json` for the period split). They add no model runs.
 - Every chart has a title, axis labels, a one-line takeaway printed directly below it, and a limitations note.
 - **Sanskrit results are our own character n-gram model, NOT Aeneas, on a much smaller dataset.** They are never presented as Aeneas results.
@@ -78,12 +80,15 @@ def cell_value(frame, gap_size, gap_type, column="mean_cer"):
     return float(sub[column].iloc[0])
 
 
-print("Results dir:", RESULTS)
-print("Figures dir:", FIG_DIR)
+print("Results dir:", RESULTS.relative_to(PROJECT_ROOT))
+print("Figures dir:", FIG_DIR.relative_to(PROJECT_ROOT))
 """),
     code(r"""
 latin = pd.read_csv(RESULTS / "latin_restoration_enriched.csv")
 baseline = pd.read_csv(RESULTS / "baseline_restoration.csv")
+latin_gap = pd.read_csv(RESULTS / "latin_restoration_gap_span.csv")
+baseline_gap = pd.read_csv(RESULTS / "baseline_restoration_gap_span.csv")
+comparison = pd.read_csv(RESULTS / "restoration_comparison.csv")
 perplexity = pd.read_csv(RESULTS / "baseline_perplexity.csv")
 perplexity_by_order = pd.read_csv(RESULTS / "perplexity_by_order.csv")
 retrieval = pd.read_csv(RESULTS / "retrieval_overall_300.csv")
@@ -102,6 +107,9 @@ sanskrit_ppl_summary = pd.read_csv(RESULTS / "sanskrit_perplexity_summary.csv")
 for name, frame in [
     ("latin_restoration_enriched.csv", latin),
     ("baseline_restoration.csv", baseline),
+    ("latin_restoration_gap_span.csv", latin_gap),
+    ("baseline_restoration_gap_span.csv", baseline_gap),
+    ("restoration_comparison.csv", comparison),
     ("baseline_perplexity.csv", perplexity),
     ("retrieval_overall_300.csv", retrieval),
     ("worst_restorations_20.csv", worst),
@@ -115,7 +123,65 @@ for name, frame in [
     md(r"""
 ## 1. Latin restoration: known-length vs unknown-length gaps (Aeneas)
 
-Data: `results/latin_restoration_enriched.csv` (the Layer 4 Aeneas results plus metadata/perplexity columns). Mean whole-text CER with 95% percentile bootstrap CIs (2,000 resamples, seed 42).
+**Headline metrics (Layer 14 / 14b):** For **unknown-length gaps**, **exact match** and **median gap-span CER** are the headlines, with per-instance gap-span CER **capped at 1.0** (`mean_gap_cer_capped`) and uncapped `mean_gap_cer` also reported from `results/restoration_comparison.csv` (95% percentile bootstrap CIs, 2,000 resamples, seed 42; 0 prefix/suffix preservation failures across all 2,000 rows). **Whole-text CER** from `results/latin_restoration_enriched.csv` is shown directly below as a secondary metric.
+"""),
+    code(r"""
+aeneas_comp = comparison[comparison["system"] == "aeneas_beam1"].copy()
+aeneas_comp["gap_size"] = aeneas_comp["gap_size"].astype(int)
+display(aeneas_comp[["gap_type", "gap_size", "n",
+                     "exact_match_rate", "exact_ci_low", "exact_ci_high",
+                     "median_gap_cer",
+                     "mean_gap_cer_capped", "gap_cer_capped_ci_low", "gap_cer_capped_ci_high",
+                     "mean_gap_cer", "gap_cer_ci_low", "gap_cer_ci_high",
+                     "mean_cer", "prefix_suffix_failures"]].sort_values(["gap_type", "gap_size"]).round(4))
+
+sizes = sorted(aeneas_comp["gap_size"].unique())
+x = np.arange(len(sizes))
+width = 0.38
+fig, axes = plt.subplots(1, 2, figsize=(12.5, 4.8))
+for offset, gap_type, color in [(-width / 2, "known", "#4C72B0"), (width / 2, "unknown", "#DD8452")]:
+    sub = aeneas_comp[aeneas_comp["gap_type"] == gap_type].set_index("gap_size").loc[sizes]
+    yerr_em = [sub["exact_match_rate"] - sub["exact_ci_low"], sub["exact_ci_high"] - sub["exact_match_rate"]]
+    axes[0].bar(x + offset, sub["exact_match_rate"], width, label=f"{gap_type} gap", color=color,
+                yerr=yerr_em, capsize=4, error_kw={"elinewidth": 1.2})
+    axes[1].bar(x + offset, sub["median_gap_cer"], width, label=f"{gap_type} gap", color=color)
+axes[0].set_xticks(x); axes[0].set_xticklabels([str(s) for s in sizes])
+axes[0].set_xlabel("Gap size N (number of hidden characters)")
+axes[0].set_ylabel("Exact match rate (higher is better)")
+axes[0].set_title("Aeneas: exact match rate (headline)")
+axes[0].set_ylim(0, 1.05)
+axes[0].legend(title="Gap type")
+axes[1].set_xticks(x); axes[1].set_xticklabels([str(s) for s in sizes])
+axes[1].set_xlabel("Gap size N (number of hidden characters)")
+axes[1].set_ylabel("Median gap-span CER (lower is better)")
+axes[1].set_title("Aeneas: median gap-span CER (headline)")
+axes[1].set_ylim(0, 1.05)
+axes[1].legend(title="Gap type")
+fig.suptitle("Latin Aeneas (beam=1): headline exact match and median gap-span CER", y=1.02)
+save_fig(fig, "10_latin_known_vs_unknown_gap_span_cer.png")
+plt.tight_layout()
+plt.show()
+
+def comp_val(system, gap_size, gap_type, col):
+    sub = comparison[(comparison["system"] == system) & (comparison["gap_size"] == gap_size) & (comparison["gap_type"] == gap_type)]
+    return float(sub[col].iloc[0])
+
+takeaway(
+    f"For unknown-length gaps, Aeneas headlines are exact match "
+    f"{comp_val('aeneas_beam1', 1, 'unknown', 'exact_match_rate'):.2f} (N=1) to "
+    f"{comp_val('aeneas_beam1', 20, 'unknown', 'exact_match_rate'):.2f} (N=20) and median gap-span CER "
+    f"{comp_val('aeneas_beam1', 1, 'unknown', 'median_gap_cer'):.2f} to "
+    f"{comp_val('aeneas_beam1', 20, 'unknown', 'median_gap_cer'):.2f} "
+    f"(capped@1.0 mean {comp_val('aeneas_beam1', 1, 'unknown', 'mean_gap_cer_capped'):.4f} to "
+    f"{comp_val('aeneas_beam1', 20, 'unknown', 'mean_gap_cer_capped'):.4f}). "
+    f"Uncapped mean at unknown N=1 is {comp_val('aeneas_beam1', 1, 'unknown', 'mean_gap_cer'):.2f} "
+    f"due to four runaway length-20 fills."
+)
+"""),
+    md(r"""
+> **Runaway fills (unknown-length gaps).** On unknown `N=1`, four Aeneas instances hit the `unk_max_len=20` cap (`gap_cer` 19–20): ids `237713` (`20.0`), `250083` (`20.0`), `26100423` (`19.0`), and `53701583` (`19.0`). Those four rows alone add `0.78` to the uncapped mean (`1.2100`), whereas median gap-span CER is `0.0000`, capped@1.0 mean is `0.1400`, and exact match is `0.86`. Use **exact match** and **median gap-span CER** as headlines for unknown-length gaps.
+>
+> **Limitations (gap-span CER).** Main benchmark runs use greedy beam=1 and unknown cap 20. Bootstrap CIs reflect sampling variability over the 100 benchmark inscriptions only.
 """),
     code(r"""
 rows = []
@@ -138,13 +204,13 @@ for offset, gap_type, color in [(-width / 2, "known", "#4C72B0"), (width / 2, "u
 ax.set_xticks(x)
 ax.set_xticklabels([str(s) for s in sizes])
 ax.set_xlabel("Gap size N (number of hidden characters)")
-ax.set_ylabel("Mean whole-text CER (lower is better)")
-ax.set_title("Aeneas: known-length vs unknown-length gap CER on held-out Latin inscriptions")
+ax.set_ylabel("Mean whole-text CER (lower is better; secondary)")
+ax.set_title("Aeneas: known-length vs unknown-length whole-text CER (secondary metric)")
 ax.legend(title="Gap type")
 takeaway(
-    f"Known-length CER rises from {cell_value(known_unknown_ci, sizes[0], 'known'):.4f} "
+    f"Secondary whole-text CER: known-length rises from {cell_value(known_unknown_ci, sizes[0], 'known'):.4f} "
     f"(N={sizes[0]}) to {cell_value(known_unknown_ci, sizes[-1], 'known'):.4f} (N={sizes[-1]}); "
-    f"unknown-length CER rises from {cell_value(known_unknown_ci, sizes[0], 'unknown'):.4f} to "
+    f"unknown-length rises from {cell_value(known_unknown_ci, sizes[0], 'unknown'):.4f} to "
     f"{cell_value(known_unknown_ci, sizes[-1], 'unknown'):.4f}, and unknown CER is higher at "
     f"{sum(cell_value(known_unknown_ci, s, 'unknown') > cell_value(known_unknown_ci, s, 'known') for s in sizes)} "
     f"of {len(sizes)} gap sizes (n={int(known_unknown_ci['n'].iloc[0])} instances per cell; 95% bootstrap CIs)."
@@ -299,8 +365,70 @@ plt.show()
     md(r"""
 ## 4. Aeneas vs the char n-gram baseline, and Aeneas vs TF-IDF retrieval
 
-- **Restoration:** the same 1,000 damaged Latin texts scored by Aeneas (beam=1) and the Layer 5 char n-gram baseline, mean CER with 95% bootstrap CIs.
+- **Restoration (headline, Layer 14):** the same 1,000 damaged Latin texts scored by Aeneas (beam=1) and the Layer 5 char n-gram baseline using **gap-span CER** and **exact match** with 95% bootstrap CIs (`results/restoration_comparison.csv`). Whole-text CER is shown below as a secondary view.
 - **Retrieval:** hit@k and precision@k are the headline metrics (300 held-out queries, `results/retrieval_overall_300.csv`); recall@k stays in the CSV because the relevance proxy labels thousands of candidates as relevant per query.
+"""),
+    code(r"""
+styles = [("aeneas_beam1", "Aeneas (beam=1)", "#4C72B0", "o"),
+          ("char_ngram", "Char n-gram (order 5)", "#55A868", "s")]
+fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), sharey=True)
+for ax, gap_type in zip(axes, ["known", "unknown"]):
+    for system, label, color, marker in styles:
+        sub = comparison[(comparison["system"] == system) &
+                         (comparison["gap_type"] == gap_type)].sort_values("gap_size")
+        yerr = [sub["mean_gap_cer_capped"] - sub["gap_cer_capped_ci_low"],
+                sub["gap_cer_capped_ci_high"] - sub["mean_gap_cer_capped"]]
+        ax.errorbar(sub["gap_size"], sub["mean_gap_cer_capped"], yerr=yerr, marker=marker, color=color,
+                    capsize=4, linewidth=2, label=label)
+    ax.set_title(f"{gap_type.capitalize()}-length gaps")
+    ax.set_xlabel("Gap size N (number of hidden characters)")
+    ax.set_ylabel("Mean gap-span CER capped at 1.0 (lower is better)")
+    ax.set_xticks(sorted(comparison["gap_size"].unique()))
+    ax.set_ylim(0, 1.05)
+    ax.legend()
+fig.suptitle("Latin restoration: Aeneas vs char n-gram gap-span CER capped at 1.0 (95% bootstrap CI)", y=1.02)
+save_fig(fig, "11_latin_aeneas_vs_ngram_gap_span_cer.png")
+plt.tight_layout()
+plt.show()
+
+fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), sharey=True)
+for ax, gap_type in zip(axes, ["known", "unknown"]):
+    for system, label, color, marker in styles:
+        sub = comparison[(comparison["system"] == system) &
+                         (comparison["gap_type"] == gap_type)].sort_values("gap_size")
+        yerr = [sub["exact_match_rate"] - sub["exact_ci_low"], sub["exact_ci_high"] - sub["exact_match_rate"]]
+        ax.errorbar(sub["gap_size"], sub["exact_match_rate"], yerr=yerr, marker=marker, color=color,
+                    capsize=4, linewidth=2, label=label)
+    ax.set_title(f"{gap_type.capitalize()}-length gaps")
+    ax.set_xlabel("Gap size N (number of hidden characters)")
+    ax.set_ylabel("Exact match rate (higher is better; headline)")
+    ax.set_xticks(sorted(comparison["gap_size"].unique()))
+    ax.set_ylim(0, 1.05)
+    ax.legend()
+fig.suptitle("Latin restoration (headline): Aeneas vs char n-gram exact match rate (95% bootstrap CI)", y=1.02)
+save_fig(fig, "12_latin_exact_match_aeneas_vs_ngram.png")
+plt.tight_layout()
+plt.show()
+
+piv_em = comparison.pivot_table(index=["gap_type", "gap_size"], columns="system", values="exact_match_rate")
+em_wins = int((piv_em["aeneas_beam1"] > piv_em["char_ngram"]).sum())
+piv_med = comparison.pivot_table(index=["gap_type", "gap_size"], columns="system", values="median_gap_cer")
+med_wins = int((piv_med["aeneas_beam1"] < piv_med["char_ngram"]).sum())
+piv_cap = comparison.pivot_table(index=["gap_type", "gap_size"], columns="system", values="mean_gap_cer_capped")
+cap_wins = int((piv_cap["aeneas_beam1"] < piv_cap["char_ngram"]).sum())
+piv_gap = comparison.pivot_table(index=["gap_type", "gap_size"], columns="system", values="mean_gap_cer")
+gap_wins = int((piv_gap["aeneas_beam1"] < piv_gap["char_ngram"]).sum())
+ng_gap_better = [
+    f"{t} N={int(n)} ({piv_gap.loc[(t, n), 'char_ngram']:.4f} vs {piv_gap.loc[(t, n), 'aeneas_beam1']:.4f})"
+    for (t, n) in piv_gap.index
+    if piv_gap.loc[(t, n), "char_ngram"] < piv_gap.loc[(t, n), "aeneas_beam1"]
+]
+takeaway(
+    f"Aeneas beats char n-gram in {em_wins}/{len(piv_em)} cells on exact match, "
+    f"{med_wins}/{len(piv_med)} on median gap-span CER, and {cap_wins}/{len(piv_cap)} on capped@1.0 mean gap-span CER. "
+    f"On uncapped mean gap-span CER, Aeneas is lower in {gap_wins}/{len(piv_gap)}; char n-gram is lower in "
+    f"{len(piv_gap) - gap_wins}: {', '.join(ng_gap_better)} (due to runaway fills)."
+)
 """),
     code(r"""
 rows = []
@@ -324,10 +452,10 @@ for ax, gap_type in zip(axes, ["known", "unknown"]):
                     capsize=4, linewidth=2, label=label)
     ax.set_title(f"{gap_type.capitalize()}-length gaps")
     ax.set_xlabel("Gap size N (number of hidden characters)")
-    ax.set_ylabel("Mean whole-text CER (lower is better)")
+    ax.set_ylabel("Mean whole-text CER (lower is better; secondary)")
     ax.set_xticks(sorted(restoration_ci["gap_size"].unique()))
     ax.legend()
-fig.suptitle("Latin restoration: Aeneas vs character n-gram baseline (95% bootstrap CI)", y=1.02)
+fig.suptitle("Latin restoration (secondary): Aeneas vs character n-gram whole-text CER (95% bootstrap CI)", y=1.02)
 save_fig(fig, "05_latin_aeneas_vs_ngram.png")
 plt.tight_layout()
 plt.show()
@@ -341,9 +469,9 @@ ng_better = [
     if piv.loc[(t, n), "char_ngram"] < piv.loc[(t, n), "aeneas_beam1"]
 ]
 takeaway(
-    f"Aeneas has a lower mean CER in {wins} of {total} gap cells; the char n-gram baseline is lower in "
+    f"Secondary whole-text CER: Aeneas is lower in {wins} of {total} gap cells; char n-gram is lower in "
     f"{total - wins}" + (f": {', '.join(ng_better)}" if ng_better else "") +
-    " (char_ngram vs Aeneas; the baseline is never told the true gap length)."
+    " (the baseline is never told the true gap length)."
 )
 """),
     md(r"""

@@ -1,4 +1,4 @@
-[parsed] 518 records -> C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\sanskrit\sanskrit_parsed.jsonl
+[parsed] 518 records -> .\data\sanskrit\sanskrit_parsed.jsonl
   siddham_20190221                  427 texts,   465286 chars
   dharma_tfb-maitraka-epigraphy      88 texts,   333715 chars
   dharma_tfa-sii-epigraphy            3 texts,      903 chars

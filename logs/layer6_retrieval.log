@@ -35,7 +35,7 @@
   Republican & Early Empire (<=96)       aeneas_embedding n= 26 recall@5=0.0016 hit@5=0.4231
   Republican & Early Empire (<=96)       tfidf_char35     n= 26 recall@5=0.0007 hit@5=0.2692
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_overall.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_by_period.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_by_region.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_predictions.csv
+[saved] .\results\retrieval_overall.csv
+[saved] .\results\retrieval_by_period.csv
+[saved] .\results\retrieval_by_region.csv
+[saved] .\results\retrieval_predictions.csv

@@ -1,4 +1,4 @@
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\language_detection.csv
+[saved] .\results\language_detection.csv
 rule_only     latin n=1000 correct= 368 acc=0.368 decided_acc=1.0 uncertain=0.632 (L/S/U=368/0/632)
 rule_only  sanskrit n= 250 correct= 250 acc=1.0 decided_acc=1.0 uncertain=0.0 (L/S/U=0/250/0)
     final     latin n=1000 correct= 992 acc=0.992 decided_acc=1.0 uncertain=0.008 (L/S/U=992/0/8)

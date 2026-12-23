@@ -1,4 +1,4 @@
-[files] 427 XML files in C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\data\sanskrit\siddham\20190221
+[files] 427 XML files in .\data\sanskrit\siddham\20190221
 
 === Element inventory inside <div type='edition'> (all files) ===
   lb                    6409
@@ -99,5 +99,5 @@
 						<!-- Bhandarkar suggets reading ┬░ucchettu as ┬░ucchett─ü, and also emends all the following genitives to nominative - I say just accept the text as it is; there's been plenty of discussion of the conflict of these genitives with the nominative in L4. -->
 						<lb break="no" n="2"/>dita-ya┼¢aso dhanada-varuß╣çendr─ünta<supplied reason="omitted">ka</supplied>-samasya kß╣¢t─ünta-para┼¢or ny─üy─ügat─üneka-go-hiraß╣çya-koß╣¡i-pradasya cirotsa<unclear>nn</unclear>─ü<lb brea
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\siddham_inventory.json
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit\siddham_inventory.txt
+[saved] .\results\sanskrit\siddham_inventory.json
+[saved] .\results\sanskrit\siddham_inventory.txt

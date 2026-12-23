@@ -64,8 +64,8 @@
   Late Antiquity & later (>=285)         n= 99 mean=91.6y median=99.0y
   Republican & Early Empire (<=96)       n= 65 mean=63.2y median=49.0y
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_overall_300.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_by_period_300.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_by_region_300.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_predictions_300.csv
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_query_stats_300.csv
+[saved] .\results\retrieval_overall_300.csv
+[saved] .\results\retrieval_by_period_300.csv
+[saved] .\results\retrieval_by_region_300.csv
+[saved] .\results\retrieval_predictions_300.csv
+[saved] .\results\retrieval_query_stats_300.csv

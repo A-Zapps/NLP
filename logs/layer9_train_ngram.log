@@ -1,13 +1,13 @@
 [sanskrit_char_ngram (own model, NOT Aeneas)]
 [split] texts train=416 valid=50 groups; groups train=403 valid=50 test=50; leakage=0
 [train] 405 usable train inscriptions (645,766 chars); test ids excluded
-[cache] loaded n-gram counts from C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\cache\sanskrit_char_ngram.pkl
+[cache] loaded n-gram counts from .\results\cache\sanskrit_char_ngram.pkl
 [perplexity] orders=[3, 4, 5, 6] in 3.0s
   valid: order 3=8.498 | order 4=5.729 | order 5=4.563 | order 6=4.541
    test: order 3=8.901 | order 4=6.298 | order 5=5.290 | order 6=5.518
 [order] selected by validation perplexity: 6
 [benchmark] 25 eligible held-out test texts (usable, no existing #/_/?, all 10 gap cells)
-[restore] 250 instances -> C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\sanskrit_restoration.csv
+[restore] 250 instances -> .\results\sanskrit_restoration.csv
 
 === Mean CER (whole text): Sanskrit char n-gram (OWN MODEL, NOT Aeneas) ===
 gap_size |                 known CER [95% CI] |               unknown CER [95% CI]

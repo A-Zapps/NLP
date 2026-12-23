@@ -80,3 +80,58 @@ def top_k_match(predictions: list[str], truth: str, k: int) -> bool:
     if k < 1:
         raise ValueError("k must be >= 1")
     return any(pred == truth for pred in predictions[:k])
+
+
+def split_damaged_text(damaged_text: str, gap_type: str) -> tuple[str, str, str]:
+    """Split `damaged_text` into (prefix, marker, suffix) around its single gap.
+
+    For `known` gaps, the marker is a single contiguous run of `?`.
+    For `unknown` gaps, the marker is a single `#`.
+    """
+    if gap_type == "known":
+        start = damaged_text.find("?")
+        if start == -1:
+            raise ValueError("known gap_type requires '?' marker in damaged_text")
+        end = start
+        while end < len(damaged_text) and damaged_text[end] == "?":
+            end += 1
+        if "?" in damaged_text[end:]:
+            raise ValueError("damaged_text contains more than one '?' gap run")
+        if "#" in damaged_text:
+            raise ValueError("known damaged_text unexpectedly contains '#'")
+        return damaged_text[:start], damaged_text[start:end], damaged_text[end:]
+    if gap_type == "unknown":
+        start = damaged_text.find("#")
+        if start == -1:
+            raise ValueError("unknown gap_type requires '#' marker in damaged_text")
+        if "#" in damaged_text[start + 1:]:
+            raise ValueError("damaged_text contains more than one '#' marker")
+        if "?" in damaged_text:
+            raise ValueError("unknown damaged_text unexpectedly contains '?'")
+        return damaged_text[:start], "#", damaged_text[start + 1:]
+    raise ValueError(f"Unknown gap_type: {gap_type!r}")
+
+
+def extract_gap_fill(damaged_text: str, prediction: str, gap_type: str) -> str:
+    """Extract the predicted gap fill using prefix/suffix lengths from `damaged_text`.
+
+    Because prediction = prefix + fill + suffix, this verifies that both the
+    prefix and suffix from `damaged_text` are preserved verbatim in `prediction`
+    and raises ValueError if either side is altered or shorter than expected.
+    """
+    prefix, _, suffix = split_damaged_text(damaged_text, gap_type)
+    prefix_ok = prediction.startswith(prefix)
+    suffix_ok = (len(suffix) == 0) or prediction.endswith(suffix)
+    length_ok = len(prediction) >= len(prefix) + len(suffix)
+    if not (prefix_ok and suffix_ok and length_ok):
+        raise ValueError(
+            "prefix/suffix not preserved in prediction "
+            f"(prefix_ok={prefix_ok}, suffix_ok={suffix_ok}, length_ok={length_ok})"
+        )
+    end = len(prediction) - len(suffix) if suffix else len(prediction)
+    return prediction[len(prefix):end]
+
+
+def gap_span_cer(gap_truth: str, fill: str) -> float:
+    """Gap-span CER = edit_distance(gap_truth, fill) / len(gap_truth)."""
+    return character_error_rate(gap_truth, fill)

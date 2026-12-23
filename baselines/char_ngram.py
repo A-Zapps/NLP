@@ -248,8 +248,11 @@ def main():
         PROJECT_ROOT / "results" / "baseline_restoration.csv"))
     parser.add_argument("--perplexity-output", default=str(
         PROJECT_ROOT / "results" / "baseline_perplexity.csv"))
+    # Layer 14b: write legacy whole-text-only table by default so re-running
+    # this script cannot overwrite results/restoration_comparison.csv (owned by
+    # scripts/compute_latin_gap_span_cer.py).
     parser.add_argument("--comparison-output", default=str(
-        PROJECT_ROOT / "results" / "restoration_comparison.csv"))
+        PROJECT_ROOT / "results" / "restoration_comparison_whole_text_only.csv"))
     parser.add_argument("--cache", default=str(
         PROJECT_ROOT / "results" / "cache" / "char_ngram.pkl"))
     parser.add_argument("--order", type=int, default=5)

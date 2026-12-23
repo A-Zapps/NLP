@@ -1,5 +1,5 @@
 [sample] 100 held-out inscriptions (id % 10 == 3, no existing gaps, 50..750 normalised chars)
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\latin_benchmark_instances.csv (1000 damaged texts)
+[saved] .\results\latin_benchmark_instances.csv (1000 damaged texts)
 [progress] 10/1000 (id=187743 N=20 unknown) cer=0.2436 time=0.3s
 [progress] 20/1000 (id=188103 N=20 unknown) cer=0.2361 time=0.8s
 [progress] 30/1000 (id=191133 N=20 unknown) cer=0.0144 time=12.1s
@@ -119,4 +119,4 @@ gap_size |      known |    unknown
       10 |     0.4200 |     0.0900
       20 |     0.1000 |     0.0200
 
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\latin_restoration_summary.csv
+[saved] .\results\latin_restoration_summary.csv

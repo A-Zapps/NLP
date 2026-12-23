@@ -1,4 +1,4 @@
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\cache\language_detector.pkl
+[saved] .\results\cache\language_detector.pkl
   latin: 144265 texts, 12906281 trigrams, 12483 distinct
   sanskrit: 416 texts, 645981 trigrams, 11432 distinct
   vocabulary: 20325 trigrams

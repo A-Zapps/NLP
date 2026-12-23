@@ -18,8 +18,8 @@
   in-file licence strings: {'CC BY-SA 4.0': 172}
   LICENCE.txt starts: Attribution 4.0 International ======================================================================= Creative Commons
   XML parse failures: 2
-    Maitraka02-Arlo.xml: Opening and ending tag mismatch: TEI line 4 and teiHeader, line 85, column 17 (file:/C:/Users/SAI%20SRIVATSAVA/OneDrive/Desktop/potfolideo/ancient-inscriptions/external/dharma/tfb-maitraka-epigraphy/text-archive/Maitraka02-Arlo.xml, line 85)
-    maitraka_02_ollett_2019-09-18.xml: Opening and ending tag mismatch: app line 112 and ab, line 126, column 14 (file:/C:/Users/SAI%20SRIVATSAVA/OneDrive/Desktop/potfolideo/ancient-inscriptions/external/dharma/tfb-maitraka-epigraphy/text-archive/maitraka_02_ollett_2019-09-18.xml, line 126)
+    Maitraka02-Arlo.xml: Opening and ending tag mismatch: TEI line 4 and teiHeader, line 85, column 17 (external/dharma/tfb-maitraka-epigraphy/text-archive/Maitraka02-Arlo.xml, line 85)
+    maitraka_02_ollett_2019-09-18.xml: Opening and ending tag mismatch: app line 112 and ab, line 126, column 14 (external/dharma/tfb-maitraka-epigraphy/text-archive/maitraka_02_ollett_2019-09-18.xml, line 126)
 
 === tfb-licchavi-epigraphy @ 10d40ca26784d450537e01dc040cf9bb68293783 ===
   xml files: 1

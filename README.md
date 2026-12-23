@@ -21,9 +21,15 @@ Kafka. Results are saved as CSV files under `results/`.
 
 | Result | Value | Source |
 | :--- | :--- | :--- |
-| Latin Aeneas whole-text CER, known gaps N=1..20 | 0.0005, 0.0072, 0.0147, 0.0399, 0.1211 | `results/latin_restoration_enriched.csv` |
-| Latin Aeneas whole-text CER, unknown gaps N=1..20 | 0.0124, 0.0441, 0.0521, 0.0999, 0.1626 | `results/latin_restoration_enriched.csv` |
-| Aeneas vs char n-gram (1,000 paired instances) | Aeneas lower in 7/10 cells; baseline lower in 3 unknown cells (N=3, 5, 10) | `results/restoration_comparison.csv` |
+| Latin Aeneas gap-span CER (mean, uncapped), known N=1..20 | 0.0500, 0.1967, 0.2340, 0.3060, 0.4860 | `results/restoration_comparison.csv` |
+| Latin Aeneas exact match (headline), known N=1..20 | 0.95, 0.71, 0.61, 0.42, 0.10 | `results/restoration_comparison.csv` |
+| Latin Aeneas exact match (headline), unknown N=1..20 | 0.86, 0.51, 0.35, 0.09, 0.02 | `results/restoration_comparison.csv` |
+| Latin Aeneas median gap-span CER (headline), unknown N=1..20 | 0.0000, 0.0000, 0.4000, 0.8000, 0.7000 | `results/restoration_comparison.csv` |
+| Latin Aeneas gap-span CER capped@1.0, unknown N=1..20 | 0.1400, 0.3667, 0.4620, 0.6990, 0.6805 | `results/restoration_comparison.csv` |
+| Latin Aeneas gap-span CER (uncapped mean), unknown N=1..20 | 1.2100*, 1.1633*, 0.8580, 0.8190, 0.6805 | `results/restoration_comparison.csv` |
+| Aeneas vs char n-gram (1,000 paired instances) | Exact match 10/10; median gap-span CER 10/10; capped@1.0 mean gap-span CER 10/10; uncapped mean gap-span CER 7/10 (baseline lower in unknown N=1, 3, 5*) | `results/restoration_comparison.csv` |
+| Latin Aeneas whole-text CER (secondary), known N=1..20 | 0.0005, 0.0072, 0.0147, 0.0399, 0.1211 | `results/latin_restoration_enriched.csv` |
+| Latin Aeneas whole-text CER (secondary), unknown N=1..20 | 0.0124, 0.0441, 0.0521, 0.0999, 0.1626 | `results/latin_restoration_enriched.csv` |
 | Char n-gram perplexity on 100 held-out texts (orders 3-6) | 8.2005, 5.7064, 4.4761, 3.9563 | `results/perplexity_by_order.csv` |
 | Per-inscription perplexity vs Aeneas CER | Pearson r=0.63, Spearman rho=0.49 | `analysis/experiments.ipynb` (from `baseline_perplexity.csv`) |
 | Retrieval, 300 held-out queries, hit@1 / hit@5 / hit@20 | Aeneas 0.2967 / 0.5733 / 0.7267; TF-IDF 0.2767 / 0.4867 / 0.6733 | `results/retrieval_overall_300.csv` |
@@ -37,6 +43,15 @@ Kafka. Results are saved as CSV files under `results/`.
 Recall@k is deliberately **not** a headline retrieval metric: the relevance
 proxy marks thousands of training inscriptions relevant per query, so recall is
 tiny and stays in the CSV only.
+
+\* **Runaway fills (unknown-length gaps):** For unknown-length gaps, **exact
+match** and **median gap-span CER** are the headlines (with per-instance CER
+capped at `1.0` reported alongside). On unknown `N=1`, four Aeneas instances hit
+the `unk_max_len=20` cap and dominate the uncapped mean (`1.2100` vs median
+`0.0000`, capped@1.0 mean `0.1400`, exact match `0.86`):
+`237713` (`gap_cer=20.0`), `250083` (`20.0`), `26100423` (`19.0`), and
+`53701583` (`19.0`). The legacy whole-text-only comparison table is preserved
+unchanged at `results/restoration_comparison_whole_text_only.csv`.
 
 ## Repository layout
 
@@ -139,7 +154,7 @@ longer on CPU.
 | :--- | :--- | :--- |
 | 3 | `python tests/test_model_wrapper.py` | smoke test: attribute, restore, find_parallels with one cached model load |
 | 4 | `python evaluation/make_benchmark.py` | `results/latin_restoration.csv`, `latin_restoration_summary.csv`, `latin_benchmark_instances.csv`, `latin_restoration_config.json` (1,000 instances; long CPU run, supports `--resume`) |
-| 5 | `python baselines/char_ngram.py` | `results/baseline_restoration.csv`, `baseline_perplexity.csv`, `perplexity_by_order.csv`, `restoration_comparison.csv`, `results/cache/char_ngram.pkl` (`--rebuild` refits) |
+| 5 | `python baselines/char_ngram.py` | `results/baseline_restoration.csv`, `baseline_perplexity.csv`, `perplexity_by_order.csv`, `restoration_comparison_whole_text_only.csv` (legacy default; does not overwrite Layer 14 `restoration_comparison.csv`), `results/cache/char_ngram.pkl` (`--rebuild` refits) |
 | 6 | `python evaluation/attribution_eval.py` | `results/attribution_eval.csv`, `attribution_summary.csv` (100 queries) |
 | 6 | `python baselines/tfidf_retrieval.py` | `results/cache/tfidf_char35*` (TF-IDF char 3-5 index on 144,265 training records) |
 | 6 | `python evaluation/retrieval_eval.py` | `results/retrieval_overall.csv`, `retrieval_by_period.csv`, `retrieval_by_region.csv`, `retrieval_predictions.csv` (100 queries) |
@@ -166,6 +181,7 @@ longer on CPU.
 | auto-detect | `python scripts/build_language_detector.py` | `results/cache/language_detector.pkl` - trigram language detector trained only on the train splits |
 | auto-detect | `python scripts/evaluate_language_detection.py` | `results/language_detection.csv` - held-out Latin/Sanskrit damaged-benchmark detection accuracy, uncertain share and confusion counts by length bucket |
 | 13 | `python -m pytest -q` | full test suite |
+| 14 | `python scripts/compute_latin_gap_span_cer.py` | `results/latin_restoration_gap_span.csv`, `results/baseline_restoration_gap_span.csv`, `results/latin_restoration_gap_span_summary.csv`, backup `results/restoration_comparison_whole_text_only.csv`, rebuilt `results/restoration_comparison.csv` (no model re-run) |
 
 Notes:
 - `results/sanskrit/sanskrit_group_examples.csv` (written by `group_and_split.py`)
@@ -201,9 +217,10 @@ python -m pytest -q
 | `tests/test_app.py` | Layer 12 Streamlit `AppTest`: all three pages open without errors, no manual gap/language selectors, result section order on page 1, detected line, approximate labels, model loaded once across three analyses, friendly error boxes, Sanskrit mode label, uncertain-language fallback dropdown, invalid-gap block |
 | `tests/test_detect.py` | Automatic detection unit tests: gap type none/known/unknown/mixed/invalid/empty for both languages, Latin/Sanskrit language detection, uncertain cases (short, weak evidence, conflict, unseen script), results CSV presence |
 | `tests/test_demo_examples.py` | Five held-out demo examples: data integrity, dropdown fills only the text box, detectors reproduce each stored gap type, original text shown only for untouched examples |
+| `tests/test_latin_gap_span.py` | Layer 14 Latin gap-span CER: prefix/suffix preservation checks, gap fill extraction edge cases, per-row agreement with benchmark CSVs, headline columns and CIs in `results/restoration_comparison.csv`, `DATA_LICENSES.md`, moved smoke JSONs, removed `desktop.ini` |
 
 Note: the test suite loads the Aeneas model for the integration tests; the
-latest local CPU run passed 77 tests in about 2.6 minutes.
+latest local CPU run passed 82 tests in 62.83s (0:01:02).
 
 ## Limitations (summary)
 
@@ -285,5 +302,7 @@ latest local CPU run passed 77 tests in about 2.6 minutes.
 - `docs/language_detection.md` - Page 1 automatic gap-type/language detection:
   inspection evidence, rules, classifier training, held-out evaluation and
   limits.
+- `DATA_LICENSES.md` - dataset and code license summary, attribution and
+  CC BY-SA 4.0 derived-data notice (mirrors `README.md`).
 - `docs/report_outline.md` - report structure and the full list of assumptions
   and unverified items.

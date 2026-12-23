@@ -9,7 +9,7 @@ Inspected files:
 - `external/predictingthepast/predictingthepast/util/{alphabet,text,dates,region_names}.py`
 - `external/predictingthepast/train/{dataloader.py,config_latin.py}`
 - `data/aeneas_117149994_2.pkl` (checkpoint, inspected for `region_map`)
-- Smoke-test outputs: `restore.json`, `attribute.json`, `contextualize.json`
+- Smoke-test outputs (moved to `results/smoke/` in Layer 14): `results/smoke/restore.json`, `results/smoke/attribute.json`, `results/smoke/contextualize.json`
 
 All numbers below are **measured** by loading the real files; quoted code is copied from the cloned repository.
 

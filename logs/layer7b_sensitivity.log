@@ -8,4 +8,4 @@
   5 | tfidf_char35     | 0.5367 [0.4800,0.5933] | 0.2747 [0.2373,0.3134]
  10 | tfidf_char35     | 0.6133 [0.5567,0.6667] | 0.2547 [0.2200,0.2913]
  20 | tfidf_char35     | 0.7333 [0.6833,0.7833] | 0.2443 [0.2118,0.2777]
-[saved] C:\Users\SAI SRIVATSAVA\OneDrive\Desktop\potfolideo\ancient-inscriptions\results\retrieval_sensitivity_margin50_300.csv
+[saved] .\results\retrieval_sensitivity_margin50_300.csv
